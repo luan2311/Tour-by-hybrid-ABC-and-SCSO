@@ -1,0 +1,2770 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Hồ Chí Minh)",
+      "x": 106.7011,
+      "y": 10.7769,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "KFC",
+      "x": 106.6962301,
+      "y": 10.7669666,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.5,
+      "close": 22.0
+    },
+    {
+      "id": 34,
+      "name": "Cà Phê Au Parc",
+      "x": 106.6981182,
+      "y": 10.7787503,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 22.5
+    },
+    {
+      "id": 43,
+      "name": "Cà Phê Ciao",
+      "x": 106.7029693,
+      "y": 10.7751001,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 44,
+      "name": "Nhà Hàng Halal Sai Gon",
+      "x": 106.7047293,
+      "y": 10.7760297,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 45,
+      "name": "Nhà Hàng Alibaba",
+      "x": 106.7040996,
+      "y": 10.7743953,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 0.0
+    },
+    {
+      "id": 46,
+      "name": "Techcombank",
+      "x": 106.7034958,
+      "y": 10.7888764,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Highlands Coffee",
+      "x": 106.6934148,
+      "y": 10.7686294,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Bánh Mì The One",
+      "x": 106.700914,
+      "y": 10.779859,
+      "entry": 10000,
+      "visit": 45,
+      "open": 6.5,
+      "close": 17.0
+    },
+    {
+      "id": 53,
+      "name": "Agribank",
+      "x": 106.705235,
+      "y": 10.769774,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.5,
+      "close": 17.0
+    },
+    {
+      "id": 56,
+      "name": "Pizza Hut",
+      "x": 106.6907929,
+      "y": 10.7972201,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 63,
+      "name": "Trường Đại học Mở Thành phố Hồ Chí Minh",
+      "x": 106.6903617,
+      "y": 10.7761576,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 71,
+      "name": "Techcombank",
+      "x": 106.696268,
+      "y": 10.800224,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 79,
+      "name": "Cà Phê Milano Radio",
+      "x": 106.6888155,
+      "y": 10.7994534,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 95,
+      "name": "Nha Khoa Nụ Cười Duyên",
+      "x": 106.6930005,
+      "y": 10.7716248,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 12.0
+    },
+    {
+      "id": 108,
+      "name": "Bánh Cuốn Hải Nam",
+      "x": 106.6834665,
+      "y": 10.7687389,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 10.75
+    },
+    {
+      "id": 109,
+      "name": "Cô Liên Bò Lá Lốt",
+      "x": 106.6856936,
+      "y": 10.771602,
+      "entry": 10000,
+      "visit": 45,
+      "open": 10.0,
+      "close": 21.5
+    },
+    {
+      "id": 121,
+      "name": "Nhà Hàng K-Pub Hoa Đào",
+      "x": 106.687348,
+      "y": 10.7978087,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 132,
+      "name": "Nhà Hàng Chabad Vietnam",
+      "x": 106.7014657,
+      "y": 10.7892923,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 135,
+      "name": "Pizza Hut",
+      "x": 106.6941815,
+      "y": 10.7669066,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 144,
+      "name": "Pizza Hut",
+      "x": 106.6982429,
+      "y": 10.7807736,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 145,
+      "name": "Pizza Hut",
+      "x": 106.6811613,
+      "y": 10.7770084,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 157,
+      "name": "Pizza Hut",
+      "x": 106.7095937,
+      "y": 10.7953131,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 190,
+      "name": "Khách Sạn 4 Sao New Pacific",
+      "x": 106.6828613,
+      "y": 10.78384,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 193,
+      "name": "Nhà Hàng Saigon Green House",
+      "x": 106.6958298,
+      "y": 10.7724714,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 200,
+      "name": "Cà Phê Three O’clock",
+      "x": 106.6818593,
+      "y": 10.7553326,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 205,
+      "name": "Khách Sạn Vitamin Smile",
+      "x": 106.6953625,
+      "y": 10.7643179,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 208,
+      "name": "Starbucks",
+      "x": 106.6938961,
+      "y": 10.7675184,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 209,
+      "name": "Baskin-Robbins",
+      "x": 106.6946541,
+      "y": 10.7677951,
+      "entry": 10000,
+      "visit": 45,
+      "open": 10.0,
+      "close": 23.0
+    },
+    {
+      "id": 216,
+      "name": "Nha Khoa Tân Định",
+      "x": 106.6873198,
+      "y": 10.7911417,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 220,
+      "name": "Nhà Hàng Propaganda Saigon Bistro",
+      "x": 106.6980884,
+      "y": 10.778708,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 23.0
+    },
+    {
+      "id": 237,
+      "name": "Nhà Hàng Hummus And Grill Lebanese",
+      "x": 106.6942563,
+      "y": 10.7684387,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 2.0
+    },
+    {
+      "id": 238,
+      "name": "Khách Sạn Ava 2",
+      "x": 106.6950915,
+      "y": 10.7647192,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 239,
+      "name": "The Workshop Coffee",
+      "x": 106.7055391,
+      "y": 10.7734061,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 21.0
+    },
+    {
+      "id": 252,
+      "name": "Lạc Thảo Quán Bình Dân",
+      "x": 106.71409,
+      "y": 10.751774,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 21.5
+    },
+    {
+      "id": 256,
+      "name": "Khách Sạn Misu Home",
+      "x": 106.6876518,
+      "y": 10.7609409,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 259,
+      "name": "Nhà Hàng L'usine",
+      "x": 106.6994604,
+      "y": 10.7731015,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.5
+    },
+    {
+      "id": 266,
+      "name": "Khách Sạn Lê Duy",
+      "x": 106.6936694,
+      "y": 10.770762,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 279,
+      "name": "Nhà Hàng - Cafe Bookworm's",
+      "x": 106.6913488,
+      "y": 10.7663169,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.5
+    },
+    {
+      "id": 301,
+      "name": "Khách Sạn Himalaya Phoenix Saigon",
+      "x": 106.6930431,
+      "y": 10.7705584,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 303,
+      "name": "Nhà Hàng Gogi",
+      "x": 106.6892286,
+      "y": 10.7977766,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 317,
+      "name": "Nhà Hàng Zìn Ký",
+      "x": 106.6904171,
+      "y": 10.7692725,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 318,
+      "name": "Khách Sạn Blue River 2",
+      "x": 106.6996139,
+      "y": 10.7664022,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 327,
+      "name": "Nhà Hàng Chay Phi Nhung",
+      "x": 106.6881528,
+      "y": 10.7927744,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 21.0
+    },
+    {
+      "id": 333,
+      "name": "Chất Coffee Roasters & Bistro",
+      "x": 106.6977346,
+      "y": 10.7689536,
+      "entry": 10000,
+      "visit": 45,
+      "open": 6.5,
+      "close": 22.5
+    },
+    {
+      "id": 340,
+      "name": "Cơm Gà Tam Kỳ Hồng Nga",
+      "x": 106.6871539,
+      "y": 10.7685706,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 390,
+      "name": "Công Ty CP Tập Đoàn Intimex",
+      "x": 106.697216,
+      "y": 10.7915071,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 399,
+      "name": "Chay Việt An",
+      "x": 106.6897471,
+      "y": 10.7927434,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 14.0
+    },
+    {
+      "id": 500,
+      "name": "Nha Khoa Ismile",
+      "x": 106.709043,
+      "y": 10.8138978,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 20.0
+    },
+    {
+      "id": 501,
+      "name": "Quán Pub Universal",
+      "x": 106.6919464,
+      "y": 10.7666964,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 503,
+      "name": "Lẩu Mắm Bà Dú",
+      "x": 106.6913594,
+      "y": 10.7927688,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 515,
+      "name": "Phòng khám chuyên khoa Da Stamford",
+      "x": 106.6881632,
+      "y": 10.7707455,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.5,
+      "close": 17.0
+    },
+    {
+      "id": 522,
+      "name": "Quán Nướng Bơ",
+      "x": 106.7046253,
+      "y": 10.7608066,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 1.0
+    },
+    {
+      "id": 525,
+      "name": "Cà Phê Betta Fish",
+      "x": 106.6993512,
+      "y": 10.7651367,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 529,
+      "name": "Amitaba Cafe - Ẩm Thực Chay",
+      "x": 106.6975009,
+      "y": 10.7650602,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 14.0
+    },
+    {
+      "id": 530,
+      "name": "Nhà Hàng Tokyo Deli",
+      "x": 106.7053749,
+      "y": 10.7734735,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 22.0
+    },
+    {
+      "id": 537,
+      "name": "Vietcombank",
+      "x": 106.6858683,
+      "y": 10.7568317,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 11.5
+    },
+    {
+      "id": 541,
+      "name": "Bưu Điện Việt Nam - Trần Hưng Đạo",
+      "x": 106.6881804,
+      "y": 10.7594523,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.5,
+      "close": 7.5
+    },
+    {
+      "id": 548,
+      "name": "Quán Bar Piu Piu",
+      "x": 106.7041552,
+      "y": 10.7773123,
+      "entry": 10000,
+      "visit": 45,
+      "open": 21.0,
+      "close": 4.0
+    },
+    {
+      "id": 551,
+      "name": "Nhà Hàng Út Cà Mau",
+      "x": 106.6919069,
+      "y": 10.7844093,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 23.0
+    },
+    {
+      "id": 557,
+      "name": "Nhà Hàng Non La Guys",
+      "x": 106.694152,
+      "y": 10.7682032,
+      "entry": 0,
+      "visit": 60,
+      "open": 12.0,
+      "close": 21.0
+    },
+    {
+      "id": 561,
+      "name": "Nhà Hàng Royal Saigon",
+      "x": 106.6909327,
+      "y": 10.7658624,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.5,
+      "close": 22.5
+    },
+    {
+      "id": 582,
+      "name": "Cà Phê [a]",
+      "x": 106.69669,
+      "y": 10.790421,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 18.5
+    },
+    {
+      "id": 585,
+      "name": "Nhà Hàng Út Cà Mau",
+      "x": 106.6808856,
+      "y": 10.7618187,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 23.0
+    },
+    {
+      "id": 596,
+      "name": "Quán Bar Winking Seal Bia",
+      "x": 106.69696,
+      "y": 10.7690299,
+      "entry": 10000,
+      "visit": 45,
+      "open": 15.0,
+      "close": 0.0
+    },
+    {
+      "id": 610,
+      "name": "Cục Gạch Quán",
+      "x": 106.6889296,
+      "y": 10.7929997,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 23.5
+    },
+    {
+      "id": 654,
+      "name": "Công An Phường 8 Quận 4",
+      "x": 106.7020933,
+      "y": 10.7596901,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 657,
+      "name": "Nhà Hàng Vietheritage",
+      "x": 106.6907907,
+      "y": 10.7781095,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.5
+    },
+    {
+      "id": 672,
+      "name": "Khách Sạn Sakura Saigon",
+      "x": 106.692773,
+      "y": 10.7703076,
+      "entry": 10000,
+      "visit": 45,
+      "open": 0.0,
+      "close": 23.98
+    },
+    {
+      "id": 673,
+      "name": "Phòng khám Sản Phụ khoa - BS Khánh Từ Dũ",
+      "x": 106.7035202,
+      "y": 10.7626579,
+      "entry": 10000,
+      "visit": 45,
+      "open": 17.0,
+      "close": 20.0
+    },
+    {
+      "id": 674,
+      "name": "Cửa Hàng Bánh Mì 37",
+      "x": 106.6926468,
+      "y": 10.7707164,
+      "entry": 10000,
+      "visit": 45,
+      "open": 17.0,
+      "close": 19.5
+    },
+    {
+      "id": 678,
+      "name": "Bún riêu Nguyễn Cảnh Chân",
+      "x": 106.6888134,
+      "y": 10.7580032,
+      "entry": 10000,
+      "visit": 45,
+      "open": 11.0,
+      "close": 19.0
+    },
+    {
+      "id": 679,
+      "name": "Bún Mắm Phan Bội Châu",
+      "x": 106.6987971,
+      "y": 10.7724733,
+      "entry": 10000,
+      "visit": 45,
+      "open": 6.0,
+      "close": 19.0
+    },
+    {
+      "id": 681,
+      "name": "Nhà Hàng Việt Chay",
+      "x": 106.6841344,
+      "y": 10.7901879,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 685,
+      "name": "Khách Sạn California",
+      "x": 106.6927382,
+      "y": 10.7625023,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 688,
+      "name": "Bánh Canh Trảng Bàng Cô Ba",
+      "x": 106.6859114,
+      "y": 10.7963491,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 706,
+      "name": "Khách Sạn Thanh Đa Riverside",
+      "x": 106.718231,
+      "y": 10.8150675,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 715,
+      "name": "Cà Phê Snob",
+      "x": 106.6944217,
+      "y": 10.7666766,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 722,
+      "name": "Cà Phê Richy",
+      "x": 106.7047803,
+      "y": 10.8122832,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 729,
+      "name": "The Orient Pub",
+      "x": 106.7062329,
+      "y": 10.7813013,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 2.0
+    },
+    {
+      "id": 738,
+      "name": "Cà Phê Muahanoi",
+      "x": 106.708903,
+      "y": 10.8140569,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 763,
+      "name": "Khách Sạn & Cafe Like",
+      "x": 106.6897844,
+      "y": 10.770278,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 771,
+      "name": "Phố Nhật Quán",
+      "x": 106.6968847,
+      "y": 10.7653734,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 23.0
+    },
+    {
+      "id": 772,
+      "name": "Trà Sữa Topping",
+      "x": 106.7115364,
+      "y": 10.7595884,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 774,
+      "name": "Cà Phê The Yellow Chair Specialty",
+      "x": 106.6908927,
+      "y": 10.7780582,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 775,
+      "name": "Phở Cao Vân",
+      "x": 106.6994425,
+      "y": 10.7847219,
+      "entry": 0,
+      "visit": 60,
+      "open": 5.0,
+      "close": 22.0
+    },
+    {
+      "id": 810,
+      "name": "Agribank",
+      "x": 106.7049059,
+      "y": 10.775544,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 12.0
+    },
+    {
+      "id": 824,
+      "name": "Khách Sạn Lan Anh",
+      "x": 106.6936453,
+      "y": 10.7681195,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 835,
+      "name": "Khách Sạn Lê Duy",
+      "x": 106.694011,
+      "y": 10.7705422,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 844,
+      "name": "Khách Sạn Lala",
+      "x": 106.6898714,
+      "y": 10.7666012,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 965,
+      "name": "Cà Phê Trúc Xinh",
+      "x": 106.7147715,
+      "y": 10.8049558,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 970,
+      "name": "Cà Phê F.r.i.e.n.d.s",
+      "x": 106.6977599,
+      "y": 10.7736665,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 0.0
+    },
+    {
+      "id": 972,
+      "name": "Nước Ép Trái Cây Hurom",
+      "x": 106.7032086,
+      "y": 10.7711411,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 982,
+      "name": "Hanuri",
+      "x": 106.6872429,
+      "y": 10.7756575,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 21.5
+    },
+    {
+      "id": 988,
+      "name": "Nhà Hàng Lẩu và Nướng Grill Riverside",
+      "x": 106.6862258,
+      "y": 10.7939164,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 0.0
+    },
+    {
+      "id": 1000,
+      "name": "Bún thịt nướng Kiều Bảo",
+      "x": 106.6948075,
+      "y": 10.7651333,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 21.0
+    },
+    {
+      "id": 1010,
+      "name": "Phúc Long",
+      "x": 106.6951653,
+      "y": 10.7680977,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.5
+    },
+    {
+      "id": 1014,
+      "name": "The Vintage Emporium",
+      "x": 106.6992996,
+      "y": 10.7901969,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 21.0
+    },
+    {
+      "id": 1030,
+      "name": "Bún bò Huế Chú Hà",
+      "x": 106.6856775,
+      "y": 10.7716935,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1033,
+      "name": "Nhà Hàng Thai Street & Rooftop Bar",
+      "x": 106.6978176,
+      "y": 10.769648,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.5,
+      "close": 23.0
+    },
+    {
+      "id": 1036,
+      "name": "Quán Phở Hùng",
+      "x": 106.6876056,
+      "y": 10.764853,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 23.5
+    },
+    {
+      "id": 1048,
+      "name": "Cà Phê Royaltea",
+      "x": 106.6933398,
+      "y": 10.7711166,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 2.0
+    },
+    {
+      "id": 1054,
+      "name": "Khách Sạn Rou",
+      "x": 106.6953264,
+      "y": 10.765266,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1055,
+      "name": "Quán Cà Phê Mellower",
+      "x": 106.699858,
+      "y": 10.7786352,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1082,
+      "name": "Chợ Tân Kiểng 1",
+      "x": 106.7054977,
+      "y": 10.7515198,
+      "entry": 10000,
+      "visit": 45,
+      "open": 5.0,
+      "close": 21.0
+    },
+    {
+      "id": 1086,
+      "name": "Nhà Hàng Heart Of Darkness Craft Brewery",
+      "x": 106.7028996,
+      "y": 10.7797138,
+      "entry": 10000,
+      "visit": 45,
+      "open": 11.0,
+      "close": 24.0
+    },
+    {
+      "id": 1113,
+      "name": "Khách Sạn Punto",
+      "x": 106.6952375,
+      "y": 10.766273,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1202,
+      "name": "Cà Phê Journeys Sandwich Bistro",
+      "x": 106.6984535,
+      "y": 10.7730051,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 22.0
+    },
+    {
+      "id": 1213,
+      "name": "Tiệm Bánh Ngọt Pháp",
+      "x": 106.6964525,
+      "y": 10.7724185,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.0,
+      "close": 19.5
+    },
+    {
+      "id": 1227,
+      "name": "Jollibee",
+      "x": 106.6904933,
+      "y": 10.7751044,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 22.0
+    },
+    {
+      "id": 1232,
+      "name": "The Coffee Bean & Tea Leaf",
+      "x": 106.6823171,
+      "y": 10.7642634,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 23.0
+    },
+    {
+      "id": 1238,
+      "name": "The Coffee House",
+      "x": 106.694594,
+      "y": 10.7691405,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 1239,
+      "name": "Khách Sạn E",
+      "x": 106.6914225,
+      "y": 10.7673825,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1246,
+      "name": "Trà Sữa Bocha",
+      "x": 106.6840063,
+      "y": 10.7590965,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.5,
+      "close": 22.5
+    },
+    {
+      "id": 1247,
+      "name": "Nhà Hàng Sushi MH",
+      "x": 106.6839301,
+      "y": 10.7591014,
+      "entry": 0,
+      "visit": 60,
+      "open": 18.0,
+      "close": 22.0
+    },
+    {
+      "id": 1268,
+      "name": "Bếp Bà Mập",
+      "x": 106.6924365,
+      "y": 10.7547318,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1295,
+      "name": "Cà Phê Người Sài Gòn",
+      "x": 106.7052509,
+      "y": 10.7787019,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 23.0
+    },
+    {
+      "id": 1300,
+      "name": "Nhà Hàng Cơm Chay Mani",
+      "x": 106.6858164,
+      "y": 10.7718307,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 14.0
+    },
+    {
+      "id": 1301,
+      "name": "Cộng Cà Phê",
+      "x": 106.7010262,
+      "y": 10.7781683,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 1303,
+      "name": "Nhà Hàng The Organic House",
+      "x": 106.7027718,
+      "y": 10.7875452,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 1310,
+      "name": "Happy Life Bar",
+      "x": 106.6940364,
+      "y": 10.7672164,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1319,
+      "name": "Cơm Chay Ngọc Ý",
+      "x": 106.7030517,
+      "y": 10.7965515,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 21.0
+    },
+    {
+      "id": 1320,
+      "name": "Domino's",
+      "x": 106.7093276,
+      "y": 10.8091202,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 1343,
+      "name": "Khách Sạn Kim Khởi",
+      "x": 106.6930816,
+      "y": 10.7685407,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1350,
+      "name": "Cà Phê Milano 46",
+      "x": 106.7116765,
+      "y": 10.7911712,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1353,
+      "name": "Cà Phê Nhà Hàng Journeys Sandwich",
+      "x": 106.6923417,
+      "y": 10.7701374,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 1388,
+      "name": "YÊN Living Binh Thanh",
+      "x": 106.7082817,
+      "y": 10.7973141,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1389,
+      "name": "Nhà Khách Saigon Home",
+      "x": 106.6992368,
+      "y": 10.76543,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1394,
+      "name": "The Observatory",
+      "x": 106.6911409,
+      "y": 10.7725448,
+      "entry": 10000,
+      "visit": 45,
+      "open": 16.0,
+      "close": 6.0
+    },
+    {
+      "id": 1400,
+      "name": "Khách Sạn Thái Anh 1",
+      "x": 106.6893767,
+      "y": 10.7972794,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1401,
+      "name": "Khách Sạn Thái Anh 2",
+      "x": 106.6886218,
+      "y": 10.7971736,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1418,
+      "name": "Brick & Barrel",
+      "x": 106.6979082,
+      "y": 10.769485,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 0.0
+    },
+    {
+      "id": 1422,
+      "name": "Quán Cơm Chay Sala",
+      "x": 106.6891054,
+      "y": 10.7730809,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 21.0
+    },
+    {
+      "id": 1423,
+      "name": "Trường Mầm Non Tomoe House",
+      "x": 106.6801958,
+      "y": 10.7789772,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.5,
+      "close": 18.25
+    },
+    {
+      "id": 1426,
+      "name": "Trà Sữa Bobaland",
+      "x": 106.6887564,
+      "y": 10.8080163,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.5,
+      "close": 22.5
+    },
+    {
+      "id": 1437,
+      "name": "Quán Bụi",
+      "x": 106.7022879,
+      "y": 10.7791849,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 23.0
+    },
+    {
+      "id": 1441,
+      "name": "Nhà Hàng Poke Saigon",
+      "x": 106.7000639,
+      "y": 10.7772881,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 21.0
+    },
+    {
+      "id": 1453,
+      "name": "Bánh Tráng Nướng",
+      "x": 106.6935915,
+      "y": 10.7986415,
+      "entry": 10000,
+      "visit": 45,
+      "open": 15.0,
+      "close": 23.0
+    },
+    {
+      "id": 1455,
+      "name": "Nhà Hàng Gánh",
+      "x": 106.7042485,
+      "y": 10.7772353,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 1462,
+      "name": "Quán Bar 1960 Boutique Lounge",
+      "x": 106.6939826,
+      "y": 10.7674779,
+      "entry": 10000,
+      "visit": 45,
+      "open": 19.0,
+      "close": 2.0
+    },
+    {
+      "id": 1463,
+      "name": "Highlands Coffee",
+      "x": 106.691498,
+      "y": 10.7762887,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 1464,
+      "name": "Quán Bar The First",
+      "x": 106.7034289,
+      "y": 10.7734607,
+      "entry": 10000,
+      "visit": 45,
+      "open": 11.0,
+      "close": 14.0
+    },
+    {
+      "id": 1467,
+      "name": "Cửa Hàng Pizza 4P's",
+      "x": 106.6976926,
+      "y": 10.7734232,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 2.0
+    },
+    {
+      "id": 1468,
+      "name": "Khách Sạn Little Saigon",
+      "x": 106.685082,
+      "y": 10.7644128,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1473,
+      "name": "Nhà Khách QMQ",
+      "x": 106.7009128,
+      "y": 10.7669309,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1474,
+      "name": "Phúc Long Coffee",
+      "x": 106.6955645,
+      "y": 10.771387,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.5
+    },
+    {
+      "id": 1476,
+      "name": "Nem Nướng Oanh Vy",
+      "x": 106.6877956,
+      "y": 10.7646006,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 1477,
+      "name": "Cà Phê Morning",
+      "x": 106.7193317,
+      "y": 10.8182052,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 1480,
+      "name": "Nhà Khách Jackma",
+      "x": 106.7171685,
+      "y": 10.8100828,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1482,
+      "name": "Nhà Khách P.I.P Houses",
+      "x": 106.6838687,
+      "y": 10.7698037,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 23.0
+    },
+    {
+      "id": 1556,
+      "name": "Nhà hàng Ếch Xanh",
+      "x": 106.6859042,
+      "y": 10.7600848,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1562,
+      "name": "Italiani's Pizza Han Thuyen",
+      "x": 106.6981831,
+      "y": 10.7788383,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 21.75
+    },
+    {
+      "id": 1599,
+      "name": "Karaoke Nnice Phan Xích Long",
+      "x": 106.6904399,
+      "y": 10.7972551,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 0.0
+    },
+    {
+      "id": 1612,
+      "name": "Cà Phê Mùa Hè",
+      "x": 106.7023243,
+      "y": 10.7789735,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 1626,
+      "name": "Phẩy Cocktail",
+      "x": 106.6883605,
+      "y": 10.7645134,
+      "entry": 10000,
+      "visit": 45,
+      "open": 19.0,
+      "close": 2.0
+    },
+    {
+      "id": 1636,
+      "name": "Nhà Hàng Here & Now",
+      "x": 106.7109547,
+      "y": 10.7898332,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 1646,
+      "name": "Lương Ký Mì Gia",
+      "x": 106.7089558,
+      "y": 10.7918935,
+      "entry": 0,
+      "visit": 60,
+      "open": 15.0,
+      "close": 22.0
+    },
+    {
+      "id": 1664,
+      "name": "Cửa Hàng Aloha Boys Poke, Salad & Juice Bar",
+      "x": 106.6935934,
+      "y": 10.7682389,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.5
+    },
+    {
+      "id": 1667,
+      "name": "Quán Bar Manosu",
+      "x": 106.7018455,
+      "y": 10.7889976,
+      "entry": 10000,
+      "visit": 45,
+      "open": 18.0,
+      "close": 5.0
+    },
+    {
+      "id": 1685,
+      "name": "Khách Sạn Linh Đan",
+      "x": 106.6895008,
+      "y": 10.7965324,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1692,
+      "name": "Nhà Hàng Union Jack's Fish & Chips",
+      "x": 106.7025314,
+      "y": 10.7730705,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1732,
+      "name": "Cộng Cà Phê",
+      "x": 106.6879095,
+      "y": 10.7707042,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 23.0
+    },
+    {
+      "id": 1754,
+      "name": "Cộng Cà Phê",
+      "x": 106.6907767,
+      "y": 10.788868,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 1761,
+      "name": "Cà Phê Trứng Nàng K",
+      "x": 106.7197472,
+      "y": 10.7528541,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 1764,
+      "name": "Quán Ăn Cô Tư",
+      "x": 106.7059021,
+      "y": 10.7647004,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 17.0
+    },
+    {
+      "id": 1776,
+      "name": "Cà Phê Okinawa",
+      "x": 106.6802568,
+      "y": 10.7840335,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 10.0
+    },
+    {
+      "id": 1778,
+      "name": "Sushi Gõ",
+      "x": 106.7095502,
+      "y": 10.7893608,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 1789,
+      "name": "Gội Đầu Thảo Dược Cỏ May",
+      "x": 106.6894784,
+      "y": 10.7976866,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1802,
+      "name": "Nhà Hàng Chuck's Burgers PVC",
+      "x": 106.7105063,
+      "y": 10.790156,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 1803,
+      "name": "Hangout Timo HCM",
+      "x": 106.687299,
+      "y": 10.7868789,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 20.0
+    },
+    {
+      "id": 1824,
+      "name": "Khô Bò Đen Hai Tèo",
+      "x": 106.7068343,
+      "y": 10.7551388,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1872,
+      "name": "Hatvala - Tea Shop",
+      "x": 106.6961594,
+      "y": 10.7941163,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1885,
+      "name": "Cà Phê Đô Hội",
+      "x": 106.6912815,
+      "y": 10.7971261,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 1980,
+      "name": "Vuông- Coffee & Booze",
+      "x": 106.7128449,
+      "y": 10.7921954,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2013,
+      "name": "Cà phê 66",
+      "x": 106.6956584,
+      "y": 10.7895091,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 17.5
+    },
+    {
+      "id": 2034,
+      "name": "Kalf Coffee & Tea",
+      "x": 106.6985896,
+      "y": 10.7784708,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 16.0
+    },
+    {
+      "id": 2078,
+      "name": "FnB Services",
+      "x": 106.6854351,
+      "y": 10.7764313,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2083,
+      "name": "Vina Talents - Khai Sáng Tài Năng Việt",
+      "x": 106.6917181,
+      "y": 10.7875106,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2087,
+      "name": "Bánh Mì Huynh Hoa",
+      "x": 106.692371,
+      "y": 10.7714689,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 21.0
+    },
+    {
+      "id": 2088,
+      "name": "Phở Việt Nam",
+      "x": 106.6962092,
+      "y": 10.771252,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 3.0
+    },
+    {
+      "id": 2090,
+      "name": "Bò né Bà Nũi",
+      "x": 106.6988672,
+      "y": 10.7684873,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 2091,
+      "name": "Nightcap Saigon",
+      "x": 106.6971049,
+      "y": 10.7692432,
+      "entry": 10000,
+      "visit": 45,
+      "open": 19.0,
+      "close": 1.0
+    },
+    {
+      "id": 2111,
+      "name": "Nhà Hàng Bornga",
+      "x": 106.7194332,
+      "y": 10.795037,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 2122,
+      "name": "Gió",
+      "x": 106.7089329,
+      "y": 10.7882025,
+      "entry": 0,
+      "visit": 60,
+      "open": 16.0,
+      "close": 1.0
+    },
+    {
+      "id": 2125,
+      "name": "18 BEER CLUB",
+      "x": 106.6974832,
+      "y": 10.7736329,
+      "entry": 0,
+      "visit": 60,
+      "open": 17.0,
+      "close": 4.0
+    },
+    {
+      "id": 2137,
+      "name": "Đen Cafe",
+      "x": 106.6891981,
+      "y": 10.7568215,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 17.0
+    },
+    {
+      "id": 2140,
+      "name": "SBS GI",
+      "x": 106.6963563,
+      "y": 10.7842139,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2143,
+      "name": "Quán Nước Mía 600",
+      "x": 106.6893094,
+      "y": 10.7565335,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 18.0
+    },
+    {
+      "id": 2146,
+      "name": "Quan nem",
+      "x": 106.7009098,
+      "y": 10.7858018,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 2148,
+      "name": "365 Chay",
+      "x": 106.6972643,
+      "y": 10.7693971,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 2208,
+      "name": "Annam Gallery",
+      "x": 106.6888392,
+      "y": 10.7900269,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 2220,
+      "name": "Starbucks",
+      "x": 106.706044,
+      "y": 10.7746116,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 21.0
+    },
+    {
+      "id": 2237,
+      "name": "Tịệm Nướng Lẩu Cô Chủ Nhỏ",
+      "x": 106.7167195,
+      "y": 10.8084473,
+      "entry": 0,
+      "visit": 60,
+      "open": 16.0,
+      "close": 23.5
+    },
+    {
+      "id": 2252,
+      "name": "Hana - Sinh Tố - Nước Ép",
+      "x": 106.7011591,
+      "y": 10.7608212,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 21.0
+    },
+    {
+      "id": 2269,
+      "name": "Nus Coffee & Tea",
+      "x": 106.6897148,
+      "y": 10.7996789,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 2453,
+      "name": "Shanti Veggie – Nhà Hàng Chay",
+      "x": 106.6867286,
+      "y": 10.7699832,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 2456,
+      "name": "Thành phố Bank",
+      "x": 106.6821278,
+      "y": 10.782365,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2464,
+      "name": "Ba Xa Ch",
+      "x": 106.6986733,
+      "y": 10.7785214,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 22.0
+    },
+    {
+      "id": 2469,
+      "name": "Bánh Mì Xanh – Trần Hưng Đạo",
+      "x": 106.6966121,
+      "y": 10.7696661,
+      "entry": 10000,
+      "visit": 45,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 2479,
+      "name": "CAFECUB",
+      "x": 106.7021606,
+      "y": 10.7562392,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 2535,
+      "name": "Mang's Mania Vegan Restaurant",
+      "x": 106.7027648,
+      "y": 10.7751819,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.5,
+      "close": 21.0
+    },
+    {
+      "id": 2555,
+      "name": "Atlantis Restaurant",
+      "x": 106.6957869,
+      "y": 10.7633263,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2556,
+      "name": "Geek Hub",
+      "x": 106.6993349,
+      "y": 10.7876305,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.5,
+      "close": 21.5
+    },
+    {
+      "id": 2558,
+      "name": "Prem Bistro",
+      "x": 106.6942548,
+      "y": 10.786495,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 15.0
+    },
+    {
+      "id": 2567,
+      "name": "NOIRE Cafe & Bistro The Mett - Metropole",
+      "x": 106.7139718,
+      "y": 10.7783755,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 2573,
+      "name": "Saigon Europe Hotel & Spa",
+      "x": 106.6937316,
+      "y": 10.7677236,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2578,
+      "name": "Jerrico Lounge",
+      "x": 106.6901652,
+      "y": 10.7628447,
+      "entry": 10000,
+      "visit": 45,
+      "open": 20.0,
+      "close": 2.0
+    },
+    {
+      "id": 2595,
+      "name": "Dakao Tipsy",
+      "x": 106.6993113,
+      "y": 10.7898125,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2601,
+      "name": "Highlands Coffee",
+      "x": 106.6952098,
+      "y": 10.7687495,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 23.0
+    },
+    {
+      "id": 2602,
+      "name": "Saigon Chill Hostel",
+      "x": 106.6947541,
+      "y": 10.7681723,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2603,
+      "name": "Cơm tấm Đề Thám / Giá He",
+      "x": 106.6932464,
+      "y": 10.7683966,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 3.0
+    },
+    {
+      "id": 2616,
+      "name": "Đảo Space",
+      "x": 106.6890133,
+      "y": 10.7657623,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 22.5
+    },
+    {
+      "id": 2622,
+      "name": "O Plant Based",
+      "x": 106.7029679,
+      "y": 10.7713047,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 2623,
+      "name": "OKKIO Cafe",
+      "x": 106.698948,
+      "y": 10.7725238,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 20.0
+    },
+    {
+      "id": 2625,
+      "name": "Summer Experiment",
+      "x": 106.6980846,
+      "y": 10.7747294,
+      "entry": 10000,
+      "visit": 45,
+      "open": 16.0,
+      "close": 1.0
+    },
+    {
+      "id": 2626,
+      "name": "Thanh Hoàng",
+      "x": 106.6891403,
+      "y": 10.7807866,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.5,
+      "close": 14.5
+    },
+    {
+      "id": 2629,
+      "name": "Tàu Hủ Cóc",
+      "x": 106.6882724,
+      "y": 10.7972405,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 22.5
+    },
+    {
+      "id": 2636,
+      "name": "Bánh Canh Cá Lóc Huế",
+      "x": 106.6862527,
+      "y": 10.7996259,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.5,
+      "close": 16.0
+    },
+    {
+      "id": 2638,
+      "name": "Nhà Hàng Chay Bà Xã",
+      "x": 106.6801556,
+      "y": 10.7922884,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 22.0
+    },
+    {
+      "id": 2639,
+      "name": "Ốc Zuka",
+      "x": 106.6936615,
+      "y": 10.7973781,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2640,
+      "name": "Xôi Ngọc",
+      "x": 106.6936079,
+      "y": 10.7989563,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2641,
+      "name": "RedDoor",
+      "x": 106.6962894,
+      "y": 10.7901671,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 19.0
+    },
+    {
+      "id": 2642,
+      "name": "Steersman Brewery Taproom",
+      "x": 106.6984717,
+      "y": 10.7907995,
+      "entry": 10000,
+      "visit": 45,
+      "open": 16.0,
+      "close": 24.0
+    },
+    {
+      "id": 2643,
+      "name": "Muteki",
+      "x": 106.7120262,
+      "y": 10.7900879,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 14.0
+    },
+    {
+      "id": 2645,
+      "name": "Deme Brewing",
+      "x": 106.688399,
+      "y": 10.7901958,
+      "entry": 10000,
+      "visit": 45,
+      "open": 17.0,
+      "close": 0.0
+    },
+    {
+      "id": 2647,
+      "name": "GBomb Cuisine",
+      "x": 106.7152234,
+      "y": 10.7888591,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 21.0
+    },
+    {
+      "id": 2661,
+      "name": "Rốp",
+      "x": 106.6879435,
+      "y": 10.783657,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.5,
+      "close": 22.0
+    },
+    {
+      "id": 2678,
+      "name": "Nôm",
+      "x": 106.682023,
+      "y": 10.7796244,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 21.0
+    },
+    {
+      "id": 2679,
+      "name": "Tâm Vị",
+      "x": 106.6880257,
+      "y": 10.7820898,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 2690,
+      "name": "Saigon Authentic Alley Hostel - BF, Gym, Billiard",
+      "x": 106.7005999,
+      "y": 10.7585318,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2723,
+      "name": "Chay Bodhi",
+      "x": 106.682138,
+      "y": 10.7840034,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 20.5
+    },
+    {
+      "id": 2732,
+      "name": "Phạm Nghiêm Trai",
+      "x": 106.6881849,
+      "y": 10.766393,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 2734,
+      "name": "Star Anise Saigon",
+      "x": 106.7005236,
+      "y": 10.7700574,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 2739,
+      "name": "Kem Xôi Dừa",
+      "x": 106.6943344,
+      "y": 10.7904192,
+      "entry": 10000,
+      "visit": 45,
+      "open": 17.5,
+      "close": 22.0
+    },
+    {
+      "id": 2743,
+      "name": "The Donut Club",
+      "x": 106.6920314,
+      "y": 10.7862541,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2748,
+      "name": "Chùa Long Vân",
+      "x": 106.7055364,
+      "y": 10.8057263,
+      "entry": 10000,
+      "visit": 45,
+      "open": 7.0,
+      "close": 12.0
+    },
+    {
+      "id": 2757,
+      "name": "Ресторан вьетнамской кухни",
+      "x": 106.6966602,
+      "y": 10.7724432,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 2758,
+      "name": "Quán Bụi",
+      "x": 106.6965385,
+      "y": 10.7725831,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 2760,
+      "name": "Bánh Canh Ghẹ Hẻm Mát",
+      "x": 106.6916041,
+      "y": 10.7697455,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 21.0
+    },
+    {
+      "id": 2761,
+      "name": "蕎麦処　美桜",
+      "x": 106.7087594,
+      "y": 10.7891497,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.5,
+      "close": 14.0
+    },
+    {
+      "id": 2773,
+      "name": "Sa Đéc Quán",
+      "x": 106.6861746,
+      "y": 10.7916305,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 14.0
+    },
+    {
+      "id": 2774,
+      "name": "Xôi Khúc Bắc Cô Thủy",
+      "x": 106.6956914,
+      "y": 10.7986215,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2778,
+      "name": "Vườn Chay",
+      "x": 106.6908239,
+      "y": 10.8117333,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.5,
+      "close": 14.0
+    },
+    {
+      "id": 2790,
+      "name": "Mala Thái",
+      "x": 106.7184543,
+      "y": 10.8108849,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 20.0
+    },
+    {
+      "id": 2795,
+      "name": "Tiệm Chay Mộc Lâm Duyên",
+      "x": 106.6856668,
+      "y": 10.7653387,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 14.0
+    },
+    {
+      "id": 2808,
+      "name": "Tomato Kitchen",
+      "x": 106.6840807,
+      "y": 10.7901419,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 2813,
+      "name": "Broma Not A Bar",
+      "x": 106.7046423,
+      "y": 10.7726974,
+      "entry": 10000,
+      "visit": 45,
+      "open": 21.0,
+      "close": 4.0
+    },
+    {
+      "id": 2814,
+      "name": "TNR Saigon",
+      "x": 106.6906673,
+      "y": 10.7671444,
+      "entry": 10000,
+      "visit": 45,
+      "open": 19.0,
+      "close": 3.0
+    },
+    {
+      "id": 2820,
+      "name": "Katinat - Nguyễn Bỉnh Khiêm 2",
+      "x": 106.6997901,
+      "y": 10.7922217,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 23.0
+    },
+    {
+      "id": 2835,
+      "name": "Tartine",
+      "x": 106.6998954,
+      "y": 10.788584,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 2840,
+      "name": "Nhà Hàng Chay Hoa Ưu Đàm",
+      "x": 106.6861777,
+      "y": 10.7601734,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 14.0
+    },
+    {
+      "id": 2843,
+      "name": "Araham",
+      "x": 106.6890213,
+      "y": 10.7733831,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 21.0
+    },
+    {
+      "id": 2847,
+      "name": "G9 Homestay",
+      "x": 106.6857452,
+      "y": 10.7663427,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 22.0
+    },
+    {
+      "id": 2851,
+      "name": "Trung Tâm Yến Tiệc Và Hội Nghị Amor Resort",
+      "x": 106.687733,
+      "y": 10.8080456,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 2877,
+      "name": "Nhà Hàng Thuần Chay Nhất Tâm",
+      "x": 106.7018137,
+      "y": 10.7602288,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 14.0
+    },
+    {
+      "id": 2878,
+      "name": "Bánh Cuốn Tây Hồ 127",
+      "x": 106.696988,
+      "y": 10.7907465,
+      "entry": 0,
+      "visit": 60,
+      "open": 5.5,
+      "close": 21.5
+    },
+    {
+      "id": 2880,
+      "name": "Saigon Authentic Hostel",
+      "x": 106.6994968,
+      "y": 10.7591502,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2881,
+      "name": "Tonkin Speciality Coffee",
+      "x": 106.6978081,
+      "y": 10.7744878,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 21.0
+    },
+    {
+      "id": 2882,
+      "name": "D-Rave Club SGN",
+      "x": 106.7053184,
+      "y": 10.7704432,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 2889,
+      "name": "21 Grams Chay",
+      "x": 106.7042586,
+      "y": 10.7740948,
+      "entry": 0,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 2898,
+      "name": "Sova Café Ho Chi Minh",
+      "x": 106.7027258,
+      "y": 10.7722561,
+      "entry": 0,
+      "visit": 60,
+      "open": 11.0,
+      "close": 23.0
+    },
+    {
+      "id": 2937,
+      "name": "Bánh Mì 602",
+      "x": 106.7177143,
+      "y": 10.798019,
+      "entry": 0,
+      "visit": 60,
+      "open": 4.5,
+      "close": 18.0
+    },
+    {
+      "id": 2938,
+      "name": "2PM Coffee",
+      "x": 106.7179776,
+      "y": 10.7972259,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 23.0
+    },
+    {
+      "id": 2942,
+      "name": "Quán Chay Hoàng Lan",
+      "x": 106.6890004,
+      "y": 10.8091374,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.5,
+      "close": 21.0
+    },
+    {
+      "id": 2945,
+      "name": "Thành Coffee",
+      "x": 106.6893705,
+      "y": 10.8020559,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 0.0
+    },
+    {
+      "id": 2946,
+      "name": "The Bí Mành - Bánh Mì Heo Quay - Trần Nguyên Đán",
+      "x": 106.6936197,
+      "y": 10.7926055,
+      "entry": 10000,
+      "visit": 45,
+      "open": 6.0,
+      "close": 21.0
+    },
+    {
+      "id": 2947,
+      "name": "96B cafe & roastery",
+      "x": 106.6967422,
+      "y": 10.7900936,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2948,
+      "name": "Hannah's Kitchen VN",
+      "x": 106.6896944,
+      "y": 10.7999139,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 23.5
+    },
+    {
+      "id": 2949,
+      "name": "Hannah's Kitchen VN",
+      "x": 106.6896944,
+      "y": 10.7999139,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 23.5
+    },
+    {
+      "id": 2970,
+      "name": "Bề Bề Nội - Hương Vị Hà Nội Xưa",
+      "x": 106.7003476,
+      "y": 10.7748387,
+      "entry": 0,
+      "visit": 60,
+      "open": 6.0,
+      "close": 15.0
+    },
+    {
+      "id": 2971,
+      "name": "YoshiYoshi Coffee & Tea",
+      "x": 106.6993584,
+      "y": 10.767876,
+      "entry": 0,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2976,
+      "name": "Phở Ông Cát",
+      "x": 106.6931263,
+      "y": 10.7685435,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2978,
+      "name": "SOBO Coffee & Matcha",
+      "x": 106.6934539,
+      "y": 10.7727902,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 19.0
+    },
+    {
+      "id": 2983,
+      "name": "Acnos Hotel",
+      "x": 106.6939594,
+      "y": 10.7706314,
+      "entry": 10000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2987,
+      "name": "Gòn Cà phê",
+      "x": 106.6877243,
+      "y": 10.7907005,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 3028,
+      "name": "Cơm tấm Nguyễn Văn Cừ",
+      "x": 106.6852208,
+      "y": 10.7568815,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 15.0
+    }
+  ],
+  "constraints": {
+    "budget": 2000000,
+    "time_limit": 480,
+    "speed": 35,
+    "cost_per_km": 5000
+  }
+}

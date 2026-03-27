@@ -1,0 +1,1110 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Starting Hotel",
+      "x": 103.8519,
+      "y": 1.2902,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1001,
+      "name": "National Gallery Singapore",
+      "x": 103.85135599973535,
+      "y": 1.2900000000285456,
+      "entry": 0,
+      "visit": 120,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1002,
+      "name": "Sultan Mosque (Masjid Sultan) Singapore",
+      "x": 103.85917100028674,
+      "y": 1.3020000004260976,
+      "entry": 0,
+      "visit": 30,
+      "open": 30.0,
+      "close": 12.0
+    },
+    {
+      "id": 1003,
+      "name": "Sri Mariamman Temple: Hindu Temple in Singapore",
+      "x": 103.84538000018904,
+      "y": 1.2820000002937373,
+      "entry": 50000,
+      "visit": 45,
+      "open": 7.0,
+      "close": 12.0
+    },
+    {
+      "id": 1004,
+      "name": "Armenian Church in Singapore",
+      "x": 103.84966000032438,
+      "y": 1.2930000003953066,
+      "entry": 50000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1005,
+      "name": "CHIJMES Singapore",
+      "x": 103.85168000024267,
+      "y": 1.2950000001195543,
+      "entry": 0,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1006,
+      "name": "St Andrewâ€™s Cathedral- Singapore Architecture Landmark",
+      "x": 103.85230999960987,
+      "y": 1.2920000003645002,
+      "entry": 50000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 17.0
+    },
+    {
+      "id": 1007,
+      "name": "Kreta Ayer Square",
+      "x": 103.84358529987428,
+      "y": 1.2811980001643042,
+      "entry": 20000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1008,
+      "name": "Albert Mall Trishaw Park ",
+      "x": 103.85348479978057,
+      "y": 1.2995489004045309,
+      "entry": 50000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1009,
+      "name": "Chinatown Food Street ",
+      "x": 103.84379239960526,
+      "y": 1.2825532995782902,
+      "entry": 50000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1010,
+      "name": "Chinatown Heritage Centre, Singapore",
+      "x": 103.84435000038138,
+      "y": 1.2839999998153107,
+      "entry": 50000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1011,
+      "name": "Thian Hock Keng Temple, Singapore",
+      "x": 103.8476300001705,
+      "y": 1.2809999998118309,
+      "entry": 50000,
+      "visit": 30,
+      "open": 30.0,
+      "close": 42.0
+    },
+    {
+      "id": 1012,
+      "name": "Eurasian Heritage Centre: Singapore Attraction",
+      "x": 103.8994200000771,
+      "y": 1.3099999998793554,
+      "entry": 50000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1013,
+      "name": "Shophouses",
+      "x": 103.8373360000777,
+      "y": 1.276999999876382,
+      "entry": 20000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1014,
+      "name": "Capitol Building Singapore",
+      "x": 103.8515699997292,
+      "y": 1.2940000004493357,
+      "entry": 20000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1015,
+      "name": "Esplanade Theatre",
+      "x": 103.8552800002768,
+      "y": 1.2899999997642684,
+      "entry": 50000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1016,
+      "name": "Gardens by the Bay ",
+      "x": 103.8636129995887,
+      "y": 1.2819999996692497,
+      "entry": 10000,
+      "visit": 60,
+      "open": 5.0,
+      "close": 2.0
+    },
+    {
+      "id": 1017,
+      "name": "The Interlace ",
+      "x": 103.80305000014201,
+      "y": 1.2819999996256088,
+      "entry": 10000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1018,
+      "name": "PARKROYAL on Pickering",
+      "x": 103.84652200044346,
+      "y": 1.2859999996480584,
+      "entry": 50000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1019,
+      "name": "Lasalle College of the Arts",
+      "x": 103.85160000018641,
+      "y": 1.3029999996442767,
+      "entry": 10000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1063,
+      "name": "Kranji War Memorial Landmark in Singapore",
+      "x": 103.75749000006692,
+      "y": 1.418999999932186,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 42.0
+    },
+    {
+      "id": 1064,
+      "name": "Indian National Army (INA) Monument in Singapore",
+      "x": 103.85421699970863,
+      "y": 1.2899999997232254,
+      "entry": 50000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1065,
+      "name": "Reflections at Bukit Chandu: Singapore War Memorial ",
+      "x": 103.79432999969906,
+      "y": 1.2800000003925769,
+      "entry": 50000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 42.0
+    },
+    {
+      "id": 1066,
+      "name": "The Cenotaph - a Singapore War Memorial Landmark",
+      "x": 103.85383800032336,
+      "y": 1.2900000001118352,
+      "entry": 20000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1067,
+      "name": "The Civilian War Memorial park in Singapore",
+      "x": 103.85461799967786,
+      "y": 1.2929999996111916,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1068,
+      "name": "Sri Veeramakaliamman Temple: Hindu Temple in Singapore",
+      "x": 103.85257999969205,
+      "y": 1.3079999996066878,
+      "entry": 20000,
+      "visit": 120,
+      "open": 30.0,
+      "close": 42.0
+    },
+    {
+      "id": 1069,
+      "name": "Maghain Aboth Synagogue",
+      "x": 103.85081000006583,
+      "y": 1.2980000004431316,
+      "entry": 0,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1020,
+      "name": "Old Supreme Court Singapore",
+      "x": 103.85128000020117,
+      "y": 1.2899999996647205,
+      "entry": 50000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1021,
+      "name": "SIT Flats Singapore",
+      "x": 103.83360000005707,
+      "y": 1.2840000001747696,
+      "entry": 10000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1022,
+      "name": "Lau Pa Sat Singapore",
+      "x": 103.85043999993232,
+      "y": 1.2809999996676307,
+      "entry": 0,
+      "visit": 90,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1023,
+      "name": "Malay Heritage Centre, Singapore",
+      "x": 103.85986000025427,
+      "y": 1.302999999904892,
+      "entry": 20000,
+      "visit": 30,
+      "open": 10.0,
+      "close": 18.0
+    },
+    {
+      "id": 1024,
+      "name": "Peranakan Museum Singapore: History & Culture",
+      "x": 103.84920000039304,
+      "y": 1.294000000202201,
+      "entry": 0,
+      "visit": 30,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1025,
+      "name": "Raffles Singapore",
+      "x": 103.85403999971999,
+      "y": 1.2960000003582115,
+      "entry": 20000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1026,
+      "name": "Gillman Barracks â€“ YourSingapore ",
+      "x": 103.80458999962369,
+      "y": 1.2780000000841434,
+      "entry": 10000,
+      "visit": 30,
+      "open": 11.0,
+      "close": 19.0
+    },
+    {
+      "id": 1027,
+      "name": "ArtScience Museum Singapore",
+      "x": 103.85929000007607,
+      "y": 1.2859999997006601,
+      "entry": 20000,
+      "visit": 90,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1028,
+      "name": "SAM at 8Q & Singapore Art Museum",
+      "x": 103.85168000025745,
+      "y": 1.297000000128204,
+      "entry": 0,
+      "visit": 90,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1029,
+      "name": "Jamae Mosque (Masjid Chulia) Singapore",
+      "x": 103.84553999962162,
+      "y": 1.28300000012288,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1030,
+      "name": "Institute of Contemporary Arts Singapore",
+      "x": 103.85160000018641,
+      "y": 1.3029999996442767,
+      "entry": 0,
+      "visit": 45,
+      "open": 12.0,
+      "close": 19.0
+    },
+    {
+      "id": 1031,
+      "name": "Singapore Flyer",
+      "x": 103.86313699997287,
+      "y": 1.2890000003342243,
+      "entry": 0,
+      "visit": 60,
+      "open": 30.0,
+      "close": 42.0
+    },
+    {
+      "id": 1032,
+      "name": "Marina Bay SandsÂ®",
+      "x": 103.86081000028442,
+      "y": 1.2830000003284543,
+      "entry": 0,
+      "visit": 90,
+      "open": 30.0,
+      "close": 22.0
+    },
+    {
+      "id": 1033,
+      "name": "Marina Barrage",
+      "x": 103.87158999958272,
+      "y": 1.2810000003603013,
+      "entry": 50000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 1034,
+      "name": "Henderson Waves Bridge",
+      "x": 103.81525399985189,
+      "y": 1.2759999999166904,
+      "entry": 0,
+      "visit": 90,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1035,
+      "name": "Pinnacle@Duxton ",
+      "x": 103.84141999971553,
+      "y": 1.274999999753642,
+      "entry": 50000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 22.0
+    },
+    {
+      "id": 1036,
+      "name": "Hajjah Fatimah Mosque ",
+      "x": 103.86285000001742,
+      "y": 1.3029999998983477,
+      "entry": 50000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 21.0
+    },
+    {
+      "id": 1037,
+      "name": "Haw Par Villa: Singapore Theme Park",
+      "x": 103.78313999984512,
+      "y": 1.286000000346512,
+      "entry": 0,
+      "visit": 30,
+      "open": 9.0,
+      "close": 19.0
+    },
+    {
+      "id": 1038,
+      "name": "NUS Baba House - Singapore Peranakan Architecture ",
+      "x": 103.83731000001244,
+      "y": 1.2769999999169914,
+      "entry": 10000,
+      "visit": 30,
+      "open": 14.0,
+      "close": 15.0
+    },
+    {
+      "id": 1039,
+      "name": "Hong San See Temple Singapore",
+      "x": 103.8412220004295,
+      "y": 1.2930000001957573,
+      "entry": 20000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1040,
+      "name": "Chinese Heritage Centre, Singapore",
+      "x": 103.68398000019575,
+      "y": 1.3440000000974517,
+      "entry": 10000,
+      "visit": 45,
+      "open": 30.0,
+      "close": 17.0
+    },
+    {
+      "id": 1041,
+      "name": "Kampong Glam & Malay Culture in Singapore",
+      "x": 103.85950000007281,
+      "y": 1.3019999997246097,
+      "entry": 10000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1042,
+      "name": "Contemporary Arts Center",
+      "x": 103.80449999961294,
+      "y": 1.275000000179779,
+      "entry": 0,
+      "visit": 45,
+      "open": 12.0,
+      "close": 19.0
+    },
+    {
+      "id": 1043,
+      "name": "The Substation, Singapore Contemporary Art Centre",
+      "x": 103.84933999966081,
+      "y": 1.294000000221489,
+      "entry": 10000,
+      "visit": 90,
+      "open": 12.0,
+      "close": 14.0
+    },
+    {
+      "id": 1044,
+      "name": "Red Dot Design Museum, Singapore",
+      "x": 103.84571999971159,
+      "y": 1.277999999836356,
+      "entry": 50000,
+      "visit": 120,
+      "open": 11.0,
+      "close": 11.0
+    },
+    {
+      "id": 1045,
+      "name": "Singapore Art Museum",
+      "x": 103.85106800020363,
+      "y": 1.2969999999964028,
+      "entry": 50000,
+      "visit": 60,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1046,
+      "name": "Esplanade Theatres on the Bay",
+      "x": 103.8552800002768,
+      "y": 1.2899999997642684,
+      "entry": 20000,
+      "visit": 45,
+      "open": 12.0,
+      "close": 42.0
+    },
+    {
+      "id": 1047,
+      "name": "National Design Centre, Singapore",
+      "x": 103.85350999960747,
+      "y": 1.2989999996335708,
+      "entry": 10000,
+      "visit": 60,
+      "open": 0.0,
+      "close": 12.0
+    },
+    {
+      "id": 1048,
+      "name": "Victoria Theatre Singapore",
+      "x": 103.85164100010331,
+      "y": 1.2879999996701443,
+      "entry": 50000,
+      "visit": 60,
+      "open": 10.0,
+      "close": 21.0
+    },
+    {
+      "id": 1049,
+      "name": "NUS University Museum, Singapore",
+      "x": 103.77268600037716,
+      "y": 1.3020000001066534,
+      "entry": 10000,
+      "visit": 90,
+      "open": 10.0,
+      "close": 42.0
+    },
+    {
+      "id": 1050,
+      "name": "Sun Yat Sen Memorial Hall",
+      "x": 103.84691999995587,
+      "y": 1.3280000004372896,
+      "entry": 50000,
+      "visit": 120,
+      "open": 10.0,
+      "close": 17.0
+    },
+    {
+      "id": 1051,
+      "name": "Asian Civilisations Museum & Singapore Museum",
+      "x": 103.85172300005618,
+      "y": 1.2870000003613598,
+      "entry": 10000,
+      "visit": 90,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 1052,
+      "name": "National Museum of Singapore",
+      "x": 103.84882999956713,
+      "y": 1.297000000312191,
+      "entry": 10000,
+      "visit": 30,
+      "open": 10.0,
+      "close": 18.0
+    },
+    {
+      "id": 1053,
+      "name": "The Japanese Cemetery Park",
+      "x": 103.87583999995009,
+      "y": 1.3640000004237094,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1054,
+      "name": "Dalhousie Obelisk, a Singapore Landmark",
+      "x": 103.8523800002118,
+      "y": 1.287000000031055,
+      "entry": 10000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1055,
+      "name": "Raffles Statue â€“ Sir Stamford Raffles Landing Site ",
+      "x": 103.85084499992789,
+      "y": 1.287999999873069,
+      "entry": 0,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 1056,
+      "name": "Singapore Philatelic Museum",
+      "x": 103.84870000020112,
+      "y": 1.2930000000949322,
+      "entry": 20000,
+      "visit": 45,
+      "open": 13.0,
+      "close": 19.0
+    },
+    {
+      "id": 1057,
+      "name": "Old Ford Factory Singapore Museum",
+      "x": 103.76883000026213,
+      "y": 1.3519999997259542,
+      "entry": 20000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 42.0
+    },
+    {
+      "id": 1058,
+      "name": "Singapore Coins and Notes Museum & Museum Singapore",
+      "x": 103.844519999686,
+      "y": 1.2830000002936524,
+      "entry": 20000,
+      "visit": 90,
+      "open": 10.0,
+      "close": 20.0
+    },
+    {
+      "id": 1059,
+      "name": "Singapore City Gallery",
+      "x": 103.8451299996125,
+      "y": 1.2800000002552012,
+      "entry": 0,
+      "visit": 90,
+      "open": 9.0,
+      "close": 17.0
+    },
+    {
+      "id": 1060,
+      "name": "Changi Museum Singapore",
+      "x": 103.97402999980378,
+      "y": 1.361999999672771,
+      "entry": 50000,
+      "visit": 90,
+      "open": 30.0,
+      "close": 17.0
+    },
+    {
+      "id": 1061,
+      "name": "MINT Museum of Toys Singapore & Toy Museum",
+      "x": 103.85439000040034,
+      "y": 1.2960000001675374,
+      "entry": 0,
+      "visit": 45,
+      "open": 30.0,
+      "close": 42.0
+    },
+    {
+      "id": 1062,
+      "name": "Lim Bo Seng Memorial",
+      "x": 103.85302700009542,
+      "y": 1.28800000012399,
+      "entry": 50000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 961,
+      "name": "Universal Studios Singaporeâ„¢ Theme Park",
+      "x": 103.82380800006612,
+      "y": 1.254000000047537,
+      "entry": 20000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 962,
+      "name": "Singapore Science Centre",
+      "x": 103.73587200016765,
+      "y": 1.3330000002550502,
+      "entry": 20000,
+      "visit": 90,
+      "open": 10.0,
+      "close": 18.0
+    },
+    {
+      "id": 963,
+      "name": "Fuk Tak Chi Museum & Places of Interest",
+      "x": 103.84886999959404,
+      "y": 1.2830000000414445,
+      "entry": 20000,
+      "visit": 60,
+      "open": 10.0,
+      "close": 22.0
+    },
+    {
+      "id": 964,
+      "name": "Katong Antique House Singapore: Peranakan Heritage",
+      "x": 103.90714000043164,
+      "y": 1.3070000004423514,
+      "entry": 50000,
+      "visit": 120,
+      "open": 11.0,
+      "close": 42.0
+    },
+    {
+      "id": 965,
+      "name": "Chinese Garden Singapore",
+      "x": 103.7299999996923,
+      "y": 1.3390000002544793,
+      "entry": 50000,
+      "visit": 60,
+      "open": 6.0,
+      "close": 23.0
+    },
+    {
+      "id": 966,
+      "name": "East Coast Park Singapore",
+      "x": 103.91218699991474,
+      "y": 1.3010000001624495,
+      "entry": 10000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 967,
+      "name": "Fort Canning Park",
+      "x": 103.84650899995276,
+      "y": 1.294999999918433,
+      "entry": 10000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 968,
+      "name": "Kusu Island, Singapore",
+      "x": 103.86052300023823,
+      "y": 1.223000000366299,
+      "entry": 10000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 969,
+      "name": "Jurong Bird Park, Singapore: Attractions & Things to Do",
+      "x": 103.70644199958227,
+      "y": 1.3189999996204014,
+      "entry": 10000,
+      "visit": 45,
+      "open": 30.0,
+      "close": 18.0
+    },
+    {
+      "id": 970,
+      "name": "HortPark",
+      "x": 103.79972399991794,
+      "y": 1.2789999999040045,
+      "entry": 0,
+      "visit": 45,
+      "open": 6.0,
+      "close": 22.0
+    },
+    {
+      "id": 971,
+      "name": "Adventure Cove Waterparkâ„¢ Singapore",
+      "x": 103.81952500018511,
+      "y": 1.2570000004048696,
+      "entry": 20000,
+      "visit": 60,
+      "open": 10.0,
+      "close": 18.0
+    },
+    {
+      "id": 972,
+      "name": "Lasalle College of the Arts",
+      "x": 103.85160000018641,
+      "y": 1.3029999996442767,
+      "entry": 20000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 973,
+      "name": "Singapore River: History & Culture Tours",
+      "x": 103.84676000002159,
+      "y": 1.2880000004068544,
+      "entry": 0,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 974,
+      "name": "Joo Chiat/Katong: Singapore Peranakan Neighbourhood",
+      "x": 103.90447999980002,
+      "y": 1.3060000002637855,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 975,
+      "name": "Sentosa Island, Singapore: Leisure & Attractions",
+      "x": 103.82809000041743,
+      "y": 1.2489999998116283,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 976,
+      "name": "Chinatown Singapore: History & Culture",
+      "x": 103.84377099955947,
+      "y": 1.2820000001680132,
+      "entry": 20000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 977,
+      "name": "Buddha Tooth Relic Temple & Museum in Singapore",
+      "x": 103.84438000032263,
+      "y": 1.2820000003099785,
+      "entry": 0,
+      "visit": 60,
+      "open": 7.0,
+      "close": 19.0
+    },
+    {
+      "id": 978,
+      "name": "Labrador Nature Reserve",
+      "x": 103.80194400025553,
+      "y": 1.2660000003513552,
+      "entry": 0,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 979,
+      "name": "Marina Bay Singapore: Attractions & Things to do",
+      "x": 103.85645400029692,
+      "y": 1.2799999995467486,
+      "entry": 50000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 980,
+      "name": "Marina Bay Sands, Singapore",
+      "x": 103.85898999984691,
+      "y": 1.2839999999560643,
+      "entry": 20000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 981,
+      "name": "Chek Jawa",
+      "x": 103.96371000011354,
+      "y": 1.4079999997246015,
+      "entry": 20000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 982,
+      "name": "Merlion Park, Singapore: Attractions & Things to Do",
+      "x": 103.85455199965341,
+      "y": 1.2869999999610218,
+      "entry": 10000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 983,
+      "name": "Marina Bay SandsÂ® SkyPark",
+      "x": 103.86081000028442,
+      "y": 1.2830000003284543,
+      "entry": 20000,
+      "visit": 90,
+      "open": 30.0,
+      "close": 22.0
+    },
+    {
+      "id": 984,
+      "name": "Resorts World Sentosa, Singapore ",
+      "x": 103.82033000043589,
+      "y": 1.2570000000417383,
+      "entry": 10000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 985,
+      "name": "Singapore Garden & Singapore Park",
+      "x": 103.81758899996797,
+      "y": 1.2810000003160744,
+      "entry": 0,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 986,
+      "name": "Sungei Buloh",
+      "x": 103.73014900005393,
+      "y": 1.4469999996456566,
+      "entry": 0,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 987,
+      "name": "S.E.A. Aquarium",
+      "x": 103.81949299993633,
+      "y": 1.2570000002343933,
+      "entry": 10000,
+      "visit": 30,
+      "open": 9.0,
+      "close": 20.0
+    },
+    {
+      "id": 988,
+      "name": "Singapore Botanic Gardens",
+      "x": 103.81591400037976,
+      "y": 1.3139999997177145,
+      "entry": 10000,
+      "visit": 60,
+      "open": 5.0,
+      "close": 0.0
+    },
+    {
+      "id": 989,
+      "name": "Singapore Zoo: Attractions & Things to Do",
+      "x": 103.79302299990539,
+      "y": 1.4040000000626178,
+      "entry": 50000,
+      "visit": 90,
+      "open": 30.0,
+      "close": 18.0
+    },
+    {
+      "id": 990,
+      "name": "River Safari Singapore",
+      "x": 103.78942299961993,
+      "y": 1.4039999999307053,
+      "entry": 10000,
+      "visit": 30,
+      "open": 10.0,
+      "close": 19.0
+    },
+    {
+      "id": 991,
+      "name": "Cable Car Singapore & Mount Faber",
+      "x": 103.81920600027753,
+      "y": 1.2709999998354296,
+      "entry": 10000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 992,
+      "name": "Night Safari, Singapore",
+      "x": 103.78806100013595,
+      "y": 1.4019999995871437,
+      "entry": 0,
+      "visit": 120,
+      "open": 42.0,
+      "close": 0.0
+    },
+    {
+      "id": 993,
+      "name": "Pulau Ubin & Singapore Islands",
+      "x": 103.9592610004016,
+      "y": 1.413999999772592,
+      "entry": 10000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 994,
+      "name": "Little India Singapore: History & Culture",
+      "x": 103.84982000024839,
+      "y": 1.3070000000134547,
+      "entry": 50000,
+      "visit": 45,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 995,
+      "name": "Orchard Road, Singapore: Asia's Most Famous Shopping Street",
+      "x": 103.83248999988604,
+      "y": 1.3039999996704363,
+      "entry": 10000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 996,
+      "name": "MacRitchie Singapore & Singapore Nature Reserve",
+      "x": 103.8223460002478,
+      "y": 1.3449999999405355,
+      "entry": 50000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 997,
+      "name": "Gardens by the Bay",
+      "x": 103.8636129995887,
+      "y": 1.2819999996692497,
+      "entry": 0,
+      "visit": 30,
+      "open": 5.0,
+      "close": 2.0
+    },
+    {
+      "id": 998,
+      "name": "Civic District, Singapore",
+      "x": 103.85222000003073,
+      "y": 1.292999999711766,
+      "entry": 0,
+      "visit": 60,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 999,
+      "name": "HarbourFront, Singapore",
+      "x": 103.8205700001771,
+      "y": 1.2650000000524553,
+      "entry": 50000,
+      "visit": 90,
+      "open": 9.0,
+      "close": 18.0
+    },
+    {
+      "id": 1000,
+      "name": "Bras Basah.Bugis, Singapore Cultural District",
+      "x": 103.85624000008437,
+      "y": 1.3009999996153456,
+      "entry": 20000,
+      "visit": 120,
+      "open": 9.0,
+      "close": 18.0
+    }
+  ],
+  "constraints": {
+    "budget": 1000000,
+    "time_limit": 600,
+    "speed": 40,
+    "cost_per_km": 5000
+  }
+}
