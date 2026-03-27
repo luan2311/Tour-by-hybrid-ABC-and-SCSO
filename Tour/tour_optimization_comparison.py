@@ -778,7 +778,7 @@ def run_experiments():
     
     # Lưu kết quả vào CSV
     for alg_name, df in results.items():
-        output_file = os.path.join(script_dir, f'{alg_name}_tour_result.csv')
+        output_file = os.path.join(script_dir, f'./Tour/data_converge_tour/{alg_name}_tour_result.csv')
         df.to_csv(output_file, index=False)
         print(f"✓ Đã lưu {alg_name}_tour_result.csv")
     
@@ -819,7 +819,7 @@ def run_experiments():
     plt.tight_layout()
     
     # Lưu biểu đồ
-    chart_file = os.path.join(script_dir, 'tour_singapore_comparison_chart.png')
+    chart_file = os.path.join(script_dir, './Tour/images_converge_tour/tour_singapore_comparison_chart.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
     print("✓ Đã lưu biểu đồ: tour_comparison_chart.png")
     

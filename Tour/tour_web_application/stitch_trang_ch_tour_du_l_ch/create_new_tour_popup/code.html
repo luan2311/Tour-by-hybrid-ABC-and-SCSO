@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#d3e4fe",
+              "surface": "#f8f9ff",
+              "primary-container": "#0056d2",
+              "on-primary-fixed-variant": "#0040a1",
+              "on-secondary-container": "#00714d",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#d3e4fe",
+              "inverse-on-surface": "#eaf1ff",
+              "surface-container-low": "#eff4ff",
+              "surface-bright": "#f8f9ff",
+              "error": "#ba1a1a",
+              "surface-container": "#e5eeff",
+              "tertiary-container": "#865400",
+              "secondary": "#006c49",
+              "on-secondary-fixed-variant": "#005236",
+              "on-secondary-fixed": "#002113",
+              "on-tertiary-fixed": "#2a1700",
+              "on-primary-fixed": "#001847",
+              "secondary-fixed": "#6ffbbe",
+              "on-tertiary": "#ffffff",
+              "primary": "#0040a1",
+              "on-tertiary-container": "#ffd29e",
+              "primary-fixed": "#dae2ff",
+              "on-surface": "#0b1c30",
+              "secondary-fixed-dim": "#4edea3",
+              "outline": "#737785",
+              "on-error-container": "#93000a",
+              "tertiary-fixed-dim": "#ffb95f",
+              "on-surface-variant": "#424654",
+              "secondary-container": "#6cf8bb",
+              "on-tertiary-fixed-variant": "#653e00",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#0056d2",
+              "on-background": "#0b1c30",
+              "inverse-primary": "#b2c5ff",
+              "surface-container-high": "#dce9ff",
+              "error-container": "#ffdad6",
+              "surface-dim": "#cbdbf5",
+              "on-primary-container": "#ccd8ff",
+              "on-error": "#ffffff",
+              "background": "#f8f9ff",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffddb8",
+              "outline-variant": "#c3c6d6",
+              "primary-fixed-dim": "#b2c5ff",
+              "inverse-surface": "#213145",
+              "tertiary": "#663f00"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Sidebar Navigation (Mandatory Component) -->
+<aside class="fixed left-0 top-0 h-full w-[280px] z-50 bg-[#213145] dark:bg-slate-950 flex flex-col h-full py-6 font-['Inter'] font-medium text-sm antialiased shadow-2xl dark:shadow-none">
+<div class="px-8 mb-10">
+<span class="text-lg font-black tracking-widest uppercase text-white">DU LỊCH VIỆT</span>
+<p class="text-slate-400 text-[10px] mt-1 tracking-wider">TOUR OPS COMMAND</p>
+</div>
+<nav class="flex-1 space-y-1">
+<div class="flex items-center gap-3 bg-[#dae2ff] text-[#001847] rounded-full px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</div>
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span>Tours</span>
+</div>
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span>Bookings</span>
+</div>
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span>Revenue</span>
+</div>
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span>Analytics</span>
+</div>
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3 mx-4 my-1">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Operators</span>
+</div>
+</nav>
+<div class="mt-auto px-4">
+<div class="flex items-center gap-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all duration-200 px-4 py-3">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas (Blurred Background) -->
+<main class="ml-[280px] min-h-screen filter blur-md pointer-events-none">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 right-0 w-[calc(100%-280px)] h-16 z-40 bg-slate-50/80 backdrop-blur-xl flex justify-between items-center px-8 w-full font-['Manrope'] font-semibold tracking-tight">
+<div class="flex items-center gap-4">
+<h1 class="text-xl font-bold text-blue-900">Dashboard</h1>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-slate-500">
+<span class="material-symbols-outlined p-2 hover:bg-blue-50 rounded-full transition-colors cursor-pointer" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined p-2 hover:bg-blue-50 rounded-full transition-colors cursor-pointer" data-icon="help">help</span>
+<span class="material-symbols-outlined p-2 hover:bg-blue-50 rounded-full transition-colors cursor-pointer" data-icon="settings">settings</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Administrator Profile" data-alt="professional portrait of a male administrator in a corporate setting with neutral lighting and clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY9tR4x2LGfKlc-5Kq4cCiDPoye8xK5eAP6gdgO2c5wbJl1kdTQYzS-PUUVPCJc6XvqgoG7zS-VZ7DDarwvU1Fc_n9r7gyMayV6yq8uuy2o15RMHLZPDGY19-8ict43h85fBfBxSCcO2-UX1I49nSwws0q2merrHCCkrzyCryM1Kb_-Wskv88ucDMniMbWlE2WXKPHwqLpCv2TagXPKJzH9fT9NYIEQZNJ_cMFcEGO-x_K8ucRblFOeQuhOyq7jn4ciAoHL1KNEhG1"/>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="pt-24 px-12 pb-12">
+<!-- Hero Metrics -->
+<div class="grid grid-cols-4 gap-8 mb-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl">
+<span class="text-[0.6875rem] font-bold tracking-wider text-outline uppercase font-label">Total Revenue</span>
+<div class="text-[2.25rem] font-extrabold text-primary mt-2">1.2B ₫</div>
+<div class="text-secondary text-sm font-medium mt-1">+12.5% vs last month</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border-l-4 border-secondary">
+<span class="text-[0.6875rem] font-bold tracking-wider text-outline uppercase font-label">Active Tours</span>
+<div class="text-[2.25rem] font-extrabold text-on-surface mt-2">48</div>
+<div class="text-outline text-sm font-medium mt-1">Across 12 provinces</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl">
+<span class="text-[0.6875rem] font-bold tracking-wider text-outline uppercase font-label">New Bookings</span>
+<div class="text-[2.25rem] font-extrabold text-on-surface mt-2">156</div>
+<div class="flex items-center gap-1 text-tertiary text-sm font-medium mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                        24 pending approval
+                    </div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl">
+<span class="text-[0.6875rem] font-bold tracking-wider text-outline uppercase font-label">Customer Rating</span>
+<div class="text-[2.25rem] font-extrabold text-on-surface mt-2">4.9</div>
+<div class="flex gap-1 text-tertiary mt-1">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<!-- Main Layout Bento -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Large Chart/Map Area -->
+<div class="col-span-8 space-y-8">
+<div class="bg-surface-container-low rounded-xl p-8 h-[400px] relative overflow-hidden">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-title-md font-bold text-on-surface">Tour Manifest Density</h3>
+<p class="text-sm text-outline">Real-time mapping of active groups across Vietnam</p>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+                                Live Map View
+                            </div>
+</div>
+<div class="absolute inset-0 top-24 m-8 rounded-lg bg-surface-container-high overflow-hidden">
+<img alt="Vietnam Map Overlay" class="w-full h-full object-cover" data-alt="a stylized topographical map of vietnam with subtle blue and green tones and glowing data points indicating tour density" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUQbcwzZjHZ3dTEN3nchtQ7oVgTN1htewqUBrywMV_7QGM3-hxhGZNkV07VpwSyM6lRaKt-X1w7aGaQEMpSO8PojsuVmZeIEJwiyrtNcDNJlU-mWDFbuzWWSMcFjOi2sD3DgT5mZRnZFbKsXkNrGitcPaKfzjWN7tgBlGL3DVm8vep2a-IVp9YCreIoQQVmPpABhQR8RGlkVigiZGT_QPQlWuL1TgVDHPxfxywTgLMO4Bq4da1ba9JVOE2GPL0Cvn8-c1H3YrqnBvK"/>
+</div>
+</div>
+<!-- Recent Table -->
+<div class="bg-surface-container-lowest rounded-xl p-8">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-title-md font-bold text-on-surface">Upcoming Expeditions</h3>
+<button class="text-primary font-bold text-sm uppercase tracking-widest">View All Manifests</button>
+</div>
+<div class="space-y-6">
+<!-- Table Row -->
+<div class="grid grid-cols-5 items-center p-4 rounded-xl hover:bg-surface-container-low transition-colors">
+<div class="col-span-2 flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high overflow-hidden">
+<img alt="Ha Long Bay" class="w-full h-full object-cover" data-alt="breath-taking aerial view of Ha Long Bay limestone karsts in turquoise water with a traditional junk boat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7-xPYHq2kuZBG2_50esZSp7G4SdAbDjtSSIQ2AxGE9v1DnZ-wGy8ymw5B4CAXpPSDLBtBjlxcthUpm4a4GeHVYkLoKS61KpTNqfFgaJyf8UaOdIHAiMTwg5MvEwjAfmXkdUv4jrAfmAyXwaQeIXYnDRrlbtglWmPRzwyYiDWQ5VD4CywxKb11wGfhJy_yj7aGgLkonhZd1b_tN3d8W8jkYzMChZgAEzBTY2pJJhWUXYgymv0q3HPK7lgdBh5Rpultsp1CXTUXrdMQ"/>
+</div>
+<div>
+<div class="font-bold text-on-surface">Ha Long Luxury Cruise</div>
+<div class="text-xs text-outline">Code: HL-2930</div>
+</div>
+</div>
+<div class="text-sm font-medium">Oct 24 - Oct 26</div>
+<div class="text-sm font-bold text-on-surface">18/20 Guests</div>
+<div class="flex justify-end">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold">Confirmed</span>
+</div>
+</div>
+<!-- Table Row -->
+<div class="grid grid-cols-5 items-center p-4 rounded-xl bg-surface-container-low">
+<div class="col-span-2 flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high overflow-hidden">
+<img alt="Sapa Trek" class="w-full h-full object-cover" data-alt="vibrant green rice terraces in Sapa during golden hour with mist rolling over the mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJPtbs1iLujttI1k3x2Xum37EfErLl1lzhw1khkjnYVodj5I43ck9qjAuJcmIeq1XpApXZJ605qqGNHLoUztQEDhCJXQIpT5-px87jKN7GPh2NvPiYV2rv5IfJMm7AR72ikdnB1ddNcp9dCnmfDHij7VWmiTLfvVuSfOWgQtHE4YjzeIXPC8D3TEcaqz9JzHTcIHU3XO0pSsIm_i5vYfjS6M7wVaXioWeFbVDYa6lGzH6iyP6Grm6R-csE2ltapXTmYrG4RyEdLAY1"/>
+</div>
+<div>
+<div class="font-bold text-on-surface">Sapa Ethnic Trail</div>
+<div class="text-xs text-outline">Code: SP-1102</div>
+</div>
+</div>
+<div class="text-sm font-medium">Oct 28 - Nov 01</div>
+<div class="text-sm font-bold text-on-surface">12/15 Guests</div>
+<div class="flex justify-end">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold">Pending</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Sidebar Bento -->
+<div class="col-span-4 space-y-8">
+<div class="bg-[#0040a1] text-white rounded-xl p-8 relative overflow-hidden group">
+<div class="relative z-10">
+<h3 class="text-lg font-bold mb-2">Operational Analytics</h3>
+<p class="text-primary-fixed text-sm mb-6 opacity-80">Efficiency score is up by 8% this week.</p>
+<div class="h-32 flex items-end gap-2">
+<div class="flex-1 bg-primary-container/40 rounded-t-sm h-[40%]"></div>
+<div class="flex-1 bg-primary-container/40 rounded-t-sm h-[60%]"></div>
+<div class="flex-1 bg-primary-container/40 rounded-t-sm h-[45%]"></div>
+<div class="flex-1 bg-primary-container/40 rounded-t-sm h-[80%]"></div>
+<div class="flex-1 bg-primary-container h-[95%]"></div>
+</div>
+</div>
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-white/5 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-8">
+<h3 class="text-title-md font-bold text-on-surface mb-6">Operator Priority</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">MN</div>
+<div class="flex-1">
+<div class="text-sm font-bold">Minh Nguyen</div>
+<div class="text-[10px] text-outline uppercase tracking-tighter">Senior Guide • Sapa</div>
+</div>
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">HL</div>
+<div class="flex-1">
+<div class="text-sm font-bold">Hoa Le</div>
+<div class="text-[10px] text-outline uppercase tracking-tighter">Transport Co. • Hanoi</div>
+</div>
+<span class="material-symbols-outlined text-tertiary" data-icon="pending">pending</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Create New Tour Modal Overlay -->
+<div class="fixed inset-0 z-[60] flex items-center justify-center p-6">
+<!-- Backdrop -->
+<div class="absolute inset-0 bg-on-surface/40 backdrop-blur-sm"></div>
+<!-- Modal Content -->
+<div class="relative w-full max-w-2xl bg-surface-container-lowest rounded-[1.5rem] shadow-2xl overflow-hidden glass-morphism border border-white/20">
+<!-- Header -->
+<div class="p-8 border-b border-outline-variant/15 flex justify-between items-center">
+<div>
+<h2 class="text-2xl font-extrabold text-on-surface font-headline tracking-tight">Create New Tour</h2>
+<p class="text-on-surface-variant text-sm mt-1">Configure a new expedition or start from a curated template.</p>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-outline" data-icon="close">close</span>
+</button>
+</div>
+<!-- Body -->
+<div class="p-10 space-y-10">
+<!-- Search/Research Field -->
+<div class="space-y-3">
+<label class="text-[0.6875rem] font-bold text-outline uppercase tracking-[0.1em] font-label px-1">Quick Start Research</label>
+<div class="relative group">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline group-focus-within:text-primary transition-colors" data-icon="search">search</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-high border-none rounded-xl text-on-surface placeholder:text-outline/60 focus:ring-0 focus:bg-surface-container transition-all" placeholder="Search templates or destinations..." type="text"/>
+<div class="absolute bottom-0 left-4 right-4 h-[2px] bg-primary scale-x-0 group-focus-within:scale-x-100 transition-transform duration-300"></div>
+</div>
+</div>
+<!-- Template Grid -->
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 rounded-xl border border-outline-variant/20 hover:border-primary/40 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<div class="font-bold text-sm">Draft with AI</div>
+<div class="text-[10px] text-outline uppercase tracking-widest">Instant Itinerary</div>
+</div>
+</div>
+<div class="p-4 rounded-xl border border-outline-variant/20 hover:border-primary/40 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="content_copy">content_copy</span>
+</div>
+<div>
+<div class="font-bold text-sm">Clone Previous</div>
+<div class="text-[10px] text-outline uppercase tracking-widest">HL-2930 Baseline</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="p-8 bg-surface-container-low flex justify-end items-center gap-6">
+<button class="text-on-surface font-bold text-sm hover:text-primary transition-colors">Huỷ bỏ</button>
+<button class="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-3 transition-all active:scale-95">
+<span>Tạo tour ngay</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

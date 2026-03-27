@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viet Navigator | Dashboard Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f8f9ff",
+              "primary-fixed-dim": "#b2c5ff",
+              "on-surface-variant": "#424654",
+              "on-secondary-container": "#00714d",
+              "on-tertiary-fixed-variant": "#653e00",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#d3e4fe",
+              "on-primary-fixed-variant": "#0040a1",
+              "secondary": "#006c49",
+              "on-primary-container": "#ccd8ff",
+              "secondary-container": "#6cf8bb",
+              "on-error-container": "#93000a",
+              "background": "#f8f9ff",
+              "on-error": "#ffffff",
+              "surface-dim": "#cbdbf5",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#6ffbbe",
+              "surface-container-low": "#eff4ff",
+              "tertiary-fixed-dim": "#ffb95f",
+              "on-surface": "#0b1c30",
+              "surface-bright": "#f8f9ff",
+              "on-primary-fixed": "#001847",
+              "outline": "#737785",
+              "error": "#ba1a1a",
+              "error-container": "#ffdad6",
+              "surface-container": "#e5eeff",
+              "primary": "#0040a1",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-variant": "#d3e4fe",
+              "surface-container-high": "#dce9ff",
+              "primary-fixed": "#dae2ff",
+              "outline-variant": "#c3c6d6",
+              "tertiary": "#663f00",
+              "inverse-on-surface": "#eaf1ff",
+              "surface-tint": "#0056d2",
+              "inverse-surface": "#213145",
+              "on-tertiary-fixed": "#2a1700",
+              "tertiary-container": "#865400",
+              "inverse-primary": "#b2c5ff",
+              "on-background": "#0b1c30",
+              "tertiary-fixed": "#ffddb8",
+              "on-tertiary-container": "#ffd29e",
+              "on-secondary-fixed-variant": "#005236",
+              "primary-container": "#0056d2",
+              "secondary-fixed-dim": "#4edea3",
+              "on-secondary-fixed": "#002113"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar (Shared Component) -->
+<aside class="bg-[#213145] dark:bg-[#0b1c30] h-screen w-64 fixed left-0 top-0 overflow-y-auto flex flex-col py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-xl font-black text-white tracking-tight">Viet Navigator</h1>
+<p class="text-xs font-['Manrope'] font-bold text-[#dae2ff] tracking-widest uppercase opacity-70">Operational Suite</p>
+</div>
+<nav class="flex-1 space-y-1">
+<!-- Active Tab: Dashboard -->
+<a class="flex items-center gap-3 bg-[#dae2ff] text-[#001847] rounded-full px-4 py-3 mx-2 my-1 transition-all duration-200 font-['Manrope'] font-bold text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-3 mx-2 my-1 transition-colors hover:bg-white/10 rounded-full font-['Manrope'] font-bold text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span>Tours</span>
+</a>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-3 mx-2 my-1 transition-colors hover:bg-white/10 rounded-full font-['Manrope'] font-bold text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-3 mx-2 my-1 transition-colors hover:bg-white/10 rounded-full font-['Manrope'] font-bold text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Customers</span>
+</a>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-3 mx-2 my-1 transition-colors hover:bg-white/10 rounded-full font-['Manrope'] font-bold text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Reports</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-white/10">
+<button class="mx-4 mb-6 bg-primary text-white rounded-full py-3 px-6 flex items-center justify-center gap-2 font-bold text-sm transition-transform active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">add</span>
+<span>Create New Tour</span>
+</button>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-2 mx-2 transition-colors font-['Manrope'] font-bold text-xs uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-2 mx-2 mb-4 transition-colors font-['Manrope'] font-bold text-xs uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1">
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-[#f8f9ff]/80 backdrop-blur-xl border-b border-[#c3c6d6]/15 flex justify-between items-center px-8">
+<div class="flex items-center gap-4">
+<div class="relative focus-within:ring-2 focus-within:ring-[#0040a1]/20 rounded-lg">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="bg-surface-container-high border-none rounded-lg pl-10 pr-4 py-2 text-sm w-80 focus:ring-0" placeholder="Search itineraries, customers..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4">
+<button class="text-on-surface-variant hover:bg-[#eff4ff] p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:bg-[#eff4ff] p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant/30"></div>
+<div class="flex items-center gap-3 cursor-pointer group">
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface leading-tight">Admin Navigator</p>
+<p class="text-[10px] text-outline uppercase tracking-tighter">System Manager</p>
+</div>
+<img alt="Administrator Profile" class="w-10 h-10 rounded-full object-cover border-2 border-primary-fixed" data-alt="portrait of a professional asian business executive in a tailored suit with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpookIqQsLbVCCe9K9sn1dY_FlopIGtIs7o1y1NWSRNVGJYauqnMsv_Metr3jDxA00Y8RBZhSMSWYSLbo4TvQzcX8UasCQSeMPQyqefzFabh6AVpNmsQb-S6bTfjtUlQFbC55ODL8i8IQCtch0MKpwOadZnwQ3rpDbudh8FGFj_eXztoVhs6ipghHkD6OTSaRUfNLIFHFE9LG3HKUWsorjDTrfutaQ05BYBpvgOoBZlH0QNN2LN8JUfxJs2-vZ4gyk8gbPfwUz_MMu"/>
+</div>
+</div>
+</header>
+<!-- Page Canvas -->
+<div class="mt-16 p-8 space-y-12">
+<!-- Header Section -->
+<div class="flex justify-between items-end">
+<div>
+<h2 class="text-4xl font-black text-on-surface tracking-tight font-headline">Dashboard Overview</h2>
+<p class="text-on-surface-variant mt-2 font-medium">Real-time performance analytics for Du Lịch Việt operations.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest rounded-full text-sm font-bold text-primary shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_today">calendar_today</span>
+<span>Last 30 Days</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-2 bg-primary text-white rounded-full text-sm font-bold shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined text-lg" data-icon="download">download</span>
+<span>Export Report</span>
+</button>
+</div>
+</div>
+<!-- Hero Metrics Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Metric Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-full border border-outline-variant/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,64,161,0.08)] transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-primary-fixed rounded-xl text-primary">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<span class="text-secondary font-bold text-sm bg-secondary-container/30 px-2 py-1 rounded-full">+15%</span>
+</div>
+<p class="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Total Revenue</p>
+<p class="text-2xl font-black font-headline text-on-surface leading-tight">1.25B VNĐ</p>
+</div>
+<!-- Metric Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-full border border-outline-variant/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,64,161,0.08)] transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container rounded-xl text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+</div>
+<span class="text-secondary font-bold text-sm bg-secondary-container/30 px-2 py-1 rounded-full">+8%</span>
+</div>
+<p class="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Active Bookings</p>
+<p class="text-2xl font-black font-headline text-on-surface leading-tight">145</p>
+</div>
+<!-- Metric Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-full border border-outline-variant/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,64,161,0.08)] transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-tertiary-fixed rounded-xl text-tertiary">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+</div>
+<span class="text-tertiary font-bold text-sm bg-tertiary-fixed/30 px-2 py-1 rounded-full">Top!</span>
+</div>
+<p class="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Best Selling Tour</p>
+<p class="text-xl font-black font-headline text-on-surface leading-tight truncate">Khám phá Paris hoa lệ</p>
+</div>
+<!-- Metric Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-full border border-outline-variant/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,64,161,0.08)] transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-primary-container/10 rounded-xl text-primary">
+<span class="material-symbols-outlined" data-icon="sentiment_satisfied">sentiment_satisfied</span>
+</div>
+<div class="flex gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Customer Satisfaction</p>
+<p class="text-2xl font-black font-headline text-on-surface leading-tight">4.8 / 5.0</p>
+</div>
+</div>
+<!-- Main Analytics Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Revenue Chart (Asymmetric larger column) -->
+<div class="lg:col-span-8 bg-surface-container-low p-8 rounded-xl relative overflow-hidden">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h3 class="text-xl font-bold font-headline mb-1">Revenue Performance</h3>
+<p class="text-sm text-outline">Comparative analysis of Revenue vs. Bookings over 6 months</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Revenue</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Bookings</span>
+</div>
+</div>
+</div>
+<!-- Simplified Visual Representation of a Line Chart using CSS Shapes -->
+<div class="h-64 flex items-end justify-between gap-4 px-2 relative border-b border-outline-variant/20">
+<div class="flex-1 h-32 bg-primary/20 rounded-t-lg relative group">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">JAN</div>
+</div>
+<div class="flex-1 h-48 bg-primary/20 rounded-t-lg relative">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">FEB</div>
+</div>
+<div class="flex-1 h-40 bg-primary/20 rounded-t-lg relative">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">MAR</div>
+</div>
+<div class="flex-1 h-56 bg-primary/20 rounded-t-lg relative">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">APR</div>
+</div>
+<div class="flex-1 h-64 bg-primary/20 rounded-t-lg relative">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">MAY</div>
+</div>
+<div class="flex-1 h-52 bg-primary/20 rounded-t-lg relative">
+<div class="absolute inset-x-0 top-0 h-1 bg-primary"></div>
+<div class="absolute bottom-[-32px] left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">JUN</div>
+</div>
+</div>
+</div>
+<!-- Category Popularity (Pie Chart Simulation) -->
+<div class="lg:col-span-4 bg-surface-container-low p-8 rounded-xl flex flex-col items-center">
+<div class="w-full mb-8">
+<h3 class="text-xl font-bold font-headline mb-1">Tour Popularity</h3>
+<p class="text-sm text-outline">By duration category</p>
+</div>
+<div class="relative w-48 h-48 mb-8">
+<!-- Custom conic-gradient to simulate pie chart -->
+<div class="absolute inset-0 rounded-full" style="background: conic-gradient(#0040a1 0% 55%, #6cf8bb 55% 85%, #ffb95f 85% 100%);"></div>
+<div class="absolute inset-4 rounded-full bg-surface-container-low flex items-center justify-center">
+<div class="text-center">
+<span class="block text-2xl font-black text-on-surface">320</span>
+<span class="text-[10px] font-bold uppercase text-outline">Tours Total</span>
+</div>
+</div>
+</div>
+<div class="w-full space-y-4">
+<div class="flex justify-between items-center p-3 rounded-lg bg-surface-container-lowest/50">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-xs font-bold text-on-surface">3 Ngày 2 Đêm (3n2d)</span>
+</div>
+<span class="text-xs font-bold text-on-surface">55%</span>
+</div>
+<div class="flex justify-between items-center p-3 rounded-lg bg-surface-container-lowest/50">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="text-xs font-bold text-on-surface">2 Ngày 1 Đêm (2n1d)</span>
+</div>
+<span class="text-xs font-bold text-on-surface">30%</span>
+</div>
+<div class="flex justify-between items-center p-3 rounded-lg bg-surface-container-lowest/50">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></span>
+<span class="text-xs font-bold text-on-surface">Daily Tour</span>
+</div>
+<span class="text-xs font-bold text-on-surface">15%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Bookings Table Section -->
+<section class="space-y-6">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-black font-headline tracking-tight">Recent Bookings</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                        View All Bookings <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_20px_rgb(0,0,0,0.03)] border border-outline-variant/10">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-5 text-[10px] font-bold uppercase tracking-widest text-outline">Order ID</th>
+<th class="px-6 py-5 text-[10px] font-bold uppercase tracking-widest text-outline">Customer</th>
+<th class="px-6 py-5 text-[10px] font-bold uppercase tracking-widest text-outline">Tour Package</th>
+<th class="px-6 py-5 text-[10px] font-bold uppercase tracking-widest text-outline">Travel Date</th>
+<th class="px-6 py-5 text-[10px] font-bold uppercase tracking-widest text-outline">Amount</th>
+<th class="px-6 py-5 text-[10px] font-bold uppercase tracking-widest text-outline text-right">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Table Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5 font-headline font-bold text-primary">#DV-9482</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed text-[10px] font-bold">NH</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Nguyễn Văn Hùng</p>
+<p class="text-[10px] text-outline">hung.nv@email.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<p class="text-sm font-medium text-on-surface">Khám phá Paris hoa lệ</p>
+<p class="text-[10px] text-outline">5 Ngày 4 Đêm • Group Tour</p>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface">Oct 24, 2023</td>
+<td class="px-6 py-5 text-sm font-bold text-on-surface">45.000.000 VNĐ</td>
+<td class="px-6 py-5 text-right">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container text-[10px] font-bold">
+                                            PAID
+                                        </span>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr class="bg-surface-container-low/20 hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5 font-headline font-bold text-primary">#DV-9481</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed text-[10px] font-bold">TL</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Trần Thị Lan</p>
+<p class="text-[10px] text-outline">lan.tt@email.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<p class="text-sm font-medium text-on-surface">Hành trình Di sản miền Trung</p>
+<p class="text-[10px] text-outline">3 Ngày 2 Đêm • Family Package</p>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface">Oct 22, 2023</td>
+<td class="px-6 py-5 text-sm font-bold text-on-surface">12.500.000 VNĐ</td>
+<td class="px-6 py-5 text-right">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed-variant text-[10px] font-bold uppercase">
+                                            PENDING
+                                        </span>
+</td>
+</tr>
+<!-- Table Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5 font-headline font-bold text-primary">#DV-9480</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-dim flex items-center justify-center text-outline text-[10px] font-bold">QD</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Quốc Duy</p>
+<p class="text-[10px] text-outline">duy.q@email.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<p class="text-sm font-medium text-on-surface">Sapa - Mùa lúa chín</p>
+<p class="text-[10px] text-outline">Daily Tour • Couple</p>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface">Oct 20, 2023</td>
+<td class="px-6 py-5 text-sm font-bold text-on-surface">3.200.000 VNĐ</td>
+<td class="px-6 py-5 text-right">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-error-container/30 text-on-error-container text-[10px] font-bold uppercase">
+                                            CANCELLED
+                                        </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Spacer -->
+<footer class="py-12 px-8 flex justify-between items-center text-outline text-[10px] font-bold uppercase tracking-[0.2em]">
+<div>© 2023 Du Lịch Việt • Navigator Operational Suite</div>
+<div class="flex gap-8">
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Data Protection</a>
+<a class="hover:text-primary" href="#">System Status</a>
+</div>
+</footer>
+</main>
+</body></html>

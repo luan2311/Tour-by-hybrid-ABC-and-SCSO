@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang Đặt Tour</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0056D2",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full items-center justify-center p-4 bg-gray-200 dark:bg-gray-800/50" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVN2j9HpyqAW1QQa_G-FgaCHnu2aG973PEgPCb-V_rWkjzDaFjXeA11bsCutDqXxdAIK_RbjLLCO6R1BEk9N8YBD9E8CPmVv60mJ3VwWbZ3WdjzrWcEUVifHoYiGZbXYZtNEUenIM0lLC5jVQiUafscX6n1wJcGqh05gq1A5seovsBk1xY8nzLmn4LirrmYM1Yi5HWeHk5lkqGn5V-A5C8bVy5Q_8sabi8SFngabpA6zNO7TsVaTUqktgxebjjFNJzFzF-vuB3L2es'); background-size: cover; background-position: center;">
+<!-- Modal -->
+<div class="relative w-full max-w-5xl overflow-hidden rounded-xl bg-white dark:bg-[#182832] shadow-2xl flex flex-col">
+<button class="absolute top-4 right-4 z-20 flex h-9 w-9 items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-600/50 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div class="grid grid-cols-1 lg:grid-cols-3">
+<!-- Left Column: Booking Form -->
+<div class="lg:col-span-2 p-8 lg:p-12 flex flex-col">
+<!-- PageHeading & ProgressBar -->
+<div>
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-gray-900 dark:text-white text-3xl font-black leading-tight tracking-[-0.033em]">Đặt Tour Của Bạn</p>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Vui lòng hoàn tất các bước dưới đây để xác nhận chuyến đi.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pt-6">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Bước 1/3</p>
+</div>
+<div class="rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-2 rounded-full bg-primary" style="width: 33%;"></div>
+</div>
+</div>
+</div>
+<!-- Step 1 Content -->
+<div class="flex-grow mt-8">
+<!-- SectionHeader -->
+<h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] pb-4">Chọn ngày và số lượng khách</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- CalendarPicker -->
+<div class="flex flex-wrap items-start justify-center">
+<div class="flex w-full flex-col gap-0.5">
+<div class="flex items-center p-1 justify-between">
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-lg text-gray-700 dark:text-gray-300">chevron_left</span>
+</button>
+<p class="text-gray-900 dark:text-white text-base font-bold leading-tight flex-1 text-center">Tháng 8 2024</p>
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-lg text-gray-700 dark:text-gray-300">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-y-1">
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">CN</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T2</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T3</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T4</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T5</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T6</p>
+<p class="text-gray-600 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T7</p>
+<button class="h-10 w-full text-gray-400 dark:text-gray-600 col-start-5 text-sm font-medium leading-normal" disabled=""><div class="flex size-full items-center justify-center rounded-full">1</div></button>
+<button class="h-10 w-full text-gray-400 dark:text-gray-600 text-sm font-medium leading-normal" disabled=""><div class="flex size-full items-center justify-center rounded-full">2</div></button>
+<button class="h-10 w-full text-gray-400 dark:text-gray-600 text-sm font-medium leading-normal" disabled=""><div class="flex size-full items-center justify-center rounded-full">3</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">4</div></button>
+<button class="h-10 w-full text-white text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full bg-primary">5</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">6</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">7</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">8</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">9</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">10</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">11</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">12</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">13</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">14</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">15</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">16</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">17</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">18</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">19</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">20</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">21</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">22</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">23</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">24</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">25</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">26</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">27</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">28</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">29</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">30</div></button>
+<button class="h-10 w-full text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700/50"><div class="flex size-full items-center justify-center rounded-full">31</div></button>
+</div>
+</div>
+</div>
+<!-- Number Stepper -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4 min-h-[72px] justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="text-gray-700 dark:text-gray-300 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-700/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">person</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Người lớn</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Từ 12 tuổi trở lên</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-2 text-gray-900 dark:text-white">
+<button class="text-base font-medium leading-normal flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 cursor-pointer">-</button>
+<input class="text-base font-medium leading-normal w-6 p-0 text-center bg-transparent focus:outline-none focus:ring-0 border-none [appearance:textfield] [&amp;::-webkit-inner-spin-button]:appearance-none [&amp;::-webkit-outer-spin-button]:appearance-none" type="number" value="2"/>
+<button class="text-base font-medium leading-normal flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 cursor-pointer">+</button>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex items-center gap-4 min-h-[72px] justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="text-gray-700 dark:text-gray-300 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-700/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">child_care</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Trẻ em</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Từ 2 đến 11 tuổi</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-2 text-gray-900 dark:text-white">
+<button class="text-base font-medium leading-normal flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 cursor-pointer">-</button>
+<input class="text-base font-medium leading-normal w-6 p-0 text-center bg-transparent focus:outline-none focus:ring-0 border-none" type="number" value="1"/>
+<button class="text-base font-medium leading-normal flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 cursor-pointer">+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-12 flex items-center justify-end gap-4">
+<button class="px-6 py-3 rounded-lg text-base font-bold text-gray-700 dark:text-gray-200 bg-transparent hover:bg-gray-100 dark:hover:bg-gray-700/50">Quay lại</button>
+<button class="px-6 py-3 rounded-lg text-base font-bold text-white bg-primary hover:bg-primary/90">Tiếp tục</button>
+</div>
+</div>
+<!-- Right Column: Order Summary -->
+<div class="lg:col-span-1 bg-background-light dark:bg-background-dark p-8 lg:p-10 flex flex-col gap-6">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white">Tóm tắt đơn hàng</h3>
+<div class="rounded-xl overflow-hidden shadow-md">
+<img alt="Eiffel Tower in Paris at sunset" class="w-full h-40 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArHoiuq1b59_woqOBzltSgQsWUDmZsy1a5bVrshdkKKj49dcqh-gIjrBmuUSMHmZj0qrwbN93JiVh8cZSNw3wNlu24M38a0MxL4cTtqFdiD89Ah6n19HhRb2UNZVVOK-FB1C-1SJNGHpr9UVklkpTduyQf8FCdIH8llh7-hFc4CWU6HdIl8GvI6i9oUhL5nXSp2QzXtqvErS7FtabMSAF11OOa3O6qx-kbJHshTComC9e-9D2qcag9dRhzKt2zijczupKAPDOSFnqn"/>
+<div class="p-4 bg-white dark:bg-[#182832]">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Khám phá Paris hoa lệ</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Tour 5 ngày 4 đêm</p>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-center text-gray-700 dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+<p>Ngày đi</p>
+</div>
+<p class="font-medium text-gray-900 dark:text-white">05/08/2024</p>
+</div>
+<div class="flex justify-between items-center text-gray-700 dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">group</span>
+<p>Số khách</p>
+</div>
+<p class="font-medium text-gray-900 dark:text-white">2 Người lớn, 1 Trẻ em</p>
+</div>
+</div>
+<div class="w-full h-px bg-gray-200 dark:bg-gray-700 my-2"></div>
+<div class="flex flex-col gap-3">
+<div class="flex justify-between text-base">
+<p class="text-gray-500 dark:text-gray-400">Giá tour (2 người lớn)</p>
+<p class="text-gray-700 dark:text-gray-300">10.000.000₫</p>
+</div>
+<div class="flex justify-between text-base">
+<p class="text-gray-500 dark:text-gray-400">Giá tour (1 trẻ em)</p>
+<p class="text-gray-700 dark:text-gray-300">2.500.000₫</p>
+</div>
+<div class="flex justify-between text-base">
+<p class="text-gray-500 dark:text-gray-400">Phụ phí</p>
+<p class="text-gray-700 dark:text-gray-300">0₫</p>
+</div>
+</div>
+<div class="w-full h-px bg-gray-200 dark:bg-gray-700 my-2"></div>
+<div class="flex justify-between items-center">
+<p class="text-lg font-bold text-gray-900 dark:text-white">Tổng cộng</p>
+<p class="text-2xl font-black text-primary">12.500.000₫</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

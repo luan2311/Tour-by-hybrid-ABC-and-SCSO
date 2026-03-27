@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-container": "#00714d",
+                        "inverse-primary": "#b2c5ff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-surface": "#0b1c30",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "on-background": "#0b1c30",
+                        "on-tertiary-container": "#ffd29e",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-secondary-fixed": "#002113",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#e5eeff",
+                        "on-primary-fixed": "#001847",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-tertiary-fixed": "#2a1700",
+                        "inverse-surface": "#213145",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "secondary-container": "#6cf8bb",
+                        "tertiary-container": "#865400",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#737785",
+                        "surface-container-highest": "#d3e4fe",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface-container-low": "#eff4ff",
+                        "surface-tint": "#0056d2",
+                        "on-primary-container": "#ccd8ff",
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#0040a1",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "primary": "#0040a1",
+                        "outline-variant": "#c3c6d6",
+                        "primary-container": "#0056d2",
+                        "tertiary": "#663f00",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-high": "#dce9ff",
+                        "background": "#f8f9ff",
+                        "primary-fixed": "#dae2ff",
+                        "secondary-fixed": "#6ffbbe",
+                        "secondary": "#006c49",
+                        "on-surface-variant": "#424654",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="h-screen w-64 fixed left-0 top-0 flex flex-col bg-[#213145] dark:bg-slate-950 z-50">
+<div class="flex flex-col h-full py-6">
+<!-- Brand Header -->
+<div class="px-6 mb-8">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">navigation</span>
+</div>
+<div>
+<h1 class="text-xl font-bold text-white tracking-tight leading-none">Viet Navigator</h1>
+<p class="text-[10px] text-slate-400 font-bold tracking-wider uppercase mt-1">Tour Operations</p>
+</div>
+</div>
+</div>
+<!-- Main Navigation -->
+<nav class="flex-1 space-y-1">
+<!-- Dashboard -->
+<a class="text-slate-300 hover:text-white mx-4 py-3 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">dashboard</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Dashboard</span>
+</a>
+<!-- Tours (ACTIVE) -->
+<a class="bg-[#dae2ff] text-[#001847] rounded-full mx-4 py-3 flex items-center px-4 transition-all duration-200 scale-[0.98]" href="#">
+<span class="material-symbols-outlined mr-3" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Tours</span>
+</a>
+<!-- Orders -->
+<a class="text-slate-300 hover:text-white mx-4 py-3 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">shopping_cart</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Orders</span>
+</a>
+<!-- Customers -->
+<a class="text-slate-300 hover:text-white mx-4 py-3 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">group</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Customers</span>
+</a>
+<!-- Reports -->
+<a class="text-slate-300 hover:text-white mx-4 py-3 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">analytics</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Reports</span>
+</a>
+</nav>
+<!-- CTA & Footer Nav -->
+<div class="px-4 mt-auto pt-6 space-y-4">
+<button class="w-full bg-primary-container hover:bg-primary text-white py-3 rounded-full flex items-center justify-center gap-2 transition-all font-bold text-[11px] tracking-wider uppercase shadow-lg shadow-primary-container/20">
+<span class="material-symbols-outlined text-sm">add_circle</span>
+                    Create New Tour
+                </button>
+<div class="pt-4 border-t border-slate-700/50">
+<a class="text-slate-300 hover:text-white py-2 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">settings</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Settings</span>
+</a>
+<a class="text-slate-300 hover:text-white py-2 flex items-center px-4 hover:bg-[#dae2ff]/10 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3">logout</span>
+<span class="text-[11px] font-bold tracking-wider uppercase">Logout</span>
+</a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-64 min-h-screen flex flex-col">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-[#f8f9ff]/80 dark:bg-slate-900/80 backdrop-blur-xl flex items-center justify-between px-8 py-4 z-40">
+<div class="flex items-center flex-1 max-w-xl">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full bg-surface-container-high border-none rounded-full py-2 pl-12 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search tours, destinations or IDs..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-600 hover:text-primary transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-surface"></span>
+</button>
+<button class="p-2 text-slate-600 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-6 border-l border-slate-200">
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface leading-tight">Admin Navigator</p>
+<p class="text-[10px] text-slate-500 font-medium">Senior Manager</p>
+</div>
+<img alt="Admin Avatar" class="w-10 h-10 rounded-full border-2 border-surface-container shadow-sm" data-alt="professional portrait of a travel agency manager in modern corporate attire with a soft blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFCwfjX0eBfyfJYSNXDVs0fB5a02elv1S24KQYrCcwgPQyIO3XBdyNgu9m09smR54fLujHnGASUIBZE_kqVvYCJqK-Gd3k69dloJpTE1SlJHnvxoJ1JkX1hFRWrTSK9mpKliq4TT1s-hMlbMVxF6egNkaCk_LBmP-G-aEttpW6NC4FaC8503H7uQxtPiJpmZLcSZ4N1f2NucrD0JikL_cUPYiVXHkuwqx6cRb-6mwTPcxuFAt_ZGW-aKFij_k-vNeJiYCFtPpF6EMY"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="mt-16 p-8 flex-1">
+<!-- Header Section -->
+<div class="flex justify-between items-end mb-10">
+<div>
+<nav class="flex text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-2 gap-2">
+<span>Dashboard</span>
+<span>/</span>
+<span class="text-primary">Tours</span>
+</nav>
+<h2 class="text-4xl font-extrabold text-on-surface tracking-tight font-headline">Quản lý Tour</h2>
+</div>
+<div class="flex gap-3">
+<div class="relative group">
+<button class="flex items-center gap-2 bg-surface-container-lowest px-4 py-2.5 rounded-xl text-sm font-medium text-on-surface shadow-sm border border-outline-variant/10 hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-lg">location_on</span>
+                            Location
+                            <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-2 bg-surface-container-lowest px-4 py-2.5 rounded-xl text-sm font-medium text-on-surface shadow-sm border border-outline-variant/10 hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-lg">category</span>
+                            Tour Type
+                            <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+<button class="bg-on-surface text-white px-5 py-2.5 rounded-xl flex items-center gap-2 text-sm font-bold hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+                        Advanced Filters
+                    </button>
+</div>
+</div>
+<!-- Bento-style Tour Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Da Lat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="scenic view of misty dalat mountains with pine trees and soft morning light over a serene valley" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGgtMVxGe9Ot6Aj8_Oi8D2KsZiYfpO2URaefA8VWiiL52kJMxpv4NFi515zbl1-tlWSSyv5U-Jj0tk2jnOO80u5QlHMCur9v_pIpvYLT-ieqnPAvbjf7b7ihlkMy2n-vO-ncpSnNfFDpcjfWghtrpGYrDQ4QInbJOWZJvLfNoT9CYAMmwVfMMvqkK_O6qaFRmP7uCUXxBKLJV8Kn9DxLsuVNS9DbHZzsT5L0FkWZ0KMCmkUIhlu2QeIfIDwxpRtL8FKhS8tds_U7xs"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Dalat • 3 Days 2 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Nghỉ Dưỡng Đà Lạt 3N2Đ: Thành Phố Ngàn Hoa</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">3.250.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Ha Long Bay" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="aerial shot of limestone karsts in ha long bay with emerald green water and traditional wooden junk boats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMrdD3cLRcGjuErYP9KR7MRimHXcMKBUu8WThbwm9tt4nnfxRJU52WyPx2hjlsFQgPuL9cetJmErWaIgdWJygV-QIaWwWDIcjDbH6-sGlF0gs96SflZxWVXEHOrURCJ1Qv1m7b7bvDNhJIFYpDIx_84kH0uCb5iuXghk0l-NWI1VFhEyrbnIaSnMMIfuN6ukqRkxzFmeIenYkvKWFx2CC1H14imwnpc_14wheGPKpsA-n3jM_eY-pdTvl-VcpnrLcVGMxI0ReFjKjj"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Ha Long • 2 Days 1 Night</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Du Thuyền Hạ Long 5 Sao: Kỳ Quan Thiên Nhiên</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">4.990.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Phu Quoc" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="white sand beach in phu quoc with leaning palm trees and crystal clear turquoise ocean water at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh8cfGQHN38QyPJksQNBmwcuDdVwwrGlpxP1BrLW0Ie1C6nOt0Oirt2-e_jWncPE1azhsI4fMCYRxEHw2ZW2y2AcLR_sgp7N7MZ7cJ3rbKTwBvlCH9qC70doHJonw-7Ajo26BTIjd6_HNVv10Xdd3LyZ7ovcumzXgLPGKOTC6wQXacIoEWRZUre1x7PTPuhpbPpgUAVRvSnRiMztzHmZYpqPFuFRUs6OFAsR3QQRikiEPQ5JKGGmar6R3r4nly9G29T3X5uMSdEz1r"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Draft</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Phu Quoc • 4 Days 3 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Phú Quốc - Thiên Đường Đảo Ngọc: Tour Cao Cấp</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">6.800.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Hoi An" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="old town hoi an with yellow colonial buildings decorated with colorful silk lanterns during a quiet evening" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKnQCrNXJsGlYmbDTrNt1uwnl3UBSJPKDwEfPBJFa6-BlAr9u2tP-lFTNvw7uLLWAOEELfN3DtcMMdynMnXKywCFgAAtJcpFlrjjSKaSrYnxgEqgkGFUEPM6uP8sIoYI646SCfj2Z_Y_OzoRdS8FrObuMEKue2hIlqpoIk0ntN7EHYqfbvlG5mtuPScvLGmg-UFyoTodcmERyrCiSMpQILZG5VmRN8iur2X22_c2qCvquuSVZo7gadq65EJrXuJaK35HQGUP4Rp2FU"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Hoi An • 3 Days 2 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Khám Phá Phố Cổ Hội An &amp; Cố Đô Huế</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">2.850.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Sa Pa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="lush green rice terraces in sapa valley winding down the mountainside under a dramatic cloudy sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0DnVqjnVMJIamCgmg_3unSQAcoPJV_xXpRyr-2CbT0Z9hjfQ6KgZvxDLBjuA4pO-lENerWEy3947wKhvZzPHBTBX8NA719ujtiyW1q-iAA_S8cbUaO3krRMcC2tY6RNQoEovd-13ThOA-cenoW21kOhg2aExSTu9hcRFTALfdpaHZcZAa0OiejyE-t5fHKVYy17P1rfyol1wb75CWTVLqGAVw2o-C7mqS22RBVT0aEvtRXNvlLubhXdn9VqW7vYjEdDUdd_4XqkS9"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Sapa • 3 Days 2 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Sapa: Chinh Phục Đỉnh Fansipan &amp; Bản Cát Cát</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">3.450.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Nha Trang" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="modern beachfront skyline of nha trang with turquoise bay and white sand beach in the foreground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2TD7F8u36D28B14aqwbyaP-Ey4qjkbHTLgXd06PcwFMqo60dFCyyRIdTOZT_uFAXAJrC5CFHt2Q3qPaZz6UydOD9sot_DxoKfH4FoviENV6IWXypjXwB3JMRC3jiG12m7qdAGvRtaGwL4pfLqRq5q2EkpyFBCcOOlkO5p9r3ZNoP6VVUd2pUy4UiB9npY7E---BnyECJMjtEM9qq1NhAy_8DFqvmQyK8BP8ZeK6q2tGVWeMbDM00HRle6ovESAxGpfvzsRA3Y-JQe"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-fixed text-tertiary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Pending</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Nha Trang • 3 Days 2 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Nha Trang - Biển Xanh Vẫy Gọi: Tour Trọn Gói</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">3.100.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Cao Bang" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="majestic ban gioc waterfall in cao bang with multiple tiers of cascading water surrounded by lush foliage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9GaXrekA-ejx2QA9cwu7c_Pu1P0mQHfPKr5UTqUQj1FmOTmZPmTJ-pTFkIvsVN2Z24QTKdJwkNos6yWEOQzWCHj-F84WEL3CeNSejVg7grk3WHQa1D0323Sf3Pf6Jd3WaBSSg0pEaITpajBUu-EgSiHo7DS-KS-UaI7qwezqr9uJ81BpCVnPuQma39A3xoDnEBcABxZS-GmUAC1YcCnCeYn8gfUPRcJPQTZf8ZDjPHUEw221Wo_LLvtA52vfh8XETSc8DDs4GS4E4"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Cao Bang • 5 Days 4 Nights</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Khám Phá Đông Bắc: Thác Bản Giốc &amp; Hồ Ba Bể</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">5.400.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+<div class="h-48 relative overflow-hidden">
+<img alt="Mekong Delta" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="traditional wooden rowing boat on a narrow canal in the mekong delta shaded by coconut palms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyicsNDUDtFBwTWhtzC1RJl99EiKQwyUvLMReo8mbO7oDoAJO5o__tjFQbyB1jYipSf4pPIFLGqZ6uRYubFUgrnHtSRJen72_kDvDHOp5O_b3E0Oy4YLBjlRf7q_6TVUx2wXSx6B5lOK4LuG5O8v1CRcs-cFpfT4wsU7wrBBL58GvyzrGNJ1ybDwf1jnk4YecAnBSZaeX_HCm5ddXuHPZHgoCV3WHf0XPAsIXu2MllsDQgjIzxy9k3gxjFclaWjnrdbkNpFvSQwe9h"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Draft</span>
+</div>
+</div>
+<div class="p-5">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Can Tho • 2 Days 1 Night</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight mb-4 line-clamp-2">Vẻ Đẹp Miền Tây: Chợ Nổi Cái Răng &amp; Làng Du Lịch</h3>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Starting from</p>
+<p class="text-lg font-extrabold text-primary">1.950.000 VNĐ</p>
+</div>
+<button class="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex items-center justify-between border-t border-slate-200 pt-8">
+<p class="text-sm text-slate-500">Showing <span class="font-bold text-on-surface">8</span> of <span class="font-bold text-on-surface">124</span> tours</p>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">3</button>
+<span class="px-2 text-slate-400">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">16</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VietVoyage Admin - Đăng nhập</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#d3e4fe",
+              "surface-container-high": "#dce9ff",
+              "surface-container": "#e5eeff",
+              "on-secondary-container": "#00714d",
+              "on-background": "#0b1c30",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#0b1c30",
+              "on-tertiary-fixed": "#2a1700",
+              "secondary-container": "#6cf8bb",
+              "surface-dim": "#cbdbf5",
+              "background": "#f8f9ff",
+              "on-tertiary-fixed-variant": "#653e00",
+              "error": "#ba1a1a",
+              "primary": "#0040a1",
+              "primary-container": "#0056d2",
+              "surface-container-highest": "#d3e4fe",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "surface": "#f8f9ff",
+              "on-secondary-fixed-variant": "#005236",
+              "on-primary": "#ffffff",
+              "on-primary-fixed": "#001847",
+              "error-container": "#ffdad6",
+              "inverse-surface": "#213145",
+              "tertiary-container": "#865400",
+              "primary-fixed-dim": "#b2c5ff",
+              "tertiary-fixed-dim": "#ffb95f",
+              "secondary-fixed": "#6ffbbe",
+              "tertiary-fixed": "#ffddb8",
+              "surface-container-low": "#eff4ff",
+              "secondary": "#006c49",
+              "on-surface-variant": "#424654",
+              "on-secondary-fixed": "#002113",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#0040a1",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#dae2ff",
+              "surface-bright": "#f8f9ff",
+              "on-primary-container": "#ccd8ff",
+              "surface-tint": "#0056d2",
+              "inverse-primary": "#b2c5ff",
+              "on-tertiary-container": "#ffd29e",
+              "outline": "#737785",
+              "outline-variant": "#c3c6d6",
+              "inverse-on-surface": "#eaf1ff",
+              "tertiary": "#663f00",
+              "secondary-fixed-dim": "#4edea3"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+      }
+      .asymmetric-gradient {
+        background: linear-gradient(135deg, #0040a1 0%, #0056d2 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<main class="min-h-screen flex overflow-hidden">
+<!-- Left Side: Editorial Visual Anchor -->
+<section class="hidden lg:flex lg:w-7/12 relative bg-inverse-surface items-center justify-center">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="Cinematic wide shot of Ha Long Bay limestone karsts at sunrise with a traditional wooden junk boat sailing on calm emerald water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBflJDZaUejDZLLBu6B3Yzb-B8HPljOlJ0k4FLVWPexhNz95D-_IIHkmIB4jSiq1A_6Qm5MFryYFzBfwKAcg647vtTsuSlOlQWGPVto2d1_k-nHLu5Alv0XlHfqAW7qCd8gXcrvOlo-jKKI5A2ALKF-dbjdf9Ln5ZE1giYbw5q6IAj1wCbj3ALxzOCZzW3MK7U2VZapJ-SkzyMUFTDJleCtVAM7zI40l0FvCtBecDjJV82GVuJmE6P56dY8COUgu3mCvYIOXc6-Obe4"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-inverse-surface via-transparent to-transparent opacity-60"></div>
+</div>
+<div class="relative z-10 px-16 max-w-2xl">
+<div class="mb-8">
+<span class="text-primary-fixed font-headline font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Cartographic Excellence</span>
+<h1 class="text-5xl font-headline font-extrabold text-white leading-tight tracking-tight">
+                        Kiến tạo hành trình <br/>
+<span class="text-secondary-fixed">vượt thời gian.</span>
+</h1>
+</div>
+<p class="text-surface-container-high font-body text-lg leading-relaxed mb-12 opacity-90">
+                    Chào mừng bạn đến với hệ quản trị VietVoyage Admin. Công cụ tối ưu hóa dành cho những người kiến tạo trải nghiệm du lịch hàng đầu tại Việt Nam.
+                </p>
+<div class="flex items-center gap-6">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-inverse-surface object-cover" data-alt="Close up portrait of a smiling female travel operator in a bright office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu2CNEn5A3gyPuixuiNBJP2B_4Bzj_Nbo0h27NfYdZCQq_AdnjoHplrmkXZZOHAxf7QcutKWhVrj-RTwfqXdc9azXBwJ8lJ1TFA3RmStkD7HGx_sWiLMtBul-2X1CcpEolJLMCbqAmR7ssiCxzdZH3EtFl1ZTAujU_WFKlwx2dNqR492iNDvc1F5ZF9MWlYdZn-jvRu1YswEPutozljgyNAXynwIWezxE_Louy7KFRYWjSkLGBKrhxIdMAUpDmwM-RA6KAKZAUOZ-9"/>
+<img class="w-10 h-10 rounded-full border-2 border-inverse-surface object-cover" data-alt="Close up portrait of a confident male tour guide in outdoor gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFD2Z7DD7uFGmU47AQ-TvmSQPN17FcGJcvQc61rzhS1huT9xNRGzneTeNcJ-fXSWZzbZbztHS9RkEpvDzih1fuaPOvoLq1mdBkDmG4Ow4LHy3NiB-WDmuwSe533icqDoeiGp7ttYKz2y51_bymoKHC9ld5YVro3XlybDVkp5yu7dUfaXHhDBGd2n5aWQpOybC2dQg6WbWJrgfIQK23Xn2sawOXmLLMcqDx78bh-uYH0ii0sWBXsvYPfM2gYSVlx_wAT-dyYSDlbTD3"/>
+<img class="w-10 h-10 rounded-full border-2 border-inverse-surface object-cover" data-alt="Close up portrait of a young professional travel consultant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUX6Q2b5_Agjh7u4zBmGiYWqvl_RDX7a3X_UA_YYaonYwUjDFc3ghZiAZ1WkAvJgOgaUmUjLcVSzFO8ZuM-khQLfYkAG5GiGdDpoD6Igsy_d-VhzptJkVOd-ER6bKnCIenYs7av7W57acE-Bo5TqOjXsCPE7SPWkFTcGP_UMNmR4B7kBx5fC2NGL1qFc4NgsjtZPZfI9ABv5mPhuKssvxkk9nXdWqkynqpPK5de_56_mZ95TgSGeXh8w-vMU6o2YaG5E287MSfi1aq"/>
+</div>
+<span class="text-surface-container-highest text-sm font-medium">Hơn 500+ đối tác đang vận hành</span>
+</div>
+</div>
+<!-- Absolute Bottom Navigation Anchor (Branding) -->
+<div class="absolute bottom-12 left-16 flex items-center gap-2">
+<div class="w-3 h-3 bg-secondary-fixed rounded-full"></div>
+<span class="font-headline font-black text-white text-xl tracking-tight">VietVoyage Admin</span>
+</div>
+</section>
+<!-- Right Side: Minimalist Login Form -->
+<section class="w-full lg:w-5/12 bg-surface flex flex-col justify-center px-8 sm:px-16 md:px-24 lg:px-20 xl:px-32">
+<div class="max-w-md w-full mx-auto lg:mx-0">
+<!-- Mobile Branding -->
+<div class="lg:hidden mb-12 flex items-center gap-2">
+<span class="font-headline font-black text-primary text-2xl tracking-tight">VietVoyage Admin</span>
+</div>
+<header class="mb-10">
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-3 tracking-tight">Chào mừng bạn trở lại!</h2>
+<p class="text-on-surface-variant font-body leading-relaxed">Vui lòng nhập thông tin để truy cập hệ thống quản trị.</p>
+</header>
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-xs font-label font-bold uppercase tracking-wider text-outline" for="email">Email / Tên đăng nhập</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline group-focus-within:text-primary transition-colors text-[20px]" data-icon="mail">mail</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-3.5 pl-11 pr-4 focus:ring-0 focus:bg-surface-container transition-all text-on-surface placeholder:text-outline/60" id="email" name="email" placeholder="name@vietvoyage.vn" type="email"/>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="block text-xs font-label font-bold uppercase tracking-wider text-outline" for="password">Mật khẩu</label>
+<a class="text-xs font-semibold text-primary hover:text-primary-container transition-colors" href="#">Quên mật khẩu?</a>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline group-focus-within:text-primary transition-colors text-[20px]" data-icon="lock">lock</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-3.5 pl-11 pr-12 focus:ring-0 focus:bg-surface-container transition-all text-on-surface placeholder:text-outline/60" id="password" name="password" placeholder="••••••••" type="password"/>
+<button class="absolute inset-y-0 right-0 pr-4 flex items-center text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center">
+<input class="h-4 w-4 text-primary focus:ring-primary-container border-outline-variant rounded-lg cursor-pointer" id="remember-me" name="remember-me" type="checkbox"/>
+<label class="ml-3 block text-sm font-medium text-on-surface-variant cursor-pointer" for="remember-me">Ghi nhớ đăng nhập</label>
+</div>
+<!-- Submit Button -->
+<button class="w-full asymmetric-gradient text-white font-headline font-bold py-4 px-6 rounded-xl hover:opacity-95 transform active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2 group shadow-lg shadow-primary/20" type="submit">
+                        Đăng nhập
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-10">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center text-sm font-medium">
+<span class="px-4 bg-surface text-outline uppercase tracking-widest text-[10px]">Hoặc tiếp tục với</span>
+</div>
+</div>
+<!-- Social Login -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 px-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors font-semibold text-sm text-on-surface">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 12-4.53z" fill="#EA4335"></path>
+</svg>
+                        Google
+                    </button>
+<button class="flex items-center justify-center gap-3 py-3 px-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors font-semibold text-sm text-on-surface">
+<svg class="w-5 h-5 fill-[#1877F2]" viewbox="0 0 24 24">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+</svg>
+                        Facebook
+                    </button>
+</div>
+<footer class="mt-12 text-center">
+<p class="text-on-surface-variant font-medium">
+                        Chưa có tài khoản? 
+                        <a class="text-primary font-bold hover:underline underline-offset-4 ml-1" href="#">Đăng ký ngay</a>
+</p>
+</footer>
+</div>
+<!-- Subtle Tonal Accent Decoration -->
+<div class="absolute bottom-8 right-8 pointer-events-none opacity-20 hidden lg:block">
+<div class="w-64 h-64 bg-primary rounded-full blur-[100px]"></div>
+</div>
+</section>
+</main>
+</body></html>
