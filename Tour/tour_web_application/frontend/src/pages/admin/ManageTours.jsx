@@ -416,7 +416,7 @@ export default function ManageTours() {
                               </div>
 
                               {/* Event Content */}
-                              <div className={`bg-surface-container-lowest rounded-xl p-4 md:p-5 border border-outline-variant/20 shadow-sm transition-all hover:shadow-md hover:border-outline-variant/50 ${isTravel ? 'opacity-80' : ''}`}>
+                              <div className={`bg-surface-container-lowest rounded-xl p-4 md:p-5 border border-outline-variant/20 shadow-sm transition-all hover:shadow-md hover:border-outline-variant/50`}>
                                 <div className="flex flex-col md:flex-row md:items-start gap-2 md:gap-4">
                                   {/* Time block */}
                                   <div className="shrink-0 w-32">
