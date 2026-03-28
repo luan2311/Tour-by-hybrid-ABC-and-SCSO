@@ -1,8 +1,51 @@
+import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
+import { abcToursService } from "../../services/api";
+import { toast } from "react-hot-toast";
 
 export default function EditTourPage() {
   const { id } = useParams();
   const navigate = useNavigate();
+  const [tour, setTour] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchTour = async () => {
+      try {
+        const data = await abcToursService.getById(decodeURIComponent(id));
+        if (data.success) setTour(data.data);
+        else toast.error("Không tìm thấy tour");
+      } catch (err) {
+        toast.error("Không thể tải thông tin tour");
+        console.error(err);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchTour();
+  }, [id]);
+
+  if (loading) {
+    return (
+      <div className="flex justify-center items-center min-h-[60vh]">
+        <div className="h-12 w-12 animate-spin rounded-full border-4 border-primary border-t-transparent"></div>
+      </div>
+    );
+  }
+
+  if (!tour) {
+    return (
+      <div className="flex flex-col items-center justify-center min-h-[60vh] text-center">
+        <span className="material-symbols-outlined text-5xl text-slate-300 mb-4">error_outline</span>
+        <h2 className="text-2xl font-bold text-slate-700 mb-2">Không tìm thấy tour</h2>
+        <button onClick={() => navigate(-1)} className="text-primary font-medium hover:underline">
+          Quay lại
+        </button>
+      </div>
+    );
+  }
+
+  const nights = tour.nights ?? (tour.num_days ? tour.num_days - 1 : 0);
 
   return (
     <div className="max-w-[1600px] mx-auto w-full">
@@ -11,344 +54,204 @@ export default function EditTourPage() {
         <div>
           <nav className="flex items-center gap-2 text-outline mb-2 uppercase tracking-widest font-label text-[10px]">
             <span>Tour Manager</span>
-            <span className="material-symbols-outlined text-[12px]">
-              chevron_right
-            </span>
-            <span className="text-primary font-bold">Edit Tour</span>
+            <span className="material-symbols-outlined text-[12px]">chevron_right</span>
+            <span className="text-primary font-bold">Xem Tour</span>
           </nav>
           <h2 className="text-4xl font-extrabold text-on-surface font-headline tracking-tight">
-            Edit Tour {id ? `#${id}` : ""}
+            {tour.title}
           </h2>
+          <p className="text-slate-500 text-sm mt-1">
+            Tour ID: <code className="text-primary bg-primary/10 px-1.5 py-0.5 rounded text-xs">{tour.id}</code>
+          </p>
         </div>
         <div className="flex gap-4">
           <button
             onClick={() => navigate(-1)}
             className="px-8 py-3 rounded-xl font-bold text-on-surface hover:bg-surface-container transition-colors"
           >
-            Cancel
-          </button>
-          <button className="px-10 py-3 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity">
-            Save Changes
+            Quay lại
           </button>
         </div>
       </div>
 
-      {/* Form Canvas */}
       <div className="px-12 pb-24 grid grid-cols-12 gap-8 items-start">
-        {/* Left Column: Basic Info & Timeline */}
-        <div className="col-span-12 lg:col-span-8 space-y-12">
-          {/* Basic Info Section */}
-          <section className="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
-            <h3 className="text-xl font-bold font-headline mb-8 flex items-center gap-3">
-              <span
-                className="material-symbols-outlined text-primary"
-                style={{ fontVariationSettings: "'FILL' 1" }}
-              >
-                info
-              </span>
-              Basic Information
-            </h3>
-            <div className="grid grid-cols-2 gap-8">
-              <div className="col-span-2">
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">
-                  Tour Title
-                </label>
-                <input
-                  className="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-white border-b-2 border-transparent focus:border-primary transition-all font-medium"
-                  type="text"
-                  defaultValue="Nghỉ Dưỡng Đà Lạt 3N2D"
-                />
-              </div>
-              <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">
-                  Base Price (VNĐ)
-                </label>
-                <input
-                  className="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-white border-b-2 border-transparent focus:border-primary transition-all font-medium"
-                  type="text"
-                  defaultValue="3.250.000 VNĐ"
-                />
-              </div>
-              <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">
-                  Status
-                </label>
-                <select
-                  defaultValue="Active"
-                  className="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all font-medium appearance-none"
-                >
-                  <option value="Active">Active</option>
-                  <option value="Draft">Draft</option>
-                  <option value="Archived">Archived</option>
-                </select>
-              </div>
-              <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">
-                  Duration (Days)
-                </label>
-                <div className="flex items-center bg-surface-container-low rounded-xl px-4 py-4">
-                  <input
-                    className="w-full bg-transparent border-none p-0 focus:ring-0 font-medium"
-                    type="number"
-                    defaultValue="3"
-                  />
-                  <span className="text-slate-400 text-sm">Days</span>
-                </div>
-              </div>
-              <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">
-                  Duration (Nights)
-                </label>
-                <div className="flex items-center bg-surface-container-low rounded-xl px-4 py-4">
-                  <input
-                    className="w-full bg-transparent border-none p-0 focus:ring-0 font-medium"
-                    type="number"
-                    defaultValue="2"
-                  />
-                  <span className="text-slate-400 text-sm">Nights</span>
-                </div>
-              </div>
+        {/* Left: Itinerary / Route Plan */}
+        <div className="col-span-12 lg:col-span-8 space-y-6">
+          {/* Tour Info */}
+          <section className="bg-surface-container-lowest p-6 rounded-xl shadow-sm grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="bg-primary/5 rounded-xl p-4 text-center">
+              <p className="text-xs font-bold text-outline uppercase tracking-wider mb-1">Điểm đến</p>
+              <p className="text-lg font-extrabold text-primary">{tour.destination || tour.city_name}</p>
+            </div>
+            <div className="bg-primary/5 rounded-xl p-4 text-center">
+              <p className="text-xs font-bold text-outline uppercase tracking-wider mb-1">Số ngày</p>
+              <p className="text-lg font-extrabold text-primary">{tour.num_days || tour.days}N{nights}Đ</p>
+            </div>
+            <div className="bg-primary/5 rounded-xl p-4 text-center">
+              <p className="text-xs font-bold text-outline uppercase tracking-wider mb-1">Độ tối ưu</p>
+              <p className="text-lg font-extrabold text-primary">
+                {tour.fitness ? tour.fitness.toFixed(2) : "—"}
+              </p>
+            </div>
+            <div className="bg-primary/5 rounded-xl p-4 text-center">
+              <p className="text-xs font-bold text-outline uppercase tracking-wider mb-1">Chi phí</p>
+              <p className="text-base font-extrabold text-primary">
+                {tour.total_cost
+                  ? new Intl.NumberFormat("vi-VN", { style: "currency", currency: "VND" }).format(tour.total_cost)
+                  : "Tính theo lịch trình"}
+              </p>
             </div>
           </section>
 
-          {/* Timeline Editor */}
-          <section className="space-y-6">
-            <div className="flex justify-between items-center">
-              <h3 className="text-xl font-bold font-headline flex items-center gap-3">
-                <span
-                  className="material-symbols-outlined text-primary"
-                  style={{ fontVariationSettings: "'FILL' 1" }}
-                >
-                  route
-                </span>
-                Timeline Editor
-              </h3>
-              <div className="flex gap-4">
-                <button className="flex items-center gap-2 text-sm font-bold text-primary hover:bg-surface-container px-4 py-2 rounded-lg transition-colors border border-primary/20">
-                  <span className="material-symbols-outlined text-[18px]">
-                    edit
-                  </span>
-                  Edit Mode
-                </button>
-                <button className="flex items-center gap-2 text-sm font-bold text-white bg-primary hover:opacity-90 px-4 py-2 rounded-lg transition-colors">
-                  <span className="material-symbols-outlined text-[18px]">
-                    add_circle
-                  </span>
-                  Add Day
-                </button>
-              </div>
-            </div>
-            <div className="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
-              {/* Day 1 */}
-              <div className="flex gap-6 mb-8">
-                <div className="relative flex flex-col items-center">
-                  <div className="relative z-10 flex size-10 flex-shrink-0 items-center justify-center rounded-full bg-primary font-bold text-white">
-                    1
-                  </div>
-                  <div className="h-full w-0.5 bg-slate-200 mt-2"></div>
-                </div>
-                <div className="flex-grow pb-4">
-                  <h3 className="mb-2 text-xl font-bold font-headline text-on-surface">
-                    Ngày 1: Arrival &amp; Valley Exploration
-                  </h3>
-                  <p className="mb-6 text-slate-500 text-sm">
-                    Welcome to the city of thousands of flowers. Our guide will
-                    meet you and start the journey.
-                  </p>
-                  <div className="space-y-8">
-                    <div className="relative flex gap-6">
-                      <div className="absolute -left-[39px] top-1 z-10 flex h-full items-center">
-                        <div className="size-3 rounded-full border-2 border-primary bg-white"></div>
-                      </div>
-                      <div className="flex-grow">
-                        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                          <p className="font-bold text-primary font-manrope">
-                            09:00 AM
-                          </p>
-                          <h4 className="font-bold text-on-surface">
-                            Lien Khuong Airport (DLI)
-                          </h4>
-                        </div>
-                        <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                          Our professional guide will pick you up at the arrival
-                          hall with a personalized welcome board. Private
-                          transfer to city center.
-                        </p>
-                      </div>
-                    </div>
-                    <div className="relative flex gap-6">
-                      <div className="absolute -left-[39px] top-1 z-10 flex h-full items-center">
-                        <div className="size-3 rounded-full border-2 border-primary bg-white"></div>
-                      </div>
-                      <div className="flex-grow">
-                        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                          <p className="font-bold text-primary font-manrope">
-                            12:30 PM
-                          </p>
-                          <h4 className="font-bold text-on-surface">
-                            Lunch at Local Restaurant
-                          </h4>
-                        </div>
-                        <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                          Enjoy traditional Dalat specialties at a highly-rated
-                          local eatery. Vegetarian options available upon
-                          request.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          {/* Route Plan / Itinerary */}
+          <section className="space-y-4">
+            <h3 className="text-xl font-bold font-headline flex items-center gap-3">
+              <span className="material-symbols-outlined text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>route</span>
+              Lịch Trình Chi Tiết (ABC-SCSO)
+            </h3>
 
-              {/* Day 2 */}
-              <div className="flex gap-6">
-                <div className="relative flex flex-col items-center">
-                  <div className="relative z-10 flex size-10 flex-shrink-0 items-center justify-center rounded-full bg-primary font-bold text-white">
-                    2
+            {/* Handle route_plan format (from optimizer.py) */}
+            {tour.route_plan && tour.route_plan.map((dayPlan, dIdx) => (
+              <div key={dIdx} className="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+                <div className="bg-primary px-6 py-4 flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-full bg-white text-primary font-extrabold flex items-center justify-center text-sm">
+                    {dayPlan.day}
                   </div>
-                  <div className="h-full w-0.5 bg-slate-200 mt-2"></div>
+                  <h4 className="text-white font-bold">Ngày {dayPlan.day}</h4>
                 </div>
-                <div className="flex-grow pb-8">
-                  <h3 className="mb-2 text-xl font-bold font-headline text-on-surface">
-                    Ngày 2: Cultural Heritage &amp; Coffee
-                  </h3>
-                  <p className="mb-6 text-slate-500 text-sm">
-                    Deep dive into the architectural and agricultural heritage
-                    of the highlands.
-                  </p>
-                  <div className="space-y-8">
-                    <div className="relative flex gap-6">
-                      <div className="absolute -left-[39px] top-1 z-10 flex h-full items-center">
-                        <div className="size-3 rounded-full border-2 border-primary bg-white"></div>
-                      </div>
-                      <div className="flex-grow">
-                        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                          <p className="font-bold text-primary font-manrope">
-                            08:30 AM
-                          </p>
-                          <h4 className="font-bold text-on-surface">
-                            Bao Dai Summer Palace
-                          </h4>
+                <div className="divide-y divide-slate-100">
+                  {(dayPlan.timeline || dayPlan.stops || []).map((item, iIdx) => {
+                    const isHotel = item.type === "Hotel";
+                    const isTravel = item.type === "Travel";
+                    return (
+                      <div key={iIdx} className={`px-6 py-4 flex gap-4 items-start ${isTravel ? "bg-slate-50/50" : ""}`}>
+                        <div className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center mt-0.5 ${
+                          isHotel ? "bg-amber-100" : isTravel ? "bg-slate-200" : "bg-primary/10"
+                        }`}>
+                          <span className={`material-symbols-outlined text-[14px] ${
+                            isHotel ? "text-amber-600" : isTravel ? "text-slate-500" : "text-primary"
+                          }`}>
+                            {isHotel ? "hotel" : isTravel ? "directions_car" : "location_on"}
+                          </span>
                         </div>
-                        <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                          Visit the historic summer residence of the last
-                          Emperor of Vietnam, showcasing Art Deco architecture.
-                        </p>
+                        <div className="flex-grow min-w-0">
+                          <p className="text-[11px] font-bold text-outline uppercase tracking-wider">
+                            {item.time}
+                          </p>
+                          <p className="font-semibold text-on-surface mt-0.5">
+                            {item.location || item.name}
+                          </p>
+                          {item.activity && !isHotel && (
+                            <p className="text-sm text-slate-500 mt-0.5">{item.activity}</p>
+                          )}
+                          {item.description && (
+                            <p className="text-sm text-slate-500 mt-0.5">{item.description}</p>
+                          )}
+                        </div>
+                        {item.type && (
+                          <span className={`flex-shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${
+                            isHotel  ? "bg-amber-100 text-amber-700" :
+                            isTravel ? "bg-slate-200 text-slate-600" :
+                            "bg-primary/10 text-primary"
+                          }`}>
+                            {item.type === "Visit" ? "Tham quan" :
+                             item.type === "Travel" ? "Di chuyển" :
+                             item.type === "Hotel" ? "Khách sạn" :
+                             item.type === "Wait" ? "Chờ" : item.type}
+                          </span>
+                        )}
                       </div>
-                    </div>
-                  </div>
+                    );
+                  })}
                 </div>
               </div>
-            </div>
+            ))}
+
+            {/* Handle itinerary format (from abc_tour.py tours_output) */}
+            {tour.itinerary && tour.itinerary.map((dayPlan, dIdx) => (
+              <div key={dIdx} className="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+                <div className="bg-primary px-6 py-4 flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-full bg-white text-primary font-extrabold flex items-center justify-center text-sm">
+                    {dayPlan.day}
+                  </div>
+                  <h4 className="text-white font-bold">Ngày {dayPlan.day}</h4>
+                </div>
+                <div className="divide-y divide-slate-100">
+                  {(dayPlan.stops || []).map((stop, sIdx) => (
+                    <div key={sIdx} className="px-6 py-4 flex gap-4 items-start">
+                      <div className="flex-shrink-0 mt-0.5 text-center w-14">
+                        <span className="text-xs font-bold text-primary">{stop.arrive !== "--" ? stop.arrive : "Khởi hành"}</span>
+                        {stop.depart !== "--" && <span className="block text-[10px] text-slate-400">{stop.depart}</span>}
+                      </div>
+                      <div className="flex-grow">
+                        <p className="font-semibold text-on-surface">{stop.name}</p>
+                        {stop.description && <p className="text-sm text-slate-500 mt-0.5">{stop.description}</p>}
+                        {stop.cost > 0 && (
+                          <p className="text-xs text-primary font-bold mt-1">
+                            {new Intl.NumberFormat("vi-VN", { style: "currency", currency: "VND" }).format(stop.cost)}
+                          </p>
+                        )}
+                      </div>
+                      {stop.category && (
+                        <span className="flex-shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary uppercase tracking-wider">
+                          {stop.category}
+                        </span>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
           </section>
         </div>
 
-        {/* Right Column: Images */}
-        <div className="col-span-12 lg:col-span-4 space-y-8 lg:sticky lg:top-24">
-          {/* Gallery Manager */}
-          <section className="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
-            <div className="flex justify-between items-center mb-6">
-              <h3 className="text-xl font-bold font-headline">Gallery</h3>
-              <span className="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded">
-                6/10
-              </span>
+        {/* Right: Tour Summary */}
+        <div className="col-span-12 lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+          {tour.hero_image && (
+            <div className="rounded-xl overflow-hidden aspect-video">
+              <img src={tour.hero_image} alt={tour.title} className="w-full h-full object-cover" />
             </div>
-            <div className="grid grid-cols-2 gap-3 mb-6">
-              <div className="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
-                <img
-                  alt="Dalat Landscape"
-                  className="w-full h-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxeczDc5w15hjNKu4RsYxrNTLrV-55w0wkzlKACjmGNoghlMoNBcVuqtbB20h1w1lWU5EZMP4TQBuoCs71jomB0YD3WRZETyNnhTVomoSL1v4K5iQn6oNIocpfKJDpet2gNeyvpHNG_AWRvDSTm4hkYzhqMAfTwLw2Ss93-HeBTkaYZHiaU9hbjKeTTZGMqyZhITSsdL62QQ1GrOHqQv0LgU0zgjaqFeyoCxKc5vH5CqX-s3oTIT76zrkKF7LeHbAPV63yHfqmudV-"
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
-                  <button className="p-2 bg-white rounded-lg hover:bg-slate-100 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-on-surface text-sm">
-                      visibility
-                    </span>
-                  </button>
-                  <button className="p-2 bg-white rounded-lg text-error hover:bg-red-50 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-sm">
-                      delete
-                    </span>
-                  </button>
-                </div>
-              </div>
-              <div className="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
-                <img
-                  alt="Dalat Flowers"
-                  className="w-full h-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwtSkV2cVnHVtmQB9uz1vt4LOCLWCLx7gxKUSidKv982n8mLthD8sTddJh1TL_dERAZ2XX6QmjEj8eOxt2r8yXLh5vfx7KmAF-gTDHBJX2Kmq29c3TwsJuXihZ69lYlbNncid1oLLy3xz5uMYuln_M-O3RIbTT3vgmwblCw2koQhYZWAUUr2ZbvcGnX0Y35L5isBXNtwSD2UxiGi5TtVjfSH9QnrpDC2BelvOljm3-xzlD2uBzT--OtZzEe1tr5RrPgSqPMCenwYOC"
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
-                  <button className="p-2 bg-white rounded-lg hover:bg-slate-100 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-on-surface text-sm">
-                      visibility
-                    </span>
-                  </button>
-                  <button className="p-2 bg-white rounded-lg text-error hover:bg-red-50 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-sm">
-                      delete
-                    </span>
-                  </button>
-                </div>
-              </div>
-              <div className="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
-                <img
-                  alt="Dalat Architecture"
-                  className="w-full h-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyHeOVvIXg9w-a1-VXDGFG3PBxAbAV7xxoKdpBHRkoQbhh5w893gpJ2WBYFPuPdAK-X5_EnS2R3xso225XSfH3gSU9mrJBoCUbOQyOlZHe6dbX6pG8-qZKog3EI69jbiekyW5VmKYOi8vYB4WxvNwPSIx5Dg8GJtxuYb5G7UiyMVwwrcl0Rv5CX9kNpYT4CuWy2p7OpSK2EvwAJcyNkDoMg_w2_4UWPjPzoMqozILp4d8TkEIHAhbRZYNKLFaAlP76T-QIg_ONvUkC"
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
-                  <button className="p-2 bg-white rounded-lg hover:bg-slate-100 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-on-surface text-sm">
-                      visibility
-                    </span>
-                  </button>
-                  <button className="p-2 bg-white rounded-lg text-error hover:bg-red-50 hover:scale-105 transition-all">
-                    <span className="material-symbols-outlined text-sm">
-                      delete
-                    </span>
-                  </button>
-                </div>
-              </div>
-              <button className="aspect-square rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center gap-2 hover:bg-surface-container transition-colors">
-                <span className="material-symbols-outlined text-primary">
-                  add_a_photo
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider">
-                  Upload
-                </span>
-              </button>
-            </div>
-            <div className="bg-surface-container-low p-4 rounded-xl border border-outline-variant/10">
-              <p className="text-[11px] text-outline font-medium mb-3">
-                IMAGE REQUIREMENTS
-              </p>
-              <ul className="text-[11px] space-y-2 text-on-surface-variant">
-                <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                  Ratio: 4:3 or 16:9
-                </li>
-                <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                  Min Resolution: 1200 x 900px
-                </li>
-                <li className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                  Format: JPG, WEBP (Max 2MB)
-                </li>
-              </ul>
-            </div>
-          </section>
+          )}
 
-          {/* Helpful info banner */}
-          <div className="p-6 bg-primary/5 border border-primary/10 rounded-xl">
+          <div className="bg-surface-container-lowest p-6 rounded-xl shadow-sm space-y-4">
+            <h3 className="text-lg font-bold font-headline">Thông tin tour</h3>
+            <div className="space-y-2 text-sm">
+              <div className="flex justify-between">
+                <span className="text-slate-500">Thuật toán</span>
+                <span className="font-bold text-primary">Hybrid ABC-SCSO</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-500">Điểm đến</span>
+                <span className="font-bold">{tour.destination || tour.city_name}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-500">Thời gian</span>
+                <span className="font-bold">{tour.num_days || tour.days} ngày {nights} đêm</span>
+              </div>
+              {tour.total_distance && (
+                <div className="flex justify-between">
+                  <span className="text-slate-500">Tổng quãng đường</span>
+                  <span className="font-bold">{tour.total_distance.toFixed(1)} km</span>
+                </div>
+              )}
+              {tour.generated_at && (
+                <div className="flex justify-between">
+                  <span className="text-slate-500">Tạo lúc</span>
+                  <span className="font-bold text-xs text-slate-600">
+                    {new Date(tour.generated_at).toLocaleString("vi-VN")}
+                  </span>
+                </div>
+              )}
+            </div>
+          </div>
+
+          <div className="p-5 bg-primary/5 border border-primary/10 rounded-xl">
             <p className="text-xs font-bold text-primary uppercase tracking-widest mb-2">
-              Draft Mode
+              Lưu ý
             </p>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Changes saved here will reflect in the customer mobile app and web
-              portal instantly upon publishing.
+              Tour này được tạo tự động bởi thuật toán Hybrid ABC-SCSO. 
+              Lịch trình đã được tối ưu hóa về khoảng cách và thời gian theo ràng buộc thực tế.
             </p>
           </div>
         </div>

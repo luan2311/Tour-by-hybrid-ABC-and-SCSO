@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Admin Navigator",
+      "email": "admin@tour.vn",
+      "password": "$2b$10$s.5D7ePppSjmsPXrcRsN7.dBQAYsPGkvPCZ8btPt8RRL6cSDPnd.e",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ]
+}

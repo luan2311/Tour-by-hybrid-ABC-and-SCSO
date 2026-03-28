@@ -1,11 +1,40 @@
+import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import axios from "axios";
 
 export default function AdminLoginPage() {
   const navigate = useNavigate();
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
-    navigate("/admin/dashboard");
+    setError("");
+    setLoading(true);
+
+    try {
+      const res = await axios.post("http://localhost:5000/api/auth/login", {
+        email,
+        password,
+      });
+
+      if (res.data.success) {
+        // Lưu thông tin user và token vào localStorage
+        localStorage.setItem("userInfo", JSON.stringify(res.data.data));
+        navigate("/admin/dashboard");
+      } else {
+        setError("Đăng nhập thất bại. Vui lòng thử lại.");
+      }
+    } catch (err) {
+      const msg =
+        err?.response?.data?.message ||
+        "Không thể kết nối đến server. Vui lòng kiểm tra backend.";
+      setError(msg);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -30,7 +59,21 @@ export default function AdminLoginPage() {
               <span className="text-[#6ffbbe]">vượt thời gian.</span>
             </h1>
           </div>
+
+          {/* Hint box */}
+          <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-4 mt-6">
+            <p className="text-[#dae2ff] text-xs font-bold uppercase tracking-widest mb-2">
+              Tài khoản mặc định
+            </p>
+            <p className="text-white text-sm">
+              Email: <span className="font-mono font-bold">admin@tour.vn</span>
+            </p>
+            <p className="text-white text-sm">
+              Mật khẩu: <span className="font-mono font-bold">admin123</span>
+            </p>
+          </div>
         </div>
+
         {/* Absolute Bottom Navigation Anchor */}
         <div className="absolute bottom-12 left-16 flex items-center gap-2">
           <div className="w-3 h-3 bg-[#6ffbbe] rounded-full"></div>
@@ -52,6 +95,12 @@ export default function AdminLoginPage() {
             </p>
           </header>
 
+          {error && (
+            <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-xl text-red-600 text-sm font-medium">
+              {error}
+            </div>
+          )}
+
           <form className="space-y-6" onSubmit={handleLogin}>
             <div className="space-y-2">
               <label
@@ -65,7 +114,9 @@ export default function AdminLoginPage() {
                   className="w-full bg-[#dce9ff] border-none rounded-xl py-3.5 px-4 focus:ring-0 focus:bg-[#e5eeff] transition-all text-[#0b1c30] placeholder:text-gray-500"
                   id="email"
                   type="email"
-                  placeholder="admin@vietvoyage.vn"
+                  placeholder="admin@tour.vn"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
                   required
                 />
               </div>
@@ -84,16 +135,26 @@ export default function AdminLoginPage() {
                   id="password"
                   type="password"
                   placeholder="••••••••"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
                   required
                 />
               </div>
             </div>
 
             <button
-              className="w-full bg-gradient-to-r from-[#0040a1] to-[#0056d2] text-white font-['Manrope'] font-bold py-4 px-6 rounded-xl hover:opacity-95 transform active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-lg shadow-blue-500/20"
+              className="w-full bg-gradient-to-r from-[#0040a1] to-[#0056d2] text-white font-['Manrope'] font-bold py-4 px-6 rounded-xl hover:opacity-95 transform active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-lg shadow-blue-500/20 disabled:opacity-60 disabled:cursor-not-allowed"
               type="submit"
+              disabled={loading}
             >
-              Đăng nhập
+              {loading ? (
+                <>
+                  <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+                  Đang đăng nhập...
+                </>
+              ) : (
+                "Đăng nhập"
+              )}
             </button>
           </form>
 

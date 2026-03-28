@@ -6,6 +6,8 @@ const {
   createTour,
   updateTour,
   deleteTour,
+  getProvinces,
+  generateTourWithAI
 } = require('../controllers/tourController');
 const { protect, admin } = require('../middlewares/authMiddleware');
 const upload = require('../middlewares/uploadMiddleware');
@@ -13,6 +15,9 @@ const upload = require('../middlewares/uploadMiddleware');
 router.route('/')
   .get(getTours)
   .post(protect, admin, upload.array('images', 5), createTour);
+
+router.get('/provinces', getProvinces);
+router.post('/generate', protect, admin, generateTourWithAI);
 
 router.route('/:id')
   .get(getTourById)

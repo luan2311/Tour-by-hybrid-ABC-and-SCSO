@@ -13,7 +13,7 @@ const predict = async (req, res) => {
     }
 
     // Call the python service layer
-    const predictionResult = await pythonService.getPrediction(data);
+    const predictionResult = await pythonService.generateTour(data);
     
     return res.status(200).json({
       success: true,

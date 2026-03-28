@@ -1,127 +1,232 @@
-const Tour = require('../models/Tour');
+/**
+ * tourController.js
+ * Tất cả dữ liệu tour được lưu trong file JSON (tours_output.json).
+ * Không còn dùng MongoDB / Mongoose.
+ */
 
-// @desc    Get all tours
-// @route   GET /api/tours
-// @access  Public
-const getTours = async (req, res) => {
+const fs = require('fs');
+const path = require('path');
+const axios = require('axios');
+
+const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'tours_output.json');
+
+// ── helpers ────────────────────────────────────────────────────────
+
+const readData = () => {
   try {
-    const tours = await Tour.find({});
-    res.json({ success: true, count: tours.length, data: tours });
-  } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
+    const raw = fs.readFileSync(OUTPUT_FILE, 'utf8');
+    return JSON.parse(raw);
+  } catch {
+    return { generated_at: null, tours: [] };
   }
 };
 
-// @desc    Get single tour
-// @route   GET /api/tours/:id
-// @access  Public
-const getTourById = async (req, res) => {
-  try {
-    const tour = await Tour.findById(req.params.id);
-
-    if (tour) {
-      res.json({ success: true, data: tour });
-    } else {
-      res.status(404).json({ success: false, message: 'Tour not found' });
-    }
-  } catch (error) {
-    res.status(500).json({ success: false, message: error.message });
-  }
+const writeData = (data) => {
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(data, null, 2), 'utf8');
 };
 
-// @desc    Create a tour
-// @route   POST /api/tours
-// @access  Private/Admin
-const createTour = async (req, res) => {
+// Ensure data directory & file exist
+const dataDir = path.join(__dirname, '..', 'data');
+if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+if (!fs.existsSync(OUTPUT_FILE)) {
+  writeData({ generated_at: null, tours: [] });
+}
+
+// ── CRUD ───────────────────────────────────────────────────────────
+
+// GET /api/tours
+const getTours = (req, res) => {
+  const data = readData();
+  const tours = data.tours || [];
+  res.json({ success: true, count: tours.length, data: tours });
+};
+
+// GET /api/tours/:id
+const getTourById = (req, res) => {
+  const data = readData();
+  const tour = (data.tours || []).find((t) => t.id === req.params.id);
+  if (!tour) {
+    return res.status(404).json({ success: false, message: 'Tour không tìm thấy' });
+  }
+  res.json({ success: true, data: tour });
+};
+
+// POST /api/tours  (tạo tour thủ công)
+const createTour = (req, res) => {
   try {
-    const { 
-      title, description, price, location, 
-      duration, maxGroupSize, isFeatured, itinerary, startDates 
+    const {
+      title, description, price, location, duration,
+      maxGroupSize, isFeatured, itinerary, startDates,
     } = req.body;
 
-    let images = [];
-    if (req.files && req.files.length > 0) {
-      images = req.files.map((file) => file.path); // Cloudinary URL
-    }
+    const data = readData();
 
-    const parsedItinerary = itinerary ? JSON.parse(itinerary) : [];
-    const parsedStartDates = startDates ? JSON.parse(startDates) : [];
-
-    const tour = new Tour({
+    const newTour = {
+      id: `TOUR_${Date.now()}`,
       title,
       description,
-      price,
+      price: Number(price) || 0,
       location,
-      duration,
-      maxGroupSize,
-      isFeatured: isFeatured === 'true',
-      itinerary: parsedItinerary,
-      startDates: parsedStartDates,
-      images,
-    });
+      destination: location,
+      duration: Number(duration) || 1,
+      num_days: Number(duration) || 1,
+      nights: Math.max(Number(duration) - 1, 0),
+      maxGroupSize: Number(maxGroupSize) || 15,
+      isFeatured: isFeatured === true || isFeatured === 'true',
+      itinerary: typeof itinerary === 'string' ? JSON.parse(itinerary) : (itinerary || []),
+      startDates: typeof startDates === 'string' ? JSON.parse(startDates) : (startDates || []),
+      images: [],
+      generated_at: new Date().toISOString(),
+      source: 'manual',
+    };
 
-    const createdTour = await tour.save();
-    res.status(201).json({ success: true, data: createdTour });
+    data.tours.unshift(newTour);
+    data.generated_at = new Date().toISOString();
+    writeData(data);
+
+    res.status(201).json({ success: true, data: newTour });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }
 };
 
-// @desc    Update a tour
-// @route   PUT /api/tours/:id
-// @access  Private/Admin
-const updateTour = async (req, res) => {
+// PUT /api/tours/:id
+const updateTour = (req, res) => {
   try {
-    const { 
-      title, description, price, location, 
-      duration, maxGroupSize, isFeatured, itinerary, startDates 
+    const data = readData();
+    const idx = (data.tours || []).findIndex((t) => t.id === req.params.id);
+
+    if (idx === -1) {
+      return res.status(404).json({ success: false, message: 'Tour không tìm thấy' });
+    }
+
+    const existing = data.tours[idx];
+    const {
+      title, description, price, location, duration,
+      maxGroupSize, isFeatured, itinerary, startDates,
     } = req.body;
 
-    let tour = await Tour.findById(req.params.id);
+    data.tours[idx] = {
+      ...existing,
+      title: title || existing.title,
+      description: description || existing.description,
+      price: price !== undefined ? Number(price) : existing.price,
+      location: location || existing.location,
+      destination: location || existing.destination,
+      duration: duration !== undefined ? Number(duration) : existing.duration,
+      num_days: duration !== undefined ? Number(duration) : existing.num_days,
+      maxGroupSize: maxGroupSize !== undefined ? Number(maxGroupSize) : existing.maxGroupSize,
+      isFeatured: isFeatured !== undefined ? (isFeatured === true || isFeatured === 'true') : existing.isFeatured,
+      itinerary: itinerary
+        ? (typeof itinerary === 'string' ? JSON.parse(itinerary) : itinerary)
+        : existing.itinerary,
+      startDates: startDates
+        ? (typeof startDates === 'string' ? JSON.parse(startDates) : startDates)
+        : existing.startDates,
+      updatedAt: new Date().toISOString(),
+    };
 
-    if (!tour) {
-      return res.status(404).json({ success: false, message: 'Tour not found' });
-    }
-
-    let images = tour.images;
-    if (req.files && req.files.length > 0) {
-      images = req.files.map((file) => file.path); // overwrite or append based on logic. Let's overwrite for simplicity
-    }
-
-    tour.title = title || tour.title;
-    tour.description = description || tour.description;
-    tour.price = price || tour.price;
-    tour.location = location || tour.location;
-    tour.duration = duration || tour.duration;
-    tour.maxGroupSize = maxGroupSize || tour.maxGroupSize;
-    tour.isFeatured = isFeatured !== undefined ? isFeatured === 'true' : tour.isFeatured;
-    tour.images = images;
-    
-    if (itinerary) tour.itinerary = JSON.parse(itinerary);
-    if (startDates) tour.startDates = JSON.parse(startDates);
-
-    const updatedTour = await tour.save();
-    res.json({ success: true, data: updatedTour });
+    writeData(data);
+    res.json({ success: true, data: data.tours[idx] });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }
 };
 
-// @desc    Delete a tour
-// @route   DELETE /api/tours/:id
-// @access  Private/Admin
-const deleteTour = async (req, res) => {
+// DELETE /api/tours/:id
+const deleteTour = (req, res) => {
   try {
-    const tour = await Tour.findById(req.params.id);
+    const data = readData();
+    const before = (data.tours || []).length;
+    data.tours = (data.tours || []).filter((t) => t.id !== req.params.id);
 
-    if (tour) {
-      await tour.deleteOne();
-      res.json({ success: true, message: 'Tour removed' });
-    } else {
-      res.status(404).json({ success: false, message: 'Tour not found' });
+    if (data.tours.length === before) {
+      return res.status(404).json({ success: false, message: 'Tour không tìm thấy' });
     }
+
+    writeData(data);
+    res.json({ success: true, message: 'Đã xóa tour' });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
+  }
+};
+
+// GET /api/tours/provinces  → lấy từ Python service
+const getProvinces = async (req, res) => {
+  try {
+    const pythonUrl = process.env.PYTHON_API_URL || 'http://localhost:8000';
+    const response = await axios.get(`${pythonUrl}/api/algorithm/provinces`, { timeout: 5000 });
+    res.json(response.data);
+  } catch (error) {
+    // Return fallback list if Python service not running
+    res.json({
+      success: true,
+      data: [
+        'An Giang', 'Bà Rịa - Vũng Tàu', 'Bạc Liêu', 'Bến Tre', 'Bình Dương',
+        'Bình Thuận', 'Cà Mau', 'Cần Thơ', 'Đà Lạt', 'Đà Nẵng',
+        'Đồng Nai', 'Đồng Tháp', 'Gia Lai', 'Hà Nội', 'Hải Phòng',
+        'Hội An', 'Huế', 'Kiên Giang', 'Khánh Hòa', 'Long An',
+        'Ninh Bình', 'Quảng Nam', 'Quảng Ninh', 'Sóc Trăng', 'Tiền Giang',
+        'TP. Hồ Chí Minh', 'Trà Vinh', 'Vĩnh Long',
+      ],
+    });
+  }
+};
+
+// POST /api/tours/generate  → gọi Python AI rồi lưu JSON
+const generateTourWithAI = async (req, res) => {
+  try {
+    const { destination, num_days } = req.body;
+    if (!destination || !num_days) {
+      return res.status(400).json({ success: false, message: 'Thiếu destination hoặc num_days' });
+    }
+
+    const pythonUrl = process.env.PYTHON_API_URL || 'http://localhost:8000';
+    const response = await axios.post(
+      `${pythonUrl}/api/algorithm/generate`,
+      { destination, num_days: parseInt(num_days) },
+      { timeout: 120000 }
+    );
+
+    const algorithmResult = response.data;
+    if (!algorithmResult || algorithmResult.status !== 'success') {
+      throw new Error('Thuật toán AI trả về lỗi');
+    }
+
+    const routePlan = algorithmResult.data;
+    const nights = Math.max(parseInt(num_days) - 1, 0);
+    const tourId = `${destination.toUpperCase().replace(/\s+/g, '_')}_${num_days}D${nights}N_${Date.now()}`;
+
+    const newTour = {
+      id: tourId,
+      destination: routePlan.destination || destination,
+      num_days: routePlan.num_days || parseInt(num_days),
+      nights,
+      title: `Tour ${destination} ${num_days} Ngày ${nights} Đêm`,
+      fitness: routePlan.fitness,
+      route_plan: routePlan.route_plan,
+      generated_at: new Date().toISOString(),
+      source: 'ai',
+    };
+
+    const data = readData();
+    data.tours.unshift(newTour);
+    data.generated_at = new Date().toISOString();
+    writeData(data);
+
+    res.status(201).json({ success: true, data: newTour });
+  } catch (error) {
+    console.error('generateTourWithAI error:', error.message);
+    if (error.code === 'ECONNREFUSED') {
+      return res.status(503).json({
+        success: false,
+        message: 'Dịch vụ AI chưa khởi động. Vui lòng chạy lại start-all.bat',
+      });
+    }
+    res.status(500).json({
+      success: false,
+      message: error.response?.data?.detail || error.message,
+    });
   }
 };
 
@@ -131,4 +236,6 @@ module.exports = {
   createTour,
   updateTour,
   deleteTour,
+  getProvinces,
+  generateTourWithAI,
 };

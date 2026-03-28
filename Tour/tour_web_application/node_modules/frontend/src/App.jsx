@@ -4,6 +4,7 @@ import AdminLayout from "./layouts/AdminLayout";
 import HomePage from "./pages/HomePage";
 import TourDetailPage from "./pages/TourDetailPage";
 import BookTourPage from "./pages/BookTourPage";
+import AiTourPage from "./pages/AiTourPage";
 import AdminLoginPage from "./pages/admin/AdminLoginPage";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import ManageTours from "./pages/admin/ManageTours";
@@ -19,6 +20,7 @@ function App() {
           <Route index element={<HomePage />} />{" "}
           <Route path="tour/:id" element={<TourDetailPage />} />{" "}
           <Route path="book/:id" element={<BookTourPage />} />{" "}
+          <Route path="ai-tour" element={<AiTourPage />} />{" "}
         </Route>{" "}
         <Route path="/admin/login" element={<AdminLoginPage />} />{" "}
         <Route path="/admin" element={<AdminLayout />}>

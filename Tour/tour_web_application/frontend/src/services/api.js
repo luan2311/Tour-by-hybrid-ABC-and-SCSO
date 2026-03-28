@@ -1,0 +1,54 @@
+import axios from 'axios';
+
+const BASE_URL = 'http://localhost:5000/api';
+
+const api = axios.create({
+  baseURL: BASE_URL,
+});
+
+api.interceptors.request.use((config) => {
+  const userInfo = localStorage.getItem('userInfo');
+  if (userInfo) {
+    const token = JSON.parse(userInfo).token;
+    if (token) {
+      config.headers.Authorization = `Bearer ${token}`;
+    }
+  }
+  return config;
+});
+
+export const tourService = {
+  getTours: async () => { const res = await api.get('/tours'); return res.data; },
+  getTourById: async (id) => { const res = await api.get(`/tours/${id}`); return res.data; },
+  getProvinces: async () => { const res = await api.get('/tours/provinces'); return res.data; },
+  generateTour: async (data) => { const res = await api.post('/tours/generate', data); return res.data; },
+  deleteTour: async (id) => { const res = await api.delete(`/tours/${id}`); return res.data; },
+  predictTour: async (destination, days) => { const res = await api.post('/predict', { destination, days }); return res.data; }
+};
+
+export const authService = {
+  login: (email, password) => api.post('/auth/login', { email, password }),
+  register: (name, email, password) => api.post('/auth/register', { name, email, password }),
+  me: () => api.get('/auth/me'),
+};
+
+export const abcToursService = {
+  getAll: async () => {
+    const res = await api.get('/abc-tours');
+    return res.data;
+  },
+  getById: async (id) => {
+    const res = await api.get(`/abc-tours/${id}`);
+    return res.data;
+  },
+  generate: async (destination, numDays) => {
+    const res = await api.post('/abc-tours/generate', { destination, num_days: numDays });
+    return res.data;
+  },
+  deleteTour: async (id) => {
+    const res = await api.delete(`/abc-tours/${id}`);
+    return res.data;
+  },
+};
+
+export default api;

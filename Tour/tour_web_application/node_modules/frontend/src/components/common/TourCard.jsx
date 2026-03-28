@@ -6,7 +6,9 @@ export default function TourCard({
   price,
   imageUrl,
   altText,
+  linkTo,
 }) {
+  const destination = linkTo || `/tour/${id}`;
   return (
     <div className="group flex flex-col gap-3 rounded-xl bg-white shadow-sm hover:shadow-xl transition-shadow duration-300 overflow-hidden border border-[#E5E7EB]">
       {" "}
@@ -25,7 +27,7 @@ export default function TourCard({
           {subtitle} - {price}
         </p>{" "}
         <Link
-          to={`/tour/${id}`}
+          to={destination}
           className="mt-4 flex items-center justify-center rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold hover:bg-primary/20 transition-colors"
         >
           {" "}
