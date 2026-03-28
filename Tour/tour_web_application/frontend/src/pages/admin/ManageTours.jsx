@@ -25,7 +25,7 @@ export default function ManageTours() {
   const [generating, setGenerating] = useState(false);
   const [destination, setDestination] = useState(PROVINCES[0]);
   const [numDays, setNumDays] = useState(3);
-
+  const [selectedTourForDetails, setSelectedTourForDetails] = useState(null);
 
   const fetchTours = async () => {
     setLoading(true);
@@ -84,9 +84,10 @@ export default function ManageTours() {
 
 
   const formatCost = (cost) => {
-    if (!cost) return "Đang tính...";
+    if (!cost) return "Chưa cập nhật";
     return new Intl.NumberFormat("vi-VN", { style: "currency", currency: "VND" }).format(cost);
   };
+
 
   const getHeroImage = (tour) => {
     // route_plan tours don't have hero_image, use a dynamic placeholder
@@ -189,16 +190,25 @@ export default function ManageTours() {
                   <div>
                     <p className="text-[10px] text-slate-500 uppercase">Chi phí ước tính</p>
                     <p className="text-base font-extrabold text-primary">
-                      {tour.total_cost ? formatCost(tour.total_cost) : "—"}
+                      {formatCost(tour.total_cost || (tour.fitness ? tour.fitness * 1000 : 0))}
                     </p>
                   </div>
-                  <button
-                    onClick={() => handleDelete(tour.id, tour.title)}
-                    className="p-2 bg-surface-container-low text-red-400 rounded-lg hover:bg-red-500 hover:text-white transition-all flex items-center justify-center"
-                    title="Xóa tour"
-                  >
-                    <span className="material-symbols-outlined">delete</span>
-                  </button>
+                  <div className="flex gap-2">
+                    <button
+                      onClick={() => setSelectedTourForDetails(tour)}
+                      className="p-2 bg-surface-container-low text-blue-500 rounded-lg hover:bg-blue-500 hover:text-white transition-all flex items-center justify-center"
+                      title="Xem chi tiết"
+                    >
+                      <span className="material-symbols-outlined">visibility</span>
+                    </button>
+                    <button
+                      onClick={() => handleDelete(tour.id, tour.title)}
+                      className="p-2 bg-surface-container-low text-red-400 rounded-lg hover:bg-red-500 hover:text-white transition-all flex items-center justify-center"
+                      title="Xóa tour"
+                    >
+                      <span className="material-symbols-outlined">delete</span>
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -312,6 +322,131 @@ export default function ManageTours() {
                   </>
                 )}
               </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Tour Details Timeline Modal */}
+      {selectedTourForDetails && (
+        <div className="fixed inset-0 z-[70] flex items-center justify-center p-6">
+          <div
+            className="absolute inset-0 bg-on-surface/60 backdrop-blur-sm"
+            onClick={() => setSelectedTourForDetails(null)}
+          ></div>
+          <div className="relative w-full max-w-4xl max-h-[90vh] flex flex-col bg-surface-container-lowest rounded-[1.5rem] shadow-2xl border border-white/20">
+            {/* Modal Header */}
+            <div className="p-6 md:p-8 border-b border-outline-variant/15 flex justify-between items-start sticky top-0 bg-surface-container-lowest z-10 rounded-t-[1.5rem]">
+              <div>
+                <span className="bg-primary/10 text-primary text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">
+                  Chi tiết Lịch trình
+                </span>
+                <h2 className="text-2xl font-extrabold text-on-surface font-headline leading-tight mt-1">
+                  {selectedTourForDetails.title}
+                </h2>
+                <div className="flex gap-4 mt-2">
+                  <p className="text-sm font-medium text-slate-500 flex items-center gap-1.5">
+                    <span className="material-symbols-outlined text-lg">payments</span>
+                    {formatCost(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0))}
+                  </p>
+                  <p className="text-sm font-medium text-slate-500 flex items-center gap-1.5">
+                    <span className="material-symbols-outlined text-lg focus_monitor">map_search</span>
+                    Fitness: <span className="text-primary font-bold">{selectedTourForDetails.fitness?.toFixed(2)}</span>
+                  </p>
+                </div>
+              </div>
+              <button
+                onClick={() => setSelectedTourForDetails(null)}
+                className="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low hover:bg-surface-container transition-colors shrink-0 outline-none"
+              >
+                <span className="material-symbols-outlined text-outline">close</span>
+              </button>
+            </div>
+
+            {/* Modal Body - Timeline */}
+            <div className="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-1 bg-surface-container-lowest rounded-b-[1.5rem]">
+              {!selectedTourForDetails.route_plan || selectedTourForDetails.route_plan.length === 0 ? (
+                <div className="text-center py-10 text-slate-500">
+                  <span className="material-symbols-outlined text-4xl mb-3 opacity-50">event_busy</span>
+                  <p>Không có dữ liệu lịch trình chi tiết cho tour này.</p>
+                </div>
+              ) : (
+                <div className="space-y-10">
+                  {selectedTourForDetails.route_plan.map((dayPlan, index) => (
+                    <div key={index} className="relative">
+                      {/* Day Header */}
+                      <div className="sticky top-0 z-10 bg-surface-container-lowest/90 backdrop-blur-md py-3 border-b-2 border-primary/20 mb-6">
+                        <h3 className="text-lg font-bold text-primary flex items-center gap-2">
+                          <span className="material-symbols-outlined shrink-0 text-xl">today</span>
+                          Ngày {dayPlan.day || index + 1}
+                        </h3>
+                      </div>
+
+                      {/* Timeline Events */}
+                      <div className="relative pl-6 md:pl-8 space-y-6">
+                        {/* Vertical line connecting events */}
+                        <div className="absolute top-2 bottom-6 left-[11px] md:left-[15px] w-0.5 bg-outline-variant/30"></div>
+
+                        {dayPlan.timeline && dayPlan.timeline
+                          .filter(event => event.type !== 'Travel' && event.type !== 'Wait')
+                          .map((event, eIndex) => {
+                          const isHotel = event.type === 'Hotel';
+                          const isVisit = event.type === 'Visit';
+                          const isLunch = event.type === 'Lunch';
+
+                          let icon = 'location_on';
+                          let iconColor = 'bg-primary text-white';
+                          
+                          if (isLunch) {
+                            icon = 'restaurant';
+                            iconColor = 'bg-orange-500 text-white';
+                          } else if (isHotel) {
+                            icon = 'hotel';
+                            iconColor = 'bg-blue-500 text-white';
+                          } else if (isVisit) {
+                            icon = 'tour';
+                            iconColor = 'bg-green-500 text-white';
+                          }
+
+                          return (
+                            <div key={eIndex} className="relative group">
+                              {/* Timeline dot/icon */}
+                              <div className={`absolute -left-6 md:-left-8 w-6 h-6 md:w-8 md:h-8 rounded-full flex items-center justify-center z-10 shadow-sm border-2 border-white transform transition-transform group-hover:scale-110 ${iconColor}`}>
+                                <span className="material-symbols-outlined text-[14px] md:text-[18px]">{icon}</span>
+                              </div>
+
+                              {/* Event Content */}
+                              <div className={`bg-surface-container-lowest rounded-xl p-4 md:p-5 border border-outline-variant/20 shadow-sm transition-all hover:shadow-md hover:border-outline-variant/50 ${isTravel ? 'opacity-80' : ''}`}>
+                                <div className="flex flex-col md:flex-row md:items-start gap-2 md:gap-4">
+                                  {/* Time block */}
+                                  <div className="shrink-0 w-32">
+                                    <span className="inline-block px-3 py-1 bg-surface-container-high rounded-md text-xs font-bold text-on-surface tracking-wider">
+                                      {event.time}
+                                    </span>
+                                  </div>
+                                  
+                                  {/* Details */}
+                                  <div className="flex-1">
+                                    <h4 className="text-base font-bold text-on-surface mb-1">
+                                      {event.activity}
+                                    </h4>
+                                    {event.location && (
+                                      <p className="text-sm text-slate-500 flex items-start gap-1">
+                                        <span className="material-symbols-outlined text-[16px] shrink-0 mt-0.5">place</span>
+                                        <span>{event.location}</span>
+                                      </p>
+                                    )}
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         </div>

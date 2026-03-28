@@ -81,28 +81,54 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
     
     for day_idx, day_route in enumerate(days_routes):
         current_time = 8.0
+        lunch_done = False
+        
         for poi_idx in day_route:
             if poi_idx >= len(pois):
                 continue
             poi = pois[poi_idx]
+            
+            # Tính toán di chuyển
             if day_route.index(poi_idx) == 0:
                 dist = calculate_distance(pois[0], poi)
             else:
-                prev_poi_idx = day_route[day_route.index(poi_idx) - 1]
-                dist = calculate_distance(pois[prev_poi_idx], poi)
+                prev_idx = day_route.index(poi_idx) - 1
+                dist = calculate_distance(pois[day_route[prev_idx]], poi)
             
-            travel_time_hours = get_travel_time(dist) / 60.0
-            current_time += travel_time_hours
+            travel_hours = get_travel_time(dist) / 60.0
+            current_time += travel_hours
             
-            open_time = poi['open']
-            close_time = poi['close']
+            # Kiểm tra nghỉ trưa lúc 12:00
+            if not lunch_done and current_time >= 12.0:
+                current_time += 1.0 # 1 tiếng ăn trưa
+                lunch_done = True
+            
+            # Giờ mở cửa
+            if current_time < poi['open']:
+                current_time = poi['open']
+            
+            # Phạt nếu tham quan quá giờ đóng cửa
             visit_hours = poi['visit'] / 60.0
-            
-            if current_time < open_time:
-                current_time = open_time
-            if current_time + visit_hours > close_time:
+            if current_time + visit_hours > poi['close']:
                 Phard += 30
+            
             current_time += visit_hours
+            
+            # Sau khi tham quan, nếu chưa ăn trưa mà đã quá 12h thì ăn trưa
+            if not lunch_done and current_time >= 12.0:
+                current_time += 1.0
+                lunch_done = True
+        
+        # Quay về khách sạn và kiểm tra giờ kết thúc (18:00)
+        if day_route:
+            last_poi = pois[day_route[-1]]
+            dist_to_hotel = calculate_distance(last_poi, pois[0])
+            return_hours = get_travel_time(dist_to_hotel) / 60.0
+            current_time += return_hours
+            
+            if current_time > 18.0:
+                # Phạt nặng nếu tour kết thúc sau 18:00
+                Phard += (current_time - 18.0) * 50 
     
     day_times = []
     day_counts = []
@@ -354,6 +380,7 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
     timeline = []
     current_time = 8.0 # Theo thiết lập logic lõi: tour bắt đầu lúc 8:00
     current_poi = pois[0] # Giả định điểm 0 là khách sạn (hotel)
+    lunch_done = False
     
     # Bắt đầu tại khách sạn
     timeline.append({
@@ -374,6 +401,20 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         
         arrival_time = current_time + travel_time_hours
         
+        # Kiểm tra ăn trưa trước khi đến địa điểm tiếp theo
+        if not lunch_done and arrival_time >= 12.0:
+            lunch_start = max(current_time, 12.0)
+            lunch_end = lunch_start + 1.0
+            timeline.append({
+                "time": f"{format_time(lunch_start)} - {format_time(lunch_end)}",
+                "activity": "Ăn trưa & Nghỉ ngơi tại nhà hàng địa phương",
+                "location": "Khu vực trung tâm/Gần điểm đến",
+                "type": "Lunch"
+            })
+            current_time = lunch_end
+            arrival_time = current_time + travel_time_hours
+            lunch_done = True
+
         timeline.append({
             "time": f"{format_time(current_time)} - {format_time(arrival_time)}",
             "activity": f"Di chuyển ({dist:.2f} km, ~{travel_time_mins} phút)",
@@ -383,6 +424,18 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         
         current_time = arrival_time
         
+        # Kiểm tra ăn trưa nếu vừa đến nơi
+        if not lunch_done and current_time >= 12.0:
+            lunch_end = current_time + 1.0
+            timeline.append({
+                "time": f"{format_time(current_time)} - {format_time(lunch_end)}",
+                "activity": "Ăn trưa & Nghỉ ngơi (1 tiếng)",
+                "location": "Nhà hàng gần " + next_poi['name'],
+                "type": "Lunch"
+            })
+            current_time = lunch_end
+            lunch_done = True
+            
         # Nếu tới trước giờ mở cửa
         open_time = next_poi['open']
         if current_time < open_time:
@@ -402,7 +455,7 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         
         timeline.append({
             "time": f"{format_time(current_time)} - {format_time(end_visit_time)}",
-            "activity": f"Tham quan và trải nghiệm",
+            "activity": f"Tham quan và trải nghiệm: {next_poi['name']}",
             "location": next_poi['name'],
             "details": {
                 "id": next_poi.get("id", idx),
@@ -416,6 +469,18 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         
         current_time = end_visit_time
         current_poi = next_poi
+
+        # Kiểm tra ăn trưa sau khi tham quan
+        if not lunch_done and current_time >= 12.0:
+            lunch_end = current_time + 1.0
+            timeline.append({
+                "time": f"{format_time(current_time)} - {format_time(lunch_end)}",
+                "activity": "Ăn trưa & Nghỉ ngơi",
+                "location": "Khu vực ẩm thực",
+                "type": "Lunch"
+            })
+            current_time = lunch_end
+            lunch_done = True
         
     # Quay về khách sạn
     dist = calculate_distance(current_poi, pois[0])

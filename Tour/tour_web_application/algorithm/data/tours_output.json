@@ -1,0 +1,1436 @@
+{
+  "generated_at": "2026-03-28T17:42:06.671294",
+  "tours": [
+    {
+      "id": "BẾN_TRE_2D1N_1774694526",
+      "destination": "Bến Tre",
+      "num_days": 2,
+      "nights": 1,
+      "title": "Tour Bến Tre 2 Ngày 1 Đêm",
+      "fitness": 151.01284475786747,
+      "total_cost": 151013,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bến Tre",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 09:26",
+              "activity": "Di chuyển (43.66 km, ~87 phút)",
+              "location": "Từ Khách sạn tại Bến Tre đến Cồn Phú Đa",
+              "type": "Travel"
+            },
+            {
+              "time": "09:26 - 10:26",
+              "activity": "Tham quan và trải nghiệm: Cồn Phú Đa",
+              "location": "Cồn Phú Đa",
+              "details": {
+                "id": 1054,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.0669571,
+                "y": 10.2490113
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:26 - 10:26",
+              "activity": "Di chuyển (0.00 km, ~0 phút)",
+              "location": "Từ Cồn Phú Đa đến Cồn Phú Đa",
+              "type": "Travel"
+            },
+            {
+              "time": "10:26 - 11:26",
+              "activity": "Tham quan và trải nghiệm: Cồn Phú Đa",
+              "location": "Cồn Phú Đa",
+              "details": {
+                "id": 1054,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.0669571,
+                "y": 10.2490113
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:00 - 13:00",
+              "activity": "Ăn trưa & Nghỉ ngơi tại nhà hàng địa phương",
+              "location": "Khu vực trung tâm/Gần điểm đến",
+              "type": "Wait"
+            },
+            {
+              "time": "13:00 - 13:35",
+              "activity": "Di chuyển (17.97 km, ~35 phút)",
+              "location": "Từ Cồn Phú Đa đến Làng cây kiểng Cái Mơn",
+              "type": "Travel"
+            },
+            {
+              "time": "13:35 - 14:35",
+              "activity": "Tham quan và trải nghiệm: Làng cây kiểng Cái Mơn",
+              "location": "Làng cây kiểng Cái Mơn",
+              "details": {
+                "id": 1737,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.2208658,
+                "y": 10.1918365
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:35 - 15:07",
+              "activity": "Di chuyển (16.47 km, ~32 phút)",
+              "location": "Từ Làng cây kiểng Cái Mơn đến Khu du lịch Lan Vương",
+              "type": "Travel"
+            },
+            {
+              "time": "15:07 - 16:07",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Lan Vương",
+              "location": "Khu du lịch Lan Vương",
+              "details": {
+                "id": 1654,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.3706958,
+                "y": 10.2085801
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:07 - 16:28",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (10.86 km, ~21 phút)",
+              "location": "Từ Khu du lịch Lan Vương đến Khách sạn tại Bến Tre",
+              "type": "Travel"
+            },
+            {
+              "time": "16:28",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bến Tre",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bến Tre",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:35",
+              "activity": "Di chuyển (18.40 km, ~36 phút)",
+              "location": "Từ Khách sạn tại Bến Tre đến Sân chim Vàm Hồ",
+              "type": "Travel"
+            },
+            {
+              "time": "08:35 - 09:35",
+              "activity": "Tham quan và trải nghiệm: Sân chim Vàm Hồ",
+              "location": "Sân chim Vàm Hồ",
+              "details": {
+                "id": 1652,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6154931,
+                "y": 10.158125
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:35 - 10:09",
+              "activity": "Di chuyển (16.59 km, ~33 phút)",
+              "location": "Từ Sân chim Vàm Hồ đến Bãi biển Thừa Đức Bình Đại",
+              "type": "Travel"
+            },
+            {
+              "time": "10:09 - 11:09",
+              "activity": "Tham quan và trải nghiệm: Bãi biển Thừa Đức Bình Đại",
+              "location": "Bãi biển Thừa Đức Bình Đại",
+              "details": {
+                "id": 1494,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.7664493,
+                "y": 10.1744133
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:09 - 11:59",
+              "activity": "Di chuyển (25.24 km, ~50 phút)",
+              "location": "Từ Bãi biển Thừa Đức Bình Đại đến Mộ Nguyễn Đình Chiểu",
+              "type": "Travel"
+            },
+            {
+              "time": "11:59 - 12:59",
+              "activity": "Tham quan và trải nghiệm: Mộ Nguyễn Đình Chiểu",
+              "location": "Mộ Nguyễn Đình Chiểu",
+              "details": {
+                "id": 1727,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.582425,
+                "y": 10.0369583
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:59 - 13:59",
+              "activity": "Ăn trưa & Nghỉ ngơi",
+              "location": "Khu vực ẩm thực",
+              "type": "Wait"
+            },
+            {
+              "time": "13:59 - 14:36",
+              "activity": "Di chuyển (18.73 km, ~37 phút)",
+              "location": "Từ Mộ Nguyễn Đình Chiểu đến Chùa Tuyên Linh",
+              "type": "Travel"
+            },
+            {
+              "time": "14:36 - 15:36",
+              "activity": "Tham quan và trải nghiệm: Chùa Tuyên Linh",
+              "location": "Chùa Tuyên Linh",
+              "details": {
+                "id": 1055,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4116923,
+                "y": 10.051152
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:36 - 16:18",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (21.29 km, ~42 phút)",
+              "location": "Từ Chùa Tuyên Linh đến Khách sạn tại Bến Tre",
+              "type": "Travel"
+            },
+            {
+              "time": "16:18",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bến Tre",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-03-28T17:42:06.670460",
+      "hero_image": null
+    },
+    {
+      "id": "BÌNH_THUẬN_3D2N_1774694496",
+      "destination": "Bình Thuận",
+      "num_days": 3,
+      "nights": 2,
+      "title": "Tour Bình Thuận 3 Ngày 2 Đêm",
+      "fitness": 205.733976789061,
+      "total_cost": 205734,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:11",
+              "activity": "Di chuyển (5.54 km, ~11 phút)",
+              "location": "Từ Khách sạn tại Bình Thuận đến Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "08:11 - 09:11",
+              "activity": "Tham quan và trải nghiệm: Mũi Né",
+              "location": "Mũi Né",
+              "details": {
+                "id": 1066,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.2871626,
+                "y": 10.933375
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:11 - 10:33",
+              "activity": "Di chuyển (41.67 km, ~83 phút)",
+              "location": "Từ Mũi Né đến Hải đăng Kê Gà",
+              "type": "Travel"
+            },
+            {
+              "time": "10:33 - 11:33",
+              "activity": "Tham quan và trải nghiệm: Hải đăng Kê Gà",
+              "location": "Hải đăng Kê Gà",
+              "details": {
+                "id": 1064,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.9915644,
+                "y": 10.6952887
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:00 - 13:00",
+              "activity": "Ăn trưa & Nghỉ ngơi tại nhà hàng địa phương",
+              "location": "Khu vực trung tâm/Gần điểm đến",
+              "type": "Wait"
+            },
+            {
+              "time": "13:00 - 13:31",
+              "activity": "Di chuyển (16.33 km, ~32 phút)",
+              "location": "Từ Hải đăng Kê Gà đến Dinh Thầy Thím",
+              "type": "Travel"
+            },
+            {
+              "time": "13:31 - 14:31",
+              "activity": "Tham quan và trải nghiệm: Dinh Thầy Thím",
+              "location": "Dinh Thầy Thím",
+              "details": {
+                "id": 1062,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.8445932,
+                "y": 10.7234742
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:31 - 14:56",
+              "activity": "Di chuyển (12.33 km, ~24 phút)",
+              "location": "Từ Dinh Thầy Thím đến Chùa Núi Tà Cú",
+              "type": "Travel"
+            },
+            {
+              "time": "14:56 - 15:56",
+              "activity": "Tham quan và trải nghiệm: Chùa Núi Tà Cú",
+              "location": "Chùa Núi Tà Cú",
+              "details": {
+                "id": 1574,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.882778,
+                "y": 10.828056
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:56 - 17:17",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (40.72 km, ~81 phút)",
+              "location": "Từ Chùa Núi Tà Cú đến Khách sạn tại Bình Thuận",
+              "type": "Travel"
+            },
+            {
+              "time": "17:17",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:15",
+              "activity": "Di chuyển (7.63 km, ~15 phút)",
+              "location": "Từ Khách sạn tại Bình Thuận đến Bãi biển Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "08:15 - 09:15",
+              "activity": "Tham quan và trải nghiệm: Bãi biển Mũi Né",
+              "location": "Bãi biển Mũi Né",
+              "details": {
+                "id": 1065,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.3065046,
+                "y": 10.9537503
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:15 - 09:50",
+              "activity": "Di chuyển (17.64 km, ~35 phút)",
+              "location": "Từ Bãi biển Mũi Né đến Bàu Trắng",
+              "type": "Travel"
+            },
+            {
+              "time": "09:50 - 10:50",
+              "activity": "Tham quan và trải nghiệm: Bàu Trắng",
+              "location": "Bàu Trắng",
+              "details": {
+                "id": 1063,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.4231538,
+                "y": 11.063895
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:50 - 11:22",
+              "activity": "Di chuyển (16.13 km, ~32 phút)",
+              "location": "Từ Bàu Trắng đến Hòn Rơm",
+              "type": "Travel"
+            },
+            {
+              "time": "11:22 - 12:22",
+              "activity": "Tham quan và trải nghiệm: Hòn Rơm",
+              "location": "Hòn Rơm",
+              "details": {
+                "id": 1677,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.3186682,
+                "y": 10.9609605
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:22 - 13:22",
+              "activity": "Ăn trưa & Nghỉ ngơi",
+              "location": "Khu vực ẩm thực",
+              "type": "Wait"
+            },
+            {
+              "time": "13:22 - 13:31",
+              "activity": "Di chuyển (4.60 km, ~9 phút)",
+              "location": "Từ Hòn Rơm đến Đồi cát bay Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "13:31 - 14:31",
+              "activity": "Tham quan và trải nghiệm: Đồi cát bay Mũi Né",
+              "location": "Đồi cát bay Mũi Né",
+              "details": {
+                "id": 1694,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.2871626,
+                "y": 10.933375
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:31 - 14:42",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (5.54 km, ~11 phút)",
+              "location": "Từ Đồi cát bay Mũi Né đến Khách sạn tại Bình Thuận",
+              "type": "Travel"
+            },
+            {
+              "time": "14:42",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:30",
+              "activity": "Di chuyển (15.06 km, ~30 phút)",
+              "location": "Từ Khách sạn tại Bình Thuận đến Tháp nước Phan Thiết",
+              "type": "Travel"
+            },
+            {
+              "time": "08:30 - 09:30",
+              "activity": "Tham quan và trải nghiệm: Tháp nước Phan Thiết",
+              "location": "Tháp nước Phan Thiết",
+              "details": {
+                "id": 1060,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.0999388,
+                "y": 10.9288079
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:30 - 09:30",
+              "activity": "Di chuyển (0.44 km, ~0 phút)",
+              "location": "Từ Tháp nước Phan Thiết đến Khu di tích Trường Dục Thanh",
+              "type": "Travel"
+            },
+            {
+              "time": "09:30 - 10:30",
+              "activity": "Tham quan và trải nghiệm: Khu di tích Trường Dục Thanh",
+              "location": "Khu di tích Trường Dục Thanh",
+              "details": {
+                "id": 1597,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.0958865,
+                "y": 10.9285006
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:30 - 11:11",
+              "activity": "Di chuyển (20.85 km, ~41 phút)",
+              "location": "Từ Khu di tích Trường Dục Thanh đến Đồi cát bay Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "11:11 - 12:11",
+              "activity": "Tham quan và trải nghiệm: Đồi cát bay Mũi Né",
+              "location": "Đồi cát bay Mũi Né",
+              "details": {
+                "id": 1694,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.2871626,
+                "y": 10.933375
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:11 - 13:11",
+              "activity": "Ăn trưa & Nghỉ ngơi",
+              "location": "Khu vực ẩm thực",
+              "type": "Wait"
+            },
+            {
+              "time": "13:11 - 13:16",
+              "activity": "Di chuyển (3.09 km, ~6 phút)",
+              "location": "Từ Đồi cát bay Mũi Né đến Bãi biển Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "13:16 - 14:16",
+              "activity": "Tham quan và trải nghiệm: Bãi biển Mũi Né",
+              "location": "Bãi biển Mũi Né",
+              "details": {
+                "id": 1065,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.3065046,
+                "y": 10.9537503
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:16 - 14:37",
+              "activity": "Di chuyển (10.27 km, ~20 phút)",
+              "location": "Từ Bãi biển Mũi Né đến Trung tâm Bùn khoáng nóng Mũi Né",
+              "type": "Travel"
+            },
+            {
+              "time": "14:37 - 15:37",
+              "activity": "Tham quan và trải nghiệm: Trung tâm Bùn khoáng nóng Mũi Né",
+              "location": "Trung tâm Bùn khoáng nóng Mũi Né",
+              "details": {
+                "id": 1522,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 108.2122867,
+                "y": 10.954316
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:37 - 15:42",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (2.99 km, ~5 phút)",
+              "location": "Từ Trung tâm Bùn khoáng nóng Mũi Né đến Khách sạn tại Bình Thuận",
+              "type": "Travel"
+            },
+            {
+              "time": "15:42",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bình Thuận",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-03-28T17:41:36.209587",
+      "hero_image": null
+    },
+    {
+      "id": "BÌNH_DƯƠNG_2D1N_1774692976",
+      "destination": "Bình Dương",
+      "num_days": 2,
+      "nights": 1,
+      "title": "Tour Bình Dương 2 Ngày 1 Đêm",
+      "fitness": 76.25687046311747,
+      "total_cost": 76257,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bình Dương",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:11",
+              "activity": "Di chuyển (6.11 km, ~12 phút)",
+              "location": "Từ Khách sạn tại Bình Dương đến Chùa Hội Khánh",
+              "type": "Travel"
+            },
+            {
+              "time": "08:11 - 09:11",
+              "activity": "Tham quan và trải nghiệm: Chùa Hội Khánh",
+              "location": "Chùa Hội Khánh",
+              "details": {
+                "id": 1058,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6588442,
+                "y": 10.9810472
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:11 - 09:15",
+              "activity": "Di chuyển (2.38 km, ~4 phút)",
+              "location": "Từ Chùa Hội Khánh đến Quán Café Gió & Nước Bình Dương",
+              "type": "Travel"
+            },
+            {
+              "time": "09:15 - 10:15",
+              "activity": "Tham quan và trải nghiệm: Quán Café Gió & Nước Bình Dương",
+              "location": "Quán Café Gió & Nước Bình Dương",
+              "details": {
+                "id": 1734,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6730736,
+                "y": 10.9647899
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:15 - 10:24",
+              "activity": "Di chuyển (4.86 km, ~9 phút)",
+              "location": "Từ Quán Café Gió & Nước Bình Dương đến Vườn cây ăn trái Lái Thiêu",
+              "type": "Travel"
+            },
+            {
+              "time": "10:24 - 11:24",
+              "activity": "Tham quan và trải nghiệm: Vườn cây ăn trái Lái Thiêu",
+              "location": "Vườn cây ăn trái Lái Thiêu",
+              "details": {
+                "id": 1682,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.7027018,
+                "y": 10.9320661
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:24 - 11:46",
+              "activity": "Di chuyển (11.35 km, ~22 phút)",
+              "location": "Từ Vườn cây ăn trái Lái Thiêu đến Chùa núi Châu Thới",
+              "type": "Travel"
+            },
+            {
+              "time": "11:46 - 12:46",
+              "activity": "Tham quan và trải nghiệm: Chùa núi Châu Thới",
+              "location": "Chùa núi Châu Thới",
+              "details": {
+                "id": 1510,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.8053014,
+                "y": 10.9147403
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:46 - 13:31",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (22.81 km, ~45 phút)",
+              "location": "Từ Chùa núi Châu Thới đến Khách sạn tại Bình Dương",
+              "type": "Travel"
+            },
+            {
+              "time": "13:31",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bình Dương",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Bình Dương",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:05",
+              "activity": "Di chuyển (2.93 km, ~5 phút)",
+              "location": "Từ Khách sạn tại Bình Dương đến Làng sơn mài Tương Bình Hiệp",
+              "type": "Travel"
+            },
+            {
+              "time": "08:05 - 09:05",
+              "activity": "Tham quan và trải nghiệm: Làng sơn mài Tương Bình Hiệp",
+              "location": "Làng sơn mài Tương Bình Hiệp",
+              "details": {
+                "id": 1742,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6435221,
+                "y": 11.0054741
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:05 - 09:05",
+              "activity": "Di chuyển (0.00 km, ~0 phút)",
+              "location": "Từ Làng sơn mài Tương Bình Hiệp đến Làng sơn mài Tương Bình Hiệp",
+              "type": "Travel"
+            },
+            {
+              "time": "09:05 - 10:05",
+              "activity": "Tham quan và trải nghiệm: Làng sơn mài Tương Bình Hiệp",
+              "location": "Làng sơn mài Tương Bình Hiệp",
+              "details": {
+                "id": 1742,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6435221,
+                "y": 11.0054741
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:05 - 10:13",
+              "activity": "Di chuyển (4.30 km, ~8 phút)",
+              "location": "Từ Làng sơn mài Tương Bình Hiệp đến Khu du lịch Lạc Cảnh Đại Nam Văn Hiến",
+              "type": "Travel"
+            },
+            {
+              "time": "10:13 - 11:13",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Lạc Cảnh Đại Nam Văn Hiến",
+              "location": "Khu du lịch Lạc Cảnh Đại Nam Văn Hiến",
+              "details": {
+                "id": 1720,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.6346536,
+                "y": 11.0432112
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:13 - 11:24",
+              "activity": "Di chuyển (6.02 km, ~12 phút)",
+              "location": "Từ Khu du lịch Lạc Cảnh Đại Nam Văn Hiến đến Làng Tre Phú An",
+              "type": "Travel"
+            },
+            {
+              "time": "11:24 - 12:24",
+              "activity": "Tham quan và trải nghiệm: Làng Tre Phú An",
+              "location": "Làng Tre Phú An",
+              "details": {
+                "id": 1057,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.584693,
+                "y": 11.0664655
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:24 - 12:37",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (6.57 km, ~13 phút)",
+              "location": "Từ Làng Tre Phú An đến Khách sạn tại Bình Dương",
+              "type": "Travel"
+            },
+            {
+              "time": "12:37",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Bình Dương",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-03-28T17:16:16.296418",
+      "hero_image": null
+    },
+    {
+      "id": "HUẾ_3D2N_1774689891146",
+      "destination": "Huế",
+      "num_days": 3,
+      "nights": 2,
+      "title": "Tour Huế 3 Ngày 2 Đêm",
+      "fitness": 222.3523424189089,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:28",
+              "activity": "Di chuyển (14.71 km, ~29 phút)",
+              "location": "Từ Khách sạn tại Huế đến Ðàn Nam Giao",
+              "type": "Travel"
+            },
+            {
+              "time": "08:28 - 09:28",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Ðàn Nam Giao",
+              "details": {
+                "id": 1001,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5826924,
+                "y": 16.4377582
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:28 - 09:34",
+              "activity": "Di chuyển (3.34 km, ~6 phút)",
+              "location": "Từ Ðàn Nam Giao đến Ngọ Môn",
+              "type": "Travel"
+            },
+            {
+              "time": "09:34 - 10:34",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Ngọ Môn",
+              "details": {
+                "id": 1233,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5791741,
+                "y": 16.4676928
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:34 - 10:34",
+              "activity": "Di chuyển (0.20 km, ~0 phút)",
+              "location": "Từ Ngọ Môn đến Kỳ Ðài Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "10:34 - 11:34",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Kỳ Ðài Huế",
+              "details": {
+                "id": 1721,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5802895,
+                "y": 16.4662865
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:34 - 11:38",
+              "activity": "Di chuyển (2.19 km, ~4 phút)",
+              "location": "Từ Kỳ Ðài Huế đến Cung An Định",
+              "type": "Travel"
+            },
+            {
+              "time": "11:38 - 12:38",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Cung An Định",
+              "details": {
+                "id": 1240,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5982816,
+                "y": 16.4566559
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:38 - 12:40",
+              "activity": "Di chuyển (1.32 km, ~2 phút)",
+              "location": "Từ Cung An Định đến Làng nón Phú Cam",
+              "type": "Travel"
+            },
+            {
+              "time": "12:40 - 13:40",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Làng nón Phú Cam",
+              "details": {
+                "id": 1690,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5880146,
+                "y": 16.4500009
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:40 - 13:42",
+              "activity": "Di chuyển (1.21 km, ~2 phút)",
+              "location": "Từ Làng nón Phú Cam đến Núi Ngự Bình",
+              "type": "Travel"
+            },
+            {
+              "time": "13:42 - 14:42",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Núi Ngự Bình",
+              "details": {
+                "id": 1228,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5956384,
+                "y": 16.4419676
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:42 - 14:53",
+              "activity": "Di chuyển (5.55 km, ~11 phút)",
+              "location": "Từ Núi Ngự Bình đến Chùa Thiên Mụ",
+              "type": "Travel"
+            },
+            {
+              "time": "14:53 - 15:53",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Chùa Thiên Mụ",
+              "details": {
+                "id": 1231,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5448331,
+                "y": 16.4531778
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:53 - 15:54",
+              "activity": "Di chuyển (0.98 km, ~1 phút)",
+              "location": "Từ Chùa Thiên Mụ đến Nhà vườn An Hiển",
+              "type": "Travel"
+            },
+            {
+              "time": "15:54 - 16:54",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Nhà vườn An Hiển",
+              "details": {
+                "id": 1239,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5537736,
+                "y": 16.4553122
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:54 - 16:58",
+              "activity": "Di chuyển (2.22 km, ~4 phút)",
+              "location": "Từ Nhà vườn An Hiển đến Nhà vườn Lương Quán – Nguyệt Biều",
+              "type": "Travel"
+            },
+            {
+              "time": "16:58 - 17:58",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Nhà vườn Lương Quán – Nguyệt Biều",
+              "details": {
+                "id": 1750,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5343186,
+                "y": 16.448124
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "17:58 - 18:21",
+              "activity": "Di chuyển (11.65 km, ~23 phút)",
+              "location": "Từ Nhà vườn Lương Quán – Nguyệt Biều đến Lăng Gia Long (Thiên Thọ Lăng)",
+              "type": "Travel"
+            },
+            {
+              "time": "18:21 - 19:21",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Lăng Gia Long (Thiên Thọ Lăng)",
+              "details": {
+                "id": 1747,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.596933,
+                "y": 16.3620049
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "19:21 - 19:33",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (6.17 km, ~12 phút)",
+              "location": "Từ Lăng Gia Long (Thiên Thọ Lăng) đến Khách sạn tại Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "19:33",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:28",
+              "activity": "Di chuyển (14.19 km, ~28 phút)",
+              "location": "Từ Khách sạn tại Huế đến Lăng Đồng Khánh",
+              "type": "Travel"
+            },
+            {
+              "time": "08:28 - 09:28",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Lăng Đồng Khánh",
+              "details": {
+                "id": 1676,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5699976,
+                "y": 16.4299317
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:28 - 09:33",
+              "activity": "Di chuyển (2.72 km, ~5 phút)",
+              "location": "Từ Lăng Đồng Khánh đến Chùa Từ Đàm",
+              "type": "Travel"
+            },
+            {
+              "time": "09:33 - 10:33",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Chùa Từ Đàm",
+              "details": {
+                "id": 1216,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5815502,
+                "y": 16.4517449
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:33 - 10:35",
+              "activity": "Di chuyển (1.20 km, ~2 phút)",
+              "location": "Từ Chùa Từ Đàm đến Lăng Dục Ðức",
+              "type": "Travel"
+            },
+            {
+              "time": "10:35 - 11:35",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Lăng Dục Ðức",
+              "details": {
+                "id": 1227,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5928141,
+                "y": 16.4524026
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:35 - 11:38",
+              "activity": "Di chuyển (1.91 km, ~3 phút)",
+              "location": "Từ Lăng Dục Ðức đến Cầu Trường Tiền",
+              "type": "Travel"
+            },
+            {
+              "time": "11:38 - 12:38",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Cầu Trường Tiền",
+              "details": {
+                "id": 1225,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5886005,
+                "y": 16.46911
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:38 - 12:38",
+              "activity": "Di chuyển (0.40 km, ~0 phút)",
+              "location": "Từ Cầu Trường Tiền đến Chợ Đông Ba",
+              "type": "Travel"
+            },
+            {
+              "time": "12:38 - 13:38",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Chợ Đông Ba",
+              "details": {
+                "id": 1234,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5883419,
+                "y": 16.4726978
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:38 - 13:39",
+              "activity": "Di chuyển (0.92 km, ~1 phút)",
+              "location": "Từ Chợ Đông Ba đến Cửu vị thần công",
+              "type": "Travel"
+            },
+            {
+              "time": "13:39 - 14:39",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Cửu vị thần công",
+              "details": {
+                "id": 1232,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5812276,
+                "y": 16.4679298
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:39 - 14:39",
+              "activity": "Di chuyển (0.49 km, ~0 phút)",
+              "location": "Từ Cửu vị thần công đến Thế Miếu",
+              "type": "Travel"
+            },
+            {
+              "time": "14:39 - 15:39",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Thế Miếu",
+              "details": {
+                "id": 1513,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5767333,
+                "y": 16.4671621
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:39 - 15:40",
+              "activity": "Di chuyển (0.97 km, ~1 phút)",
+              "location": "Từ Thế Miếu đến Bảo tàng Hồ Chí Minh Thừa Thiên Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "15:40 - 16:40",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Bảo tàng Hồ Chí Minh Thừa Thiên Huế",
+              "details": {
+                "id": 1625,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5812131,
+                "y": 16.4595041
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:40 - 16:42",
+              "activity": "Di chuyển (1.04 km, ~2 phút)",
+              "location": "Từ Bảo tàng Hồ Chí Minh Thừa Thiên Huế đến Nhà thờ Phủ Cam",
+              "type": "Travel"
+            },
+            {
+              "time": "16:42 - 17:42",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Nhà thờ Phủ Cam",
+              "details": {
+                "id": 1711,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5878148,
+                "y": 16.4525626
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "17:42 - 17:54",
+              "activity": "Di chuyển (6.05 km, ~12 phút)",
+              "location": "Từ Nhà thờ Phủ Cam đến Cầu Ngói Thanh Toàn",
+              "type": "Travel"
+            },
+            {
+              "time": "17:54 - 18:54",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Cầu Ngói Thanh Toàn",
+              "details": {
+                "id": 1222,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.6426918,
+                "y": 16.4667294
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "18:54 - 19:30",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (18.02 km, ~36 phút)",
+              "location": "Từ Cầu Ngói Thanh Toàn đến Khách sạn tại Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "19:30",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:45",
+              "activity": "Di chuyển (22.75 km, ~45 phút)",
+              "location": "Từ Khách sạn tại Huế đến Làng Dương Nỗ",
+              "type": "Travel"
+            },
+            {
+              "time": "08:45 - 09:45",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Làng Dương Nỗ",
+              "details": {
+                "id": 1479,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.6003545,
+                "y": 16.5124613
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:45 - 09:54",
+              "activity": "Di chuyển (4.84 km, ~9 phút)",
+              "location": "Từ Làng Dương Nỗ đến Kinh thành Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "09:54 - 10:54",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Kinh thành Huế",
+              "details": {
+                "id": 1238,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5739587,
+                "y": 16.47694
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:54 - 10:55",
+              "activity": "Di chuyển (0.80 km, ~1 phút)",
+              "location": "Từ Kinh thành Huế đến Thái Bình Lâu",
+              "type": "Travel"
+            },
+            {
+              "time": "10:55 - 11:55",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Thái Bình Lâu",
+              "details": {
+                "id": 1241,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5777334,
+                "y": 16.4707145
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:55 - 12:01",
+              "activity": "Di chuyển (3.07 km, ~6 phút)",
+              "location": "Từ Thái Bình Lâu đến Nhà vườn An Hiển",
+              "type": "Travel"
+            },
+            {
+              "time": "12:01 - 13:01",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Nhà vườn An Hiển",
+              "details": {
+                "id": 1239,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5537736,
+                "y": 16.4553122
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:01 - 13:15",
+              "activity": "Di chuyển (7.37 km, ~14 phút)",
+              "location": "Từ Nhà vườn An Hiển đến Lăng Khải Định (Ứng Lăng)",
+              "type": "Travel"
+            },
+            {
+              "time": "13:15 - 14:15",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Lăng Khải Định (Ứng Lăng)",
+              "details": {
+                "id": 1551,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5902955,
+                "y": 16.3989535
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:15 - 14:20",
+              "activity": "Di chuyển (2.85 km, ~5 phút)",
+              "location": "Từ Lăng Khải Định (Ứng Lăng) đến Trung tâm Văn hóa Huyền Trân",
+              "type": "Travel"
+            },
+            {
+              "time": "14:20 - 15:20",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Trung tâm Văn hóa Huyền Trân",
+              "details": {
+                "id": 1221,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.6084502,
+                "y": 16.4177941
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:20 - 15:33",
+              "activity": "Di chuyển (7.46 km, ~14 phút)",
+              "location": "Từ Trung tâm Văn hóa Huyền Trân đến Hồ Tịnh Tâm",
+              "type": "Travel"
+            },
+            {
+              "time": "15:33 - 16:33",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Hồ Tịnh Tâm",
+              "details": {
+                "id": 1214,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5760348,
+                "y": 16.4773745
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:33 - 16:37",
+              "activity": "Di chuyển (1.60 km, ~3 phút)",
+              "location": "Từ Hồ Tịnh Tâm đến Sông Hương",
+              "type": "Travel"
+            },
+            {
+              "time": "16:37 - 17:37",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Sông Hương",
+              "details": {
+                "id": 1220,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.591049,
+                "y": 16.4782952
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "17:37 - 17:40",
+              "activity": "Di chuyển (1.97 km, ~3 phút)",
+              "location": "Từ Sông Hương đến Hiển Lâm Các",
+              "type": "Travel"
+            },
+            {
+              "time": "17:40 - 18:40",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Hiển Lâm Các",
+              "details": {
+                "id": 1237,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5770756,
+                "y": 16.4666919
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "18:40 - 18:47",
+              "activity": "Di chuyển (3.91 km, ~7 phút)",
+              "location": "Từ Hiển Lâm Các đến Lăng Tự Ðức (Khiêm Lăng)",
+              "type": "Travel"
+            },
+            {
+              "time": "18:47 - 19:47",
+              "activity": "Tham quan và trải nghiệm",
+              "location": "Lăng Tự Ðức (Khiêm Lăng)",
+              "details": {
+                "id": 1740,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 107.5664315,
+                "y": 16.4330054
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "19:47 - 20:16",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (14.63 km, ~29 phút)",
+              "location": "Từ Lăng Tự Ðức (Khiêm Lăng) đến Khách sạn tại Huế",
+              "type": "Travel"
+            },
+            {
+              "time": "20:16",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn tại Huế",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-03-28T09:24:51.146Z"
+    }
+  ]
+}

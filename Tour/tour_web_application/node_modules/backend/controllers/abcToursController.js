@@ -97,6 +97,7 @@ const generateTour = async (req, res) => {
       nights,
       title: `Tour ${destination} ${num_days} Ngày ${nights} Đêm`,
       fitness: routePlan.fitness,
+      total_cost: Math.round(routePlan.fitness * 1000),
       route_plan: routePlan.route_plan,
       generated_at: new Date().toISOString()
     };

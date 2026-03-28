@@ -8,6 +8,8 @@ export default function HomePage() {
   const [tours, setTours] = useState([]);
   const [searchTerm, setSearchTerm] = useState("");
   const [loading, setLoading] = useState(true);
+  const [selectedLocation, setSelectedLocation] = useState("Tất cả");
+  const [selectedDuration, setSelectedDuration] = useState("Tất cả");
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -53,8 +55,28 @@ export default function HomePage() {
 
   const formatDuration = (days) => {
     if (!days) return "Trong ngày";
+    if (days === 1) return "Trong ngày";
     return `${days}N${days - 1}Đ`;
   };
+
+  const filteredTours = (tours || []).filter((tour) => {
+    // Location Filter
+    const matchesLocation =
+      selectedLocation === "Tất cả" ||
+      (tour.destination && tour.destination.toLowerCase().includes(selectedLocation.toLowerCase())) ||
+      (tour.city_name && tour.city_name.toLowerCase().includes(selectedLocation.toLowerCase()));
+
+    // Duration Filter
+    let matchesDuration = true;
+    if (selectedDuration !== "Tất cả") {
+      const days = tour.num_days || tour.days || tour.duration;
+      if (selectedDuration === "3 ngày 2 đêm") matchesDuration = days === 3;
+      else if (selectedDuration === "2 ngày 1 đêm") matchesDuration = days === 2;
+      else if (selectedDuration === "Trong ngày") matchesDuration = days === 1;
+    }
+
+    return matchesLocation && matchesDuration;
+  });
 
   return (
     <>
@@ -117,18 +139,19 @@ export default function HomePage() {
               Địa Điểm
             </h3>
             <div className="flex gap-2 flex-wrap">
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-primary text-white text-sm font-medium">
-                Tất cả
-              </button>
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                Thành phố Hồ Chí Minh
-              </button>
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                Cần Thơ
-              </button>
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                Đà Lạt
-              </button>
+              {["Tất cả", "Thành phố Hồ Chí Minh", "Cần Thơ", "Đà Lạt"].map((loc) => (
+                <button
+                  key={loc}
+                  onClick={() => setSelectedLocation(loc)}
+                  className={`flex h-9 items-center justify-center rounded-full px-4 border transition-colors text-sm font-medium ${
+                    selectedLocation === loc
+                      ? "bg-primary text-white border-primary"
+                      : "bg-white border-slate-200 hover:bg-slate-50"
+                  }`}
+                >
+                  {loc}
+                </button>
+              ))}
             </div>
           </div>
           <div>
@@ -136,15 +159,19 @@ export default function HomePage() {
               Loại Tour
             </h3>
             <div className="flex gap-2 flex-wrap">
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                3 ngày 2 đêm
-              </button>
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                2 ngày 1 đêm
-              </button>
-              <button className="flex h-9 items-center justify-center rounded-full px-4 bg-white border border-slate-200 hover:bg-slate-50 transition-colors text-sm font-medium">
-                Trong ngày
-              </button>
+              {["Tất cả", "3 ngày 2 đêm", "2 ngày 1 đêm", "Trong ngày"].map((dur) => (
+                <button
+                  key={dur}
+                  onClick={() => setSelectedDuration(dur)}
+                  className={`flex h-9 items-center justify-center rounded-full px-4 border transition-colors text-sm font-medium ${
+                    selectedDuration === dur
+                      ? "bg-primary text-white border-primary"
+                      : "bg-white border-slate-200 hover:bg-slate-50"
+                  }`}
+                >
+                  {dur}
+                </button>
+              ))}
             </div>
           </div>
         </div>
@@ -155,8 +182,8 @@ export default function HomePage() {
             <div className="col-span-full py-12 flex justify-center">
               <div className="h-10 w-10 animate-spin rounded-full border-4 border-primary border-t-transparent"></div>
             </div>
-          ) : tours && tours.length > 0 ? (
-          tours.map((tour) => (
+          ) : filteredTours && filteredTours.length > 0 ? (
+            filteredTours.map((tour) => (
               <TourCard
                 key={tour.id || tour._id}
                 id={tour.id || tour._id}

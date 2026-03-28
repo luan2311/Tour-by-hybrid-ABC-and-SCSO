@@ -2,3 +2,6 @@ fastapi
 uvicorn
 pydantic
 numpy
+PyJWT
+passlib[bcrypt]
+python-multipart
