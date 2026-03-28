@@ -62,7 +62,7 @@ export default function AdminLayout() {
           </Link>
         </nav>
         <div className="mt-auto pt-6 border-t border-white/10">
-          <button className="w-[calc(100%-2rem)] mx-4 mb-6 bg-primary text-white rounded-full py-3 px-6 flex items-center justify-center gap-2 font-bold text-sm transition-transform active:scale-95 shadow-lg shadow-primary/20">
+          {/* <button className="w-[calc(100%-2rem)] mx-4 mb-6 bg-primary text-white rounded-full py-3 px-6 flex items-center justify-center gap-2 font-bold text-sm transition-transform active:scale-95 shadow-lg shadow-primary/20">
             <span
               className="material-symbols-outlined"
               style={{ fontVariationSettings: "'wght' 600" }}
@@ -77,7 +77,7 @@ export default function AdminLayout() {
           >
             <span className="material-symbols-outlined text-lg">public</span>
             <span>Client Site</span>
-          </Link>
+          </Link> */}
           <Link
             to="/admin/login"
             className="flex items-center gap-3 text-slate-300 hover:text-white px-4 py-2 mx-2 mb-4 transition-colors font-['Manrope'] font-bold text-xs uppercase tracking-widest"
