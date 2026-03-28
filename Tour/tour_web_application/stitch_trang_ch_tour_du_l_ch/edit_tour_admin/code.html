@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-high": "#dce9ff",
+                        "outline": "#737785",
+                        "on-primary-container": "#ccd8ff",
+                        "on-primary-fixed": "#001847",
+                        "surface-container": "#e5eeff",
+                        "on-secondary-fixed": "#002113",
+                        "surface-tint": "#0056d2",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-container": "#6cf8bb",
+                        "on-surface": "#0b1c30",
+                        "on-background": "#0b1c30",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-surface-variant": "#424654",
+                        "error-container": "#ffdad6",
+                        "background": "#f8f9ff",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "surface-variant": "#d3e4fe",
+                        "on-tertiary-container": "#ffd29e",
+                        "inverse-surface": "#213145",
+                        "tertiary": "#663f00",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "surface-dim": "#cbdbf5",
+                        "primary-fixed": "#dae2ff",
+                        "surface-container-low": "#eff4ff",
+                        "surface": "#f8f9ff",
+                        "outline-variant": "#c3c6d6",
+                        "inverse-primary": "#b2c5ff",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#865400",
+                        "primary-container": "#0056d2",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary-fixed": "#6ffbbe",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0056d2",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-secondary-container": "#00714d",
+                        "secondary": "#006c49",
+                        "on-primary-fixed-variant": "#0056d2"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar (Updated to match IMAGE_12 and COMPONENTS_25) -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-50 bg-[#213145] flex flex-col py-8 border-none">
+<div class="px-8 mb-10">
+<h1 class="text-xl font-bold text-white tracking-tight font-manrope">Viet Navigator</h1>
+<p class="text-[11px] font-bold text-slate-300 uppercase tracking-wider font-inter mt-1">OPERATIONAL SUITE</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">Dashboard</span>
+</a>
+<a class="bg-[#dae2ff] text-[#001847] rounded-full mx-4 px-4 py-3 font-bold flex items-center gap-3 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="route">route</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">Tours</span>
+</a>
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">Orders</span>
+</a>
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">Customers</span>
+</a>
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">Reports</span>
+</a>
+</nav>
+<div class="mt-auto px-4 space-y-4">
+<button class="w-full bg-[#0056D2] text-white py-3 px-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span class="font-inter text-sm">+ Create New Tour</span>
+</button>
+<div class="pt-4 space-y-1">
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="settings">settings</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">SETTINGS</span>
+</a>
+<a class="text-slate-300 hover:text-white mx-4 px-4 py-3 flex items-center gap-3 transition-all hover:bg-[#e5eeff]/10 group" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="logout">logout</span>
+<span class="font-inter uppercase tracking-wider text-[11px]">LOGOUT</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-64 min-h-screen relative">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-[#f8f9ff] backdrop-blur-md flex justify-between items-center px-8 h-16 border-b border-slate-200/15">
+<div class="flex items-center gap-8">
+<div class="hidden md:flex items-center gap-6">
+<a class="text-[#0040a1] font-bold border-b-2 border-[#0040a1] h-16 flex items-center font-manrope text-sm tracking-tight" href="#">Tours</a>
+<a class="text-slate-500 hover:text-[#0040a1] h-16 flex items-center font-manrope text-sm tracking-tight transition-colors" href="#">Bookings</a>
+<a class="text-slate-500 hover:text-[#0040a1] h-16 flex items-center font-manrope text-sm tracking-tight transition-colors" href="#">Analytics</a>
+<a class="text-slate-500 hover:text-[#0040a1] h-16 flex items-center font-manrope text-sm tracking-tight transition-colors" href="#">Guides</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group">
+<input class="bg-surface-container-low border-none rounded-full px-4 py-2 text-sm w-64 focus:ring-2 focus:ring-primary focus:bg-white transition-all" placeholder="Search tours..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm" data-icon="search">search</span>
+</div>
+<button class="p-2 rounded-full hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="settings">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-slate-200 ml-2">
+<img alt="Admin User Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoo2PYQocft0MNJQSsF3_NAuMNG1gFLGrynOyMjltUcEjmlMAZQgY0PGLvjl8YUiBEIiTe3NH9xYnOhzvfr-8sfUo2--NBLRb2Ju5B49mwsA12u145YmXwzigrHQuz5zaw4QvZj5b8iX9gcRvEZIY2kFR_NczrGp94xHJ3IIDF_ptihPpCWYz_olN4XDZs1gcszRteAyQ-g7ctxd2vN4Kuc_bNaI7ZiP7CcxywF4RPRuvOC2aqNZeQi_i0peiypcwhs_89DZDWfKtn"/>
+</div>
+</div>
+</header>
+<!-- Page Header -->
+<div class="px-12 pt-12 pb-6 flex justify-between items-end">
+<div>
+<nav class="flex items-center gap-2 text-label-sm text-outline mb-2 uppercase tracking-widest font-label text-[10px]">
+<span>Tour Manager</span>
+<span class="material-symbols-outlined text-[12px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-bold">Edit Tour</span>
+</nav>
+<h2 class="text-4xl font-extrabold text-on-surface font-headline tracking-tight">Edit Tour</h2>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-3 rounded-xl font-bold text-on-surface hover:bg-surface-container transition-colors">Cancel</button>
+<button class="px-10 py-3 rounded-xl bg-[#0056D2] text-white font-bold shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity">Save Changes</button>
+</div>
+</div>
+<!-- Form Canvas -->
+<div class="px-12 pb-24 grid grid-cols-12 gap-8 items-start">
+<!-- Left Column: Basic Info & Timeline -->
+<div class="col-span-12 lg:col-span-8 space-y-12">
+<!-- Basic Info Section -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<h3 class="text-xl font-bold font-headline mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-[#0056D2]" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+                        Basic Information
+                    </h3>
+<div class="grid grid-cols-2 gap-8">
+<div class="col-span-2">
+<label class="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">Tour Title</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-[#0056D2]/20 focus:bg-white border-b-2 border-transparent focus:border-[#0056D2] transition-all font-medium" type="text" value="Nghỉ Dưỡng Đà Lạt 3N2D"/>
+</div>
+<div>
+<label class="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">Base Price (VNĐ)</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-[#0056D2]/20 focus:bg-white border-b-2 border-transparent focus:border-[#0056D2] transition-all font-medium" type="text" value="3.250.000 VNĐ"/>
+</div>
+<div>
+<label class="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">Status</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-[#0056D2]/20 focus:bg-white transition-all font-medium appearance-none">
+<option selected="">Active</option>
+<option>Draft</option>
+<option>Archived</option>
+</select>
+</div>
+<div>
+<label class="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">Duration (Days)</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-4 py-4">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 font-medium" type="number" value="3"/>
+<span class="text-slate-400 text-sm">Days</span>
+</div>
+</div>
+<div>
+<label class="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2 font-label">Duration (Nights)</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-4 py-4">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 font-medium" type="number" value="2"/>
+<span class="text-slate-400 text-sm">Nights</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Editor -->
+<section class="space-y-6">
+<div class="flex justify-between items-center">
+<h3 class="text-xl font-bold font-headline flex items-center gap-3">
+<span class="material-symbols-outlined text-[#0056D2]" data-icon="route" style="font-variation-settings: 'FILL' 1;">route</span>
+                            Timeline Editor
+                        </h3>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 text-sm font-bold text-[#0056D2] hover:bg-surface-container px-4 py-2 rounded-lg transition-colors border border-[#0056D2]/20">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+                                Edit Mode
+                            </button>
+<button class="flex items-center gap-2 text-sm font-bold text-white bg-[#0056D2] hover:opacity-90 px-4 py-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="add_circle">add_circle</span>
+                                Add Day
+                            </button>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<!-- Day 1 -->
+<div class="flex gap-6 mb-8">
+<div class="relative flex flex-col items-center">
+<div class="relative z-10 flex size-10 flex-shrink-0 items-center justify-center rounded-full bg-[#0056D2] font-bold text-white">1</div>
+<div class="h-full w-0.5 bg-slate-200 mt-2"></div>
+</div>
+<div class="flex-grow pb-4">
+<h3 class="mb-2 text-xl font-bold font-headline text-on-surface">Ngày 1: Arrival &amp; Valley Exploration</h3>
+<p class="mb-6 text-slate-500 text-sm">Welcome to the city of thousands of flowers. Our guide will meet you and start the journey.</p>
+<div class="space-y-8">
+<div class="relative flex gap-6">
+<div class="absolute -left-[39px] top-1 z-10 flex h-full items-center">
+<div class="size-3 rounded-full border-2 border-[#0056D2] bg-white"></div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+<p class="font-bold text-[#0056D2] font-manrope">09:00 AM</p>
+<h4 class="font-bold text-on-surface">Lien Khuong Airport (DLI)</h4>
+</div>
+<p class="mt-2 text-sm text-slate-600 leading-relaxed">Our professional guide will pick you up at the arrival hall with a personalized welcome board. Private transfer to city center.</p>
+</div>
+</div>
+<div class="relative flex gap-6">
+<div class="absolute -left-[39px] top-1 z-10 flex h-full items-center">
+<div class="size-3 rounded-full border-2 border-[#0056D2] bg-white"></div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+<p class="font-bold text-[#0056D2] font-manrope">12:30 PM</p>
+<h4 class="font-bold text-on-surface">Lunch at Local Restaurant</h4>
+</div>
+<p class="mt-2 text-sm text-slate-600 leading-relaxed">Enjoy traditional Dalat specialties at a highly-rated local eatery. Vegetarian options available upon request.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="flex gap-6">
+<div class="relative flex flex-col items-center">
+<div class="relative z-10 flex size-10 flex-shrink-0 items-center justify-center rounded-full bg-[#0056D2] font-bold text-white">2</div>
+<div class="h-full w-0.5 bg-slate-200 mt-2"></div>
+</div>
+<div class="flex-grow pb-8">
+<h3 class="mb-2 text-xl font-bold font-headline text-on-surface">Ngày 2: Cultural Heritage &amp; Coffee</h3>
+<p class="mb-6 text-slate-500 text-sm">Deep dive into the architectural and agricultural heritage of the highlands.</p>
+<div class="space-y-8">
+<div class="relative flex gap-6">
+<div class="absolute -left-[39px] top-1 z-10 flex h-full items-center">
+<div class="size-3 rounded-full border-2 border-[#0056D2] bg-white"></div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+<p class="font-bold text-[#0056D2] font-manrope">08:30 AM</p>
+<h4 class="font-bold text-on-surface">Bao Dai Summer Palace</h4>
+</div>
+<p class="mt-2 text-sm text-slate-600 leading-relaxed">Visit the historic summer residence of the last Emperor of Vietnam, showcasing Art Deco architecture.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Images -->
+<div class="col-span-12 lg:col-span-4 space-y-8 sticky top-24">
+<!-- Gallery Manager -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold font-headline">Gallery</h3>
+<span class="text-xs font-bold text-[#0056D2] bg-blue-50 px-2 py-1 rounded">6/10</span>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-6">
+<div class="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
+<img alt="Dalat Landscape" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxeczDc5w15hjNKu4RsYxrNTLrV-55w0wkzlKACjmGNoghlMoNBcVuqtbB20h1w1lWU5EZMP4TQBuoCs71jomB0YD3WRZETyNnhTVomoSL1v4K5iQn6oNIocpfKJDpet2gNeyvpHNG_AWRvDSTm4hkYzhqMAfTwLw2Ss93-HeBTkaYZHiaU9hbjKeTTZGMqyZhITSsdL62QQ1GrOHqQv0LgU0zgjaqFeyoCxKc5vH5CqX-s3oTIT76zrkKF7LeHbAPV63yHfqmudV-"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
+<button class="p-2 bg-white rounded-lg"><span class="material-symbols-outlined text-on-surface text-sm" data-icon="visibility">visibility</span></button>
+<button class="p-2 bg-white rounded-lg text-error"><span class="material-symbols-outlined text-sm" data-icon="delete">delete</span></button>
+</div>
+</div>
+<div class="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
+<img alt="Dalat Flowers" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwtSkV2cVnHVtmQB9uz1vt4LOCLWCLx7gxKUSidKv982n8mLthD8sTddJh1TL_dERAZ2XX6QmjEj8eOxt2r8yXLh5vfx7KmAF-gTDHBJX2Kmq29c3TwsJuXihZ69lYlbNncid1oLLy3xz5uMYuln_M-O3RIbTT3vgmwblCw2koQhYZWAUUr2ZbvcGnX0Y35L5isBXNtwSD2UxiGi5TtVjfSH9QnrpDC2BelvOljm3-xzlD2uBzT--OtZzEe1tr5RrPgSqPMCenwYOC"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
+<button class="p-2 bg-white rounded-lg"><span class="material-symbols-outlined text-on-surface text-sm" data-icon="visibility">visibility</span></button>
+<button class="p-2 bg-white rounded-lg text-error"><span class="material-symbols-outlined text-sm" data-icon="delete">delete</span></button>
+</div>
+</div>
+<div class="relative group aspect-square rounded-xl overflow-hidden shadow-sm">
+<img alt="Dalat Architecture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyHeOVvIXg9w-a1-VXDGFG3PBxAbAV7xxoKdpBHRkoQbhh5w893gpJ2WBYFPuPdAK-X5_EnS2R3xso225XSfH3gSU9mrJBoCUbOQyOlZHe6dbX6pG8-qZKog3EI69jbiekyW5VmKYOi8vYB4WxvNwPSIx5Dg8GJtxuYb5G7UiyMVwwrcl0Rv5CX9kNpYT4CuWy2p7OpSK2EvwAJcyNkDoMg_w2_4UWPjPzoMqozILp4d8TkEIHAhbRZYNKLFaAlP76T-QIg_ONvUkC"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
+<button class="p-2 bg-white rounded-lg"><span class="material-symbols-outlined text-on-surface text-sm" data-icon="visibility">visibility</span></button>
+<button class="p-2 bg-white rounded-lg text-error"><span class="material-symbols-outlined text-sm" data-icon="delete">delete</span></button>
+</div>
+</div>
+<button class="aspect-square rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center gap-2 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[#0056D2]" data-icon="add_a_photo">add_a_photo</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Upload</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/10">
+<p class="text-[11px] text-outline font-medium mb-3">IMAGE REQUIREMENTS</p>
+<ul class="text-[11px] space-y-2 text-on-surface-variant">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#0056D2]"></span>
+                                Ratio: 4:3 or 16:9
+                            </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#0056D2]"></span>
+                                Min Resolution: 1200 x 900px
+                            </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#0056D2]"></span>
+                                Format: JPG, WEBP (Max 2MB)
+                            </li>
+</ul>
+</div>
+</section>
+<!-- Helpful info banner -->
+<div class="p-6 bg-[#0056D2]/5 border border-[#0056D2]/10 rounded-xl">
+<p class="text-xs font-bold text-[#0056D2] uppercase tracking-widest mb-2">Draft Mode</p>
+<p class="text-xs text-slate-500 leading-relaxed">Changes saved here will reflect in the customer mobile app and web portal instantly upon publishing.</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

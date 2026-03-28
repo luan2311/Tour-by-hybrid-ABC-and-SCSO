@@ -7,6 +7,7 @@ import BookTourPage from "./pages/BookTourPage";
 import AdminLoginPage from "./pages/admin/AdminLoginPage";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import ManageTours from "./pages/admin/ManageTours";
+import EditTourPage from "./pages/admin/EditTourPage";
 function App() {
   return (
     <BrowserRouter>
@@ -24,6 +25,8 @@ function App() {
           {" "}
           <Route path="dashboard" element={<AdminDashboard />} />{" "}
           <Route path="tours" element={<ManageTours />} />{" "}
+          <Route path="tour/:id/edit" element={<EditTourPage />} />{" "}
+          <Route path="tour/new" element={<EditTourPage />} />{" "}
         </Route>{" "}
       </Routes>{" "}
     </BrowserRouter>

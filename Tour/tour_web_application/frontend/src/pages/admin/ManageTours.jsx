@@ -1,7 +1,9 @@
 import { useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function ManageTours() {
   const [showModal, setShowModal] = useState(false);
+  const navigate = useNavigate();
 
   return (
     <div className="flex-1 max-w-[1600px] mx-auto w-full">
@@ -88,9 +90,12 @@ export default function ManageTours() {
                   3.250.000 VNĐ
                 </p>
               </div>
-              <button className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+              <Link
+                to="/admin/tour/1/edit"
+                className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center"
+              >
                 <span className="material-symbols-outlined">edit</span>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -125,9 +130,12 @@ export default function ManageTours() {
                   4.990.000 VNĐ
                 </p>
               </div>
-              <button className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+              <Link
+                to="/admin/tour/2/edit"
+                className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center"
+              >
                 <span className="material-symbols-outlined">edit</span>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -162,9 +170,12 @@ export default function ManageTours() {
                   6.800.000 VNĐ
                 </p>
               </div>
-              <button className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+              <Link
+                to="/admin/tour/3/edit"
+                className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center"
+              >
                 <span className="material-symbols-outlined">edit</span>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -199,9 +210,12 @@ export default function ManageTours() {
                   2.850.000 VNĐ
                 </p>
               </div>
-              <button className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all">
+              <Link
+                to="/admin/tour/4/edit"
+                className="p-2 bg-surface-container-low text-primary rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center"
+              >
                 <span className="material-symbols-outlined">edit</span>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -326,12 +340,12 @@ export default function ManageTours() {
               >
                 Huỷ bỏ
               </button>
-              <button className="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-3 transition-all active:scale-95">
+              <button
+                onClick={() => navigate("/admin/tour/new")}
+                className="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-3 transition-all active:scale-95"
+              >
                 <span>Tạo tour ngay</span>
-                <span
-                  className="material-symbols-outlined text-lg"
-                  data-icon="arrow_forward"
-                >
+                <span className="material-symbols-outlined text-lg">
                   arrow_forward
                 </span>
               </button>
