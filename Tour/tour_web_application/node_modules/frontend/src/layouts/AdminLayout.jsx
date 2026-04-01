@@ -9,7 +9,7 @@ export default function AdminLayout() {
       <aside className="bg-[#213145] dark:bg-slate-950 h-screen w-64 fixed left-0 top-0 overflow-y-auto flex flex-col py-6 z-50">
         <div className="px-6 mb-10">
           <h1 className="text-xl font-black text-white tracking-tight">
-            Viet Navigator
+            Du lich viet
           </h1>
           <p className="text-xs font-['Manrope'] font-bold text-[#dae2ff] tracking-widest uppercase opacity-70">
             Operational Suite
