@@ -1,0 +1,114 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Hậu Giang)",
+      "x": 105.6071961,
+      "y": 9.8778904,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khu nghĩ dưỡng Sinh thái Tây Đô",
+      "x": 105.7398899,
+      "y": 9.9670446,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Tượng Đài Chiến Thắng",
+      "x": 105.4813568,
+      "y": 9.7918126,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 3,
+      "name": "Nhà trọ Thu An",
+      "x": 105.7131545,
+      "y": 9.9183072,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Vòng Xoay",
+      "x": 105.481364,
+      "y": 9.7890321,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 5,
+      "name": "Tru by Hilton Hau Giang City Centre",
+      "x": 105.4688292,
+      "y": 9.7812488,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Gò Chanh Homestay",
+      "x": 105.7647275,
+      "y": 9.9499372,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Mương Dình Lodge",
+      "x": 105.6701954,
+      "y": 9.9654917,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Hậu Giang 2",
+      "x": 105.7867906,
+      "y": 10.0304467,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Công viên Chiến Thắng",
+      "x": 105.4816445,
+      "y": 9.7914153,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "Quãng Trường Hòa Bình",
+      "x": 105.4840083,
+      "y": 9.7941677,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Nam Định)",
+      "x": 106.1768875,
+      "y": 20.3539585,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "UBND Giao Lạc",
+      "x": 106.4936899,
+      "y": 20.2525123,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Acb",
+      "x": 106.1692089,
+      "y": 20.4287186,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Trai Tim",
+      "x": 106.3143618,
+      "y": 20.1300146,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà Nghỉ Tú Tài",
+      "x": 106.21972,
+      "y": 20.0253356,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Hồng hạnh",
+      "x": 106.0724822,
+      "y": 20.3317571,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Vị Hoàng",
+      "x": 106.1807582,
+      "y": 20.4326903,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Son Nam",
+      "x": 106.1818723,
+      "y": 20.4293481,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Lakeside",
+      "x": 106.1844092,
+      "y": 20.4334035,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Tran Van Tiem",
+      "x": 106.1929679,
+      "y": 20.1471041,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "Old Church",
+      "x": 106.1724005,
+      "y": 20.1434854,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Ferry Crossing - 7,000₫. One way. Feb.2018",
+      "x": 106.1763608,
+      "y": 20.1430157,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Chua Luong",
+      "x": 106.2713441,
+      "y": 20.2294645,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "NHÀ VIỄN Ý YÊN NAM ĐỊNH",
+      "x": 106.0894496,
+      "y": 20.4292188,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "nhà văn hóa - Bảo Tàng xã Liên Minh",
+      "x": 106.1082399,
+      "y": 20.3427595,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Poland Hotel",
+      "x": 106.1577143,
+      "y": 20.4241509,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Nhà của Canh",
+      "x": 106.1527389,
+      "y": 20.0009139,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Nam Cuong Hotel",
+      "x": 106.1665004,
+      "y": 20.4343903,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Lakeside II Hotel",
+      "x": 106.1545222,
+      "y": 20.4376797,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Prato hotel",
+      "x": 106.1546041,
+      "y": 20.4361537,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Nha Nghi Tra My",
+      "x": 106.1386309,
+      "y": 20.4241264,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "làng nghề sừng Mỹ nghệ Đô Hai",
+      "x": 106.0661217,
+      "y": 20.4279934,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Làng mây tre đan Thạch Cầu",
+      "x": 106.2057668,
+      "y": 20.2974495,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Làng nghề gỗ La Xuyên",
+      "x": 106.0483889,
+      "y": 20.3082089,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Làng nghề dệt tơ lụa Cổ Chất",
+      "x": 106.3002134,
+      "y": 20.3140512,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Làng nghề nấu rượu Kiên Lao",
+      "x": 106.3402726,
+      "y": 20.2724339,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Làng nặn tò he Hà Dương",
+      "x": 106.1242208,
+      "y": 20.2358533,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Làng nón lá Nghĩa Châu",
+      "x": 106.1541925,
+      "y": 20.2441583,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Làng nghề phở Vân Cù",
+      "x": 106.1644634,
+      "y": 20.2934585,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Sa Châu",
+      "x": 106.411586,
+      "y": 20.2538566,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "Làng nghề đúc đồng Lâm",
+      "x": 106.0186786,
+      "y": 20.3240777,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "Làng nghề phở Giao Cù",
+      "x": 106.170077,
+      "y": 20.2954572,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 32,
+      "name": "Làng làm đèn ông sao Báo Đáp",
+      "x": 106.1964305,
+      "y": 20.3705533,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 33,
+      "name": "Làng rèn Vân Chàng",
+      "x": 106.1794796,
+      "y": 20.3372672,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "Làng làm muối Bạch Long",
+      "x": 106.4114706,
+      "y": 20.2198607,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Làng nghề sơn mài Cát Đằng",
+      "x": 106.0294016,
+      "y": 20.2974936,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Làng nghề phở Tây Lạc",
+      "x": 106.1791196,
+      "y": 20.3009541,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 37,
+      "name": "làng làm bún Phòng Lộc Tây",
+      "x": 106.1828686,
+      "y": 20.414652,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 38,
+      "name": "Пагода",
+      "x": 106.0120725,
+      "y": 20.2945096,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 39,
+      "name": "Stupa",
+      "x": 106.0121457,
+      "y": 20.2943093,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 40,
+      "name": "Tru by Hilton Nam Dinh City Centre",
+      "x": 106.1740299,
+      "y": 20.4287598,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 41,
+      "name": "Phủ Vân Cát",
+      "x": 106.0839126,
+      "y": 20.3683813,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Vườn hoa Điện Biên",
+      "x": 106.1735061,
+      "y": 20.4236568,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Vườn hoa Điện Biên",
+      "x": 106.1754399,
+      "y": 20.4249449,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Công viên Vị Xuyên",
+      "x": 106.1823825,
+      "y": 20.4315549,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Công viên Mỹ Xá",
+      "x": 106.1522988,
+      "y": 20.4210309,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Công viên Tức Mạc",
+      "x": 106.1701151,
+      "y": 20.4353379,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 47,
+      "name": "Công viên Prato",
+      "x": 106.1538068,
+      "y": 20.4359696,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Vườn hoa CX26",
+      "x": 106.1563078,
+      "y": 20.4365345,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Vườn hoa CX25",
+      "x": 106.1568836,
+      "y": 20.4362941,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Vườn hoa CX18",
+      "x": 106.1571808,
+      "y": 20.4368186,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 51,
+      "name": "Vườn hoa CX17",
+      "x": 106.1566336,
+      "y": 20.4370607,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Vườn hoa CX14",
+      "x": 106.1582524,
+      "y": 20.4375294,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 53,
+      "name": "Vườn hoa CX15",
+      "x": 106.159699,
+      "y": 20.4370012,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "Vườn hoa CX16",
+      "x": 106.1612284,
+      "y": 20.4364342,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Vườn hoa CX07",
+      "x": 106.1604703,
+      "y": 20.438075,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Vườn hoa CX08",
+      "x": 106.1592964,
+      "y": 20.4385088,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 57,
+      "name": "Vườn hoa CX06",
+      "x": 106.1609318,
+      "y": 20.4391911,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 58,
+      "name": "VƯờng hoa CX05",
+      "x": 106.1596836,
+      "y": 20.4396635,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Vườn hoa CX02",
+      "x": 106.1587215,
+      "y": 20.4401761,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Vườn hoa CX01",
+      "x": 106.1577373,
+      "y": 20.4410283,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Vườn hoa CX04",
+      "x": 106.1570171,
+      "y": 20.4401817,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 62,
+      "name": "Vườn hoa CX28",
+      "x": 106.1554299,
+      "y": 20.4356128,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 63,
+      "name": "Vườn hoa CX34",
+      "x": 106.1549475,
+      "y": 20.4345278,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 64,
+      "name": "Vườn hoaCX36",
+      "x": 106.1546236,
+      "y": 20.4336575,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 65,
+      "name": "Công viên Vị Hoàng",
+      "x": 106.1782961,
+      "y": 20.4352526,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 66,
+      "name": "Bảo tàng tỉnh Nam Đinh",
+      "x": 106.1740875,
+      "y": 20.423269,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Bảo tàng Dệt may Việt Nam",
+      "x": 106.1700625,
+      "y": 20.4249042,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Đền - Chùa Tự Lạc",
+      "x": 106.3901017,
+      "y": 20.2849709,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 69,
+      "name": "Sân Chơi Nhà Văn Hóa Nam Lạng",
+      "x": 106.2799538,
+      "y": 20.2718968,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Công viên Vĩnh Hăng",
+      "x": 106.2801384,
+      "y": 20.2760269,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

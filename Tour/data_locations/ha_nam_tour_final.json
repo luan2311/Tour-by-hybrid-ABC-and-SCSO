@@ -1,0 +1,274 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Hà Nam)",
+      "x": 105.9460941,
+      "y": 20.5528808,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Nhà Cậu Hoàn",
+      "x": 106.0664292,
+      "y": 20.5824868,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Chùa Bồ Xá",
+      "x": 106.0030789,
+      "y": 20.5093387,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 3,
+      "name": "Đồng Tâm motel",
+      "x": 105.9128026,
+      "y": 20.5358071,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà nghỉ Lá Cọ",
+      "x": 105.8609324,
+      "y": 20.5625833,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Inco 515.9",
+      "x": 105.9122884,
+      "y": 20.5391032,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Khách sạn Hoà Bình",
+      "x": 105.9117993,
+      "y": 20.5443856,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "宾馆",
+      "x": 105.9259462,
+      "y": 20.6444685,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "宝山",
+      "x": 105.9116564,
+      "y": 20.6436434,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Thanh Dat Hotel Phu Ly",
+      "x": 105.9444974,
+      "y": 20.5390279,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Làng thêu An Hòa",
+      "x": 105.9293524,
+      "y": 20.4926121,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Làng thêu An Hòa",
+      "x": 105.9294003,
+      "y": 20.4928457,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Làng dệt lụa Nhà Xá",
+      "x": 106.0232509,
+      "y": 20.6602378,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Làng nghề trống Đọi Tam",
+      "x": 105.9757205,
+      "y": 20.5794438,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 14,
+      "name": "làng nghề bánh đa nem Chều",
+      "x": 106.0500681,
+      "y": 20.602065,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "làng nghề rượu Vọc",
+      "x": 106.0966747,
+      "y": 20.4825043,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "làng bánh trưng Đầm",
+      "x": 105.9587628,
+      "y": 20.5441944,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Làng cá kho Nhân Hậu",
+      "x": 106.1544922,
+      "y": 20.4782795,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "River View",
+      "x": 105.9122434,
+      "y": 20.5397554,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Lagalo Hotel",
+      "x": 105.9128828,
+      "y": 20.5422816,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Công viên Nguyễn Khuyến",
+      "x": 105.9158705,
+      "y": 20.5360414,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Công viên Nam Cao",
+      "x": 105.9136798,
+      "y": 20.5453574,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Bảo tàng tỉnh Ninh Bình (cơ sở 3)",
+      "x": 105.9039983,
+      "y": 20.5412393,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Công viên Hoà Lạc",
+      "x": 105.9265883,
+      "y": 20.5501237,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Khu du lịch quốc gia Tam Chúc",
+      "x": 105.8078679,
+      "y": 20.5642274,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Khách xá Tam Chúc",
+      "x": 105.79355,
+      "y": 20.5530036,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 26,
+      "name": "Sun World Hà Nam",
+      "x": 105.9446138,
+      "y": 20.5698432,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Cà Mau)",
+      "x": 105.1481037,
+      "y": 9.1349029,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khu vui chơi Hồ Nam",
+      "x": 105.7325735,
+      "y": 9.3035061,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Nhà Mát",
+      "x": 105.7443615,
+      "y": 9.2041697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Nhà Khách 276",
+      "x": 105.1389715,
+      "y": 9.185254,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Khách Sạn Quốc Tế",
+      "x": 105.1576934,
+      "y": 9.1743769,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Anh Nguyet hotel",
+      "x": 105.1582233,
+      "y": 9.1744469,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Dong Anh hotel",
+      "x": 105.1556938,
+      "y": 9.1787758,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Nhà Nghĩ Hoàng Cung",
+      "x": 105.1344392,
+      "y": 9.1444814,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Long Ty Hotel",
+      "x": 105.1609419,
+      "y": 9.1833679,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "金瓯 华人旅店",
+      "x": 105.156056,
+      "y": 9.1755367,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Nhà Bác Ba Phi",
+      "x": 104.8488218,
+      "y": 9.1202884,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Thành Nanh 1 Hotel",
+      "x": 105.1956942,
+      "y": 9.1737697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Khu Tưởng Niêm Chủ Tịch Hồ Chí Minh",
+      "x": 105.1358593,
+      "y": 9.183931,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Hòn Đá Bạc Beach",
+      "x": 104.8004973,
+      "y": 9.1786654,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 14,
+      "name": "Hòn Đá Bạc Island",
+      "x": 104.8010453,
+      "y": 9.1792834,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Khách Sạn Thái Sơn",
+      "x": 105.1627114,
+      "y": 9.1746522,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Cam Ha Hotel",
+      "x": 104.99331,
+      "y": 8.7607937,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Khách sạn Song Ngọc",
+      "x": 105.1496408,
+      "y": 9.174168,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Đài Quan sát rừng",
+      "x": 104.7218782,
+      "y": 8.6063315,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "Khach San Tien Phat",
+      "x": 105.173292,
+      "y": 9.1752541,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Trem River Ecotourism",
+      "x": 105.0543817,
+      "y": 9.423014,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Most Southern Point of Vietnam (Pier towards Hon Khoai)",
+      "x": 104.8285613,
+      "y": 8.5618947,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Mui Ca Mau Flagpole",
+      "x": 104.7193634,
+      "y": 8.6084773,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "U Minh Ha National Park",
+      "x": 104.9354202,
+      "y": 9.2620863,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "U Minh Ha National Park Entrance",
+      "x": 104.9594476,
+      "y": 9.1976786,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Banana Trees",
+      "x": 104.9550513,
+      "y": 9.2484956,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Lookout Tower",
+      "x": 104.9557817,
+      "y": 9.2925102,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Bridge and River View",
+      "x": 104.9553743,
+      "y": 9.2833781,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Khách sạn Mường Thanh Luxury Cà Mau",
+      "x": 105.1412197,
+      "y": 9.1893846,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "Khách sạn Bạch Vân",
+      "x": 105.1988305,
+      "y": 8.9981624,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Thiên Lộc",
+      "x": 105.1895213,
+      "y": 9.1988045,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Hoa Rừng U Minh",
+      "x": 105.0195256,
+      "y": 9.2647237,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 32,
+      "name": "Nguyễn Văn Nhuần",
+      "x": 104.7359097,
+      "y": 8.6181155,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Kiện Toàn Hotel",
+      "x": 105.1884879,
+      "y": 9.0126649,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Công viên Trần Huỳnh",
+      "x": 105.7172198,
+      "y": 9.2909968,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Nhà khách công đoàn",
+      "x": 105.7231179,
+      "y": 9.2940014,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Nhà khách UBND tỉnh Bạc Liêu",
+      "x": 105.7241442,
+      "y": 9.2921807,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Nhà nghỉ 255",
+      "x": 105.7219001,
+      "y": 9.2949944,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Khách sạn Bạc Liêu",
+      "x": 105.7237417,
+      "y": 9.2847681,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Khách sạn Hòn Đá Bạc",
+      "x": 104.8005225,
+      "y": 9.1790949,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "Công viên Hồng Bàng",
+      "x": 105.151116,
+      "y": 9.1754884,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Công viên Hùng Vương",
+      "x": 105.1516338,
+      "y": 9.1780365,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Công viên Đồi Chong Chóng",
+      "x": 105.1831787,
+      "y": 9.1907114,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Quảng trường Thanh Niên",
+      "x": 105.1674866,
+      "y": 9.1860801,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Cánh đồng cỏ tranh",
+      "x": 105.1662745,
+      "y": 9.1880805,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Nghĩa trang Liệt sĩ tỉnh Bạc Liêu",
+      "x": 105.6450468,
+      "y": 9.2876235,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Khách sạn Mường Thanh Luxury Cà Mau",
+      "x": 105.1414149,
+      "y": 9.1894079,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Công viên",
+      "x": 105.1458937,
+      "y": 9.1793822,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Công viên Đầm Dơi",
+      "x": 105.1982064,
+      "y": 8.9917828,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Cột cờ Mũi Cà Mau",
+      "x": 104.7193238,
+      "y": 8.6079821,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Phu Cuong Hotel - Ca Mau",
+      "x": 105.147531,
+      "y": 9.182696,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Lookout Tower",
+      "x": 104.9590397,
+      "y": 9.2243147,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Công viên khu tái định cư phường 4",
+      "x": 105.1560219,
+      "y": 9.1868846,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

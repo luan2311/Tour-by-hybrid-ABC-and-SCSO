@@ -1,0 +1,1154 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Đồng Nai)",
+      "x": 107.0495307,
+      "y": 11.1576295,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Goody",
+      "x": 107.2787073,
+      "y": 11.1594064,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Thanh Sang",
+      "x": 106.9022951,
+      "y": 11.5359488,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Hoang Yen Motel",
+      "x": 107.0555822,
+      "y": 11.6520251,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Rock with Buddha Statue",
+      "x": 107.3477269,
+      "y": 11.1905798,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 5,
+      "name": "nha 38",
+      "x": 107.5072919,
+      "y": 11.3082637,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 6,
+      "name": "Ấp Phú Quý 2, Xã La Ngà, Huyện Định Quán, Tỉnh Đồng Nai.",
+      "x": 107.2471634,
+      "y": 11.1574303,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Dinh quan",
+      "x": 107.3512924,
+      "y": 11.1947729,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Bàu Sấu Nam Cát Tiên",
+      "x": 107.3454316,
+      "y": 11.4588741,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 9,
+      "name": "Bàu Sấu",
+      "x": 107.3453414,
+      "y": 11.4591271,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "Uncle Dong Tree (entrance)",
+      "x": 107.4223865,
+      "y": 11.4379254,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Buddha on the Boulder",
+      "x": 107.3463,
+      "y": 11.1903334,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Nhà Hàng Hoa Anh Đào",
+      "x": 107.4406445,
+      "y": 11.2315329,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Huy Hoang nha nghi",
+      "x": 106.8853813,
+      "y": 11.4892636,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Hoàng Minh Châu",
+      "x": 107.0368887,
+      "y": 10.6597755,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "nhà riêng",
+      "x": 107.0452711,
+      "y": 10.6874515,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Hướng Dương",
+      "x": 106.8892995,
+      "y": 11.5052276,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Loc Phat",
+      "x": 107.065174,
+      "y": 11.6750541,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "cao tốc long thành dầu dây",
+      "x": 107.164834,
+      "y": 10.9225306,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "Thiên Thanh 2",
+      "x": 107.1714513,
+      "y": 11.0493109,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Anh Hậu P Lâm",
+      "x": 107.4220923,
+      "y": 11.261629,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Địa điểm",
+      "x": 107.4842612,
+      "y": 10.9034456,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Xe",
+      "x": 107.4718903,
+      "y": 10.9012903,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Xe 2",
+      "x": 107.4794735,
+      "y": 10.904872,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Container",
+      "x": 107.4484984,
+      "y": 11.2769853,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 25,
+      "name": "KDL-Bằng Lăng Tím Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+      "x": 106.8584542,
+      "y": 10.6626679,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "KDL-Bò Cạp Vàng Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+      "x": 106.8560403,
+      "y": 10.6591759,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Suoi Cam Guesthouse (Nha Nghi Suoi Cam)",
+      "x": 106.8844628,
+      "y": 11.5416229,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "Dong Nai River Viewpoint",
+      "x": 106.7976652,
+      "y": 11.0582973,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Cẩm Mỹ, Đồng Nai",
+      "x": 107.3454128,
+      "y": 10.7689956,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Đất Hồ Sông Ray",
+      "x": 107.3377448,
+      "y": 10.6790329,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Đá Ba Chồng",
+      "x": 107.3484014,
+      "y": 11.190788,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 32,
+      "name": "Khu Nhà Nghỉ Dưỡng Hi Vọng Xanh",
+      "x": 107.4345619,
+      "y": 11.4266271,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Cây Tung Cô Thụ",
+      "x": 107.3644575,
+      "y": 11.4506693,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "Grasslands observation tower (east)",
+      "x": 107.3915995,
+      "y": 11.4047414,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Nhà Nghỉ Tú Anh",
+      "x": 107.3024179,
+      "y": 11.2302483,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Homestay Tây",
+      "x": 107.0492927,
+      "y": 11.0223864,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Hung Oanh Hotel",
+      "x": 106.8962386,
+      "y": 11.5381002,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Ban Mai Hotel",
+      "x": 106.8897352,
+      "y": 11.5376861,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Green Bamboo Lodge",
+      "x": 107.4302228,
+      "y": 11.420824,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "BPC0906",
+      "x": 106.5182937,
+      "y": 11.9263328,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "BPC704R14",
+      "x": 106.5182903,
+      "y": 11.9263191,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Lava Rock Viet Nam Lodge",
+      "x": 107.4305206,
+      "y": 11.4213545,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 43,
+      "name": "KHÁCH SẠN D & T",
+      "x": 107.1391284,
+      "y": 10.9421471,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 44,
+      "name": "Tân Hạnh Hotel",
+      "x": 106.9613495,
+      "y": 11.820957,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 45,
+      "name": "Ben Cu",
+      "x": 107.4295182,
+      "y": 11.4344393,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Heaven's Rapids",
+      "x": 107.4425002,
+      "y": 11.4504765,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 47,
+      "name": "Cụm công trình Văn hóa",
+      "x": 106.813802,
+      "y": 10.9602922,
+      "entry": 0,
+      "visit": 45,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 48,
+      "name": "Dinh tỉnh trưởng Phước Long",
+      "x": 106.9989722,
+      "y": 11.8576764,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Botanical Garden Area (forest trails with tree species labeled)",
+      "x": 107.4305197,
+      "y": 11.4415798,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Green Hope Lodge",
+      "x": 107.4342199,
+      "y": 11.4268093,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Nhà Nghỉ Phúc Hậu",
+      "x": 106.8988894,
+      "y": 11.5227845,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 52,
+      "name": "Ko Nia Lu Quan",
+      "x": 107.3857618,
+      "y": 11.4051536,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 53,
+      "name": "Grasslands observation tower (west)",
+      "x": 107.374279,
+      "y": 11.4048667,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "Khu du lịch Thác Giang Điền",
+      "x": 106.989119,
+      "y": 10.9168296,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Nhà thiếu nhi tỉnh Đồng Nai",
+      "x": 106.816716,
+      "y": 10.9458424,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Công viên Lam Sơn",
+      "x": 106.8481238,
+      "y": 10.9084709,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 57,
+      "name": "Công Viên Bùng Binh Đồng Nai",
+      "x": 107.811074,
+      "y": 11.5423965,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 58,
+      "name": "Công viên Khu Công nghiệp Biên Hoà 2",
+      "x": 106.8561365,
+      "y": 10.9077788,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Công viên Quyết Thắng",
+      "x": 106.8221204,
+      "y": 10.9489236,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Công viên Khu dân cư Bửu Long",
+      "x": 106.8086232,
+      "y": 10.956918,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Hotel Thai Duong",
+      "x": 106.8931585,
+      "y": 11.5253948,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 62,
+      "name": "Thiền viện Linh Chiếu",
+      "x": 107.0239249,
+      "y": 10.6852296,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 63,
+      "name": "Thiền viện Thường Chiếu",
+      "x": 107.0263956,
+      "y": 10.6839938,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 64,
+      "name": "Công viên Biên Hùng",
+      "x": 106.8211669,
+      "y": 10.9521473,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 65,
+      "name": "Công viên Cách mạng Tháng 8",
+      "x": 106.8153989,
+      "y": 10.9479348,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 66,
+      "name": "Công viên Trung tâm Long Thành",
+      "x": 106.9495635,
+      "y": 10.78712,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Công viên Phường Xuân An",
+      "x": 107.2446709,
+      "y": 10.9315373,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Công viên Bình Long",
+      "x": 106.6069266,
+      "y": 11.646285,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 69,
+      "name": "Công viên Chiến thắng Long Bình",
+      "x": 106.8693193,
+      "y": 10.9375894,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Công viên Sông Ray",
+      "x": 107.3488806,
+      "y": 10.7638444,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 71,
+      "name": "Công viên Sunflower City",
+      "x": 106.9282305,
+      "y": 10.6870503,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 72,
+      "name": "Công viên Hòa Bình",
+      "x": 107.24132,
+      "y": 10.915042,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 73,
+      "name": "Công viên Phước Long",
+      "x": 106.9957531,
+      "y": 11.8424724,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 74,
+      "name": "Quảng trường 6 tháng 1",
+      "x": 106.9623307,
+      "y": 11.8231293,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 75,
+      "name": "Nhà nghỉ Đồng Nai",
+      "x": 107.2241465,
+      "y": 10.4018867,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 76,
+      "name": "Khu du lịch Suối Tre",
+      "x": 107.2130516,
+      "y": 10.9471486,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 77,
+      "name": "Công viên Trung tâm",
+      "x": 107.2213868,
+      "y": 10.8097903,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 78,
+      "name": "Di tích Nhà lao Tân Hiệp",
+      "x": 106.8423247,
+      "y": 10.9635507,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 79,
+      "name": "Quảng trường tỉnh Đồng Nai",
+      "x": 106.828654,
+      "y": 10.9582141,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 80,
+      "name": "Công viên Chơn Thành",
+      "x": 106.6340967,
+      "y": 11.4278304,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 81,
+      "name": "Công viên mini Khu phố 6",
+      "x": 106.6211864,
+      "y": 11.4159324,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 82,
+      "name": "Công viên Tổ Đình",
+      "x": 106.614031,
+      "y": 11.4143747,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 83,
+      "name": "Công viên Tịnh Quang",
+      "x": 106.6119684,
+      "y": 11.411359,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 84,
+      "name": "Công viên mini khu phố 1",
+      "x": 106.6182244,
+      "y": 11.4170188,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 85,
+      "name": "Công Viên VMT",
+      "x": 106.6149585,
+      "y": 11.4099289,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 86,
+      "name": "Công viên Kỷ niệm",
+      "x": 106.8273154,
+      "y": 10.9560655,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 87,
+      "name": "Khu du lịch Bửu Long",
+      "x": 106.794413,
+      "y": 10.9630001,
+      "entry": 0,
+      "visit": 45,
+      "open": 7.0,
+      "close": 17.0
+    },
+    {
+      "id": 88,
+      "name": "Khu du lịch Sinh thái Vườn Xoài",
+      "x": 106.9333547,
+      "y": 10.9189347,
+      "entry": 0,
+      "visit": 45,
+      "open": 7.0,
+      "close": 17.0
+    },
+    {
+      "id": 89,
+      "name": "Công viên Dương Tử Giang",
+      "x": 106.8425861,
+      "y": 10.9630988,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 90,
+      "name": "Công viên Chiến thắng Sân bay Biên Hòa",
+      "x": 106.8264031,
+      "y": 10.9567247,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 91,
+      "name": "Khách sạn Aurora",
+      "x": 106.8448341,
+      "y": 10.9573937,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 92,
+      "name": "Công viên huyện Vĩnh Cửu",
+      "x": 107.0398397,
+      "y": 11.0955873,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 93,
+      "name": "Bảo tàng tỉnh Đồng Nai",
+      "x": 106.8298077,
+      "y": 10.9584601,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.5,
+      "close": 11.0
+    },
+    {
+      "id": 94,
+      "name": "Khách sạn Hoà Bình",
+      "x": 106.8209715,
+      "y": 10.9443805,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 95,
+      "name": "Công viên Đồng Tràm",
+      "x": 106.8421978,
+      "y": 10.9542785,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 96,
+      "name": "Nhà khách 71",
+      "x": 106.8230212,
+      "y": 10.9452162,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 97,
+      "name": "Khách sạn The Mira Central Park",
+      "x": 106.8336513,
+      "y": 10.959697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 98,
+      "name": "Nhà khách Bộ chỉ huy Quân sự tỉnh Đồng Nai",
+      "x": 106.8347891,
+      "y": 10.9648838,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 99,
+      "name": "Nhà khách Mã Đà",
+      "x": 107.0512009,
+      "y": 11.1110227,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 100,
+      "name": "Khách sạn Đồng Nai",
+      "x": 106.8314774,
+      "y": 10.9580504,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 101,
+      "name": "Thoock Aquatic",
+      "x": 106.8577348,
+      "y": 10.9596191,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 102,
+      "name": "Công viên 30 Tháng 4",
+      "x": 106.8922173,
+      "y": 10.9707754,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 103,
+      "name": "Vịnh Kỳ Diệu",
+      "x": 106.8703627,
+      "y": 10.8748484,
+      "entry": 150000,
+      "visit": 180,
+      "open": 9.0,
+      "close": 17.0
+    },
+    {
+      "id": 104,
+      "name": "K1",
+      "x": 106.9969533,
+      "y": 10.9479598,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 105,
+      "name": "Khu du lịch Suối Mơ",
+      "x": 107.443032,
+      "y": 11.229137,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 106,
+      "name": "Di tích Chi bộ Phú Riềng Đỏ 1930",
+      "x": 106.8744033,
+      "y": 11.5691387,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 107,
+      "name": "Vườn tượng Danh nhân Trấn Biên",
+      "x": 106.8016279,
+      "y": 10.9621661,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 108,
+      "name": "Thủy Tiên ECO-LODGE",
+      "x": 107.4320477,
+      "y": 11.4239612,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 109,
+      "name": "Ngọc Sơn",
+      "x": 106.8323424,
+      "y": 10.9484333,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 110,
+      "name": "Khách sạn Hy Thành",
+      "x": 106.8324763,
+      "y": 10.9488123,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 111,
+      "name": "Hang Đá Đức Mẹ",
+      "x": 106.951182,
+      "y": 10.9600423,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 112,
+      "name": "Sân cỏ",
+      "x": 107.2146449,
+      "y": 11.0926374,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 113,
+      "name": "Công viên Nguyễn Văn Trị",
+      "x": 106.8123542,
+      "y": 10.9474994,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 114,
+      "name": "Công viên Thống Nhất",
+      "x": 107.0188499,
+      "y": 10.9488686,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

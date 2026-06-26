@@ -1,0 +1,474 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bắc Giang)",
+      "x": 106.4495065,
+      "y": 21.2965037,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Thu Luyen hotel (Nhà Nghỉ Thu Luyến)",
+      "x": 106.8500141,
+      "y": 21.333853,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Hotel",
+      "x": 106.8167188,
+      "y": 21.323811,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Hotel",
+      "x": 106.7590082,
+      "y": 21.3906556,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Dương Cua Studio",
+      "x": 106.141941,
+      "y": 21.2898967,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Mountain Viewpoint",
+      "x": 106.8520394,
+      "y": 21.1901256,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 6,
+      "name": "Mountain Viewpoint",
+      "x": 106.8529615,
+      "y": 21.1979289,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Mountain Viewpoint",
+      "x": 106.8897815,
+      "y": 21.2761397,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 8,
+      "name": "Phuong Son Nha Nghi",
+      "x": 106.8497606,
+      "y": 21.3347632,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "River Viewpoint",
+      "x": 106.8854612,
+      "y": 21.3035492,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "Local Market",
+      "x": 106.8501643,
+      "y": 21.3341543,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Clock Tower",
+      "x": 106.8498254,
+      "y": 21.3342372,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Stunning Mountain Road",
+      "x": 106.8852457,
+      "y": 21.2972924,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Mountain Viewpoint",
+      "x": 106.8141442,
+      "y": 21.3240776,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 14,
+      "name": "Stunning Valley Road",
+      "x": 106.6908474,
+      "y": 21.4515597,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Panorama",
+      "x": 106.8702544,
+      "y": 21.3105126,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Na Nghi An Tho",
+      "x": 106.1585838,
+      "y": 21.2750287,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Nha Nghi Hoa Hong",
+      "x": 106.1633578,
+      "y": 21.2754437,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Nha Nghi Hai Yen",
+      "x": 106.1733681,
+      "y": 21.2741347,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Nanh Nghi 68",
+      "x": 106.2533122,
+      "y": 21.3379061,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Nha Nghi Sao Mai",
+      "x": 106.2678268,
+      "y": 21.3802127,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Nha Nghi Thanh Binh",
+      "x": 106.28092,
+      "y": 21.4203162,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Local culture museum - Nhà văn hóa địa phương",
+      "x": 106.9584034,
+      "y": 21.3467755,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Công viên Ngô Gia Tự ( Ngo Gia Tu Park )",
+      "x": 106.1930603,
+      "y": 21.2756484,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Khe Ro Forest",
+      "x": 106.9641826,
+      "y": 21.3521161,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "lim non",
+      "x": 106.9495499,
+      "y": 21.3366929,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Am Vai Pagoda",
+      "x": 106.6150985,
+      "y": 21.3296928,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Vinh Nghiem Pagoda",
+      "x": 106.3243326,
+      "y": 21.2135152,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Làng gốm Thổ Hà",
+      "x": 106.0406271,
+      "y": 21.2047117,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "nhà nghỉ bình yên",
+      "x": 106.1013787,
+      "y": 21.2744411,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Amber Hills golf club",
+      "x": 106.1816065,
+      "y": 21.2141386,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "Tru by Hilton Bac Giang City Centre",
+      "x": 106.1943253,
+      "y": 21.2767177,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Mandala Hotel & Suites Bắc Giang",
+      "x": 106.1951263,
+      "y": 21.2762829,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "dulichbacgiang.com.vn",
+      "x": 106.1946516,
+      "y": 21.2766292,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Công viên Hoàng Hoa Thám",
+      "x": 106.207825,
+      "y": 21.2733395,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Công viên Tuổi trẻ",
+      "x": 106.209865,
+      "y": 21.2697134,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Khuôn viên Vĩnh Ninh 3",
+      "x": 106.2047544,
+      "y": 21.2770104,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 37,
+      "name": "Khuôn viên 19/8",
+      "x": 106.199421,
+      "y": 21.2782773,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 38,
+      "name": "Khuôn viên Nguyễn Du",
+      "x": 106.2012354,
+      "y": 21.2734039,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 39,
+      "name": "Khuôn viên Giáp Hải",
+      "x": 106.2156744,
+      "y": 21.2834813,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 40,
+      "name": "Khuôn viên Tượng đài Chiến Thắng",
+      "x": 106.1875182,
+      "y": 21.2762771,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Khuôn viên Vĩnh Ninh 1",
+      "x": 106.2063409,
+      "y": 21.277194,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Khuôn viên Vĩnh Ninh 2",
+      "x": 106.2089573,
+      "y": 21.2789786,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Khách sạn Mường Thanh Grand Bắc Giang",
+      "x": 106.2031098,
+      "y": 21.2822528,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 44,
+      "name": "Công viên Ngô Gia Tự",
+      "x": 106.1928927,
+      "y": 21.2757074,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Bảo tàng tỉnh Bắc Giang",
+      "x": 106.1937865,
+      "y": 21.277233,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Công viên Đa Mai",
+      "x": 106.17804,
+      "y": 21.2833408,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

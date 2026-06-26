@@ -1,0 +1,224 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Đắk Nông)",
+      "x": 107.7284198,
+      "y": 12.1264909,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Du Lịch Hồ Sin Nô",
+      "x": 107.909863,
+      "y": 12.4383906,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Ngục Đăk Mil",
+      "x": 107.6144236,
+      "y": 12.4605731,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 3,
+      "name": "tào lao",
+      "x": 107.6213158,
+      "y": 12.444063,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà Dũng Nhỡ",
+      "x": 107.4207853,
+      "y": 11.9075769,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Thác Dray Sap",
+      "x": 107.8860786,
+      "y": 12.5404098,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Bao Ngoc",
+      "x": 107.8003065,
+      "y": 11.9074862,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Hồ Tây",
+      "x": 107.6934471,
+      "y": 11.9980922,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Nhà Nghỉ Phương Anh",
+      "x": 107.6289926,
+      "y": 12.4500474,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Nhà Nghỉ Thanh Tâm",
+      "x": 107.5911877,
+      "y": 12.4345157,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Ta Dung Panoramic Viewpoint",
+      "x": 107.9235301,
+      "y": 11.8602895,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Ngọc Tú",
+      "x": 107.5236733,
+      "y": 12.0032712,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Homestay Bien Rung Dak Nong",
+      "x": 107.7949793,
+      "y": 11.9093403,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Nhà Nghỉ An Nhiên",
+      "x": 107.9567812,
+      "y": 11.8853405,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Khách Sạn Hoà Yến",
+      "x": 107.6876474,
+      "y": 12.0174325,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Robin Hotel",
+      "x": 107.6850434,
+      "y": 12.0025159,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Núi lửa Băng Mo",
+      "x": 107.8874918,
+      "y": 12.573623,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Nhà truyền thống LLVT tỉnh Đăk Nông",
+      "x": 107.7023602,
+      "y": 11.9972724,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "Khách sạn Hà Nội",
+      "x": 107.7014502,
+      "y": 11.9989069,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Quảng trường huyện Đăk Glong",
+      "x": 107.8009797,
+      "y": 11.9111278,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Ngã Ba Quảng Khê",
+      "x": 107.7926268,
+      "y": 11.9104362,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Công Viên Cầu Vượt Gia Nghĩa",
+      "x": 107.6738525,
+      "y": 12.0055976,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Hải Dương)",
+      "x": 106.4518274,
+      "y": 20.6382679,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Quảng trường Sao Đỏ",
+      "x": 106.3878641,
+      "y": 21.1081534,
+      "entry": 30000,
+      "visit": 60,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "nhà riêng",
+      "x": 106.3190155,
+      "y": 20.9242925,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Starhotel",
+      "x": 106.3339176,
+      "y": 20.9276606,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Phương Nam",
+      "x": 106.5401299,
+      "y": 21.0004219,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Lối vào đại đức",
+      "x": 106.5252213,
+      "y": 20.8903233,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 6,
+      "name": "Khu di tích Côn Sơn - Kiếp Bạc",
+      "x": 106.3816559,
+      "y": 21.1509953,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "khách sạn Hiền Trang",
+      "x": 106.2897418,
+      "y": 20.8658101,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "NHÀ HẢI HẢI DƯƠNG",
+      "x": 106.4206192,
+      "y": 20.8039382,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Nha Banh Dau",
+      "x": 106.3331223,
+      "y": 20.9388484,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "PHUONG ANH HOTEL",
+      "x": 106.3154596,
+      "y": 20.9230558,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Quảng trường Thống nhất",
+      "x": 106.3271796,
+      "y": 20.9329623,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Hoa’s House",
+      "x": 106.4312089,
+      "y": 20.866826,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Bông Kids",
+      "x": 106.1980558,
+      "y": 20.871242,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 14,
+      "name": "Sân Bóng PVA",
+      "x": 106.3354702,
+      "y": 20.9449202,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Công viên Bạch Đằng",
+      "x": 106.3387206,
+      "y": 20.9423175,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Công viên Hồ Mật Sơn",
+      "x": 106.3842704,
+      "y": 21.104607,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Quảng trường Thống Nhất",
+      "x": 106.327553,
+      "y": 20.9322907,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "Công viên Bà Triệu",
+      "x": 106.3189492,
+      "y": 20.9359979,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "Bảo tàng tỉnh Hải Dương",
+      "x": 106.3298407,
+      "y": 20.9431646,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Vườn hoa Bình Minh",
+      "x": 106.3208996,
+      "y": 20.9371938,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Vườn hoa Lý Tự Trọng",
+      "x": 106.3232918,
+      "y": 20.9335644,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Bạch Đằng",
+      "x": 106.3340041,
+      "y": 20.9371126,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Công viên Xứ Đông",
+      "x": 106.336859,
+      "y": 20.9310282,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "VƯỜN HOA TRUNG TÂM THÀNH PHỐ CHÍ LINH",
+      "x": 106.3854061,
+      "y": 21.1085996,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Công viên Khu 2",
+      "x": 106.310304,
+      "y": 20.9077737,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Công viên Phú Lộc",
+      "x": 106.2473505,
+      "y": 20.9781871,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Công viên Hải Hưng",
+      "x": 106.3403495,
+      "y": 20.9219596,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Bảo tàng Hải dương học Nha Trang",
+      "x": 109.2147071,
+      "y": 12.2082555,
+      "entry": 30000,
+      "visit": 60,
+      "open": 6.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Điện Biên)",
+      "x": 103.0614154,
+      "y": 21.4956639,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Hong Ky Hotel",
+      "x": 103.422676,
+      "y": 21.5915545,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Lan Anh Hotel1",
+      "x": 103.1552828,
+      "y": 22.0567837,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Nha Khàch trúc an",
+      "x": 103.161312,
+      "y": 22.0375009,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà nghỉ Thái Bình",
+      "x": 103.0933948,
+      "y": 21.7626262,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Bảo tàng chiến thắng Điện Biên Phủ",
+      "x": 103.015194,
+      "y": 21.380741,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 6,
+      "name": "Nha Nghi Sign",
+      "x": 103.223098,
+      "y": 21.519784,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Nga Nghi sign",
+      "x": 103.4226559,
+      "y": 21.5906847,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Hotel snake",
+      "x": 103.4206087,
+      "y": 21.5918917,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Nga Nghi sign",
+      "x": 103.2275502,
+      "y": 21.5205526,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Hong Ky Boutique Hotel",
+      "x": 103.0192053,
+      "y": 21.3847153,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "A Pa Chải",
+      "x": 102.1647623,
+      "y": 22.4040196,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "A1",
+      "x": 103.0167348,
+      "y": 21.3810148,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Nhà Nghỉ Hưng Hà",
+      "x": 103.0106582,
+      "y": 21.3922852,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Khách sạn Mường Thanh Holiday Điện Biên Phủ",
+      "x": 103.0224041,
+      "y": 21.4005426,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Đồi Độc Lập",
+      "x": 103.006593,
+      "y": 21.421286,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Hầm chỉ huy chiến dịch",
+      "x": 103.0106749,
+      "y": 21.384944,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Khach San Nam Rom",
+      "x": 103.0144265,
+      "y": 21.3921675,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Nha Khach Truc An",
+      "x": 103.0126509,
+      "y": 21.3925072,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Nha Nghi Tuyen Hong",
+      "x": 103.4157586,
+      "y": 21.5856543,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Dung Linh Guesthouse",
+      "x": 103.2208765,
+      "y": 21.5209375,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Nha Nghi Nhat Linh Guesthouse",
+      "x": 103.0149917,
+      "y": 21.3907271,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Khachsan Tuan Giao 150/200 per night!",
+      "x": 103.4224683,
+      "y": 21.5899849,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Nha Nghi Thanh Tung",
+      "x": 103.0935607,
+      "y": 21.7600824,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Old French building",
+      "x": 103.0205849,
+      "y": 21.3975486,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Entrance to Beatrice Hill",
+      "x": 103.0265259,
+      "y": 21.4048346,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Hill A1 (Elaine)",
+      "x": 103.017791,
+      "y": 21.3829713,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "French Tank",
+      "x": 103.0109068,
+      "y": 21.3846743,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "French Artillery Pieces",
+      "x": 103.0090488,
+      "y": 21.3852215,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "French Tank and Aircraft Propellers",
+      "x": 103.0106896,
+      "y": 21.386725,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "French Tank",
+      "x": 103.0084634,
+      "y": 21.3871857,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "Huyen Trâng guesthouse",
+      "x": 103.0104595,
+      "y": 21.392347,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "MUONG PHANG HOTEL",
+      "x": 103.012104,
+      "y": 21.3935853,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "NHA NGHI PHUONG HI EN Guesthouse",
+      "x": 103.0109928,
+      "y": 21.3923128,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Khách sạn Điện Biên Phủ;Di tich lich su doi E2",
+      "x": 103.0163895,
+      "y": 21.3957056,
+      "entry": 20000,
+      "visit": 60,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 35,
+      "name": "Minh Hieu Nha Nghi",
+      "x": 103.0057227,
+      "y": 21.2873232,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Khách sạn New Star",
+      "x": 103.0921005,
+      "y": 21.7583292,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Nhà nghỉ 51 - Chi nhánh 2",
+      "x": 103.0155866,
+      "y": 21.3976668,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Khách sạn Thanh Bình",
+      "x": 103.1565759,
+      "y": 22.0641222,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Phuong Hien guesthouse",
+      "x": 103.0110121,
+      "y": 21.39286,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "Bāo Lôc",
+      "x": 103.0108062,
+      "y": 21.3921175,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 41,
+      "name": "Hoan and Yen Guesthouse",
+      "x": 103.220221,
+      "y": 21.5224456,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 42,
+      "name": "An Lộc Hotel",
+      "x": 103.0150019,
+      "y": 21.3910107,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 43,
+      "name": "NHÀ HÀNG & KHÁCH SẠN TÂY BẮC",
+      "x": 103.4211734,
+      "y": 21.5893347,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 44,
+      "name": "Nha Nghi Hung Ha",
+      "x": 103.0057211,
+      "y": 21.4030491,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 45,
+      "name": "Pu Pha Din Viewing Tower",
+      "x": 103.5182237,
+      "y": 21.55954,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Rice Field Viewpoint",
+      "x": 103.3686592,
+      "y": 21.5282114,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 47,
+      "name": "Muong Thanh Bridge (Cau Muong Thanh)",
+      "x": 103.011687,
+      "y": 21.3865764,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Viewpoint of Lake and Dam",
+      "x": 103.0427765,
+      "y": 21.4084008,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "waterfall",
+      "x": 102.9709665,
+      "y": 21.7854637,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Nha Nghi Ngoc Linh",
+      "x": 103.0919423,
+      "y": 21.7583423,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Phuong Nam",
+      "x": 103.0190958,
+      "y": 21.3971037,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 52,
+      "name": "Pharma Hotel",
+      "x": 103.016657,
+      "y": 21.3932301,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 53,
+      "name": "French 105 mm cannon",
+      "x": 103.0097246,
+      "y": 21.3857433,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "French 105 mm cannon",
+      "x": 103.0097614,
+      "y": 21.3861836,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Thanh Nam Hotel",
+      "x": 103.0203009,
+      "y": 21.3826556,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 56,
+      "name": "Duc Thang",
+      "x": 103.0110169,
+      "y": 21.3930387,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 57,
+      "name": "A Thia Homestay",
+      "x": 103.0209113,
+      "y": 21.3711627,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 58,
+      "name": "Tinh Vuong Hotel",
+      "x": 103.0172576,
+      "y": 21.387407,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 59,
+      "name": "Đồi A1",
+      "x": 103.0178571,
+      "y": 21.3831651,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 22.0
+    },
+    {
+      "id": 60,
+      "name": "Đồi F",
+      "x": 103.0205351,
+      "y": 21.3840969,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Đồi D1",
+      "x": 103.0186734,
+      "y": 21.3928384,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 62,
+      "name": "Đức Trường Hotel",
+      "x": 103.1574663,
+      "y": 22.0233356,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 63,
+      "name": "Nhà nghỉ A Pa Chải",
+      "x": 102.4582277,
+      "y": 22.1936806,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 64,
+      "name": "Nhà khách Mường Chà",
+      "x": 103.0904638,
+      "y": 21.757965,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 65,
+      "name": "Hầm Piroth",
+      "x": 103.013251,
+      "y": 21.3876602,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 66,
+      "name": "Công viên Noong Bua",
+      "x": 103.0314965,
+      "y": 21.3889872,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 67,
+      "name": "Đồi C1",
+      "x": 103.0184326,
+      "y": 21.3871377,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Trận địa pháo 105",
+      "x": 103.0493106,
+      "y": 21.4282265,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 69,
+      "name": "Công Viên Tượng Đài Kéo Pháo",
+      "x": 103.059725,
+      "y": 21.4702434,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 70,
+      "name": "Tượng Đài Di Tích Mường Phăng",
+      "x": 103.1499638,
+      "y": 21.451353,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 71,
+      "name": "Đồi E2",
+      "x": 103.0173855,
+      "y": 21.3964157,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 72,
+      "name": "Đồi E1",
+      "x": 103.0146828,
+      "y": 21.3952901,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 73,
+      "name": "Công Viên Vừ A Dính",
+      "x": 103.0134701,
+      "y": 21.3895831,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 74,
+      "name": "Công viên Hoa Ban",
+      "x": 103.0340002,
+      "y": 21.3945147,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 75,
+      "name": "Khách sạn Hương Bình",
+      "x": 103.0144009,
+      "y": 21.3900024,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 76,
+      "name": "Đồi Him Lam",
+      "x": 103.0248495,
+      "y": 21.4058616,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 77,
+      "name": "Công Viên Tái Định Cư Him Lam",
+      "x": 103.0379545,
+      "y": 21.4021181,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 78,
+      "name": "Công Viên Nam Thanh",
+      "x": 103.0117091,
+      "y": 21.3746897,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 79,
+      "name": "Công Viên Tưởng Niệm Lính Pháp",
+      "x": 103.0107204,
+      "y": 21.3821116,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 80,
+      "name": "Công Viên Phố 5 Thanh Trường",
+      "x": 103.008953,
+      "y": 21.3820274,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 81,
+      "name": "Khu Di Tích Hầm Đờ Cát",
+      "x": 103.0111577,
+      "y": 21.3853013,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 82,
+      "name": "Khuôn viên Di tích Hầm Đờ Cát",
+      "x": 103.0098227,
+      "y": 21.3860835,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 83,
+      "name": "Khuôn viên Di Tích Đồi Độc Lập",
+      "x": 103.0073455,
+      "y": 21.4225173,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 84,
+      "name": "Nghĩa trang liệt sĩ Him Lam",
+      "x": 103.032641,
+      "y": 21.403141,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bến Tre)",
+      "x": 106.3993328,
+      "y": 10.2146551,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Dong Nam A2",
+      "x": 106.3622189,
+      "y": 10.2582352,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Khách sạn Hùng Vương",
+      "x": 106.3741617,
+      "y": 10.2345808,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Ben Tre Kiwi Oasis",
+      "x": 106.3654683,
+      "y": 10.2295492,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Ham Luong Tourist Hotel",
+      "x": 106.3689133,
+      "y": 10.233891,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Khách sạn Sao Mai*",
+      "x": 106.3556597,
+      "y": 10.2371068,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "nhà cổ bên kia cầu",
+      "x": 106.3707828,
+      "y": 10.234146,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Ba Danh Homestay",
+      "x": 106.3967008,
+      "y": 10.2216138,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Coconut Factory and Shop",
+      "x": 106.3771546,
+      "y": 10.3313702,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 9,
+      "name": "Trạm dừng nghỉ",
+      "x": 106.3498817,
+      "y": 10.30657,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Phường 8 Thành phố Bến Tre",
+      "x": 106.3870274,
+      "y": 10.2359501,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Hung khánh trung B",
+      "x": 106.2328828,
+      "y": 10.1814608,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "TÂN TRUNG",
+      "x": 106.3983264,
+      "y": 10.0641108,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Nam Hien",
+      "x": 106.1260539,
+      "y": 10.2529568,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Nhà Nội",
+      "x": 106.2797182,
+      "y": 10.2287323,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Nhà Thờ La Mã",
+      "x": 106.4776227,
+      "y": 10.0987573,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Khu nghỉ dưỡng Forever Green",
+      "x": 106.2560309,
+      "y": 10.3070416,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Nha chi tu",
+      "x": 106.3638991,
+      "y": 10.3091684,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "DŨNGbếntre",
+      "x": 106.3741429,
+      "y": 10.2408285,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Homestay",
+      "x": 106.3684543,
+      "y": 10.3240981,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "mai’s house Homestay",
+      "x": 106.3381406,
+      "y": 10.2066205,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Nhon Thanh Homestay",
+      "x": 106.3926315,
+      "y": 10.2069134,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Hua Doc",
+      "x": 106.3967426,
+      "y": 10.2178202,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Phung or Pheonix Island",
+      "x": 106.3632182,
+      "y": 10.3354007,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Quy",
+      "x": 106.3846369,
+      "y": 10.3342589,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Phung",
+      "x": 106.3634983,
+      "y": 10.3354008,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Nhà cô tư(Anh Cường GĐV)",
+      "x": 106.6295378,
+      "y": 10.0567351,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Mekong Home",
+      "x": 106.3892856,
+      "y": 10.157376,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "Hồ Trúc Giang",
+      "x": 106.3789615,
+      "y": 10.2391515,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Đập Ba Lai",
+      "x": 106.6323923,
+      "y": 10.1444559,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "Nha Nghi 99",
+      "x": 106.5811469,
+      "y": 10.130301,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Coco Land Homestay",
+      "x": 106.2482912,
+      "y": 10.2907734,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Nhà Phân Phối Khuê Hưng",
+      "x": 106.3245021,
+      "y": 10.2700578,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Ben Tre Farm Stay (Bungalows)",
+      "x": 106.3740692,
+      "y": 10.2160983,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Green Homestay Bến Tre",
+      "x": 106.3755552,
+      "y": 10.2180439,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 35,
+      "name": "Nam Binh  (correct)",
+      "x": 106.3707883,
+      "y": 10.1823452,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Mecong Homestay",
+      "x": 106.3965394,
+      "y": 10.2412094,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "billiards",
+      "x": 106.3847241,
+      "y": 10.2115377,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 38,
+      "name": "Nam Binh Homestay (correct location)",
+      "x": 106.3707335,
+      "y": 10.182976,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Mango Home Riverside",
+      "x": 106.4158004,
+      "y": 10.2253173,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "Ben Tre Stay",
+      "x": 106.3935692,
+      "y": 10.2464751,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 41,
+      "name": "Salt Farms and Thatched Huts",
+      "x": 106.637418,
+      "y": 10.0132818,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Long Thanh Island",
+      "x": 106.3691508,
+      "y": 10.1846344,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Công viên Trần Văn Ơn",
+      "x": 106.3770412,
+      "y": 10.2384915,
+      "entry": 0,
+      "visit": 45,
+      "open": 7.0,
+      "close": 22.0
+    },
+    {
+      "id": 44,
+      "name": "Trường Mầm Non Đại Định",
+      "x": 106.4259577,
+      "y": 10.25913,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Nhà Văn Hóa Đại Định",
+      "x": 106.4257767,
+      "y": 10.2587893,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Coco Island",
+      "x": 106.3698353,
+      "y": 10.3361825,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Công Viên Mỹ Hóa",
+      "x": 106.3514112,
+      "y": 10.220858,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Khu Du Lịch Quê Dừa - Quê Dừa Restaurant",
+      "x": 106.353118,
+      "y": 10.3283572,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Ecoco homestay",
+      "x": 106.5138132,
+      "y": 10.2108158,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 50,
+      "name": "Hide Away Ben Tre",
+      "x": 106.3827878,
+      "y": 10.2203398,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "village",
+      "x": 106.3765541,
+      "y": 10.3292553,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Diamond Star Hotel",
+      "x": 106.3755082,
+      "y": 10.2345808,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 53,
+      "name": "Công viên Đường Hồ Chí Minh trên biển",
+      "x": 106.6554356,
+      "y": 9.8335462,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "Coconut opening",
+      "x": 106.385839,
+      "y": 10.1668055,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Pangasus farm",
+      "x": 106.3735033,
+      "y": 10.1722062,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Motel Đồng Khởi",
+      "x": 106.3780215,
+      "y": 10.257049,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 57,
+      "name": "Bentre Coco Lodge",
+      "x": 106.3183155,
+      "y": 10.2375405,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 58,
+      "name": "Công viên tượng đài",
+      "x": 106.3758597,
+      "y": 10.2421204,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Bảo tàng tỉnh",
+      "x": 106.3742263,
+      "y": 10.23506,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Công viên đèn",
+      "x": 106.3757357,
+      "y": 10.2401606,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Khách sạn Việt Úc",
+      "x": 106.375173,
+      "y": 10.2348225,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 62,
+      "name": "Công viên Bến Tre (hay gọi là CV Đàn Đá)",
+      "x": 106.375862,
+      "y": 10.237697,
+      "entry": 0,
+      "visit": 45,
+      "open": 6.5,
+      "close": 17.75
+    },
+    {
+      "id": 63,
+      "name": "Công viên thiếu nhi",
+      "x": 106.3763306,
+      "y": 10.2402334,
+      "entry": 0,
+      "visit": 45,
+      "open": 7.0,
+      "close": 20.0
+    },
+    {
+      "id": 64,
+      "name": "Công viên Hoàng Lam",
+      "x": 106.3680594,
+      "y": 10.2330664,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 65,
+      "name": "Nông trại Hải Vân",
+      "x": 106.617642,
+      "y": 10.1576571,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 66,
+      "name": "Mỹ Chánh",
+      "x": 106.5815989,
+      "y": 10.1167343,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Công viên huyện Ba Tri",
+      "x": 106.5930269,
+      "y": 10.0421259,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Vòng xoay Tân Thành",
+      "x": 106.3613931,
+      "y": 10.2588485,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 69,
+      "name": "Vòng xoay Bình Nguyên",
+      "x": 106.3556392,
+      "y": 10.2484908,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Công viên Hàm Luông",
+      "x": 106.3552485,
+      "y": 10.2475017,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 71,
+      "name": "Công viên Bến Tre",
+      "x": 106.3759149,
+      "y": 10.236569,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 72,
+      "name": "Công viên Châu Thành",
+      "x": 106.357626,
+      "y": 10.3004118,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 73,
+      "name": "Công viên Châu Thành",
+      "x": 106.3578526,
+      "y": 10.3012312,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 74,
+      "name": "Nghĩa trang liệt sĩ Mỏ Cày",
+      "x": 106.3284159,
+      "y": 10.1154116,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 75,
+      "name": "Công Viên Trần Văn Ơn",
+      "x": 106.3765888,
+      "y": 10.2384804,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 76,
+      "name": "Công Viên",
+      "x": 106.3977411,
+      "y": 10.3041517,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 77,
+      "name": "Công Viên",
+      "x": 106.3922614,
+      "y": 10.3051989,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 78,
+      "name": "Công Viên Nước TTC",
+      "x": 106.3979798,
+      "y": 10.2362666,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 79,
+      "name": "Công viên Mỏ Cày",
+      "x": 106.3306175,
+      "y": 10.1314486,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 80,
+      "name": "Công viên Lương Quới",
+      "x": 106.4803111,
+      "y": 10.1979341,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 81,
+      "name": "Công viên Giồng Trôm",
+      "x": 106.5097315,
+      "y": 10.1503835,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 82,
+      "name": "Di tích đường Hồ Chí Minh trên biển",
+      "x": 106.6568527,
+      "y": 9.8323662,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 83,
+      "name": "Công viên khu dân cư",
+      "x": 106.378998,
+      "y": 10.250256,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 84,
+      "name": "Công viên khu dân cư Hưng Phú",
+      "x": 106.3768821,
+      "y": 10.2577373,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 85,
+      "name": "Công viên Cái Cối",
+      "x": 106.3765283,
+      "y": 10.2308303,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 86,
+      "name": "Công viên cầu Cái Cá",
+      "x": 106.3714805,
+      "y": 10.2339471,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 87,
+      "name": "Công viên Việt Sinh",
+      "x": 106.5852701,
+      "y": 10.0470895,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 88,
+      "name": "Maison du pays de Ben Tre",
+      "x": 106.4450904,
+      "y": 10.1041205,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Lai Châu)",
+      "x": 103.460341,
+      "y": 22.3122214,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Trạm Tôn",
+      "x": 103.7607199,
+      "y": 22.3550702,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Hotel Hanoi",
+      "x": 103.4592413,
+      "y": 22.3994153,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Nha Nghi Sign",
+      "x": 103.6289056,
+      "y": 22.3193539,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Tien Hao Nha Nghi",
+      "x": 103.4593476,
+      "y": 22.3997001,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Phuong Thanh hotel",
+      "x": 103.4584178,
+      "y": 22.3993061,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Khách sạn - Nhà hàng Lan Anh 2",
+      "x": 103.2965313,
+      "y": 22.5443629,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Nha Nghi sign",
+      "x": 103.1971603,
+      "y": 22.4597131,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Nha Nghi sign",
+      "x": 103.1984048,
+      "y": 22.4584214,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Nha Nghi sign",
+      "x": 103.1727329,
+      "y": 22.1888856,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Y Tý",
+      "x": 103.1689194,
+      "y": 22.4957675,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Heaven's Gate",
+      "x": 103.7648085,
+      "y": 22.352974,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Putaleng Hotel",
+      "x": 103.6229098,
+      "y": 22.3218491,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Bùi Sánh Homestay",
+      "x": 103.2484419,
+      "y": 22.353193,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Truong Giang",
+      "x": 103.8942402,
+      "y": 21.9687781,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Nha Nghi Guest House",
+      "x": 103.2884561,
+      "y": 22.5435879,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Pusamcap cave",
+      "x": 103.4099796,
+      "y": 22.3859416,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Ha Nhi",
+      "x": 103.4846214,
+      "y": 22.3891576,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Khách sạn Dung Phú",
+      "x": 102.8033594,
+      "y": 22.385173,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Nhà Nghĩ Bình Dân",
+      "x": 103.881369,
+      "y": 21.9442346,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "H Than Uyen",
+      "x": 103.8781837,
+      "y": 21.9587455,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Cầu Treo Chu Va 8",
+      "x": 103.6695634,
+      "y": 22.3396326,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Nhà Nghi Minh Thúc",
+      "x": 103.8748354,
+      "y": 21.8843975,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Nam My",
+      "x": 103.444519,
+      "y": 22.3978264,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Hoan Quan (200k)",
+      "x": 103.8846113,
+      "y": 21.9532393,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 25,
+      "name": "Point of view over the tea fields",
+      "x": 103.698045,
+      "y": 22.2642017,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Nha Nghi",
+      "x": 103.8529742,
+      "y": 22.0721782,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Hòn đá Trắng",
+      "x": 102.425152,
+      "y": 22.6939875,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Tượng đài Bác Hồ với nhân dân các dân tộc tỉnh Lai Châu",
+      "x": 103.4726933,
+      "y": 22.3924058,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Nhà nghỉ Hương Hộ",
+      "x": 102.5209138,
+      "y": 22.5619111,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Thác Tác Tình",
+      "x": 103.6134553,
+      "y": 22.3476248,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "nhà nghì tién tói",
+      "x": 103.6241498,
+      "y": 22.3185713,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Nha nghi ben ho",
+      "x": 103.882201,
+      "y": 21.9547559,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Doi Chong Chong Lai Chau",
+      "x": 103.5218551,
+      "y": 22.3916812,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "Pusamcap Cave Park (Cong Vien Hang Dong Pusamcap)",
+      "x": 103.4106263,
+      "y": 22.3858915,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Viewpoint of Lai Chau",
+      "x": 103.4622368,
+      "y": 22.3709352,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Beautiful View of Black River (Song Da)",
+      "x": 103.3974595,
+      "y": 22.1459265,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 37,
+      "name": "Where Nam Ma Reservoir and the Black River (Song Da) Meet",
+      "x": 103.387517,
+      "y": 22.1620771,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 38,
+      "name": "Dong Cave (Hang Dong)",
+      "x": 103.6545877,
+      "y": 22.3162312,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 39,
+      "name": "Dong Tien Son Shrine",
+      "x": 103.6541085,
+      "y": 22.3160203,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 40,
+      "name": "Ho So Flower Hmong Village",
+      "x": 103.631644,
+      "y": 22.1731933,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Minh Tuan Hotel",
+      "x": 103.4545501,
+      "y": 22.3977781,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 42,
+      "name": "Tea Plantations on Rolling Hills",
+      "x": 103.7846105,
+      "y": 22.133463,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Lao Chai Hmong Village",
+      "x": 103.5711604,
+      "y": 22.2678268,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Khun Ha Village",
+      "x": 103.6062526,
+      "y": 22.244492,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Phúc Thọ",
+      "x": 103.2500223,
+      "y": 22.3599125,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 46,
+      "name": "A Pao Homestay",
+      "x": 103.6024645,
+      "y": 22.3610778,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Cầu treo Tả Lèng",
+      "x": 103.5498814,
+      "y": 22.4267476,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Khu Du Lịch Cầu Kính Rồng Mây",
+      "x": 103.7572886,
+      "y": 22.3727007,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Tea Fields View",
+      "x": 103.69573,
+      "y": 22.2646707,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Khách sạn Love Hill",
+      "x": 103.8888217,
+      "y": 21.9701078,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "cầu treo Kẻng Mỏ",
+      "x": 102.3571,
+      "y": 22.5672524,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Bảo tàng dân tộc tỉnh Lai Châu",
+      "x": 103.4716174,
+      "y": 22.3915589,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 53,
+      "name": "Nhà khách Hương Phong",
+      "x": 103.4740281,
+      "y": 22.3930953,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 54,
+      "name": "Công viên Hồ Thuỷ Sơn",
+      "x": 103.4683592,
+      "y": 22.3890771,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Công viên 1-6",
+      "x": 103.4572096,
+      "y": 22.3956595,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Cung văn hóa thiếu nhi",
+      "x": 102.806382,
+      "y": 22.3860345,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 57,
+      "name": "Nhà khách Hoa Ban",
+      "x": 103.6249016,
+      "y": 22.3239074,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 58,
+      "name": "Công viên Tả Liên Sơn",
+      "x": 103.6214062,
+      "y": 22.3243272,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Tre Ngà",
+      "x": 103.0307629,
+      "y": 22.1403819,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 60,
+      "name": "Công viên Pu Ta Leng",
+      "x": 103.6232408,
+      "y": 22.3210865,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Công viên Ao cá Bác Hồ",
+      "x": 103.4644092,
+      "y": 22.3966992,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 62,
+      "name": "Nhà nghỉ 25A",
+      "x": 102.8070362,
+      "y": 22.3856737,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 63,
+      "name": "Quảng trường Nhân Dân",
+      "x": 103.4743466,
+      "y": 22.3900988,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

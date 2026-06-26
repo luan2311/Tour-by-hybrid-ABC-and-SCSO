@@ -1,0 +1,1364 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Thanh Hóa)",
+      "x": 105.5906633,
+      "y": 19.9442698,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khách sạn Cao Nguyễn",
+      "x": 105.8071019,
+      "y": 19.4497191,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Thanh Hoa Hotel",
+      "x": 105.776234,
+      "y": 19.7975041,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Sao Mai Hotel",
+      "x": 105.7732577,
+      "y": 19.8125368,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Khu nghỉ dưỡng Eureka Linh Trường",
+      "x": 105.9417116,
+      "y": 19.8566789,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Bảo Tàng Thanh Nhà Hồ",
+      "x": 105.6080729,
+      "y": 20.0747506,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 6,
+      "name": "Phuong Hong Guest Houses",
+      "x": 105.3766925,
+      "y": 19.898703,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Hoa Thuy Tien Hotel",
+      "x": 105.7787022,
+      "y": 19.8120035,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Long Nam Hotel",
+      "x": 105.7878539,
+      "y": 19.8195333,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Hoa Hong Hotel",
+      "x": 105.7712242,
+      "y": 19.8114686,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Khách sạn bộ Xây Dựng",
+      "x": 105.9019658,
+      "y": 19.7375545,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Phu Dong Hotel",
+      "x": 105.7678162,
+      "y": 19.8136779,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Hac Trang Hotel",
+      "x": 105.7773289,
+      "y": 19.8231063,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Muong Thanh Thanh Hoa Hotel",
+      "x": 105.7778439,
+      "y": 19.7825471,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Công Ty TNHH Thương Mại Và Du Lịch Ngân Hoa",
+      "x": 105.8992085,
+      "y": 19.7293139,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Khách Sạn Hoa Hồng 1",
+      "x": 105.9002492,
+      "y": 19.7332424,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Doanh Nghiệp Tư Nhân Khách Sạn Và Du Lịch Hoàng Long",
+      "x": 105.8988759,
+      "y": 19.731263,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Khách sạn Thuỳ Dương 3",
+      "x": 105.9004316,
+      "y": 19.7339695,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Thai Lan Hotel",
+      "x": 105.9000883,
+      "y": 19.7360498,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Son Thuy Motel",
+      "x": 105.8997128,
+      "y": 19.7361912,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Khách sạn Bắc Nam",
+      "x": 105.8997235,
+      "y": 19.7376959,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Huong Bien Hotel",
+      "x": 105.9007427,
+      "y": 19.7379887,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Cay Tre Guest House",
+      "x": 105.8987686,
+      "y": 19.7383927,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Hotel Mai Trang",
+      "x": 105.902116,
+      "y": 19.7385038,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Dai Lam Hotel",
+      "x": 105.4474235,
+      "y": 19.6678404,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 25,
+      "name": "Thanh Còi Hotel",
+      "x": 105.7850008,
+      "y": 19.4550278,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 26,
+      "name": "Puluong Retreat",
+      "x": 105.150184,
+      "y": 20.445167,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Nhà Long",
+      "x": 105.3808386,
+      "y": 20.3614243,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "ANH PHAT",
+      "x": 105.7326452,
+      "y": 19.3475173,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "Khách sạn Phú Cường",
+      "x": 105.3938316,
+      "y": 19.9196697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "KM 88",
+      "x": 104.6251947,
+      "y": 20.2990496,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Trong Dai",
+      "x": 105.593185,
+      "y": 20.0205571,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Nha Nghi",
+      "x": 105.776195,
+      "y": 19.7983317,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Nhà Nghỉ Hưng Thịnh",
+      "x": 105.7787834,
+      "y": 19.7622914,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Nha kach Z111",
+      "x": 105.7730972,
+      "y": 19.8224832,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 35,
+      "name": "TamThuy's Home",
+      "x": 105.7801057,
+      "y": 19.7954792,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Hương Giang",
+      "x": 105.77618,
+      "y": 19.442378,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Hoàng Thanh",
+      "x": 105.7780096,
+      "y": 19.4449778,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Thăng Long Hotel",
+      "x": 105.8574194,
+      "y": 20.0851809,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Nha nghi van xuan",
+      "x": 105.6433311,
+      "y": 19.6245345,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "Suối cá Cẩm Lương",
+      "x": 105.390441,
+      "y": 20.251958,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Nah Nghi",
+      "x": 105.1707921,
+      "y": 20.2947798,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 42,
+      "name": "Quang Duc Homestay & Restaurant",
+      "x": 105.5185392,
+      "y": 20.3331873,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 43,
+      "name": "Park",
+      "x": 105.7820253,
+      "y": 19.8095476,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Golden Hotel",
+      "x": 105.7842315,
+      "y": 19.4559066,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 45,
+      "name": "Central Hotel",
+      "x": 105.8038299,
+      "y": 19.8065046,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 46,
+      "name": "Nhà Niên ( Family)",
+      "x": 105.7493143,
+      "y": 19.8637128,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Thiên Đường Xứ Thanh",
+      "x": 105.9447972,
+      "y": 19.8668305,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 48,
+      "name": "Nhá Nghỉ Đức Sơn",
+      "x": 105.3773643,
+      "y": 20.0875326,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 49,
+      "name": "Khu bảo tồn thiên nhiên Pù Luông",
+      "x": 105.172682,
+      "y": 20.466527,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Cau Luong Dong",
+      "x": 105.4118914,
+      "y": 19.6319876,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 51,
+      "name": "Motel - Nha Nghi Anh Bang",
+      "x": 105.4115846,
+      "y": 19.6380501,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 52,
+      "name": "Mountain Viewpoint",
+      "x": 105.4749152,
+      "y": 19.6852366,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 53,
+      "name": "Nhà Nghi Ánh Tuyét",
+      "x": 105.1712853,
+      "y": 20.2944456,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 54,
+      "name": "F5 Motel",
+      "x": 105.778097,
+      "y": 19.778463,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 55,
+      "name": "amazing rice fields",
+      "x": 105.1255345,
+      "y": 20.4661348,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Hoai puluong Homestay",
+      "x": 105.2084517,
+      "y": 20.4630286,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 57,
+      "name": "Duy Hoa Hotel",
+      "x": 104.6288265,
+      "y": 20.2995644,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 58,
+      "name": "KS Mientay",
+      "x": 104.9462621,
+      "y": 20.2580097,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 59,
+      "name": "Cliffs and River View",
+      "x": 105.4810301,
+      "y": 20.2161897,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Kim Chung hotel",
+      "x": 105.7767923,
+      "y": 19.8066173,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 61,
+      "name": "Xuân Vū",
+      "x": 105.4367058,
+      "y": 19.6668672,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 62,
+      "name": "Pu Luong Eco Garden",
+      "x": 105.1202672,
+      "y": 20.4685172,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 63,
+      "name": "Exhibition Centre",
+      "x": 105.8006982,
+      "y": 19.8010532,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 64,
+      "name": "Nha Ngoai",
+      "x": 105.6371642,
+      "y": 20.1520873,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 65,
+      "name": "Nuong Yen",
+      "x": 105.6353987,
+      "y": 19.4924501,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 66,
+      "name": "Lach Nam",
+      "x": 105.9029124,
+      "y": 19.7388502,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 67,
+      "name": "nha nghi kim dong",
+      "x": 105.1914072,
+      "y": 20.2900247,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 68,
+      "name": "Vinpearl Hotel",
+      "x": 105.7778591,
+      "y": 19.810097,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 69,
+      "name": "Pu Luong Retreat",
+      "x": 105.1501605,
+      "y": 20.4444645,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 70,
+      "name": "Hotel",
+      "x": 105.2896918,
+      "y": 20.3011948,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 71,
+      "name": "Pù Luông Treehouse",
+      "x": 105.157116,
+      "y": 20.4476278,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 72,
+      "name": "Kho Muong Cave",
+      "x": 105.1379071,
+      "y": 20.4837573,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 73,
+      "name": "150k AC",
+      "x": 105.7758303,
+      "y": 19.8260383,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 74,
+      "name": "Nha Nghi 31",
+      "x": 105.7937812,
+      "y": 19.532116,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 75,
+      "name": "camelia hotel",
+      "x": 105.7746958,
+      "y": 19.7862025,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 76,
+      "name": "Camellia Hostel",
+      "x": 105.7748872,
+      "y": 19.7861527,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 77,
+      "name": "Lang Trech",
+      "x": 105.2025476,
+      "y": 20.2504113,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 78,
+      "name": "Ko Muong",
+      "x": 105.1315521,
+      "y": 20.4813809,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 79,
+      "name": "Tien Trang Beach",
+      "x": 105.8308778,
+      "y": 19.6447816,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 80,
+      "name": "Bien Hai Hoa",
+      "x": 105.807775,
+      "y": 19.4524782,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 81,
+      "name": "Puluong Jungle King Homestay",
+      "x": 105.2090092,
+      "y": 20.4624469,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 82,
+      "name": "Pu Luong Holiday",
+      "x": 105.2092246,
+      "y": 20.4622912,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 83,
+      "name": "Guesthouse 200'000 clean",
+      "x": 105.2229177,
+      "y": 20.351756,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 84,
+      "name": "Nah Nghi Anh Chien",
+      "x": 105.757043,
+      "y": 19.7470563,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 85,
+      "name": "terrasse viewpoint",
+      "x": 105.1140142,
+      "y": 20.4806248,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 86,
+      "name": "Nhà Nghỉ Hạnh Phúc",
+      "x": 105.7276753,
+      "y": 20.1468951,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 87,
+      "name": "Camellia Hotel",
+      "x": 105.7748195,
+      "y": 19.786195,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 88,
+      "name": "Nam Giao Altar",
+      "x": 105.6226818,
+      "y": 20.0467973,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 89,
+      "name": "La Thanh Outer Wall",
+      "x": 105.6177996,
+      "y": 20.0984471,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 90,
+      "name": "Khách Sạn Phương Đông",
+      "x": 105.8985572,
+      "y": 19.730622,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 91,
+      "name": "Làng mây tre đan Hoằng Thịnh",
+      "x": 105.8414391,
+      "y": 19.8249102,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 92,
+      "name": "Làng nghề dệt chiếu Nga Sơn",
+      "x": 105.970651,
+      "y": 20.0083366,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 93,
+      "name": "Làng làm bánh gai Tứ Trụ",
+      "x": 105.4618611,
+      "y": 19.9303328,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 94,
+      "name": "Làng nghề dệt nhiễu Hồng Đô",
+      "x": 105.6921165,
+      "y": 19.872504,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 95,
+      "name": "Làng hương Đông Khê",
+      "x": 105.8107687,
+      "y": 19.8843497,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 96,
+      "name": "Làng nghề đúc đồng Chè Đông",
+      "x": 105.6809232,
+      "y": 19.8513962,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 97,
+      "name": "Làng điêu khắc đá Nhồi",
+      "x": 105.7491163,
+      "y": 19.7957165,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 98,
+      "name": "Làng mộc Đạt Tài",
+      "x": 105.8861058,
+      "y": 19.8823242,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 99,
+      "name": "KS Tài nguyên Môi trường",
+      "x": 105.9041862,
+      "y": 19.7408888,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 100,
+      "name": "Hai An hotel",
+      "x": 105.7799806,
+      "y": 19.4497245,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 101,
+      "name": "khu di tích lịch sử Lam Kinh",
+      "x": 105.4035142,
+      "y": 19.9275606,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 102,
+      "name": "nhà ông Mai Văn Thuyết",
+      "x": 105.996459,
+      "y": 20.0350588,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 103,
+      "name": "Pu Luong Homestay & Tours",
+      "x": 105.2230223,
+      "y": 20.4650045,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 104,
+      "name": "Dai Viet Hotel",
+      "x": 105.7732935,
+      "y": 19.8120009,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 105,
+      "name": "Nha Nghi Khanh Linh",
+      "x": 104.6236344,
+      "y": 20.2985579,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 106,
+      "name": "Muong Xia Homestay, signposted from the road",
+      "x": 104.6269294,
+      "y": 20.2983216,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 107,
+      "name": "Pu Luong Aroma",
+      "x": 105.1531271,
+      "y": 20.4490304,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 108,
+      "name": "Pu Luong Home",
+      "x": 105.1495996,
+      "y": 20.4468606,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 109,
+      "name": "Bamboo boat",
+      "x": 105.2057577,
+      "y": 20.4065094,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 110,
+      "name": "Puluong Bocbondi Retreat",
+      "x": 105.1364898,
+      "y": 20.4557784,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 111,
+      "name": "Pu Luong Retreat",
+      "x": 105.1550971,
+      "y": 20.4471646,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 112,
+      "name": "Đình Hàm Hạ",
+      "x": 105.7065252,
+      "y": 19.8266245,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 113,
+      "name": "Nha Nghi Quang Trung",
+      "x": 104.8545721,
+      "y": 20.6060968,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 114,
+      "name": "Green Hills Homestay",
+      "x": 105.3572853,
+      "y": 20.2403121,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 115,
+      "name": "Big Bamboo Wather Wheels",
+      "x": 105.2108098,
+      "y": 20.3813461,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 116,
+      "name": "Thành Nhà Hồ",
+      "x": 105.6044464,
+      "y": 20.0780149,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 117,
+      "name": "Công viên Hội An",
+      "x": 105.7820724,
+      "y": 19.8097373,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 118,
+      "name": "Công viên Hoà Vang",
+      "x": 105.7820851,
+      "y": 19.7336237,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 119,
+      "name": "Công Viên Hòn Trống Mái",
+      "x": 105.8919152,
+      "y": 19.7267515,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 120,
+      "name": "Công viên cây xanh",
+      "x": 105.7720907,
+      "y": 19.8117056,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 121,
+      "name": "Le Loi Monument Park",
+      "x": 105.7761411,
+      "y": 19.807291,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 122,
+      "name": "Công viên trung tâm Sầm Sơn",
+      "x": 105.8991515,
+      "y": 19.7368059,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 123,
+      "name": "Lam Kinh Hotel",
+      "x": 105.7936509,
+      "y": 19.8066121,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 124,
+      "name": "Bảo tàng tỉnh Thanh Hóa",
+      "x": 105.7803866,
+      "y": 19.8151023,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 125,
+      "name": "FLC Luxury Hotel Sầm Sơn",
+      "x": 105.9185069,
+      "y": 19.763812,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 126,
+      "name": "FLC Grand Hotel Sầm Sơn",
+      "x": 105.9170539,
+      "y": 19.7646014,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 127,
+      "name": "Khách sạn Lê Lợi",
+      "x": 105.8992812,
+      "y": 19.7336527,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 128,
+      "name": "Nhà truyền thống huyện Quảng Xương",
+      "x": 105.7846066,
+      "y": 19.7344156,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 129,
+      "name": "Công viên Phủ Quảng",
+      "x": 105.619773,
+      "y": 20.0532727,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 130,
+      "name": "Công viên Bố Vệ",
+      "x": 105.7845909,
+      "y": 19.7818888,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 131,
+      "name": "Công viên Quảng Xá",
+      "x": 105.7807289,
+      "y": 19.7827332,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 132,
+      "name": "Nhà khách Trường Đại học Hồng Đức",
+      "x": 105.7810382,
+      "y": 19.7666722,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 133,
+      "name": "Khách sạn Đường sắt Sầm Sơn",
+      "x": 105.8982725,
+      "y": 19.7382916,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 134,
+      "name": "Khách sạn Bộ Công Thương",
+      "x": 105.9004573,
+      "y": 19.7361999,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 135,
+      "name": "Ma Riverside Homestay",
+      "x": 105.3112156,
+      "y": 19.8803185,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    }
+  ]
+}

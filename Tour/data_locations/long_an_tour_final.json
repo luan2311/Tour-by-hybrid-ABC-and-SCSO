@@ -1,0 +1,734 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Long An)",
+      "x": 106.3395846,
+      "y": 10.690006,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Massage Đại Ngọc Xông Hơi Xoa Bóp",
+      "x": 106.3899219,
+      "y": 10.5446799,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Nhà Trọ Xóm Vườn",
+      "x": 106.4273784,
+      "y": 10.53119,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Nhà Nghỉ Như Ý",
+      "x": 106.3874232,
+      "y": 10.5449924,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà Trọ Hồng Thủy",
+      "x": 106.3872698,
+      "y": 10.5449082,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Nhà Trọ 69 Bình Dân 24/24",
+      "x": 106.4232155,
+      "y": 10.5301902,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Hotel Quỳnh Anh",
+      "x": 106.4142275,
+      "y": 10.5349867,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Ngọc Sương 3",
+      "x": 106.4059385,
+      "y": 10.5372459,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Nhà Trọ Hoài Trang",
+      "x": 106.390346,
+      "y": 10.5445961,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Sao Mai",
+      "x": 106.1809772,
+      "y": 10.6581915,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Euvipharm Pharmaceutical J.S.C",
+      "x": 106.4917898,
+      "y": 10.7967892,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Tra My Nha Nghi",
+      "x": 106.3965618,
+      "y": 10.5466372,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Nhà Ngoại Riô",
+      "x": 106.6733364,
+      "y": 10.6327743,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "NHÀ Phụt Thảo",
+      "x": 105.9663057,
+      "y": 10.623109,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Khu A Hậu nghĩa",
+      "x": 106.3912139,
+      "y": 10.8977861,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Hòa Khánh Đông",
+      "x": 106.4014433,
+      "y": 10.8759072,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Hòa Khánh Tây",
+      "x": 106.3997851,
+      "y": 10.8758408,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Hòa Khánh Nam",
+      "x": 106.4168393,
+      "y": 10.8487302,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "THÀNH PHỐ TÂN AN",
+      "x": 106.405184,
+      "y": 10.5457337,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "ĐƯỜNG CẤM",
+      "x": 106.0457871,
+      "y": 10.6085712,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Nhà Vũ Đức Hoà",
+      "x": 106.4829677,
+      "y": 10.8668806,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Nhà Nghỉ",
+      "x": 106.4053346,
+      "y": 10.8980222,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Lưu Luyến 180k máy lạnh 120k máy quạt",
+      "x": 106.4002975,
+      "y": 10.5351942,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Cống Rạch Đào",
+      "x": 106.3932627,
+      "y": 10.5981429,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Công viên thập cẩm effen",
+      "x": 106.4616575,
+      "y": 10.9008132,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Nha nghi khoi nguyen",
+      "x": 106.4880167,
+      "y": 10.6242333,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 26,
+      "name": "KHÁCH SẠN RUBY",
+      "x": 106.4993744,
+      "y": 10.6398792,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Nha Nghi",
+      "x": 106.0489102,
+      "y": 10.6021476,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "Công viên Mũi Dùi",
+      "x": 106.3083158,
+      "y": 10.8949283,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "Trung Tâm Văn Hóa",
+      "x": 106.3978273,
+      "y": 10.8965914,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
+      "x": 106.3991094,
+      "y": 10.8950032,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "đất c Phương",
+      "x": 106.6432797,
+      "y": 10.6265838,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 32,
+      "name": "River Viewpoint",
+      "x": 106.6891775,
+      "y": 10.62489,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 33,
+      "name": "Sân bóng đá Hồng Nguyên Phát",
+      "x": 106.6830286,
+      "y": 10.5370779,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "Tượng đài Chiến thắng Long An",
+      "x": 106.4174221,
+      "y": 10.5594009,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Căn cứ Tỉnh uỷ Long An",
+      "x": 106.2208265,
+      "y": 10.812976,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Đền Thờ Nguyễn Hữu Thọ",
+      "x": 106.4864156,
+      "y": 10.6441263,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 37,
+      "name": "7 wonders",
+      "x": 106.4621868,
+      "y": 10.9003903,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 38,
+      "name": "Công viên phường Long An",
+      "x": 106.4145405,
+      "y": 10.533171,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 39,
+      "name": "Ngã tư Đức Hòa",
+      "x": 106.4571306,
+      "y": 10.823892,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 40,
+      "name": "Công viên 30 Tháng 4",
+      "x": 105.9379221,
+      "y": 10.7772413,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Công viên Văn hóa Huyện Cần Đước",
+      "x": 106.6043157,
+      "y": 10.5069598,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 42,
+      "name": "Công viên thị trấn",
+      "x": 106.6029843,
+      "y": 10.5064685,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 43,
+      "name": "Công viên Rạch Kiến",
+      "x": 106.5886622,
+      "y": 10.5854408,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Công viên Ao Quan",
+      "x": 106.4182847,
+      "y": 10.5379954,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Công viên Phường 5",
+      "x": 106.4143328,
+      "y": 10.5468272,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 46,
+      "name": "Công viên Võ Văn Tần",
+      "x": 106.4574911,
+      "y": 10.8251237,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 47,
+      "name": "Công viên Tượng đài Nghĩa sĩ Cần Giuộc",
+      "x": 106.6710873,
+      "y": 10.6079739,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 48,
+      "name": "Công viên Bàu Sậy",
+      "x": 105.7795522,
+      "y": 10.8921746,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 49,
+      "name": "Công viên Tân Trụ",
+      "x": 106.5067829,
+      "y": 10.5141006,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Trung tâm Tổ chức Hội nghị tỉnh Tây Ninh",
+      "x": 106.4134903,
+      "y": 10.5414887,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Công viên Văn hóa Võ Tấn Đồ",
+      "x": 106.3987152,
+      "y": 10.8950729,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Công viên Bến Đá",
+      "x": 106.4775789,
+      "y": 10.6386555,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 53,
+      "name": "Công viên 30 tháng 3",
+      "x": 105.7869365,
+      "y": 10.8912535,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "Công viên Trần Thị Viết",
+      "x": 105.7806359,
+      "y": 10.8899747,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Công viên Trần Thị Viết",
+      "x": 105.7863359,
+      "y": 10.8865119,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Công viên Trần Thị Viết",
+      "x": 105.7970437,
+      "y": 10.8800719,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 57,
+      "name": "Công viên Trần Thị Viết",
+      "x": 105.7910825,
+      "y": 10.8836563,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 58,
+      "name": "Công viên Phường 2",
+      "x": 106.4119587,
+      "y": 10.542211,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Nhà trăm cột",
+      "x": 106.6914169,
+      "y": 10.4826627,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Công viên Nguyễn Thị Bảy",
+      "x": 106.6707603,
+      "y": 10.6064263,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Căn cứ Xứ ủy Nam Bộ",
+      "x": 105.9059661,
+      "y": 10.6365071,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 62,
+      "name": "Công viên Bạch Đằng",
+      "x": 105.932925,
+      "y": 10.7800955,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 63,
+      "name": "Khu Di tích Núi Đất",
+      "x": 105.9388483,
+      "y": 10.7696122,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 64,
+      "name": "Căn cứ Xứ uỷ Nam Bộ",
+      "x": 105.9060065,
+      "y": 10.6363762,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 65,
+      "name": "Đồn Long Khốt",
+      "x": 105.8391487,
+      "y": 10.9212404,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 66,
+      "name": "Khu di tích lịch sử Vàm Nhựt Tảo",
+      "x": 106.5173607,
+      "y": 10.5611774,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Dinh Quận Đức Hoà",
+      "x": 106.4570692,
+      "y": 10.8243055,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "BeauChamp Villa",
+      "x": 106.3257199,
+      "y": 10.5814029,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 69,
+      "name": "Happyland",
+      "x": 106.4590716,
+      "y": 10.6430231,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Vườn thú Mỹ Quỳnh",
+      "x": 106.4333873,
+      "y": 10.9486325,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 17.0
+    },
+    {
+      "id": 71,
+      "name": "Khu vui chơi Vân Lại Viên",
+      "x": 106.458766,
+      "y": 10.662897,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 72,
+      "name": "Công viên Gò Đen (Chợ cũ)",
+      "x": 106.5344246,
+      "y": 10.6396704,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

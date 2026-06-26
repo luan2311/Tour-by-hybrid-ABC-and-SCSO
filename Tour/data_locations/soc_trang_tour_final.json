@@ -1,0 +1,324 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Sóc Trăng)",
+      "x": 105.974283,
+      "y": 9.5643803,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khách sạn Khánh Hưng",
+      "x": 105.9727503,
+      "y": 9.5996002,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Le Phong",
+      "x": 105.9759079,
+      "y": 9.5887822,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Lan Anh",
+      "x": 105.9643973,
+      "y": 9.5957528,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Tin Hoa",
+      "x": 105.971718,
+      "y": 9.6028025,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Tai Seng",
+      "x": 105.9866718,
+      "y": 9.6238243,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Floating market",
+      "x": 105.5893164,
+      "y": 9.5576931,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Du lịch Sinh thái Mỏ Ó",
+      "x": 106.182567,
+      "y": 9.4383435,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 8,
+      "name": "Chợ Nổi Ngã Năm",
+      "x": 105.597209,
+      "y": 9.5663969,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 9,
+      "name": "Tan Phat's Guesthouse",
+      "x": 105.9944074,
+      "y": 9.5983999,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Song hỷ",
+      "x": 105.9867591,
+      "y": 9.3214603,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Hau or Bassac River Viewpoint",
+      "x": 106.0787184,
+      "y": 9.7614942,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Queen hotel",
+      "x": 106.1502014,
+      "y": 9.6642471,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Nghìn Lẻ Một Đêm",
+      "x": 106.1516843,
+      "y": 9.6658263,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Bat",
+      "x": 105.9725466,
+      "y": 9.5781765,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Nha nghi TAN HUNG THINH",
+      "x": 106.2012565,
+      "y": 9.5226132,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Nhà nghỉ Côn Sơn",
+      "x": 106.2006357,
+      "y": 9.5219168,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Ben Hotel",
+      "x": 106.1934611,
+      "y": 9.5174911,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Hồ nước ngọt",
+      "x": 105.9731633,
+      "y": 9.6130516,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "Khu văn hóa Hồ nước ngọt",
+      "x": 105.972544,
+      "y": 9.6123458,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Bảo tàng tỉnh Sóc Trăng",
+      "x": 105.9701132,
+      "y": 9.6123608,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Công viên Bạch Đằng",
+      "x": 105.972575,
+      "y": 9.601072,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Hoa viên 2",
+      "x": 105.9730998,
+      "y": 9.6000566,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Quê Hương hotel",
+      "x": 105.9711827,
+      "y": 9.6008519,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Công viên Phú Lộc",
+      "x": 105.7451073,
+      "y": 9.4289237,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Tin Hoa Hotel",
+      "x": 105.9716719,
+      "y": 9.6028435,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 26,
+      "name": "Đài tưởng niệm Liệt sĩ",
+      "x": 105.9694949,
+      "y": 9.4305928,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Quảng trường Ba Mươi Tháng Tư",
+      "x": 105.9730422,
+      "y": 9.6027036,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Chùa Mahatup វត្ត​សេរី​តេ​ជោ​មហា​ទប់",
+      "x": 105.9724863,
+      "y": 9.5789362,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Công viên Tượng đài Chiến thắng",
+      "x": 105.5985159,
+      "y": 9.5655473,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "Chùa Sê Rây Cro Săng",
+      "x": 106.0002793,
+      "y": 9.3286893,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "Mai Anh Garden",
+      "x": 105.96929,
+      "y": 9.5929932,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    }
+  ]
+}

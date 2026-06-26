@@ -1,0 +1,3484 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Thừa Thiên Huế)",
+      "x": 107.6365015,
+      "y": 16.4318322,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Hue Backpackers",
+      "x": 107.5941586,
+      "y": 16.469621,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Hong Thien 2 hotel",
+      "x": 107.5960838,
+      "y": 16.4691326,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Tran Ly",
+      "x": 107.5945042,
+      "y": 16.4704922,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Pilgrimage Village",
+      "x": 107.5794609,
+      "y": 16.4250786,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Thái Sơn",
+      "x": 107.600457,
+      "y": 16.4616919,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Đèo Hải Vân",
+      "x": 108.1307217,
+      "y": 16.1874495,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Gold 2 Hotel",
+      "x": 107.593624,
+      "y": 16.4647734,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Camellia",
+      "x": 107.5949681,
+      "y": 16.4652432,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Lang Co Beach Resort",
+      "x": 108.0767222,
+      "y": 16.2464007,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Mi Mi Hotel",
+      "x": 108.0800001,
+      "y": 16.2380211,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Lang Co Post Office",
+      "x": 108.0816339,
+      "y": 16.2364307,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Lang Co Resort",
+      "x": 108.08118,
+      "y": 16.2388761,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Thanh Tam Hotel",
+      "x": 108.0773874,
+      "y": 16.2450977,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Mai Nga Hotel",
+      "x": 108.0780151,
+      "y": 16.2416612,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Charmpa Hotel",
+      "x": 108.079898,
+      "y": 16.2382568,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Nirvana Spa & Resort",
+      "x": 108.0543828,
+      "y": 16.2804817,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Nguyen Hue",
+      "x": 107.5910025,
+      "y": 16.4579973,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Huenino Hotel",
+      "x": 107.5955971,
+      "y": 16.4710693,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Suoi Voi",
+      "x": 107.9893274,
+      "y": 16.2421202,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Century Riverside Hotel",
+      "x": 107.593545,
+      "y": 16.4705358,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Imperial",
+      "x": 107.5917583,
+      "y": 16.4660129,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Thang Long",
+      "x": 107.5931446,
+      "y": 16.4647719,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Gem",
+      "x": 107.5933243,
+      "y": 16.4650355,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Hanh Dat",
+      "x": 107.6004428,
+      "y": 16.4727268,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 25,
+      "name": "Tử Cấm Thành",
+      "x": 107.577755,
+      "y": 16.4694914,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Binh Duong 1",
+      "x": 107.592743,
+      "y": 16.464486,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Festival",
+      "x": 107.591433,
+      "y": 16.460492,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "Phu An",
+      "x": 107.5932199,
+      "y": 16.4651701,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "Duy Tan",
+      "x": 107.592072,
+      "y": 16.465141,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Canary Boutique Hotel",
+      "x": 107.5974083,
+      "y": 16.4715538,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Holiday Diamond Hotel",
+      "x": 107.5954258,
+      "y": 16.4714494,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Vina Hotel Hue",
+      "x": 107.5973016,
+      "y": 16.4714312,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Thanh An",
+      "x": 107.589712,
+      "y": 16.463126,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Hong Thien 1 Hotel",
+      "x": 107.5963379,
+      "y": 16.4692111,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 35,
+      "name": "Hotel Mi Ni",
+      "x": 108.0808369,
+      "y": 16.23692,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 36,
+      "name": "Cherish Hotel",
+      "x": 107.5948295,
+      "y": 16.4644442,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Khe Sanh Homestay",
+      "x": 107.5976493,
+      "y": 16.4712388,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Jade Hotel",
+      "x": 107.593736,
+      "y": 16.4646678,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Guesthouse B&B",
+      "x": 107.5932735,
+      "y": 16.464793,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "Bach Ma National Park",
+      "x": 107.8533926,
+      "y": 16.2157265,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "hue serene palace hotel",
+      "x": 107.5972846,
+      "y": 16.4703151,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 42,
+      "name": "Thai Binh 2",
+      "x": 107.5907885,
+      "y": 16.4656206,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 43,
+      "name": "Nhat Le Hotel",
+      "x": 107.5911108,
+      "y": 16.4648397,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 44,
+      "name": "Cozy Hue Hotel",
+      "x": 107.5968544,
+      "y": 16.469913,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 45,
+      "name": "Jade Hotel",
+      "x": 107.5935062,
+      "y": 16.4645423,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 46,
+      "name": "Vọng cảnh",
+      "x": 107.5940084,
+      "y": 16.4645471,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Charming Hotel",
+      "x": 107.5954077,
+      "y": 16.4679947,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 48,
+      "name": "Charming Hotel",
+      "x": 107.5967146,
+      "y": 16.4684097,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 49,
+      "name": "Khach San do Thanh",
+      "x": 107.2315224,
+      "y": 16.2740713,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 50,
+      "name": "Moonlight Hotel",
+      "x": 107.5940231,
+      "y": 16.4695597,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 51,
+      "name": "Hong Thien Backpackers Hotel",
+      "x": 107.5960492,
+      "y": 16.469176,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 52,
+      "name": "Hotel La Perle",
+      "x": 107.5972255,
+      "y": 16.4706787,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 53,
+      "name": "Jasmine",
+      "x": 107.5947806,
+      "y": 16.4702404,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 54,
+      "name": "Serene Shining Hotel",
+      "x": 107.5980074,
+      "y": 16.4717426,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 55,
+      "name": "Huong Giang Hotel Resort & Spa",
+      "x": 107.5942339,
+      "y": 16.471645,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 56,
+      "name": "Nhu Phu Hotel",
+      "x": 107.5950299,
+      "y": 16.469815,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 57,
+      "name": "Canary Boutique Hotel",
+      "x": 107.5980188,
+      "y": 16.4716206,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 58,
+      "name": "Tượng đài Quan Thế Âm Bồ Tát",
+      "x": 107.5841879,
+      "y": 16.3920792,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Volga Hotel",
+      "x": 107.5948233,
+      "y": 16.4641908,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 60,
+      "name": "Sunny B Hotel",
+      "x": 107.5926544,
+      "y": 16.4645542,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 61,
+      "name": "charming riverside",
+      "x": 107.5951504,
+      "y": 16.4748443,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 62,
+      "name": "Tre Xanh **",
+      "x": 107.5943077,
+      "y": 16.4638576,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 63,
+      "name": "Khách sạn Nhà hàng tiệc cưới Trúc Xanh",
+      "x": 107.5578614,
+      "y": 16.4569977,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 64,
+      "name": "Nhà Nghỉ Glenda",
+      "x": 107.5970671,
+      "y": 16.4683593,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 65,
+      "name": "Hotel La Perle",
+      "x": 107.5968914,
+      "y": 16.4699834,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 66,
+      "name": "Thua Thien Hue Museum of History and Revolution",
+      "x": 107.582474,
+      "y": 16.4513369,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Điêm Phùng Thį",
+      "x": 107.5842155,
+      "y": 16.4578346,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Casablanca Hotel",
+      "x": 107.5975783,
+      "y": 16.4710626,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 69,
+      "name": "Greatest Football Field #bor",
+      "x": 107.8633724,
+      "y": 16.2754322,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Vietnam War Bunkers",
+      "x": 107.5641133,
+      "y": 16.4279817,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 71,
+      "name": "Con Cua Nha Nghi",
+      "x": 108.0813613,
+      "y": 16.2361323,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 72,
+      "name": "nhà Na",
+      "x": 107.6015127,
+      "y": 16.5070861,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 73,
+      "name": "Nha nghi",
+      "x": 107.7237032,
+      "y": 16.3708393,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 74,
+      "name": "Nhat Le Hotel",
+      "x": 107.5926369,
+      "y": 16.4641867,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 75,
+      "name": "Fishing Village",
+      "x": 107.8155441,
+      "y": 16.2903668,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 76,
+      "name": "Hoang Cuc Motel",
+      "x": 107.86342,
+      "y": 16.2738822,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 77,
+      "name": "Hanh Ni",
+      "x": 107.7035397,
+      "y": 16.3881371,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 78,
+      "name": "Ngoc Dinh",
+      "x": 108.0048823,
+      "y": 16.3114967,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 79,
+      "name": "Thai Binh",
+      "x": 108.0050654,
+      "y": 16.3118298,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 80,
+      "name": "Pha Tam Giang",
+      "x": 107.5061788,
+      "y": 16.6275547,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 81,
+      "name": "The Times Hotel",
+      "x": 107.5968038,
+      "y": 16.4690384,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 82,
+      "name": "Nhà Nghỉ Ánh Nguyên",
+      "x": 108.0755142,
+      "y": 16.2441861,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 83,
+      "name": "Vina Center Hotel",
+      "x": 107.5957532,
+      "y": 16.4720038,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 84,
+      "name": "Nhà Nghi Phuong Thao",
+      "x": 107.543333,
+      "y": 16.4876695,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 85,
+      "name": "Public beach",
+      "x": 108.075414,
+      "y": 16.2497715,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 86,
+      "name": "Duc Tai Guesthouse",
+      "x": 107.5885643,
+      "y": 16.4617863,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 87,
+      "name": "Binh An",
+      "x": 108.0042512,
+      "y": 16.3111747,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 88,
+      "name": "Thanh An 3 Guesthouse",
+      "x": 107.5879571,
+      "y": 16.4608029,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 89,
+      "name": "Fasting Palace",
+      "x": 107.5812564,
+      "y": 16.4355063,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 90,
+      "name": "Ngoc Hung",
+      "x": 107.5957727,
+      "y": 16.4690829,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 91,
+      "name": "Shark Homestay",
+      "x": 107.5964501,
+      "y": 16.4705277,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 92,
+      "name": "Tam Tinh Vien homestay",
+      "x": 107.5290069,
+      "y": 16.451293,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 93,
+      "name": "Tam Giang Lagoon",
+      "x": 107.876348,
+      "y": 16.3733828,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 94,
+      "name": "Lăng Cô",
+      "x": 108.0928331,
+      "y": 16.2252074,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 95,
+      "name": "very nice guest house",
+      "x": 107.7907576,
+      "y": 16.4269059,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 96,
+      "name": "Nhà Tôn Thất Quyền (Bạn Cấp 3)",
+      "x": 107.599111,
+      "y": 16.4745331,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 97,
+      "name": "Nhà C Trần Hoài Nhi",
+      "x": 107.5771025,
+      "y": 16.479319,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 98,
+      "name": "Nhà Gia Huân (Bạn Cấp 3)",
+      "x": 107.5958028,
+      "y": 16.476894,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 99,
+      "name": "Phong Lan Guesthouse",
+      "x": 107.5942259,
+      "y": 16.4701157,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 100,
+      "name": "Kinh Do",
+      "x": 107.5953464,
+      "y": 16.4686966,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 101,
+      "name": "Kinh Do",
+      "x": 107.5951323,
+      "y": 16.4682934,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 102,
+      "name": "Viewpoint of Perfume River",
+      "x": 107.5637682,
+      "y": 16.4277921,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 103,
+      "name": "Thanh Quang",
+      "x": 107.2362087,
+      "y": 16.2681247,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 104,
+      "name": "Cuoc Song Moi Homestay",
+      "x": 107.5967794,
+      "y": 16.4704096,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 105,
+      "name": "ngoc binh",
+      "x": 107.5927428,
+      "y": 16.4643603,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 106,
+      "name": "Hoàng Thành",
+      "x": 107.5781266,
+      "y": 16.4689726,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.5,
+      "close": 17.5
+    },
+    {
+      "id": 107,
+      "name": "Kha Hotel",
+      "x": 107.5951358,
+      "y": 16.4692429,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 108,
+      "name": "Sunshine Hostel Hue",
+      "x": 107.5965791,
+      "y": 16.4705074,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 109,
+      "name": "Phá Tam Giang",
+      "x": 107.5600626,
+      "y": 16.589672,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 110,
+      "name": "Tomb of Thieu Tri",
+      "x": 107.5720201,
+      "y": 16.4165338,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 111,
+      "name": "Bac Khuyet Dai",
+      "x": 107.5758125,
+      "y": 16.4719956,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 112,
+      "name": "Ngoc Dich Lake",
+      "x": 107.5785799,
+      "y": 16.4717674,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 113,
+      "name": "Garden Viewpoint",
+      "x": 107.5789988,
+      "y": 16.4723105,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 114,
+      "name": "Viewpoint",
+      "x": 107.578802,
+      "y": 16.4717888,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 115,
+      "name": "Ritual Area",
+      "x": 107.5661083,
+      "y": 16.4325503,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 116,
+      "name": "Boi Lang",
+      "x": 107.5666428,
+      "y": 16.4342482,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 117,
+      "name": "Large Lake",
+      "x": 107.629386,
+      "y": 16.4597894,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 118,
+      "name": "Thanh Thuy Chanh Communal House",
+      "x": 107.6380724,
+      "y": 16.4593194,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 119,
+      "name": "Thanh Thuy Clanh Village",
+      "x": 107.6398038,
+      "y": 16.4612011,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 120,
+      "name": "Temple of Literature",
+      "x": 107.6384638,
+      "y": 16.4622875,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 121,
+      "name": "Tomb of Emperor Tu Duc",
+      "x": 107.5647017,
+      "y": 16.433089,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 122,
+      "name": "Live Show",
+      "x": 107.5669146,
+      "y": 16.4327375,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 123,
+      "name": "Tran Family's Ancestral House",
+      "x": 107.6393181,
+      "y": 16.4602081,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 124,
+      "name": "Quoc Hoc",
+      "x": 107.5825343,
+      "y": 16.4609446,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 125,
+      "name": "Song O Lau",
+      "x": 107.5022434,
+      "y": 16.6140454,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 126,
+      "name": "Bandstand Viewpoint",
+      "x": 107.5902485,
+      "y": 16.4740144,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 127,
+      "name": "Local Produce Market",
+      "x": 107.5902495,
+      "y": 16.4804395,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 128,
+      "name": "Lady Buddha Statue",
+      "x": 107.5925789,
+      "y": 16.4791825,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 129,
+      "name": "Cau Tam Giang",
+      "x": 107.5885002,
+      "y": 16.5821907,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 130,
+      "name": "Viewpoint",
+      "x": 107.4556429,
+      "y": 16.6587479,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 131,
+      "name": "Cầu Vĩ Dạ",
+      "x": 107.5997497,
+      "y": 16.4714657,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 132,
+      "name": "Lady Buddha",
+      "x": 107.634477,
+      "y": 16.4925827,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 133,
+      "name": "To Quoc Ghi Cong",
+      "x": 107.6419051,
+      "y": 16.4725391,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 134,
+      "name": "Cau Thuy Van",
+      "x": 107.6040878,
+      "y": 16.4824922,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 135,
+      "name": "Cau Van Duong",
+      "x": 107.6078971,
+      "y": 16.4741464,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 136,
+      "name": "Cau Chau Son",
+      "x": 107.6536678,
+      "y": 16.4183309,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 137,
+      "name": "Fish Farm",
+      "x": 107.6041023,
+      "y": 16.4822429,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 138,
+      "name": "Street",
+      "x": 107.6514235,
+      "y": 16.4182326,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 139,
+      "name": "Fish Farm",
+      "x": 107.6044004,
+      "y": 16.4824587,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 140,
+      "name": "Rice Fields",
+      "x": 107.6650262,
+      "y": 16.4991768,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 141,
+      "name": "Rice Fields",
+      "x": 107.6489038,
+      "y": 16.4926309,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 142,
+      "name": "Rice Fields",
+      "x": 107.6475598,
+      "y": 16.4378256,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 143,
+      "name": "Ibiza Guest House",
+      "x": 107.5967069,
+      "y": 16.4687891,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 144,
+      "name": "Home Hotel",
+      "x": 107.5952904,
+      "y": 16.472055,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 145,
+      "name": "Villa Louise",
+      "x": 107.6771465,
+      "y": 16.5454505,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 146,
+      "name": "Thanh An 2 Guesthouse",
+      "x": 107.5888263,
+      "y": 16.4615161,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 147,
+      "name": "Yen Hoang Anh Hotel",
+      "x": 108.075719,
+      "y": 16.2438038,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 148,
+      "name": "Rock Park Trail",
+      "x": 107.8641758,
+      "y": 16.1941134,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 149,
+      "name": "Nhà Nghí Ánh Xuân",
+      "x": 107.5882636,
+      "y": 16.4610798,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 150,
+      "name": "EcoLodge",
+      "x": 107.5341492,
+      "y": 16.438267,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 151,
+      "name": "Lúm Đồng Tiền",
+      "x": 107.5881174,
+      "y": 16.4610555,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 152,
+      "name": "Nhà Nghỉ Thiên Thuỷ Motel",
+      "x": 107.6771219,
+      "y": 16.4085226,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 153,
+      "name": "Free empty beach, no fees",
+      "x": 108.0814036,
+      "y": 16.2404298,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 154,
+      "name": "Hong Ha Homestay Entrance",
+      "x": 107.3419824,
+      "y": 16.2998669,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 155,
+      "name": "Amazing view of lagoon and mountains with boats",
+      "x": 108.0541397,
+      "y": 16.2629318,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 156,
+      "name": "Bamboo boats and bushes in lagoon",
+      "x": 108.0777739,
+      "y": 16.2387701,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 157,
+      "name": "Homeland Hotel",
+      "x": 107.596909,
+      "y": 16.469697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 158,
+      "name": "Than Thien - Friendly Hotel",
+      "x": 107.5953917,
+      "y": 16.4720275,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 159,
+      "name": "Van Hoi Pass",
+      "x": 108.1158303,
+      "y": 16.2001841,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 160,
+      "name": "EMM Hotel Hue",
+      "x": 107.5915002,
+      "y": 16.4597272,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 161,
+      "name": "Royal Crest Hotel",
+      "x": 107.5959418,
+      "y": 16.4756542,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 162,
+      "name": "Villa Hue Hotel",
+      "x": 107.5955267,
+      "y": 16.4675278,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 163,
+      "name": "Gardenia Hue Hotel",
+      "x": 107.5962769,
+      "y": 16.4715148,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 164,
+      "name": "Beaulieu Boutique Hotel",
+      "x": 107.5947639,
+      "y": 16.4693459,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 165,
+      "name": "Khai Dinh",
+      "x": 107.5902801,
+      "y": 16.3989537,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.0,
+      "close": 17.5
+    },
+    {
+      "id": 166,
+      "name": "Tam giang lagoon",
+      "x": 107.5049657,
+      "y": 16.6205278,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 167,
+      "name": "Giant Budist Bell",
+      "x": 107.8583415,
+      "y": 16.199355,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 168,
+      "name": "Kim’s Homestay new address",
+      "x": 107.5691639,
+      "y": 16.4546879,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 169,
+      "name": "Sunshine 3 hostel",
+      "x": 107.5962223,
+      "y": 16.4695939,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 170,
+      "name": "Hong Thien Ruby Hotel",
+      "x": 107.596362,
+      "y": 16.469426,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 171,
+      "name": "Hue Four Seasons Hotel NEW",
+      "x": 107.5964372,
+      "y": 16.4722916,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 172,
+      "name": "Hoa Cuc Xanh Mini Hotel",
+      "x": 107.5877886,
+      "y": 16.4607128,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 173,
+      "name": "Candy Inn Hue",
+      "x": 107.5975706,
+      "y": 16.4687027,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 174,
+      "name": "Nhanghi Sô 2",
+      "x": 108.0742759,
+      "y": 16.2461436,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 175,
+      "name": "Scarlett Boutique Hotel",
+      "x": 107.5947333,
+      "y": 16.4671455,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 176,
+      "name": "The Scarlett Boutique Hotel",
+      "x": 107.5950413,
+      "y": 16.4668921,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 177,
+      "name": "Hương Danh Homestay",
+      "x": 107.3816507,
+      "y": 16.1039866,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 178,
+      "name": "Duc Anh",
+      "x": 107.2375725,
+      "y": 16.2664171,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 179,
+      "name": "Hue Melody Hotel (real location)",
+      "x": 107.5959213,
+      "y": 16.4690766,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 180,
+      "name": "Duong No Village",
+      "x": 107.5989597,
+      "y": 16.5128827,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 181,
+      "name": "Diep Huong",
+      "x": 107.8995343,
+      "y": 16.3452528,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 182,
+      "name": "Thanh Duten",
+      "x": 107.4064039,
+      "y": 16.4944849,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 183,
+      "name": "Thanh Duyen",
+      "x": 107.3868929,
+      "y": 16.4940716,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 184,
+      "name": "Abandoned hut",
+      "x": 107.5022212,
+      "y": 16.0363032,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 185,
+      "name": "Chez Mme. Loan",
+      "x": 107.5373636,
+      "y": 16.4375687,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 186,
+      "name": "Flora Hotel",
+      "x": 107.5962367,
+      "y": 16.471368,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 187,
+      "name": "Ben Homestay",
+      "x": 107.5962842,
+      "y": 16.469707,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 188,
+      "name": "Midtown Hotel",
+      "x": 107.5954601,
+      "y": 16.4683507,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 189,
+      "name": "Eldora",
+      "x": 107.5945502,
+      "y": 16.4648595,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 190,
+      "name": "Nightmarket",
+      "x": 107.599089,
+      "y": 16.4616028,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 191,
+      "name": "Idéal hôtel",
+      "x": 107.5946832,
+      "y": 16.4686664,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 192,
+      "name": "Museum of Nguyen Dynasty Commissioned Porcelain",
+      "x": 107.5819012,
+      "y": 16.4763946,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 193,
+      "name": "Great Lotus pictures",
+      "x": 107.573759,
+      "y": 16.4646568,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 194,
+      "name": "Lookout tower",
+      "x": 107.6289277,
+      "y": 16.5668757,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 195,
+      "name": "Nhât lê hotel",
+      "x": 107.5927908,
+      "y": 16.4645123,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 196,
+      "name": "Dam Chuon (Chuon Lake)",
+      "x": 107.6382546,
+      "y": 16.5226488,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 197,
+      "name": "Chin Ham Historical Relics and Bunkers",
+      "x": 107.6058662,
+      "y": 16.4155449,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 198,
+      "name": "Great Sunset Viewpoint",
+      "x": 107.5947152,
+      "y": 16.4415968,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 199,
+      "name": "Hồ Sơn Thọ",
+      "x": 107.5882024,
+      "y": 16.3515757,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 200,
+      "name": "Tunnel Through the Hai Van Mountains",
+      "x": 107.4647682,
+      "y": 16.1015752,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 201,
+      "name": "Tunnel Through the Hai Van Mountains",
+      "x": 107.4410662,
+      "y": 16.1056626,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 202,
+      "name": "This is a Ford, Not a Bridge!!!",
+      "x": 107.2160689,
+      "y": 16.2754514,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 203,
+      "name": "End of the Road?",
+      "x": 108.0870258,
+      "y": 16.1943855,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 204,
+      "name": "Highest Point of the Hai Van Road",
+      "x": 108.0856529,
+      "y": 16.1825575,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 205,
+      "name": "Villa Hue Hotel",
+      "x": 107.5960774,
+      "y": 16.4650472,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 206,
+      "name": "Jade Scene Hotel",
+      "x": 107.5968967,
+      "y": 16.4695305,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 207,
+      "name": "Làng mây tre đan Bao La",
+      "x": 107.4709349,
+      "y": 16.5394551,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 208,
+      "name": "Đúc đồng Dương Xuân",
+      "x": 107.5632941,
+      "y": 16.4532498,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 209,
+      "name": "Làng tránh Sình",
+      "x": 107.5774757,
+      "y": 16.5217578,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 210,
+      "name": "Làng rèn Hiền Lương",
+      "x": 107.4691259,
+      "y": 16.5582703,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 211,
+      "name": "Làng kim hoàn Kế Môn",
+      "x": 107.404334,
+      "y": 16.6894078,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 212,
+      "name": "cầu ngói",
+      "x": 107.468554,
+      "y": 16.5556894,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 213,
+      "name": "Làng cổ Phước Tích",
+      "x": 107.3099399,
+      "y": 16.6382356,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 214,
+      "name": "Liễn làng Chuồn",
+      "x": 107.6357846,
+      "y": 16.5073733,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 215,
+      "name": "Huế Thơ Homestay",
+      "x": 107.572722,
+      "y": 16.4631307,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 216,
+      "name": "Guest House Maika",
+      "x": 107.5952181,
+      "y": 16.4701059,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 217,
+      "name": "Rosaleen",
+      "x": 107.5954442,
+      "y": 16.469347,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 218,
+      "name": "Monstera Homestay",
+      "x": 107.5716632,
+      "y": 16.474324,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 219,
+      "name": "Hue Pink Lotus Hotel",
+      "x": 107.5958347,
+      "y": 16.4718254,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 220,
+      "name": "Hue Sweethouse",
+      "x": 107.5934749,
+      "y": 16.4639066,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 221,
+      "name": "Thanh Lich Hue Hotel",
+      "x": 107.5959428,
+      "y": 16.4703117,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 222,
+      "name": "Nam Phuong Riverside Villa",
+      "x": 107.5996532,
+      "y": 16.4726853,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 223,
+      "name": "Khe Su 4 Quán Dì Hường",
+      "x": 107.8822393,
+      "y": 16.2255595,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 224,
+      "name": "Nhà Nâu Trại Suối Khe Su 3",
+      "x": 107.8826441,
+      "y": 16.2331132,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 225,
+      "name": "Thác Nhị Hồ",
+      "x": 107.8956808,
+      "y": 16.2364237,
+      "entry": 150000,
+      "visit": 180,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 226,
+      "name": "Thích Quảng Đức xe",
+      "x": 107.544583,
+      "y": 16.4532504,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 227,
+      "name": "Quan Tượng Đài",
+      "x": 107.5707363,
+      "y": 16.4621728,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 228,
+      "name": "3S House",
+      "x": 107.588413,
+      "y": 16.4611757,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 229,
+      "name": "Sahi Homestay Retreat",
+      "x": 107.5648117,
+      "y": 16.4523125,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 230,
+      "name": "La Habana House",
+      "x": 107.594267,
+      "y": 16.4697062,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 231,
+      "name": "Golden Star Villa",
+      "x": 107.5561037,
+      "y": 16.4608974,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 232,
+      "name": "Dreamers Farm",
+      "x": 107.7955499,
+      "y": 16.426927,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 233,
+      "name": "Hải Phương Hotel",
+      "x": 107.5890598,
+      "y": 16.4617751,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 234,
+      "name": "Dreamersfarm",
+      "x": 107.7951918,
+      "y": 16.4269791,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 235,
+      "name": "Thanh Lich Royal Boutique",
+      "x": 107.5893773,
+      "y": 16.4603865,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 236,
+      "name": "Spring Garden Villa",
+      "x": 107.5808525,
+      "y": 16.4342502,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 237,
+      "name": "Codo Garden Homestay",
+      "x": 107.6016126,
+      "y": 16.4679184,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 238,
+      "name": "5 lakes",
+      "x": 107.8553187,
+      "y": 16.1914315,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 239,
+      "name": "Abandoned Mövenpick resort",
+      "x": 108.0463871,
+      "y": 16.289901,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 240,
+      "name": "Abandoned 6 Miles Coast resort",
+      "x": 108.0580249,
+      "y": 16.2719858,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 241,
+      "name": "Eva Homestay",
+      "x": 107.5943002,
+      "y": 16.4666164,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 242,
+      "name": "Maya Homestay",
+      "x": 107.5942848,
+      "y": 16.4667328,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 243,
+      "name": "Eva Homestay 2",
+      "x": 107.5943583,
+      "y": 16.4665218,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 244,
+      "name": "Amy Hotel Hue",
+      "x": 107.5969668,
+      "y": 16.4690485,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 245,
+      "name": "Moon Garden Riverside",
+      "x": 107.5343094,
+      "y": 16.4480629,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 246,
+      "name": "Soleil Boutique",
+      "x": 107.5832878,
+      "y": 16.4675856,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 247,
+      "name": "Stele Pavilion",
+      "x": 107.5653998,
+      "y": 16.4331868,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 248,
+      "name": "Trang Nguyen Hotel",
+      "x": 107.5944752,
+      "y": 16.4691869,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 249,
+      "name": "Hajime Homestay Hue",
+      "x": 107.5782853,
+      "y": 16.4388401,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 250,
+      "name": "Sen Hotel",
+      "x": 107.5898656,
+      "y": 16.4607867,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 251,
+      "name": "Nice Hue Hotel",
+      "x": 107.5892633,
+      "y": 16.4607112,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 252,
+      "name": "Meliá Vinpearl Hue",
+      "x": 107.5941414,
+      "y": 16.463231,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 253,
+      "name": "Tang  tho lao",
+      "x": 107.5766048,
+      "y": 16.4809553,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 254,
+      "name": "Canh Duong Motel",
+      "x": 107.9803943,
+      "y": 16.3149242,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 255,
+      "name": "Q' Homestay Garden Villa",
+      "x": 107.6015852,
+      "y": 16.4680021,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 256,
+      "name": "illegal entrance to palace, climb over",
+      "x": 107.5981417,
+      "y": 16.4565984,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 257,
+      "name": "Hue Sweethouse 1 Homestay",
+      "x": 107.5935688,
+      "y": 16.4640246,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 258,
+      "name": "Sunny A Hotel",
+      "x": 107.5929502,
+      "y": 16.4644332,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 259,
+      "name": "White Lotus",
+      "x": 107.5906483,
+      "y": 16.4653175,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 260,
+      "name": "Buddha statue",
+      "x": 107.7882756,
+      "y": 16.2503007,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 261,
+      "name": "Le Robinet",
+      "x": 107.5740471,
+      "y": 16.4664491,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 262,
+      "name": "Nana Homestay & Villa",
+      "x": 107.5960969,
+      "y": 16.4568777,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 263,
+      "name": "Rubis Hostel",
+      "x": 107.6079582,
+      "y": 16.4523355,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 264,
+      "name": "Nhà Nghỉ Hoàng",
+      "x": 107.5777129,
+      "y": 16.4568879,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 265,
+      "name": "Thảo An 2",
+      "x": 107.6024292,
+      "y": 16.4756935,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 266,
+      "name": "Grand Royal Riverside",
+      "x": 107.5911357,
+      "y": 16.4663836,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 267,
+      "name": "Duong Tranh Garden",
+      "x": 107.6005772,
+      "y": 16.3678303,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 268,
+      "name": "Healing homestay",
+      "x": 107.5960155,
+      "y": 16.4707391,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 269,
+      "name": "Thanh Toan Bridge",
+      "x": 107.6427024,
+      "y": 16.4667729,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 270,
+      "name": "Hue Sweethouse 2 Homestay",
+      "x": 107.5972556,
+      "y": 16.4724312,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 271,
+      "name": "Gểnal Nguyen Chi Thahn Múeum",
+      "x": 107.57292,
+      "y": 16.470602,
+      "entry": 30000,
+      "visit": 60,
+      "open": 9.0,
+      "close": 11.5
+    },
+    {
+      "id": 272,
+      "name": "Nineties homestay",
+      "x": 107.5965754,
+      "y": 16.470334,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 273,
+      "name": "Pao",
+      "x": 107.5963952,
+      "y": 16.4695686,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 274,
+      "name": "Friendly House",
+      "x": 107.6004699,
+      "y": 16.4644603,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 275,
+      "name": "Leranda Homestay",
+      "x": 107.5959533,
+      "y": 16.471194,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 276,
+      "name": "Amber Homestay Huế",
+      "x": 107.561803,
+      "y": 16.4539125,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 277,
+      "name": "Blue car",
+      "x": 107.5792128,
+      "y": 16.408396,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 278,
+      "name": "Homie Hava Homestay",
+      "x": 108.0649206,
+      "y": 16.218462,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 279,
+      "name": "Hachi homestay",
+      "x": 107.535754,
+      "y": 16.4460413,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 280,
+      "name": "Công viên 3 Tháng 2",
+      "x": 107.5915069,
+      "y": 16.4687361,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 281,
+      "name": "Điện Biên Phủ",
+      "x": 107.5809463,
+      "y": 16.4566552,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 282,
+      "name": "Cầu Ga",
+      "x": 107.5788716,
+      "y": 16.4572126,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 283,
+      "name": "Trung tâm Nghệ thuật Điềm Phùng Thị",
+      "x": 107.5895601,
+      "y": 16.4669715,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.5,
+      "close": 11.5
+    },
+    {
+      "id": 284,
+      "name": "Trung tâm Thanh thiếu nhi Huế",
+      "x": 107.5822457,
+      "y": 16.4592467,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 285,
+      "name": "Quốc lộ 14",
+      "x": 107.4403269,
+      "y": 16.1064036,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 286,
+      "name": "Chợ Đông Ba",
+      "x": 107.5886564,
+      "y": 16.4725333,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 287,
+      "name": "Ngọ Môn",
+      "x": 107.5791834,
+      "y": 16.4676824,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.0,
+      "close": 17.0
+    },
+    {
+      "id": 288,
+      "name": "Duyệt Thị Đường",
+      "x": 107.5784839,
+      "y": 16.4703036,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 289,
+      "name": "Hưng Tổ Miếu",
+      "x": 107.5764287,
+      "y": 16.4675459,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 290,
+      "name": "Thái Miếu",
+      "x": 107.5803251,
+      "y": 16.4699025,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 291,
+      "name": "Triệu Miếu",
+      "x": 107.5800933,
+      "y": 16.4701991,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 292,
+      "name": "Phủ Nội Vụ",
+      "x": 107.5797647,
+      "y": 16.4706162,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 293,
+      "name": "Cung Diên Thọ",
+      "x": 107.5754008,
+      "y": 16.4688916,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 294,
+      "name": "Cung Trường Sanh",
+      "x": 107.5746783,
+      "y": 16.4697182,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 295,
+      "name": "Công viên Cồn Dã Viên",
+      "x": 107.5731966,
+      "y": 16.4584876,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 296,
+      "name": "Công viên Phu Văn Lâu",
+      "x": 107.5806849,
+      "y": 16.4658048,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 297,
+      "name": "Công viên Thương Bạc",
+      "x": 107.5858214,
+      "y": 16.4684787,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 298,
+      "name": "Công viên Phú Xuân",
+      "x": 107.577425,
+      "y": 16.463812,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 299,
+      "name": "Công viên Nguyễn Văn Trỗi",
+      "x": 107.5813809,
+      "y": 16.4719733,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 300,
+      "name": "Hotel Saigon Morin",
+      "x": 107.5902996,
+      "y": 16.4665764,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 301,
+      "name": "Khách sạn Indochine Palace",
+      "x": 107.598167,
+      "y": 16.4614093,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 302,
+      "name": "Công viên Tôn Đức Thắng",
+      "x": 107.5975444,
+      "y": 16.462998,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 303,
+      "name": "La Résidence",
+      "x": 107.5801224,
+      "y": 16.4590877,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 304,
+      "name": "Bảo tàng Hồ Chí Minh",
+      "x": 107.5811082,
+      "y": 16.4596249,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 11.0
+    },
+    {
+      "id": 305,
+      "name": "Silk Path Grand Hue Hotel",
+      "x": 107.5801014,
+      "y": 16.457668,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 306,
+      "name": "Midtown Hue Hotel",
+      "x": 107.5943625,
+      "y": 16.4684518,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 307,
+      "name": "Nha Trung Bay Nong Cu",
+      "x": 107.6421227,
+      "y": 16.4667817,
+      "entry": 30000,
+      "visit": 60,
+      "open": 7.0,
+      "close": 18.0
+    },
+    {
+      "id": 308,
+      "name": "Hải Vân Quan",
+      "x": 108.1312899,
+      "y": 16.1877471,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 309,
+      "name": "Hải Vọng Đài",
+      "x": 107.8575637,
+      "y": 16.1995575,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 310,
+      "name": "Đông Khuyết Đài",
+      "x": 107.5800406,
+      "y": 16.471596,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 311,
+      "name": "Quốc Tử Giám",
+      "x": 107.5824866,
+      "y": 16.4705977,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 312,
+      "name": "Điện Thái Hòa",
+      "x": 107.5783867,
+      "y": 16.4687434,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 313,
+      "name": "Công viên tượng đài Nguyễn Chí Thanh",
+      "x": 107.5094141,
+      "y": 16.5741843,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 314,
+      "name": "Công viên đền tưởng niệm Liệt Sỹ",
+      "x": 107.5145868,
+      "y": 16.5780692,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 315,
+      "name": "Tây Khuyết Đài",
+      "x": 107.5750678,
+      "y": 16.468038,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 316,
+      "name": "Cửu vị Thần công",
+      "x": 107.5812384,
+      "y": 16.4679182,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 317,
+      "name": "Vườn Cơ Hạ",
+      "x": 107.5789196,
+      "y": 16.4717799,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 318,
+      "name": "Công viên Hai Bà Trưng",
+      "x": 107.5891465,
+      "y": 16.4620957,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 319,
+      "name": "Trường An Môn",
+      "x": 107.5752197,
+      "y": 16.470085,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 320,
+      "name": "Công viên Trường An",
+      "x": 107.5843947,
+      "y": 16.4464145,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 321,
+      "name": "Cầu ngói Thanh Toàn",
+      "x": 107.6426953,
+      "y": 16.4667921,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 322,
+      "name": "Alba Hotel SPA",
+      "x": 107.5952699,
+      "y": 16.4651268,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 323,
+      "name": "Trung tâm Thanh thiếu nhi Huế",
+      "x": 107.5823079,
+      "y": 16.4592349,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 324,
+      "name": "Di tích Nhà Lưu niệm Chủ tịch Hồ Chí Minh",
+      "x": 107.5806219,
+      "y": 16.4756171,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 325,
+      "name": "Viện Cơ Mật - Tam Toà",
+      "x": 107.583647,
+      "y": 16.4719593,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 326,
+      "name": "Bảo tàng Cổ vật Cung đình Huế",
+      "x": 107.5819424,
+      "y": 16.4713073,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.5,
+      "close": 11.0
+    },
+    {
+      "id": 327,
+      "name": "Khách sạn Thành Nội",
+      "x": 107.5797202,
+      "y": 16.4736065,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 328,
+      "name": "Không gian Văn hóa Lục Bộ",
+      "x": 107.5807931,
+      "y": 16.4729593,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 329,
+      "name": "Ngự Viên",
+      "x": 107.5776288,
+      "y": 16.4714685,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 330,
+      "name": "Angsana Lăng Cô",
+      "x": 107.9552407,
+      "y": 16.3380195,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 331,
+      "name": "Quoc Tu Dieu De",
+      "x": 107.5874206,
+      "y": 16.4778556,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 332,
+      "name": "Holy Cannons of the Citadel of Hue",
+      "x": 107.5783783,
+      "y": 16.4659179,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 333,
+      "name": "Ironwood Foot Bridge",
+      "x": 107.5857605,
+      "y": 16.4640341,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 334,
+      "name": "Ironwood Foot Bridge",
+      "x": 107.5855555,
+      "y": 16.4636435,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 335,
+      "name": "Công viên Bùi Thị Xuân",
+      "x": 107.5748226,
+      "y": 16.458361,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 336,
+      "name": "Công viên Trịnh Công Sơn",
+      "x": 107.5905245,
+      "y": 16.4745724,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 337,
+      "name": "Chùa Báo Quốc",
+      "x": 107.5796821,
+      "y": 16.4542377,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 338,
+      "name": "Nhà khách đoàn an điều dưỡng 41 Huế",
+      "x": 107.5753482,
+      "y": 16.4575211,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 339,
+      "name": "Nhà khách Đại học Huế",
+      "x": 107.595147,
+      "y": 16.4611391,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 340,
+      "name": "Golden Star Villa",
+      "x": 107.5559911,
+      "y": 16.4608392,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 341,
+      "name": "Golden Star Villa",
+      "x": 107.5560612,
+      "y": 16.4606719,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 342,
+      "name": "Golden Star Villa",
+      "x": 107.5560931,
+      "y": 16.4608893,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 343,
+      "name": "Senna Hue Hotel",
+      "x": 107.5935802,
+      "y": 16.465865,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 344,
+      "name": "An Banh City of Ghosts",
+      "x": 107.8290364,
+      "y": 16.4210943,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 345,
+      "name": "Ho Thuy Tien",
+      "x": 107.576389,
+      "y": 16.4099498,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 346,
+      "name": "Huyền Trân Công Chúa",
+      "x": 107.5626893,
+      "y": 16.4339995,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 347,
+      "name": "Hồ Nội Kim Thủy",
+      "x": 107.5763379,
+      "y": 16.4715813,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

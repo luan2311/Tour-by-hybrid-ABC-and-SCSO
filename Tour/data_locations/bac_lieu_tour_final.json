@@ -1,0 +1,94 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bạc Liêu)",
+      "x": 105.7165132,
+      "y": 9.2815301,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khu vui chơi Hồ Nam",
+      "x": 105.7325735,
+      "y": 9.3035061,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Nhà Mát",
+      "x": 105.7443615,
+      "y": 9.2041697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Công viên Trần Huỳnh",
+      "x": 105.7172198,
+      "y": 9.2909968,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà khách công đoàn",
+      "x": 105.7231179,
+      "y": 9.2940014,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Nhà khách UBND tỉnh Bạc Liêu",
+      "x": 105.7241442,
+      "y": 9.2921807,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Nhà nghỉ 255",
+      "x": 105.7219001,
+      "y": 9.2949944,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Khách sạn Bạc Liêu",
+      "x": 105.7237417,
+      "y": 9.2847681,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Nghĩa trang Liệt sĩ tỉnh Bạc Liêu",
+      "x": 105.6450468,
+      "y": 9.2876235,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Vĩnh Phúc)",
+      "x": 105.6377354,
+      "y": 21.3455757,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Thắc Bạc",
+      "x": 105.6034507,
+      "y": 21.4760949,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "UBND xã Tiền Châu",
+      "x": 105.6944382,
+      "y": 21.2409433,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 3,
+      "name": "Tam Dao Belvedere Resort",
+      "x": 105.638931,
+      "y": 21.450992,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà trọ",
+      "x": 105.7302223,
+      "y": 21.2808495,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Flamingo Đại Lải Resort",
+      "x": 105.7130123,
+      "y": 21.3317225,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Flamingo Đại Lải Resort",
+      "x": 105.7191208,
+      "y": 21.3389857,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "khách sạn Thái Dương",
+      "x": 105.603712,
+      "y": 21.3041387,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Khách sạn Khánh Linh",
+      "x": 105.6033084,
+      "y": 21.3063481,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Nha Khách Dầm Vạc",
+      "x": 105.5912037,
+      "y": 21.3053103,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "1",
+      "x": 105.5836222,
+      "y": 21.2938254,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "mac tam dao",
+      "x": 105.6494294,
+      "y": 21.4557884,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Bảo tàng Vĩnh Phúc",
+      "x": 105.593006,
+      "y": 21.305748,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 13,
+      "name": "Khách sạn Hoàng Qui",
+      "x": 105.5941567,
+      "y": 21.3116528,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Công viên đồi cao",
+      "x": 105.5923243,
+      "y": 21.3061452,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Cung văn hóa thiếu nhi",
+      "x": 105.6000637,
+      "y": 21.3124075,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Bảo tàng Pháo binh",
+      "x": 105.8081236,
+      "y": 21.0385013,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Camellia Luxury Hotel Tam Đảo",
+      "x": 105.6452566,
+      "y": 21.4565685,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Hotel Anh Minh",
+      "x": 105.6457037,
+      "y": 21.45457,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Khách sạn Anh Đào Tam Đảo",
+      "x": 105.6459436,
+      "y": 21.4544323,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Khách sạn Hòa Bình",
+      "x": 105.6451985,
+      "y": 21.4550331,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Khách sạn Hanvet",
+      "x": 105.6450377,
+      "y": 21.4544726,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Khách sạn Suối Bạc",
+      "x": 105.6452597,
+      "y": 21.454285,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "FTE Ba Dinh Hotel",
+      "x": 105.807245,
+      "y": 21.0387239,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Tuấn Anh",
+      "x": 105.6023791,
+      "y": 21.3044096,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Castle",
+      "x": 105.6457501,
+      "y": 21.4511385,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Tire slide",
+      "x": 105.6408638,
+      "y": 21.4524005,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Quảng trường 31-10",
+      "x": 105.7062196,
+      "y": 21.2363794,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Vườn hoa Trần Phú",
+      "x": 105.5969685,
+      "y": 21.3137121,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Công viên Đồi Cao",
+      "x": 105.593031,
+      "y": 21.3057419,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 30,
+      "name": "Công viên thiếu nhi",
+      "x": 105.5994668,
+      "y": 21.3115637,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 31,
+      "name": "Quảng trường Hồ Chí Minh",
+      "x": 105.6132757,
+      "y": 21.3085595,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 32,
+      "name": "Đài tưởng niệm",
+      "x": 105.6126668,
+      "y": 21.306292,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 33,
+      "name": "Công viên nhà thờ Vĩnh Yên",
+      "x": 105.5959392,
+      "y": 21.3072659,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "công viên đài phun nước",
+      "x": 105.5934727,
+      "y": 21.3083656,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 35,
+      "name": "Vườn hoa Hùng Vương",
+      "x": 105.59379,
+      "y": 21.3094831,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Nhà khách Công đoàn Tam Đảo",
+      "x": 105.6432303,
+      "y": 21.4554192,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 37,
+      "name": "Khách sạn Báo Nhân dân",
+      "x": 105.6474502,
+      "y": 21.4551551,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "Khách sạn Mela",
+      "x": 105.6451797,
+      "y": 21.4531396,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Công viên Tam Đảo",
+      "x": 105.6446148,
+      "y": 21.4559334,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 40,
+      "name": "Công viên Khu dân cư Tỉnh ủy",
+      "x": 105.5795978,
+      "y": 21.2967236,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 41,
+      "name": "Công viên 29/12",
+      "x": 105.595487,
+      "y": 21.3093832,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bình Phước)",
+      "x": 106.7057789,
+      "y": 11.4135573,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Thanh Sang",
+      "x": 106.9022951,
+      "y": 11.5359488,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Lò gạch",
+      "x": 106.0463041,
+      "y": 10.2167958,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 3,
+      "name": "Nhà đan nón",
+      "x": 106.0079864,
+      "y": 10.2024292,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 4,
+      "name": "Happy Homestay",
+      "x": 105.5609536,
+      "y": 10.4377583,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Hoang Yen Motel",
+      "x": 107.0555822,
+      "y": 11.6520251,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Huy Hoang nha nghi",
+      "x": 106.8853813,
+      "y": 11.4892636,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Hướng Dương",
+      "x": 106.8892995,
+      "y": 11.5052276,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Thủ Đức Garden Homes",
+      "x": 106.7128286,
+      "y": 10.838412,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Loc Phat",
+      "x": 107.065174,
+      "y": 11.6750541,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Suoi Cam Guesthouse (Nha Nghi Suoi Cam)",
+      "x": 106.8844628,
+      "y": 11.5416229,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Công Viên Chung cư Sunview Town",
+      "x": 106.7285126,
+      "y": 10.865904,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 12,
+      "name": "Hung Oanh Hotel",
+      "x": 106.8962386,
+      "y": 11.5381002,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Ban Mai Hotel",
+      "x": 106.8897352,
+      "y": 11.5376861,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "BPC0906",
+      "x": 106.5182937,
+      "y": 11.9263328,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "BPC704R14",
+      "x": 106.5182903,
+      "y": 11.9263191,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Tân Hạnh Hotel",
+      "x": 106.9613495,
+      "y": 11.820957,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Dinh tỉnh trưởng Phước Long",
+      "x": 106.9989722,
+      "y": 11.8576764,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "Nhà Nghỉ Phúc Hậu",
+      "x": 106.8988894,
+      "y": 11.5227845,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Hotel Thai Duong",
+      "x": 106.8931585,
+      "y": 11.5253948,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Công viên Bình Long",
+      "x": 106.6069266,
+      "y": 11.646285,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Công viên Phước Long",
+      "x": 106.9957531,
+      "y": 11.8424724,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Quảng trường 6 tháng 1",
+      "x": 106.9623307,
+      "y": 11.8231293,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "Công viên Chơn Thành",
+      "x": 106.6340967,
+      "y": 11.4278304,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Công viên mini Khu phố 6",
+      "x": 106.6211864,
+      "y": 11.4159324,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Công viên Tổ Đình",
+      "x": 106.614031,
+      "y": 11.4143747,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Công viên Tịnh Quang",
+      "x": 106.6119684,
+      "y": 11.411359,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Công viên mini khu phố 1",
+      "x": 106.6182244,
+      "y": 11.4170188,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Công Viên VMT",
+      "x": 106.6149585,
+      "y": 11.4099289,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 29,
+      "name": "Di tích Chi bộ Phú Riềng Đỏ 1930",
+      "x": 106.8744033,
+      "y": 11.5691387,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

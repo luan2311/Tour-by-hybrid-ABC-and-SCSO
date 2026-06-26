@@ -1,0 +1,924 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bình Dương)",
+      "x": 106.6813706,
+      "y": 11.1393962,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khu Du Lịch Đại Nam",
+      "x": 106.6347994,
+      "y": 11.0432629,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 2,
+      "name": "Hotel Cao Nguyen",
+      "x": 106.6109235,
+      "y": 11.1388718,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Hotel Thuong Villa",
+      "x": 106.6113461,
+      "y": 11.1387496,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Rosana Apartment Hotel",
+      "x": 106.63376,
+      "y": 11.140304,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Phương Ngân Karaoke",
+      "x": 106.6638995,
+      "y": 10.9752417,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Hội quán 99",
+      "x": 106.70301,
+      "y": 10.904278,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Dai Nam Zoo",
+      "x": 106.6249326,
+      "y": 11.0488817,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 8,
+      "name": "Lang tre Phu An",
+      "x": 106.5849136,
+      "y": 11.0660639,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 9,
+      "name": "NHÀ TỬNG LÂU",
+      "x": 106.766186,
+      "y": 11.255222,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Nhà cổ Trần Văn",
+      "x": 106.6511271,
+      "y": 10.9781704,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Trung tâm tiệc cưới - hội nghị KIM CƯƠNG",
+      "x": 106.7056058,
+      "y": 10.9510656,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Diểm My",
+      "x": 106.6089669,
+      "y": 11.1395399,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Ks hoang cung",
+      "x": 106.6756673,
+      "y": 10.9647688,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "BĐS Đại Phú Tín",
+      "x": 106.6784183,
+      "y": 10.9746023,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Dau Tieng (1969 Basecamp Runway)",
+      "x": 106.3684823,
+      "y": 11.2827409,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Khai Hoan",
+      "x": 106.6646338,
+      "y": 10.9935869,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Dốc Shakespeare",
+      "x": 106.7978144,
+      "y": 10.8797549,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 18,
+      "name": "Becamex Hotel",
+      "x": 106.6714083,
+      "y": 10.9761396,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Nha 850",
+      "x": 106.7547593,
+      "y": 10.9184792,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Nhà Lưu Tuấn Thành",
+      "x": 106.4477319,
+      "y": 11.3626409,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Cầu Phú Cường",
+      "x": 106.6433233,
+      "y": 10.9809923,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Nhà mẹ bé Khang",
+      "x": 106.7232406,
+      "y": 10.9982151,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 23,
+      "name": "nha may tin hoa sen . ben cát binh duong",
+      "x": 106.6252455,
+      "y": 11.1005129,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "yamaha town thủy tuyen phát",
+      "x": 106.6260303,
+      "y": 11.0971429,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Nhật Tiến",
+      "x": 106.6816478,
+      "y": 10.9720464,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 26,
+      "name": "Công Ty CJ FRESHWAY VIỆT NAM",
+      "x": 106.6954497,
+      "y": 11.130074,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Trại giam An Phước",
+      "x": 106.7668541,
+      "y": 11.4292443,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Nha Nghi Mini",
+      "x": 106.6559757,
+      "y": 10.9763102,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "Trung tâm hội nghị - tiệc cưới Ruby palace",
+      "x": 106.7025389,
+      "y": 10.9542459,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "Hoang phi hotel",
+      "x": 106.6717651,
+      "y": 11.0092884,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Công ty Sửa chữa & Mua bán Xe nâng Hoàng Gia tại Bình Dương",
+      "x": 106.7686184,
+      "y": 10.9230601,
+      "entry": 0,
+      "visit": 45,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Ký túc xá Khu A ĐHQG Thành phố Hồ Chí Minh",
+      "x": 106.8062384,
+      "y": 10.8782097,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Núi Cậu",
+      "x": 106.3670395,
+      "y": 11.3464165,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 34,
+      "name": "Nha Nghi 226",
+      "x": 106.6315371,
+      "y": 11.1406051,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 35,
+      "name": "Cống đập Phước Hòa",
+      "x": 106.7202466,
+      "y": 11.4213222,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 36,
+      "name": "Dong Nai River Viewpoint",
+      "x": 106.7976652,
+      "y": 11.0582973,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 37,
+      "name": "Khách Sạn Elizabeth",
+      "x": 106.6748792,
+      "y": 10.9739632,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 38,
+      "name": "HOTEL HOÀNG MINH CHÂU MỸ PHƯỚC",
+      "x": 106.6380864,
+      "y": 11.0969279,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 39,
+      "name": "Pallet Aparment",
+      "x": 106.7422128,
+      "y": 10.9080047,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 40,
+      "name": "KS Giá Tốt",
+      "x": 106.7422377,
+      "y": 10.9079592,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 41,
+      "name": "Căn hộ dịch vụ Bình Dương",
+      "x": 106.7422607,
+      "y": 10.9080856,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 42,
+      "name": "K'MY hotel",
+      "x": 106.6780533,
+      "y": 10.9702537,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 43,
+      "name": "Khu di tích Hố Lang",
+      "x": 106.7493053,
+      "y": 10.9571087,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 44,
+      "name": "Ngọn Hải Đăng hồ Dầu Tiếng",
+      "x": 106.3474233,
+      "y": 11.3237179,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 45,
+      "name": "Ký túc xá Khu B ĐHQG Thành phố Hồ Chí Minh",
+      "x": 106.7825645,
+      "y": 10.8821432,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 46,
+      "name": "Bcons City Hotel",
+      "x": 106.7930529,
+      "y": 10.893238,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 47,
+      "name": "Nhà của Thịnh",
+      "x": 106.7820195,
+      "y": 10.8849798,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 48,
+      "name": "Nhà Nghỉ Hồng Phúc",
+      "x": 106.7772722,
+      "y": 11.0398875,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 49,
+      "name": "Nhà tù Phú Lợi",
+      "x": 106.6823101,
+      "y": 10.9913018,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 50,
+      "name": "Dìn Ký",
+      "x": 106.6852946,
+      "y": 10.9223014,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 51,
+      "name": "Đại Nam Văn Hiến",
+      "x": 106.6291121,
+      "y": 11.0423273,
+      "entry": 150000,
+      "visit": 180,
+      "open": 7.0,
+      "close": 18.0
+    },
+    {
+      "id": 52,
+      "name": "Bình Dương",
+      "x": 106.6994966,
+      "y": 20.8344354,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 53,
+      "name": "Công viên Ngã sáu Thủ Dầu Một",
+      "x": 106.6543031,
+      "y": 10.9805095,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 54,
+      "name": "Công viên Phú Cường",
+      "x": 106.656628,
+      "y": 10.9784946,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 55,
+      "name": "Công viên Lịch sử - Văn hóa Dân tộc",
+      "x": 106.8246941,
+      "y": 10.8877109,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 56,
+      "name": "Công viên Thành phố mới Bình Dương",
+      "x": 106.6776437,
+      "y": 11.0531556,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 57,
+      "name": "Công viên Lái Thiêu",
+      "x": 106.6999215,
+      "y": 10.9044073,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 58,
+      "name": "Công viên phường Uyên Hưng",
+      "x": 106.7946372,
+      "y": 11.0575455,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 59,
+      "name": "Công viên Tượng đài Phú Giáo",
+      "x": 106.7969719,
+      "y": 11.2932537,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 60,
+      "name": "Công viên nước Bình Dương",
+      "x": 106.6617128,
+      "y": 10.9890586,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 61,
+      "name": "Bảo tàng tỉnh Bình Dương",
+      "x": 106.6629,
+      "y": 10.9895718,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 62,
+      "name": "Công viên Huỳnh Văn Cù",
+      "x": 106.6553918,
+      "y": 10.9929645,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 63,
+      "name": "Khách sạn Vũ Gia",
+      "x": 106.6636727,
+      "y": 10.9905694,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 64,
+      "name": "Becamex New City Hotel",
+      "x": 106.6839174,
+      "y": 11.0560857,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 65,
+      "name": "Công viên Bờ kè Gia Long",
+      "x": 106.7014337,
+      "y": 10.8981994,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 66,
+      "name": "Công viên Dầu Tiếng",
+      "x": 106.3624859,
+      "y": 11.2795408,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 67,
+      "name": "Công viên Tượng đài Xe lửa Dĩ An",
+      "x": 106.7485895,
+      "y": 10.9074435,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 68,
+      "name": "Công viên KDC Hiệp Thành 3",
+      "x": 106.6676679,
+      "y": 11.0039061,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 69,
+      "name": "Công viên tượng đài Quang Trung",
+      "x": 106.8006107,
+      "y": 10.889914,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 70,
+      "name": "Vườn hoa Nguyễn Thái Bình",
+      "x": 106.7885491,
+      "y": 10.8720125,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 71,
+      "name": "Công viên Phú Đông Citizen",
+      "x": 106.755497,
+      "y": 10.8665902,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 72,
+      "name": "Địa đạo Tam Giác Sắt",
+      "x": 106.5403315,
+      "y": 11.0902614,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 73,
+      "name": "Công viên Dĩ An",
+      "x": 106.7670627,
+      "y": 10.8981992,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 74,
+      "name": "Đài Tưởng niệm Anh hùng Liệt sĩ huyện Bắc Tân Uyên",
+      "x": 106.8410693,
+      "y": 11.115853,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 75,
+      "name": "Công viên Bạch Đằng",
+      "x": 106.6468271,
+      "y": 10.9802787,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 76,
+      "name": "Bảo tàng Quân đoàn 4",
+      "x": 106.7428221,
+      "y": 10.8837665,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 77,
+      "name": "Nhà khách A11",
+      "x": 106.7418831,
+      "y": 10.882661,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 78,
+      "name": "Công Viên Rạp Hát Dĩ An",
+      "x": 106.7687148,
+      "y": 10.9059723,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 79,
+      "name": "Công Viên Icon Central",
+      "x": 106.7487941,
+      "y": 10.9332912,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 80,
+      "name": "Khu du lịch Thủy Châu",
+      "x": 106.8192275,
+      "y": 10.9009654,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 81,
+      "name": "Tượng đài Chiến thắng Bàu Bàng",
+      "x": 106.6356172,
+      "y": 11.2732226,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 82,
+      "name": "Tàu Lộn Vòng Siêu Tốc",
+      "x": 106.6325423,
+      "y": 11.0433035,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 83,
+      "name": "Di tích Lịch sử Chiến khu Long Nguyên",
+      "x": 106.5090421,
+      "y": 11.2742819,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 84,
+      "name": "Midori The Glory Park",
+      "x": 106.6808439,
+      "y": 11.0711256,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 85,
+      "name": "HIIVE by fusion Binh Duong New City - VSIP 2",
+      "x": 106.678342,
+      "y": 11.0723246,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 86,
+      "name": "Công Viên MIDORI",
+      "x": 106.6778147,
+      "y": 11.0703235,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 87,
+      "name": "Công Viên MIDORI",
+      "x": 106.6781146,
+      "y": 11.0680035,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 88,
+      "name": "TC HOTEL",
+      "x": 106.6843832,
+      "y": 11.0600199,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 89,
+      "name": "Hikari Park",
+      "x": 106.6844524,
+      "y": 11.0582097,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 90,
+      "name": "Công viên Hòa Phú",
+      "x": 106.6972705,
+      "y": 11.0696943,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 91,
+      "name": "BECAMEX TOKYU GALLERY",
+      "x": 106.6849599,
+      "y": 11.0573808,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Trà Vinh)",
+      "x": 106.357438,
+      "y": 9.8538974,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Khách sạn Bưu điện",
+      "x": 106.5623094,
+      "y": 9.6257817,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Khách sạn Rừng Dương",
+      "x": 106.5603504,
+      "y": 9.6224263,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Tourist hotel",
+      "x": 106.32619,
+      "y": 9.9212461,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Phuong Dong",
+      "x": 106.3404294,
+      "y": 9.9361572,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Phuong Dong",
+      "x": 106.3405237,
+      "y": 9.9362989,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Phòng Trọ 707",
+      "x": 106.3136575,
+      "y": 9.9320977,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 7,
+      "name": "Nhà",
+      "x": 106.2149819,
+      "y": 9.9056534,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 8,
+      "name": "Khmer Culture Museum",
+      "x": 106.3049965,
+      "y": 9.9161553,
+      "entry": 30000,
+      "visit": 60,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 9,
+      "name": "Beautiful monastery",
+      "x": 106.24135,
+      "y": 9.9527883,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 10,
+      "name": "Vựa Cua Thu Thão",
+      "x": 106.4296101,
+      "y": 9.6637055,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 11,
+      "name": "Nhà nghĩ trọ Hải Hà",
+      "x": 106.2599587,
+      "y": 9.7324538,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Nguyet Que Hotel",
+      "x": 106.3415889,
+      "y": 9.9595907,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "View of the South China Sea",
+      "x": 106.482695,
+      "y": 9.5501653,
+      "entry": 0,
+      "visit": 30,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 14,
+      "name": "Công viên Phạm Ngũ Lão",
+      "x": 106.3378587,
+      "y": 9.9398393,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 15,
+      "name": "Công viên Lê Thánh Tôn",
+      "x": 106.3400615,
+      "y": 9.9367429,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 16,
+      "name": "Công viên Bồn nước",
+      "x": 106.3411201,
+      "y": 9.9510869,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 17,
+      "name": "Nhà khách Công an Tỉnh Trà Vinh",
+      "x": 106.3368949,
+      "y": 9.9373087,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Nhà khách Trà Vinh",
+      "x": 106.3397729,
+      "y": 9.9362771,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 19,
+      "name": "Cây xanh",
+      "x": 106.3457873,
+      "y": 9.9245297,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 20,
+      "name": "Công viên",
+      "x": 106.3492852,
+      "y": 9.9216337,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 21,
+      "name": "Hoa lá",
+      "x": 106.3473032,
+      "y": 9.9233946,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 22,
+      "name": "Công viên Lý Thường Kiệt",
+      "x": 106.4965356,
+      "y": 9.6361625,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Công viên Văn hóa Thị xã Duyên Hải",
+      "x": 106.4960951,
+      "y": 9.6335914,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 24,
+      "name": "Công viên Nguyễn Đáng",
+      "x": 106.3343384,
+      "y": 9.9281659,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 25,
+      "name": "Công viên Kiên Thị Nhẫn",
+      "x": 106.3382423,
+      "y": 9.9315878,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Công viên Dân Chủ",
+      "x": 106.1905707,
+      "y": 9.8131482,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 27,
+      "name": "Sân cỏ nhân tạo",
+      "x": 106.3472242,
+      "y": 9.9208095,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 28,
+      "name": "Sân bóng chuyền",
+      "x": 106.3485326,
+      "y": 9.9203288,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    }
+  ]
+}

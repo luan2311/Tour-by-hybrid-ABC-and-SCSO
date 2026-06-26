@@ -115,11 +115,82 @@ def query_overpass(province):
     """
     print(f"Đang gọi Overpass API để tải dữ liệu du lịch cho: '{province}'...")
     
+    # Từ điển ánh xạ tên tỉnh thành tiếng Việt sang mã ISO 3166-2 trên OSM để truy vấn nhanh và chính xác
+    PROVINCE_TO_ISO = {
+        "An Giang": "VN-44",
+        "Bà Rịa - Vũng Tàu": "VN-43",
+        "Bắc Giang": "VN-54",
+        "Bắc Kạn": "VN-53",
+        "Bạc Liêu": "VN-55",
+        "Bắc Ninh": "VN-56",
+        "Bến Tre": "VN-50",
+        "Bình Định": "VN-31",
+        "Bình Dương": "VN-57",
+        "Bình Phước": "VN-58",
+        "Bình Thuận": "VN-40",
+        "Cà Mau": "VN-59",
+        "Cần Thơ": "VN-CT",
+        "Cao Bằng": "VN-04",
+        "Đà Nẵng": "VN-DN",
+        "Đắk Lắk": "VN-33",
+        "Đắk Nông": "VN-72",
+        "Điện Biên": "VN-71",
+        "Đồng Nai": "VN-39",
+        "Đồng Tháp": "VN-45",
+        "Gia Lai": "VN-30",
+        "Hà Giang": "VN-03",
+        "Hà Nam": "VN-63",
+        "Hà Nội": "VN-HN",
+        "Hà Tĩnh": "VN-23",
+        "Hải Dương": "VN-61",
+        "Hải Phòng": "VN-HP",
+        "Hậu Giang": "VN-73",
+        "Hòa Bình": "VN-14",
+        "Hưng Yên": "VN-66",
+        "Khánh Hòa": "VN-34",
+        "Kiên Giang": "VN-47",
+        "Kon Tum": "VN-28",
+        "Lai Châu": "VN-01",
+        "Lâm Đồng": "VN-35",
+        "Lạng Sơn": "VN-09",
+        "Lào Cai": "VN-02",
+        "Long An": "VN-41",
+        "Nam Định": "VN-67",
+        "Nghệ An": "VN-22",
+        "Ninh Bình": "VN-18",
+        "Ninh Thuận": "VN-36",
+        "Phú Thọ": "VN-68",
+        "Phú Yên": "VN-32",
+        "Quảng Bình": "VN-24",
+        "Quảng Nam": "VN-27",
+        "Quảng Ngãi": "VN-29",
+        "Quảng Ninh": "VN-13",
+        "Quảng Trị": "VN-25",
+        "Sóc Trăng": "VN-52",
+        "Sơn La": "VN-05",
+        "Tây Ninh": "VN-37",
+        "Thái Bình": "VN-20",
+        "Thái Nguyên": "VN-69",
+        "Thanh Hóa": "VN-21",
+        "Thừa Thiên Huế": "VN-26",
+        "Tiền Giang": "VN-46",
+        "TP. Hồ Chí Minh": "VN-SG",
+        "Trà Vinh": "VN-51",
+        "Tuyên Quang": "VN-07",
+        "Vĩnh Long": "VN-49",
+        "Vĩnh Phúc": "VN-70",
+        "Yên Bái": "VN-06"
+    }
+
     # Xác định khu vực tìm kiếm trong query
     if province.lower() in ['vietnam', 'việt nam']:
         area_filter = 'area["ISO3166-1"="VN"][admin_level=2]->.searchArea;'
+    elif province in PROVINCE_TO_ISO:
+        # Sử dụng mã ISO3166-2 để truy vấn trực tiếp vùng địa lý (nhanh và chính xác tuyệt đối)
+        iso_code = PROVINCE_TO_ISO[province]
+        area_filter = f'area["ISO3166-2"="{iso_code}"]->.searchArea;'
     else:
-        # Tìm kiếm trong tỉnh/thành phố cụ thể tại Việt Nam
+        # Tìm kiếm trong tỉnh/thành phố cụ thể tại Việt Nam bằng cách lọc tên (fallback)
         area_filter = f'area["ISO3166-1"="VN"][admin_level=2]->.vietnam;\n  area["name"~"{province}"](area.vietnam)->.searchArea;'
         
     overpass_query = f"""[out:json][timeout:120];

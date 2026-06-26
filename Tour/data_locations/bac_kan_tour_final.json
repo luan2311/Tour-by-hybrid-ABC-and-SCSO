@@ -1,0 +1,354 @@
+{
+  "POIs": [
+    {
+      "id": 0,
+      "name": "Khách sạn xuất phát (Bắc Kạn)",
+      "x": 105.6672748,
+      "y": 22.361448,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 1,
+      "name": "Đạt Diễm",
+      "x": 105.6350921,
+      "y": 22.3898172,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 2,
+      "name": "Nha Nghi Hoang Chuyen Homestay",
+      "x": 105.6383904,
+      "y": 22.388607,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 3,
+      "name": "Green Hotel",
+      "x": 105.8338459,
+      "y": 22.1445037,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 4,
+      "name": "Nhà nghỉ Huyen Hao",
+      "x": 105.6365122,
+      "y": 22.3891807,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 5,
+      "name": "Duy Linh Guesthouse",
+      "x": 105.6173099,
+      "y": 22.3966474,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 6,
+      "name": "Ace-tham kit cave",
+      "x": 105.632358,
+      "y": 22.400445,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 7,
+      "name": "Nha ngji Truong Giang",
+      "x": 105.5981673,
+      "y": 22.1589697,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 8,
+      "name": "Khach san Hoang Cuong",
+      "x": 105.7192852,
+      "y": 22.4505791,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 9,
+      "name": "Việt Hùng",
+      "x": 105.6182871,
+      "y": 22.4010125,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 10,
+      "name": "Duy Tho Homestay (real location)",
+      "x": 105.6396254,
+      "y": 22.3866764,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 11,
+      "name": "Hoa Sơn",
+      "x": 105.6363597,
+      "y": 22.3889116,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 12,
+      "name": "Chi Hoà Homestay",
+      "x": 105.6177296,
+      "y": 22.3988659,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 13,
+      "name": "Great! Hong Vinh Homestay",
+      "x": 105.6394194,
+      "y": 22.3870855,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 14,
+      "name": "Duc khuyen homestay",
+      "x": 105.6397388,
+      "y": 22.3868686,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 15,
+      "name": "Khanh Toan homestay",
+      "x": 105.6390215,
+      "y": 22.3880608,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 16,
+      "name": "Thuy Tien",
+      "x": 105.6149434,
+      "y": 22.3947637,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 17,
+      "name": "Tran Xuan homestay",
+      "x": 105.6379679,
+      "y": 22.388866,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 18,
+      "name": "Nice little road along rice fields",
+      "x": 105.8364318,
+      "y": 22.4649558,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 19,
+      "name": "Son Lam guesthouse",
+      "x": 105.6188553,
+      "y": 22.4021494,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 20,
+      "name": "Nha nghi hop hong",
+      "x": 105.6420409,
+      "y": 22.4213379,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 21,
+      "name": "Hoanh Tu Homestay",
+      "x": 105.635997,
+      "y": 22.3891175,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 22,
+      "name": "Tay Ethnic Minority Village",
+      "x": 105.8031714,
+      "y": 21.909195,
+      "entry": 20000,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 23,
+      "name": "Hân Yén (200k 2big beds)",
+      "x": 105.727625,
+      "y": 22.4547103,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 24,
+      "name": "Lake View Homestay",
+      "x": 105.6373093,
+      "y": 22.3885174,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 25,
+      "name": "Vườn hoa Trung đoàn 72",
+      "x": 105.8345548,
+      "y": 22.1487274,
+      "entry": 0,
+      "visit": 45,
+      "open": 8.0,
+      "close": 18.0
+    },
+    {
+      "id": 26,
+      "name": "Hong Gâm Homestay",
+      "x": 105.6174777,
+      "y": 22.3971662,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 27,
+      "name": "Duy Tuyên Ba Bể Homestay",
+      "x": 105.6374581,
+      "y": 22.3886939,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 28,
+      "name": "Ba Be Ecolodge",
+      "x": 105.7108697,
+      "y": 22.452317,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 29,
+      "name": "An Vũ Hotel",
+      "x": 105.8340352,
+      "y": 22.1391942,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 30,
+      "name": "BaBe Retreat",
+      "x": 105.6099722,
+      "y": 22.4474857,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 31,
+      "name": "Nhà nghỉ Hoàng Quân Homestay",
+      "x": 105.6368012,
+      "y": 22.3889845,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 32,
+      "name": "Kach San Nha Hang An Thao",
+      "x": 105.6380932,
+      "y": 22.419672,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 33,
+      "name": "Hotel",
+      "x": 105.637908,
+      "y": 22.4194799,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    },
+    {
+      "id": 34,
+      "name": "Sài Gòn - Ba Bể",
+      "x": 105.6346874,
+      "y": 22.4176658,
+      "entry": 0,
+      "visit": 0,
+      "open": 0.0,
+      "close": 24.0
+    }
+  ]
+}
