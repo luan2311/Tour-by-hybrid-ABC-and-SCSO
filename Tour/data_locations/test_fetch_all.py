@@ -30,5 +30,17 @@ class TestFetchAllProvinces(unittest.TestCase):
         self.assertEqual(mock_save.call_count, 2)
         self.assertEqual(mock_sleep.call_count, 2)
 
+    @patch('fetch_all_provinces.query_overpass')
+    @patch('time.sleep')
+    def test_retry_on_failure(self, mock_sleep, mock_query):
+        from fetch_all_provinces import run_all_fetching
+        # Lần 1 trả về None (Lỗi), Lần 2 trả về rỗng (Thành công)
+        mock_query.side_effect = [None, {"elements": []}]
+        
+        run_all_fetching(provinces_list=["Lâm Đồng"], sleep_time=0.1)
+        
+        # query_overpass phải được gọi 2 lần cho 1 tỉnh vì có cơ chế retry
+        self.assertEqual(mock_query.call_count, 2)
+
 if __name__ == '__main__':
     unittest.main()
