@@ -556,7 +556,7 @@ def parse_time_or_default(time_str):
 
 def load_pois_from_csv(csv_path: str, province_name: str) -> List[Dict]:
     pois = []
-    with open(csv_path, mode="r", encoding="utf-8") as f:
+    with open(csv_path, mode="r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
         for idx, row in enumerate(reader):
             tinh = row.get("Tỉnh", "").strip()
@@ -600,6 +600,8 @@ def generate_tour_plan(destination: str, num_days: int) -> Dict:
     base_data_path = os.path.join(script_dir, '../../data_locations')
     
     pois = []
+    norm_dest = normalize_destination(destination)
+    
     if destination.lower() == "singapore":
         data_file = os.path.join(base_data_path, 'singapore_tour_final.json')
         if os.path.exists(data_file):
@@ -611,17 +613,21 @@ def generate_tour_plan(destination: str, num_days: int) -> Dict:
             data = load_data(data_file)
             pois = data['POIs']
     else:
-        # Check against DuLieuDuLich.csv first
-        csv_file = os.path.join(base_data_path, 'DuLieuDuLich.csv')
-        if os.path.exists(csv_file):
-            pois = load_pois_from_csv(csv_file, destination)
+        # 1. Try loading from individual JSON first
+        json_filename = get_json_filename(destination)
+        json_filepath = os.path.join(base_data_path, json_filename)
+        
+        if os.path.exists(json_filepath):
+            data = load_data(json_filepath)
+            pois = data.get('POIs', [])
             
+        # 2. Fallback to DuLieuDuLich_OSM.csv if JSON loading returned no POIs or doesn't exist
         if len(pois) == 0:
-            data_file = os.path.join(base_data_path, f'{destination.lower()}_tour_final.json')
-            if os.path.exists(data_file):
-                data = load_data(data_file)
-                pois = data['POIs']
-            else:
+            csv_file = os.path.join(base_data_path, 'DuLieuDuLich_OSM.csv')
+            if os.path.exists(csv_file):
+                pois = load_pois_from_csv(csv_file, norm_dest)
+            
+            if len(pois) == 0:
                  raise FileNotFoundError(f"Không tìm thấy dữ liệu cho điểm đến: {destination}")
 
     # Check if there are enough POIs

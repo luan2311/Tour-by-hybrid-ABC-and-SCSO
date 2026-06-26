@@ -24,5 +24,17 @@ class TestOptimizerHelpers(unittest.TestCase):
         self.assertEqual(get_json_filename("Bà Rịa - Vũng Tàu"), "ba_ria__vung_tau_tour_final.json")
         self.assertEqual(get_json_filename("TP. Hồ Chí Minh"), "tp_ho_chi_minh_tour_final.json")
 
+    def test_generate_tour_plan_loading(self):
+        from optimizer import generate_tour_plan
+        # Test loading from JSON file
+        res_json = generate_tour_plan("TP. Hồ Chí Minh", 1)
+        self.assertIsNotNone(res_json)
+        self.assertEqual(res_json["destination"], "TP. Hồ Chí Minh")
+        
+        # Test loading with fallback / normalization
+        res_csv = generate_tour_plan("Đà Lạt", 1)
+        self.assertIsNotNone(res_csv)
+        self.assertEqual(res_csv["destination"], "Đà Lạt")
+
 if __name__ == "__main__":
     unittest.main()
