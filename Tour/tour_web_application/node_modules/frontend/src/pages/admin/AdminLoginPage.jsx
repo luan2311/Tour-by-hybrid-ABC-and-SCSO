@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import axios from "axios";
+import { authService } from "../../services/api";
 
 export default function AdminLoginPage() {
   const navigate = useNavigate();
@@ -15,10 +15,7 @@ export default function AdminLoginPage() {
     setLoading(true);
 
     try {
-      const res = await axios.post("http://localhost:5000/api/auth/login", {
-        email,
-        password,
-      });
+      const res = await authService.login(email, password);
 
       if (res.data.success) {
         // Lưu thông tin user và token vào localStorage

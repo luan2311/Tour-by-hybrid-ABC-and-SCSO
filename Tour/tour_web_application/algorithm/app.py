@@ -10,7 +10,7 @@ import time
 import jwt
 from datetime import datetime, timedelta
 from typing import List, Optional
-from passlib.context import CryptContext
+import bcrypt
 
 from optimizer import generate_tour_plan
 
@@ -20,7 +20,15 @@ ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_DAYS = 7
 
 # Password hashing
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+def verify_password(plain_password: str, hashed_password: str) -> bool:
+    try:
+        return bcrypt.checkpw(plain_password.encode('utf-8'), hashed_password.encode('utf-8'))
+    except Exception:
+        return False
+
+def hash_password(password: str) -> str:
+    return bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt()).decode('utf-8')
+
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="api/auth/login")
 
 # --- Data File Paths ---
@@ -89,7 +97,7 @@ async def login(request: LoginRequest):
     users = get_users()
     user = next((u for u in users if u["email"] == request.email), None)
     
-    if not user or not pwd_context.verify(request.password, user["password"]):
+    if not user or not verify_password(request.password, user["password"]):
         raise HTTPException(status_code=401, detail="Email hoặc mật khẩu không đúng")
     
     token = create_access_token(data={"id": user["id"]})
@@ -114,7 +122,7 @@ async def register(request: RegisterRequest):
         "id": f"user-{int(time.time() * 1000)}",
         "name": request.name,
         "email": request.email,
-        "password": pwd_context.hash(request.password),
+        "password": hash_password(request.password),
         "role": "user",
         "createdAt": datetime.now().isoformat()
     }

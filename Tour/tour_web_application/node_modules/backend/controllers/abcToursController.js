@@ -73,14 +73,14 @@ const generateTour = async (req, res) => {
 
   try {
     // Call the Python microservice (Hybrid ABC-SCSO in optimizer.py)
-    const response = await axios.post(`${pythonUrl}/api/algorithm/generate`, {
+    const response = await axios.post(`${pythonUrl}/api/abc-tours/generate`, {
       destination,
       num_days: parseInt(num_days)
     }, { timeout: 120000 }); // 2 min timeout for algorithm
 
-    const algorithmResult = response.data; // { status, data: { destination, num_days, fitness, route_plan, log } }
+    const algorithmResult = response.data; // { success, data: { destination, num_days, fitness, route_plan, log } }
 
-    if (!algorithmResult || algorithmResult.status !== 'success') {
+    if (!algorithmResult || (!algorithmResult.success && algorithmResult.status !== 'success')) {
       return res.status(500).json({ success: false, message: 'Thuật toán trả về lỗi' });
     }
 

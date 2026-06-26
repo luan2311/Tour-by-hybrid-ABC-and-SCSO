@@ -4,11 +4,60 @@ import TourCard from "../components/common/TourCard";
 import { tourService, abcToursService } from "../services/api";
 import { toast } from "react-hot-toast";
 
+const PROVINCE_IMAGES = {
+  "An Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-an-giang-phan-van-travel-2.webp?v=1762164736520",
+  "Bà Rịa - Vũng Tàu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-vung-tau-phan-van-travel-2.webp?v=1763784157770",
+  "Bạc Liêu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-bac-lieu-phan-van-travel-1.webp?v=1762941570530",
+  "Bến Tre": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ben-tre-phan-van-travel-1.webp?v=1763027166113",
+  "Bình Dương": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-binh-duong-phan-van-travel-1.webp?v=1763543443213",
+  "Bình Thuận": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-phan-thiet-phan-van-travel-1.webp?v=1761899120610",
+  "Cà Mau": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ca-mau-phan-van-travel-1.webp?v=1762941570183",
+  "Cần Thơ": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-can-tho-phan-van-travel-0.webp?v=1761214041077",
+  "Đà Lạt": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-da-lat-phan-van-travel-0.webp?v=1760453493537",
+  "Đà Nẵng": "https://bizweb.dktcdn.net/100/422/449/files/dong-huyen-khong-trong-day-ngu-hanh-son.jpg?v=1670300080530",
+  "Đồng Nai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-nai-phan-van-travel-1.webp?v=1763543443213",
+  "Đồng Tháp": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-thap-phan-van-travel-1.webp?v=1762164736520",
+  "Gia Lai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-gia-lai-1.webp?v=1773219757497",
+  "Hà Nội": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-1.webp?v=1774949662293",
+  "Hải Phòng": "https://bizweb.dktcdn.net/100/514/927/files/dao-cat-ba-hai-phong.jpg?v=1756439259277",
+  "Hội An": "https://bizweb.dktcdn.net/100/514/927/files/hoi-an-mua-nao-dep-2.webp?v=1773198947820",
+  "Huế": "https://bizweb.dktcdn.net/100/562/154/articles/tour-du-lich-hue-1.jpg?v=1752679538593",
+  "Kiên Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-kien-giang-1.webp?v=1774255978373",
+  "Khánh Hòa": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093",
+  "Long An": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-long-an-phan-van-travel-1.webp?v=1762854742577",
+  "Ninh Bình": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-6.webp?v=1774949662160",
+  "Quảng Nam": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-quang-nam-phan-van-travel-1.webp?v=1768814518747",
+  "Quảng Ninh": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-4.webp?v=1774949662210",
+  "Sóc Trăng": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-soc-trang-phan-van-travel-1.webp?v=1762595746980",
+  "Tây Ninh": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736",
+  "Tiền Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tien-giang-phan-van-travel-1.webp?v=1765355972347",
+  "TP. Hồ Chí Minh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-sai-gon-phan-van-travel-1.webp?v=1763614051053",
+  "Trà Vinh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tra-vinh-phan-van-travel-1.webp?v=1763027166903",
+  "Vĩnh Long": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-vinh-long-phan-van-travel-1.webp?v=1763113659747"
+};
+
+const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
+
+const calculateBusinessPrice = (cost) => {
+  if (!cost) return 0;
+  const rawPrice = 2000000 + cost + Math.ceil(cost / 10000) * 10000;
+  return Math.ceil(rawPrice / 10000) * 10000;
+};
+
+const getHeroImage = (tour) => {
+  if (tour.hero_image) return tour.hero_image;
+  if (tour.images && tour.images.length > 0) {
+    return `http://localhost:5000${tour.images[0]}`;
+  }
+  const dest = tour.destination || tour.city_name || "";
+  return PROVINCE_IMAGES[dest] || DEFAULT_TOUR_IMAGE;
+};
+
 export default function HomePage() {
   const [tours, setTours] = useState([]);
   const [searchTerm, setSearchTerm] = useState("");
   const [loading, setLoading] = useState(true);
-  const [selectedLocation, setSelectedLocation] = useState("Tất cả");
+  const [searchTourName, setSearchTourName] = useState("");
   const [selectedDuration, setSelectedDuration] = useState("Tất cả");
   const navigate = useNavigate();
 
@@ -60,11 +109,12 @@ export default function HomePage() {
   };
 
   const filteredTours = (tours || []).filter((tour) => {
-    // Location Filter
-    const matchesLocation =
-      selectedLocation === "Tất cả" ||
-      (tour.destination && tour.destination.toLowerCase().includes(selectedLocation.toLowerCase())) ||
-      (tour.city_name && tour.city_name.toLowerCase().includes(selectedLocation.toLowerCase()));
+    // Tour Name / Destination Search Filter
+    const matchesSearch =
+      !searchTourName ||
+      (tour.title && tour.title.toLowerCase().includes(searchTourName.toLowerCase())) ||
+      (tour.destination && tour.destination.toLowerCase().includes(searchTourName.toLowerCase())) ||
+      (tour.city_name && tour.city_name.toLowerCase().includes(searchTourName.toLowerCase()));
 
     // Duration Filter
     let matchesDuration = true;
@@ -75,7 +125,7 @@ export default function HomePage() {
       else if (selectedDuration === "Trong ngày") matchesDuration = days === 1;
     }
 
-    return matchesLocation && matchesDuration;
+    return matchesSearch && matchesDuration;
   });
 
   return (
@@ -134,24 +184,19 @@ export default function HomePage() {
           </p>
         </div>
         <div className="mt-6 flex flex-wrap gap-x-8 gap-y-6 px-4">
-          <div>
+          <div className="flex-grow max-w-md">
             <h3 className="font-bold mb-3 text-slate-500 text-sm uppercase tracking-wider">
-              Địa Điểm
+              Tìm kiếm Tour
             </h3>
-            <div className="flex gap-2 flex-wrap">
-              {["Tất cả", "Thành phố Hồ Chí Minh", "Cần Thơ", "Đà Lạt"].map((loc) => (
-                <button
-                  key={loc}
-                  onClick={() => setSelectedLocation(loc)}
-                  className={`flex h-9 items-center justify-center rounded-full px-4 border transition-colors text-sm font-medium ${
-                    selectedLocation === loc
-                      ? "bg-primary text-white border-primary"
-                      : "bg-white border-slate-200 hover:bg-slate-50"
-                  }`}
-                >
-                  {loc}
-                </button>
-              ))}
+            <div className="relative flex items-center">
+              <span className="material-symbols-outlined absolute left-4 text-slate-400 select-none">search</span>
+              <input
+                type="text"
+                placeholder="Nhập tên tour hoặc điểm đến..."
+                value={searchTourName}
+                onChange={(e) => setSearchTourName(e.target.value)}
+                className="w-full h-11 pl-11 pr-4 bg-white border border-slate-200 rounded-full text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-slate-400"
+              />
             </div>
           </div>
           <div>
@@ -191,14 +236,10 @@ export default function HomePage() {
                 subtitle={tour.destination
                   ? `${tour.destination} • ${tour.num_days || tour.days}N`
                   : formatDuration(tour.duration)}
-                price={tour.total_cost ? formatPrice(tour.total_cost) : (tour.price ? formatPrice(tour.price) : "Liên hệ")}
-                imageUrl={
-                  tour.hero_image ||
-                  (tour.images && tour.images.length > 0 ? `http://localhost:5000${tour.images[0]}` : null) ||
-                  `https://placehold.co/400x300/10b981/white?text=${encodeURIComponent(tour.destination || tour.title || "Tour")}`
-                }
+                price={tour.total_cost ? formatPrice(calculateBusinessPrice(tour.total_cost)) : (tour.price ? formatPrice(tour.price) : "Liên hệ")}
+                imageUrl={getHeroImage(tour)}
                 altText={tour.title}
-                linkTo={tour.id ? `/ai-tour?destination=${encodeURIComponent(tour.destination)}&id=${tour.id}` : `/tour/${tour._id}`}
+                linkTo={`/tour/${tour.id || tour._id}`}
               />
             ))
           ) : (

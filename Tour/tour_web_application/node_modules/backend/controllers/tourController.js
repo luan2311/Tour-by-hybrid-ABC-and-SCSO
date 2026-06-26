@@ -155,19 +155,26 @@ const deleteTour = (req, res) => {
 const getProvinces = async (req, res) => {
   try {
     const pythonUrl = process.env.PYTHON_API_URL || 'http://localhost:8000';
-    const response = await axios.get(`${pythonUrl}/api/algorithm/provinces`, { timeout: 5000 });
+    const response = await axios.get(`${pythonUrl}/api/tours/provinces`, { timeout: 5000 });
     res.json(response.data);
   } catch (error) {
     // Return fallback list if Python service not running
     res.json({
       success: true,
       data: [
-        'An Giang', 'Bà Rịa - Vũng Tàu', 'Bạc Liêu', 'Bến Tre', 'Bình Dương',
-        'Bình Thuận', 'Cà Mau', 'Cần Thơ', 'Đà Lạt', 'Đà Nẵng',
-        'Đồng Nai', 'Đồng Tháp', 'Gia Lai', 'Hà Nội', 'Hải Phòng',
-        'Hội An', 'Huế', 'Kiên Giang', 'Khánh Hòa', 'Long An',
-        'Ninh Bình', 'Quảng Nam', 'Quảng Ninh', 'Sóc Trăng', 'Tiền Giang',
-        'TP. Hồ Chí Minh', 'Trà Vinh', 'Vĩnh Long',
+        'An Giang', 'Bà Rịa - Vũng Tàu', 'Bình Dương', 'Bình Phước', 'Bình Thuận',
+        'Bình Định', 'Bạc Liêu', 'Bắc Giang', 'Bắc Kạn', 'Bắc Ninh',
+        'Bến Tre', 'Cao Bằng', 'Cà Mau', 'Cần Thơ', 'Đà Lạt', 'Đà Nẵng',
+        'Đắk Lắk', 'Đắk Nông', 'Điện Biên', 'Đồng Nai', 'Đồng Tháp',
+        'Gia Lai', 'Hà Giang', 'Hà Nam', 'Hà Nội', 'Hà Tĩnh',
+        'Hải Dương', 'Hải Phòng', 'Hậu Giang', 'Hòa Bình', 'Hội An',
+        'Huế', 'Hưng Yên', 'Khánh Hòa', 'Kiên Giang', 'Kon Tum',
+        'Lai Châu', 'Lâm Đồng', 'Lạng Sơn', 'Lào Cai', 'Long An',
+        'Nam Định', 'Nghệ An', 'Ninh Bình', 'Ninh Thuận', 'Phú Thọ',
+        'Phú Yên', 'Quảng Bình', 'Quảng Nam', 'Quảng Ngãi', 'Quảng Ninh',
+        'Quảng Trị', 'Sóc Trăng', 'Sơn La', 'Tây Ninh', 'Thái Bình',
+        'Thái Nguyên', 'Thanh Hóa', 'Thừa Thiên Huế', 'Tiền Giang', 'TP. Hồ Chí Minh',
+        'Trà Vinh', 'Tuyên Quang', 'Vĩnh Long', 'Vĩnh Phúc', 'Yên Bái'
       ],
     });
   }
@@ -183,13 +190,13 @@ const generateTourWithAI = async (req, res) => {
 
     const pythonUrl = process.env.PYTHON_API_URL || 'http://localhost:8000';
     const response = await axios.post(
-      `${pythonUrl}/api/algorithm/generate`,
+      `${pythonUrl}/api/abc-tours/generate`,
       { destination, num_days: parseInt(num_days) },
       { timeout: 120000 }
     );
 
     const algorithmResult = response.data;
-    if (!algorithmResult || algorithmResult.status !== 'success') {
+    if (!algorithmResult || (!algorithmResult.success && algorithmResult.status !== 'success')) {
       throw new Error('Thuật toán AI trả về lỗi');
     }
 

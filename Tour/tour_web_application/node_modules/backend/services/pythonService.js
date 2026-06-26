@@ -14,7 +14,7 @@ const pythonApi = axios.create({
  */
 const generateTour = async (data) => {
   try {
-    const response = await pythonApi.post(`/api/algorithm/generate`, data);
+    const response = await pythonApi.post(`/api/abc-tours/generate`, data);
     return response.data;
   } catch (error) {
     console.error('Error generating tour from Python service:', error.message);
@@ -34,7 +34,7 @@ const generateTour = async (data) => {
  */
 const getProvinces = async () => {
     try {
-        const response = await pythonApi.get(`/api/algorithm/provinces`);
+        const response = await pythonApi.get(`/api/tours/provinces`);
         return response.data;
     } catch (error) {
         console.error('Error fetching provinces from Python service:', error.message);

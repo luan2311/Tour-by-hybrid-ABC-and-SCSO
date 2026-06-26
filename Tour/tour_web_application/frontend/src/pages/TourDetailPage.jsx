@@ -1,24 +1,104 @@
 import { useState, useEffect } from "react";
-import { useParams, Link } from "react-router-dom";
-import { tourService } from "../services/api";
+import { useParams, Link, useNavigate } from "react-router-dom";
+import { tourService, abcToursService } from "../services/api";
+import { toast } from "react-hot-toast";
+
+const PROVINCE_IMAGES = {
+  "An Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-an-giang-phan-van-travel-2.webp?v=1762164736520",
+  "Bà Rịa - Vũng Tàu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-vung-tau-phan-van-travel-2.webp?v=1763784157770",
+  "Bạc Liêu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-bac-lieu-phan-van-travel-1.webp?v=1762941570530",
+  "Bến Tre": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ben-tre-phan-van-travel-1.webp?v=1763027166113",
+  "Bình Dương": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-binh-duong-phan-van-travel-1.webp?v=1763543443213",
+  "Bình Thuận": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-phan-thiet-phan-van-travel-1.webp?v=1761899120610",
+  "Cà Mau": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ca-mau-phan-van-travel-1.webp?v=1762941570183",
+  "Cần Thơ": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-can-tho-phan-van-travel-0.webp?v=1761214041077",
+  "Đà Lạt": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-da-lat-phan-van-travel-0.webp?v=1760453493537",
+  "Đà Nẵng": "https://bizweb.dktcdn.net/100/422/449/files/dong-huyen-khong-trong-day-ngu-hang-son.jpg?v=1670300080530",
+  "Đồng Nai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-nai-phan-van-travel-1.webp?v=1763543443213",
+  "Đồng Tháp": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-thap-phan-van-travel-1.webp?v=1762164736520",
+  "Gia Lai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-gia-lai-1.webp?v=1773219757497",
+  "Hà Nội": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-1.webp?v=1774949662293",
+  "Hải Phòng": "https://bizweb.dktcdn.net/100/514/927/files/dao-cat-ba-hai-phong.jpg?v=1756439259277",
+  "Hội An": "https://bizweb.dktcdn.net/100/514/927/files/hoi-an-mua-nao-dep-2.webp?v=1773198947820",
+  "Huế": "https://bizweb.dktcdn.net/100/562/154/articles/tour-du-lich-hue-1.jpg?v=1752679538593",
+  "Kiên Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-kien-giang-1.webp?v=1774255978373",
+  "Khánh Hòa": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093",
+  "Long An": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-long-an-phan-van-travel-1.webp?v=1762854742577",
+  "Ninh Bình": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-6.webp?v=1774949662160",
+  "Quảng Nam": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-quang-nam-phan-van-travel-1.webp?v=1768814518747",
+  "Quảng Ninh": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-4.webp?v=1774949662210",
+  "Sóc Trăng": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-soc-trang-phan-van-travel-1.webp?v=1762595746980",
+  "Tây Ninh": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736",
+  "Tiền Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tien-giang-phan-van-travel-1.webp?v=1765355972347",
+  "TP. Hồ Chí Minh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-sai-gon-phan-van-travel-1.webp?v=1763614051053",
+  "Trà Vinh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tra-vinh-phan-van-travel-1.webp?v=1763027166903",
+  "Vĩnh Long": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-vinh-long-phan-van-travel-1.webp?v=1763113659747"
+};
+
+const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
+
+const calculateBusinessPrice = (cost) => {
+  if (!cost) return 0;
+  const rawPrice = 2000000 + cost + Math.ceil(cost / 10000) * 10000;
+  return Math.ceil(rawPrice / 10000) * 10000;
+};
+
+const getHeroImage = (tour) => {
+  if (tour.hero_image) return tour.hero_image;
+  if (tour.images && tour.images.length > 0) {
+    return `http://localhost:5000${tour.images[0]}`;
+  }
+  const dest = tour.destination || tour.city_name || "";
+  return PROVINCE_IMAGES[dest] || DEFAULT_TOUR_IMAGE;
+};
 
 export default function TourDetailPage() {
   const { id } = useParams();
+  const navigate = useNavigate();
   const [tour, setTour] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [departureDate, setDepartureDate] = useState("");
+
+  const todayStr = new Date().toLocaleDateString('en-CA');
+
+  const handleBookTour = () => {
+    if (!departureDate) {
+      toast.error("Vui lòng chọn ngày khởi hành!");
+      return;
+    }
+
+    if (departureDate < todayStr) {
+      toast.error("Không thể đặt tour vào ngày trong quá khứ!");
+      return;
+    }
+
+    navigate(`/book/${id}?date=${departureDate}`);
+  };
 
   useEffect(() => {
     const fetchTour = async () => {
       try {
-        const data = await tourService.getTourById(id);
-        if (data.success) {
-          setTour(data.data);
+        setLoading(true);
+        // Determine if it's an AI tour
+        const isAiTour = id.includes("_") || id.length !== 24;
+        if (isAiTour) {
+          const res = await abcToursService.getById(id);
+          if (res.success && res.data) {
+            setTour(res.data);
+          } else {
+            setError("Không tìm thấy tour");
+          }
         } else {
-          setTour(data);
+          const data = await tourService.getTourById(id);
+          if (data.success) {
+            setTour(data.data);
+          } else {
+            setTour(data);
+          }
         }
       } catch (err) {
-        setError("Failed to load tour details");
+        setError("Không thể tải thông tin chi tiết của tour");
         console.error(err);
       } finally {
         setLoading(false);
@@ -50,7 +130,14 @@ export default function TourDetailPage() {
     return new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(price);
   };
 
-  const mainImage = tour.images && tour.images.length > 0 ? `http://localhost:5000${tour.images[0]}` : "https://placehold.co/800x600?text=No+Image";
+  const mainImage = getHeroImage(tour);
+  const displayPrice = tour.total_cost ? calculateBusinessPrice(tour.total_cost) : (tour.price || 0);
+  const durationText = tour.num_days 
+    ? `${tour.num_days} Ngày ${tour.nights || (tour.num_days - 1)} Đêm` 
+    : `${tour.duration}N${tour.duration - 1}Đ`;
+  const locationText = tour.destination || tour.location || "";
+  const maxGroupText = tour.maxGroupSize ? `Tối đa ${tour.maxGroupSize} khách` : "Tối đa 10 khách";
+  const descText = tour.description || `Lịch trình chi tiết khám phá ${locationText} trong ${tour.num_days || tour.duration} ngày ${tour.nights || (tour.num_days ? tour.num_days - 1 : 0)} đêm tối ưu bằng thuật toán AI (Hybrid ABC-SCSO).`;
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
@@ -76,15 +163,15 @@ export default function TourDetailPage() {
       <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-[#617d89] mb-8">
         <div className="flex items-center gap-2">
           <span className="material-symbols-outlined text-primary">schedule</span>
-          <span className="font-medium text-slate-700">{tour.duration}N{tour.duration - 1}Đ</span>
+          <span className="font-medium text-slate-700">{durationText}</span>
         </div>
         <div className="flex items-center gap-2">
           <span className="material-symbols-outlined text-primary">location_on</span>
-          <span className="font-medium text-slate-700">{tour.location}</span>
+          <span className="font-medium text-slate-700">{locationText}</span>
         </div>
         <div className="flex items-center gap-2">
           <span className="material-symbols-outlined text-primary">group</span>
-          <span className="font-medium text-slate-700">Tối đa {tour.maxGroupSize} khách</span>
+          <span className="font-medium text-slate-700">{maxGroupText}</span>
         </div>
       </div>
       
@@ -109,9 +196,10 @@ export default function TourDetailPage() {
           
           <div className="mt-8">
             <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed">
-              <p className="mb-6 whitespace-pre-wrap">{tour.description}</p>
+              <p className="mb-6 whitespace-pre-wrap">{descText}</p>
             </div>
-            
+
+            {/* Standard tour itinerary */}
             {tour.itinerary && tour.itinerary.length > 0 && (
                <div className="mt-10 divide-y divide-slate-100">
                   {tour.itinerary.map((dayPlan, index) => (
@@ -127,6 +215,60 @@ export default function TourDetailPage() {
                   ))}
                </div>
             )}
+
+            {/* AI optimized tour route plan */}
+            {tour.route_plan && tour.route_plan.length > 0 && (
+               <div className="mt-10 space-y-12">
+                  {tour.route_plan.map((dayPlan, index) => (
+                    <div key={index} className="border border-slate-100 rounded-2xl p-6 bg-slate-50/30 hover:bg-slate-50/70 transition-colors">
+                      <h3 className="text-xl font-bold text-primary flex items-center gap-3 border-b border-slate-100 pb-4 mb-6">
+                        <span className="w-8 h-8 rounded-full bg-primary text-white font-extrabold flex items-center justify-center text-sm">
+                          {dayPlan.day || (index + 1)}
+                        </span>
+                        <span>Ngày {dayPlan.day || (index + 1)}</span>
+                      </h3>
+                      
+                      <div className="relative pl-8 space-y-8 before:absolute before:inset-y-0 before:left-[11px] before:w-[2px] before:bg-slate-100">
+                        {(dayPlan.timeline || dayPlan.stops || []).map((item, pIndex) => {
+                          const isHotel = item.type === "Hotel";
+                          const isTravel = item.type === "Travel";
+                          const isLunch = item.type === "Lunch";
+                          return (
+                            <div key={pIndex} className="relative">
+                              <div className={`absolute -left-[37px] top-1 h-5 w-5 rounded-full border-4 border-white shadow-sm z-10 ${
+                                isHotel ? "bg-amber-500" : isTravel ? "bg-slate-400" : isLunch ? "bg-teal-500" : "bg-primary"
+                              }`}></div>
+                              <div className="bg-white rounded-xl shadow-sm border border-slate-100 p-5 hover:shadow-md transition-shadow">
+                                <div className="flex justify-between items-start gap-4">
+                                  <div className="min-w-0 flex-grow">
+                                    <span className="text-xs font-bold text-slate-400 block tracking-wide mb-1">{item.time}</span>
+                                    <h4 className="font-bold text-slate-800 text-base">{item.location || item.name}</h4>
+                                    <p className="text-slate-600 mt-1 text-sm">{item.activity}</p>
+                                    {item.description && <p className="text-slate-500 mt-1.5 text-xs leading-relaxed">{item.description}</p>}
+                                  </div>
+                                  {item.type && (
+                                    <span className={`flex-shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${
+                                      isHotel ? "bg-amber-100 text-amber-700" :
+                                      isTravel ? "bg-slate-100 text-slate-600" :
+                                      isLunch ? "bg-teal-100 text-teal-700" :
+                                      "bg-primary/10 text-primary"
+                                    }`}>
+                                      {item.type === "Visit" ? "Tham quan" :
+                                       item.type === "Travel" ? "Di chuyển" :
+                                       item.type === "Hotel" ? "Khách sạn" :
+                                       item.type === "Lunch" ? "Ăn uống" : item.type}
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  ))}
+               </div>
+            )}
           </div>
         </div>
         
@@ -135,7 +277,7 @@ export default function TourDetailPage() {
             <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-xl shadow-slate-200/50">
               <p className="text-sm font-medium text-[#617d89]">Giá tour trọn gói</p>
               <p className="text-3xl font-bold text-primary mb-6">
-                {formatPrice(tour.price)}
+                {formatPrice(displayPrice)}
                 <span className="text-lg font-medium text-[#617d89]">
                   /khách
                 </span>
@@ -150,6 +292,9 @@ export default function TourDetailPage() {
                     className="w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary h-12 px-4 border bg-slate-50 font-medium"
                     id="departure-date"
                     type="date"
+                    min={todayStr}
+                    value={departureDate}
+                    onChange={(e) => setDepartureDate(e.target.value)}
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-4">
@@ -180,16 +325,18 @@ export default function TourDetailPage() {
                 </div>
               </div>
               
-              <Link
-                to={`/book/${id}`}
+              <button
+                onClick={handleBookTour}
                 className="mt-8 w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-6 bg-primary text-white text-base font-bold leading-normal tracking-wide shadow-lg shadow-primary/30 hover:bg-primary/90 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all"
               >
                 Đặt Tour Ngay
-              </Link>
+              </button>
             </div>
           </div>
         </div>
       </div>
     </div>
   );
-}
+};
+
+
