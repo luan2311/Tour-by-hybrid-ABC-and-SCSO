@@ -232,11 +232,14 @@ export default function TourDetailPage() {
                         {(dayPlan.timeline || dayPlan.stops || []).map((item, pIndex) => {
                           const isHotel = item.type === "Hotel";
                           const isTravel = item.type === "Travel";
-                          const isLunch = item.type === "Lunch";
+                          const isLunch = item.type === "Lunch" || item.type === "Dining";
+                          
+                          if (isTravel) return null;
+                          
                           return (
                             <div key={pIndex} className="relative">
                               <div className={`absolute -left-[37px] top-1 h-5 w-5 rounded-full border-4 border-white shadow-sm z-10 ${
-                                isHotel ? "bg-amber-500" : isTravel ? "bg-slate-400" : isLunch ? "bg-teal-500" : "bg-primary"
+                                isHotel ? "bg-amber-500" : isLunch ? "bg-teal-500" : "bg-primary"
                               }`}></div>
                               <div className="bg-white rounded-xl shadow-sm border border-slate-100 p-5 hover:shadow-md transition-shadow">
                                 <div className="flex justify-between items-start gap-4">
@@ -249,14 +252,12 @@ export default function TourDetailPage() {
                                   {item.type && (
                                     <span className={`flex-shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${
                                       isHotel ? "bg-amber-100 text-amber-700" :
-                                      isTravel ? "bg-slate-100 text-slate-600" :
                                       isLunch ? "bg-teal-100 text-teal-700" :
                                       "bg-primary/10 text-primary"
                                     }`}>
                                       {item.type === "Visit" ? "Tham quan" :
-                                       item.type === "Travel" ? "Di chuyển" :
                                        item.type === "Hotel" ? "Khách sạn" :
-                                       item.type === "Lunch" ? "Ăn uống" : item.type}
+                                       item.type === "Lunch" || item.type === "Dining" ? "Ăn uống" : item.type}
                                     </span>
                                   )}
                                 </div>

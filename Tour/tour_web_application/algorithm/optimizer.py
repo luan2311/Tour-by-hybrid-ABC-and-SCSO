@@ -49,6 +49,29 @@ def get_json_filename(destination: str) -> str:
     clean_name = clean_name.strip('_')
     return f"{clean_name}_tour_final.json"
 
+def classify_poi_type(poi: Dict) -> str:
+    """
+    Phân loại địa điểm: 'hotel', 'dining', hoặc 'attraction'
+    """
+    if poi.get("id") == 0:
+        return 'hotel'
+        
+    name_lower = poi.get("name", "").lower()
+    
+    # 1. Từ khóa cho khách sạn / nơi lưu trú
+    hotel_keywords = ["khách sạn", "hotel", "resort", "motel", "homestay", "guest house", "guesthouse", "nhà nghỉ", "nhà khách", "camp site", "campsite", "villa", "chỗ nghỉ", "nơi lưu trú"]
+    if any(kw in name_lower for kw in hotel_keywords):
+        return 'hotel'
+    if poi.get("visit", 0) == 0:  # Trong JSON, khách sạn được OSM gắn visit = 0
+        return 'hotel'
+        
+    # 2. Từ khóa cho địa điểm ăn uống
+    dining_keywords = ["nhà hàng", "quán ăn", "ăn uống", "cafe", "cà phê", "quán cafe", "quán cà phê", "tiệm ăn", "bánh mì", "canteen", "food", "coffee", "bún", "phở", "lẩu", "nướng", "hải sản", "ẩm thực", "restaurant"]
+    if any(kw in name_lower for kw in dining_keywords):
+        return 'dining'
+        
+    return 'attraction'
+
 # Constants
 N = 50          # Số cá thể
 M = 0.7         # Trọng số phạt ràng buộc cứng
@@ -125,27 +148,33 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
     
     for day_idx, day_route in enumerate(days_routes):
         current_time = 8.0
-        lunch_done = False
+        dining_count = 0
+        dining_time_penalty = 0.0
         
-        for poi_idx in day_route:
+        for i, poi_idx in enumerate(day_route):
             if poi_idx >= len(pois):
                 continue
             poi = pois[poi_idx]
             
             # Tính toán di chuyển
-            if day_route.index(poi_idx) == 0:
+            if i == 0:
                 dist = calculate_distance(pois[0], poi)
             else:
-                prev_idx = day_route.index(poi_idx) - 1
-                dist = calculate_distance(pois[day_route[prev_idx]], poi)
+                dist = calculate_distance(pois[day_route[i - 1]], poi)
             
             travel_hours = get_travel_time(dist) / 60.0
             current_time += travel_hours
             
-            # Kiểm tra nghỉ trưa lúc 12:00
-            if not lunch_done and current_time >= 12.0:
-                current_time += 1.0 # 1 tiếng ăn trưa
-                lunch_done = True
+            # Kiểm tra loại POI và phạt
+            p_type = classify_poi_type(poi)
+            if p_type == 'hotel':
+                Phard += 300  # Phạt cực nặng nếu trong tour có khách sạn khác ngoài điểm xuất phát
+            elif p_type == 'dining':
+                dining_count += 1
+                if current_time < 11.0:
+                    dining_time_penalty += (11.0 - current_time) * 100.0
+                elif current_time > 13.0:
+                    dining_time_penalty += (current_time - 13.0) * 100.0
             
             # Giờ mở cửa
             if current_time < poi['open']:
@@ -158,10 +187,13 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
             
             current_time += visit_hours
             
-            # Sau khi tham quan, nếu chưa ăn trưa mà đã quá 12h thì ăn trưa
-            if not lunch_done and current_time >= 12.0:
-                current_time += 1.0
-                lunch_done = True
+        # Ràng buộc ăn uống: Mỗi ngày cần đúng 1 điểm ăn uống trong khung giờ
+        if dining_count == 0:
+            Phard += 300
+        elif dining_count > 1:
+            Phard += 100 * (dining_count - 1)
+            
+        Phard += dining_time_penalty
         
         # Quay về khách sạn và kiểm tra giờ kết thúc (18:00)
         if day_route:
@@ -172,7 +204,7 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
             
             if current_time > 18.0:
                 # Phạt nặng nếu tour kết thúc sau 18:00
-                Phard += (current_time - 18.0) * 50 
+                Phard += (current_time - 18.0) * 50
     
     day_times = []
     day_counts = []
@@ -424,7 +456,6 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
     timeline = []
     current_time = 8.0 # Theo thiết lập logic lõi: tour bắt đầu lúc 8:00
     current_poi = pois[0] # Giả định điểm 0 là khách sạn (hotel)
-    lunch_done = False
     
     # Bắt đầu tại khách sạn
     timeline.append({
@@ -444,20 +475,6 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         travel_time_hours = travel_time_mins / 60.0
         
         arrival_time = current_time + travel_time_hours
-        
-        # Kiểm tra ăn trưa trước khi đến địa điểm tiếp theo
-        if not lunch_done and arrival_time >= 12.0:
-            lunch_start = max(current_time, 12.0)
-            lunch_end = lunch_start + 1.0
-            timeline.append({
-                "time": f"{format_time(lunch_start)} - {format_time(lunch_end)}",
-                "activity": "Ăn trưa & Nghỉ ngơi tại nhà hàng địa phương",
-                "location": "Khu vực trung tâm/Gần điểm đến",
-                "type": "Lunch"
-            })
-            current_time = lunch_end
-            arrival_time = current_time + travel_time_hours
-            lunch_done = True
 
         timeline.append({
             "time": f"{format_time(current_time)} - {format_time(arrival_time)}",
@@ -467,18 +484,6 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
         })
         
         current_time = arrival_time
-        
-        # Kiểm tra ăn trưa nếu vừa đến nơi
-        if not lunch_done and current_time >= 12.0:
-            lunch_end = current_time + 1.0
-            timeline.append({
-                "time": f"{format_time(current_time)} - {format_time(lunch_end)}",
-                "activity": "Ăn trưa & Nghỉ ngơi (1 tiếng)",
-                "location": "Nhà hàng gần " + next_poi['name'],
-                "type": "Lunch"
-            })
-            current_time = lunch_end
-            lunch_done = True
             
         # Nếu tới trước giờ mở cửa
         open_time = next_poi['open']
@@ -492,39 +497,43 @@ def create_detailed_timeline(day_indices: List[int], pois: List[Dict]) -> List[D
             })
             current_time = open_time
             
-        # Thời gian tham quan
+        # Thời gian tham quan / ăn uống
         visit_time_mins = next_poi['visit']
         visit_time_hours = visit_time_mins / 60.0
         end_visit_time = current_time + visit_time_hours
         
-        timeline.append({
-            "time": f"{format_time(current_time)} - {format_time(end_visit_time)}",
-            "activity": f"Tham quan và trải nghiệm: {next_poi['name']}",
-            "location": next_poi['name'],
-            "details": {
-                "id": next_poi.get("id", idx),
-                "type": next_poi.get("type", "Attraction"),
-                "rating": next_poi.get("rating", 0),
-                "x": next_poi["x"],
-                "y": next_poi["y"]
-            },
-            "type": "Visit"
-        })
+        poi_type = classify_poi_type(next_poi)
+        if poi_type == 'dining':
+            timeline.append({
+                "time": f"{format_time(current_time)} - {format_time(end_visit_time)}",
+                "activity": f"Dùng bữa và nghỉ ngơi: {next_poi['name']}",
+                "location": next_poi['name'],
+                "details": {
+                    "id": next_poi.get("id", idx),
+                    "type": "Dining",
+                    "rating": next_poi.get("rating", 0),
+                    "x": next_poi["x"],
+                    "y": next_poi["y"]
+                },
+                "type": "Dining"
+            })
+        else:
+            timeline.append({
+                "time": f"{format_time(current_time)} - {format_time(end_visit_time)}",
+                "activity": f"Tham quan và trải nghiệm: {next_poi['name']}",
+                "location": next_poi['name'],
+                "details": {
+                    "id": next_poi.get("id", idx),
+                    "type": next_poi.get("type", "Attraction"),
+                    "rating": next_poi.get("rating", 0),
+                    "x": next_poi["x"],
+                    "y": next_poi["y"]
+                },
+                "type": "Visit"
+            })
         
         current_time = end_visit_time
         current_poi = next_poi
-
-        # Kiểm tra ăn trưa sau khi tham quan
-        if not lunch_done and current_time >= 12.0:
-            lunch_end = current_time + 1.0
-            timeline.append({
-                "time": f"{format_time(current_time)} - {format_time(lunch_end)}",
-                "activity": "Ăn trưa & Nghỉ ngơi",
-                "location": "Khu vực ẩm thực",
-                "type": "Lunch"
-            })
-            current_time = lunch_end
-            lunch_done = True
         
     # Quay về khách sạn
     dist = calculate_distance(current_poi, pois[0])
@@ -629,6 +638,49 @@ def generate_tour_plan(destination: str, num_days: int) -> Dict:
             
             if len(pois) == 0:
                  raise FileNotFoundError(f"Không tìm thấy dữ liệu cho điểm đến: {destination}")
+
+    # Lọc bỏ các khách sạn trung gian và chuẩn bị địa điểm ăn uống
+    if len(pois) > 0:
+        start_hotel = pois[0]
+        other_pois = pois[1:]
+        
+        filtered_pois = []
+        dinings = []
+        attractions = []
+        
+        for p in other_pois:
+            p_type = classify_poi_type(p)
+            if p_type == 'dining':
+                dinings.append(p)
+            elif p_type == 'attraction':
+                attractions.append(p)
+            # loại 'hotel' bị loại bỏ hoàn toàn
+            
+        # Nếu thiếu địa điểm ăn uống, tự động tạo để thuật toán hoạt động và không vi phạm ràng buộc
+        while len(dinings) < num_days:
+            idx_to_use = len(dinings)
+            if attractions:
+                ref_poi = attractions[idx_to_use % len(attractions)]
+                ref_x, ref_y = ref_poi["x"], ref_poi["y"]
+                ref_name = ref_poi["name"]
+                name = f"Nhà hàng ẩm thực gần {ref_name}"
+            else:
+                ref_x, ref_y = start_hotel["x"], start_hotel["y"]
+                name = "Nhà hàng ẩm thực địa phương"
+                
+            virtual_dining = {
+                "id": 2000 + len(dinings),
+                "name": name,
+                "x": ref_x + random.uniform(-0.005, 0.005),
+                "y": ref_y + random.uniform(-0.005, 0.005),
+                "entry": 0,
+                "visit": 45,
+                "open": 10.0,
+                "close": 22.0
+            }
+            dinings.append(virtual_dining)
+            
+        pois = [start_hotel] + attractions + dinings
 
     # Check if there are enough POIs
     # Expect at least num_days * 2 POIs, but minimum is num_days

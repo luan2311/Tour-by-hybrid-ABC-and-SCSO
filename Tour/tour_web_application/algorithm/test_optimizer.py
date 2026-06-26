@@ -49,5 +49,55 @@ class TestOptimizerHelpers(unittest.TestCase):
         provinces = [p["name"] for p in res["data"]]
         self.assertIn("Hồ Chí Minh", [p.replace("TP. ", "") for p in provinces])
 
+    def test_classify_poi_type(self):
+        from optimizer import classify_poi_type
+        # Test hotel classification
+        self.assertEqual(classify_poi_type({"id": 0, "name": "Start Hotel", "visit": 0}), "hotel")
+        self.assertEqual(classify_poi_type({"id": 12, "name": "Khách Sạn ABC", "visit": 0}), "hotel")
+        self.assertEqual(classify_poi_type({"id": 13, "name": "Homestay Da Lat", "visit": 45}), "hotel")
+        
+        # Test dining classification
+        self.assertEqual(classify_poi_type({"id": 14, "name": "Nhà hàng Ngon", "visit": 45}), "dining")
+        self.assertEqual(classify_poi_type({"id": 15, "name": "Cà phê Sáng", "visit": 45}), "dining")
+        
+        # Test attraction classification
+        self.assertEqual(classify_poi_type({"id": 16, "name": "Vịnh Hạ Long", "visit": 60}), "attraction")
+
+    def test_generate_tour_plan_constraints(self):
+        from optimizer import generate_tour_plan, classify_poi_type
+        # Generate a 2-day tour for Đà Nẵng
+        res = generate_tour_plan("Đà Nẵng", 2)
+        self.assertIsNotNone(res)
+        
+        # Verify route plan exists
+        route_plan = res["route_plan"]
+        self.assertEqual(len(route_plan), 2)
+        
+        for day_info in route_plan:
+            timeline = day_info["timeline"]
+            
+            # Check hotel constraint (start and end only)
+            hotel_count = 0
+            dining_count = 0
+            
+            for i, activity in enumerate(timeline):
+                # If it's a hotel activity, make sure it is at start or end
+                if activity["type"] == "Hotel":
+                    hotel_count += 1
+                    self.assertTrue(i == 0 or i == len(timeline) - 1, "Hotel activity should only be at the start or end of the day")
+                
+                # Check for dining activity
+                if activity["type"] == "Dining":
+                    dining_count += 1
+                    # Verify dining time is within 11h - 13h
+                    # Format: "11:30 - 12:15"
+                    time_range = activity["time"].split(" - ")
+                    start_time_str = time_range[0]
+                    sh, sm = map(int, start_time_str.split(":"))
+                    start_time_float = sh + sm / 60.0
+                    self.assertTrue(11.0 <= start_time_float <= 13.0, f"Dining time {start_time_str} is outside 11h-13h window")
+                    
+            self.assertEqual(dining_count, 1, "Each day must have exactly 1 dining activity")
+
 if __name__ == "__main__":
     unittest.main()
