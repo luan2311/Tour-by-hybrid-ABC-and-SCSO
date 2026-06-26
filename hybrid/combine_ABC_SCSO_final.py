@@ -12,7 +12,7 @@ from benchmark_func import (
 # =============================================================================
 N = 50          # Số cá thể
 T = 1000        # Số vòng lặp
-dim = 100       # Số chiều
+dim = 30       # Số chiều
 
 
 # CÁC HÀM BENCHMARK
@@ -705,8 +705,8 @@ def run_experiment(pa_name, pa_logic_func):
         df['Function'] = benchmark_names[idx_position]
         all_results.append(df)
     
-    pd.concat(all_results).to_csv(f'./data_csv_benchmark/{pa_name}_{dim}_final.csv', index=False)
-    print(f"✓ Đã lưu ./data_csv_benchmark/{pa_name}_{dim}_final.csv")
+    pd.concat(all_results).to_csv(f'./data_csv_benchmark/{pa_name}_{dim}D_final.csv', index=False)
+    print(f"✓ Đã lưu ./data_csv_benchmark/{pa_name}_{dim}D_final.csv")
 
 if __name__ == "__main__":
     print("="*60)

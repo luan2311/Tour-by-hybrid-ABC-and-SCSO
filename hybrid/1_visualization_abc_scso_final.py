@@ -13,13 +13,13 @@ benchmark_names = [
 ]
 
 # Tên file kết quả sinh ra từ combine_final.py
-FILE_ABC = "./data_csv_benchmark/ORIGINAL_ABC_final.csv"
-FILE_SCSO = "./data_csv_benchmark/ORIGINAL_SCSO_final.csv"
+FILE_ABC = "./data_csv_benchmark/ORIGINAL_ABC_30D_final.csv"
+FILE_SCSO = "./data_csv_benchmark/ORIGINAL_SCSO_30D_final.csv"
 # FILE_PA1 = "./data_csv_benchmark/PA1_abc_scso_final.csv"
 # FILE_PA2 = "./data_csv_benchmark/PA2_scso_abc_final.csv"
 # FILE_PA3 = "./data_csv_benchmark/PA3_interleaved_abc_final.csv"
 # FILE_PA4 = "./data_csv_benchmark/PA4_interleaved_scso_final.csv"
-FILE_PA5 = "./data_csv_benchmark/PA5_parallel_share_final.csv"
+FILE_PA5 = "./data_csv_benchmark/PA5_parallel_share_30D_final.csv"
 # FILE_PA6 = "./data_csv_benchmark/PA6_adaptive_rescue_final.csv"
 # FILE_PA7 = "./data_csv_benchmark/PA7_adaptive_dual_phase_final.csv"
 # FILE_PA8 = "./data_csv_benchmark/PA8_scso_abc_final_polish_final.csv"
