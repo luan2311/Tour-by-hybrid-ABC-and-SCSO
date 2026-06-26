@@ -4,6 +4,50 @@ import random
 import os
 import csv
 from typing import List, Dict
+import unicodedata
+import re
+
+def remove_accents(input_str: str) -> str:
+    """Loại bỏ dấu tiếng Việt và chuẩn hóa chuỗi"""
+    s = input_str.replace('đ', 'd').replace('Đ', 'D')
+    nfkd_form = unicodedata.normalize('NFKD', s)
+    only_ascii = nfkd_form.encode('ASCII', 'ignore').decode('utf-8')
+    return only_ascii
+
+def normalize_destination(destination: str) -> str:
+    """Chuẩn hóa tên điểm đến từ frontend sang tên Tỉnh trong CSV/JSON"""
+    dest_lower = destination.lower().strip()
+    mappings = {
+        "đà lạt": "Lâm Đồng",
+        "da lat": "Lâm Đồng",
+        "huế": "Thừa Thiên Huế",
+        "hue": "Thừa Thiên Huế",
+        "hội an": "Quảng Nam",
+        "hoi an": "Quảng Nam",
+        "tp. hồ chí minh": "TP. Hồ Chí Minh",
+        "tp. ho chi minh": "TP. Hồ Chí Minh",
+        "tp ho chi minh": "TP. Hồ Chí Minh",
+        "hồ chí minh": "TP. Hồ Chí Minh",
+        "ho chi minh": "TP. Hồ Chí Minh"
+    }
+    return mappings.get(dest_lower, destination)
+
+def get_json_filename(destination: str) -> str:
+    """Trả về tên file json tương ứng của địa điểm"""
+    normalized = normalize_destination(destination)
+    no_accent = remove_accents(normalized).lower().strip()
+    
+    special_files = {
+        "ba ria - vung tau": "ba_ria__vung_tau",
+        "ba ria vung tau": "ba_ria__vung_tau",
+    }
+    
+    if no_accent in special_files:
+        return f"{special_files[no_accent]}_tour_final.json"
+        
+    clean_name = re.sub(r'[^a-z0-9]+', '_', no_accent)
+    clean_name = clean_name.strip('_')
+    return f"{clean_name}_tour_final.json"
 
 # Constants
 N = 50          # Số cá thể
