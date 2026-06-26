@@ -36,5 +36,18 @@ class TestOptimizerHelpers(unittest.TestCase):
         self.assertIsNotNone(res_csv)
         self.assertEqual(res_csv["destination"], "Đà Lạt")
 
+    def test_app_get_provinces(self):
+        import sys
+        sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+        import app as fastapi_app
+        import asyncio
+        
+        loop = asyncio.get_event_loop()
+        res = loop.run_until_complete(fastapi_app.get_provinces())
+        
+        self.assertTrue(res["success"])
+        provinces = [p["name"] for p in res["data"]]
+        self.assertIn("Hồ Chí Minh", [p.replace("TP. ", "") for p in provinces])
+
 if __name__ == "__main__":
     unittest.main()

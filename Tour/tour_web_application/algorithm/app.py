@@ -27,7 +27,7 @@ oauth2_scheme = OAuth2PasswordBearer(tokenUrl="api/auth/login")
 DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
 USERS_FILE = os.path.join(DATA_DIR, "users.json")
 TOURS_FILE = os.path.join(DATA_DIR, "tours_output.json")
-LOCATIONS_CSV = os.path.join(os.path.dirname(__file__), "..", "data_locations", "DuLieuDuLich.csv")
+LOCATIONS_CSV = os.path.join(os.path.dirname(__file__), "..", "..", "data_locations", "DuLieuDuLich_OSM.csv")
 
 # --- Initialize App ---
 app = FastAPI(title="Tour Web Application Unified AI Backend")
@@ -239,12 +239,17 @@ async def generate_tour(request: TourRequest):
         print(f"Algorithm Error: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
+_cached_provinces = None
+
 @app.get("/api/tours/provinces")
 async def get_provinces():
+    global _cached_provinces
+    if _cached_provinces is not None:
+        return {"success": True, "data": _cached_provinces}
     try:
         provinces = {}
         if os.path.exists(LOCATIONS_CSV):
-            with open(LOCATIONS_CSV, mode="r", encoding="utf-8") as f:
+            with open(LOCATIONS_CSV, mode="r", encoding="utf-8-sig") as f:
                 reader = csv.DictReader(f)
                 for row in reader:
                     tinh = row.get("Tỉnh", "").strip()
@@ -253,6 +258,7 @@ async def get_provinces():
         
         result = [{"name": k, "count": v} for k, v in provinces.items()]
         result.sort(key=lambda x: x["name"])
+        _cached_provinces = result
         return {"success": True, "data": result}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
