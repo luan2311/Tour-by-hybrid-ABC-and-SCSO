@@ -17,7 +17,7 @@ K = 10          # Khoảng trao đổi
 wd = 0.6        # Trọng số quãng đường
 wt = 0.4        # Trọng số thời gian
 
-NUM_RUNS = 10   # Số lần chạy độc lập
+NUM_RUNS = 30   # Số lần chạy độc lập
 
 # =============================================================================
 # 2. ĐỌC DỮ LIỆU
@@ -656,9 +656,9 @@ def run_single_experiment(pois, num_days, run_id, seed):
     best_fit, _, _ = GA_Tour(N, T, pois, num_days)
     results['GA'] = best_fit
     
-    # 6. ACO
-    best_fit, _, _ = ACO_Tour(N, T, pois, num_days)
-    results['ACO'] = best_fit
+    # # 6. ACO
+    # best_fit, _, _ = ACO_Tour(N, T, pois, num_days)
+    # results['ACO'] = best_fit
     
     return results
 
@@ -676,16 +676,16 @@ def run_30_experiments():
     
     # Load dữ liệu
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, 'singapore_tour_final.json')
+    data_file = os.path.join(script_dir, 'data_locations', 'DuLieuDuLich_OSM.json')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Singapore")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam")
     print(f"Tối ưu tour {num_days} ngày\n")
     
     # Danh sách thuật toán
-    algorithm_names = ['Hybrid_ABC_SCSO', 'ABC', 'SCSO', 'PSO', 'GA', 'ACO']
+    algorithm_names = ['Hybrid_ABC_SCSO', 'ABC', 'SCSO', 'PSO', 'GA']
     
     # Tạo 30 random seeds khác nhau (cố định để tái lặp được)
     base_seed = 42
@@ -793,7 +793,9 @@ def run_30_experiments():
     
     plt.tight_layout()
     
-    chart_file = os.path.join(script_dir, f'tour_30runs_boxplot_{timestamp}.png')
+    img_dir = os.path.join(script_dir, 'images_converge_tour')
+    os.makedirs(img_dir, exist_ok=True)
+    chart_file = os.path.join(img_dir, f'tour_30runs_boxplot_{timestamp}.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
     print(f"✓ Đã lưu biểu đồ: {chart_file}")
     

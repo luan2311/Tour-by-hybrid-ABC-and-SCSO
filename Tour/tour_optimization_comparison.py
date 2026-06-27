@@ -729,61 +729,63 @@ def run_experiments():
     # Load dữ liệu
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, './data_locations/singapore_tour_final.json')
+    data_file = os.path.join(script_dir, './data_locations/DuLieuDuLich_OSM.json')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Singapore")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam")
     print(f"Tối ưu tour {num_days} ngày\n")
     
     # Dictionary để lưu kết quả
     results = {}
     
     # 1. Hybrid ABC-SCSO
-    print("🔄 Đang chạy Hybrid ABC-SCSO...")
+    print(" Đang chạy Hybrid ABC-SCSO...")
     best_fit, best_sol, history = Hybrid_ABC_SCSO_Tour(N, T, pois, num_days)
     results['Hybrid_ABC_SCSO'] = pd.DataFrame(history)
     print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
 
     # 2. ABC
-    print("🔄 Đang chạy ABC...")
+    print(" Đang chạy ABC...")
     best_fit, best_sol, history = ABC_Tour(N, T, pois, num_days)
     results['ABC'] = pd.DataFrame(history)
     print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
 
     # 3. SCSO
-    print("🔄 Đang chạy SCSO...")
+    print(" Đang chạy SCSO...")
     best_fit, best_sol, history = SCSO_Tour(N, T, pois, num_days)
     results['SCSO'] = pd.DataFrame(history)
     print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
     
     # 4. PSO
-    print("🔄 Đang chạy PSO...")
+    print(" Đang chạy PSO...")
     best_fit, best_sol, history = PSO_Tour(N, T, pois, num_days)
     results['PSO'] = pd.DataFrame(history)
     print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
     
     # 5. GA
-    print("🔄 Đang chạy GA...")
+    print(" Đang chạy GA...")
     best_fit, best_sol, history = GA_Tour(N, T, pois, num_days)
     results['GA'] = pd.DataFrame(history)
     print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
     
-    # 4. ACO
-    print("🔄 Đang chạy ACO...")
-    best_fit, best_sol, history = ACO_Tour(N, T, pois, num_days)
-    results['ACO'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
+    # # 4. ACO
+    # print(" Đang chạy ACO...")
+    # best_fit, best_sol, history = ACO_Tour(N, T, pois, num_days)
+    # results['ACO'] = pd.DataFrame(history)
+    # print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
     
     # Lưu kết quả vào CSV
+    csv_dir = os.path.join(script_dir, 'data_converge_tour')
+    os.makedirs(csv_dir, exist_ok=True)  # Tạo thư mục nếu chưa có
     for alg_name, df in results.items():
-        output_file = os.path.join(script_dir, f'./Tour/data_converge_tour/{alg_name}_tour_result.csv')
+        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_24kData.csv')
         df.to_csv(output_file, index=False)
-        print(f"✓ Đã lưu {alg_name}_tour_result.csv")
+        print(f"✓ Đã lưu {alg_name}_tour_result_24kData.csv")
     
     # Vẽ biểu đồ so sánh
-    print("\n📊 Đang vẽ biểu đồ so sánh...")
+    print("\nĐang vẽ biểu đồ so sánh...")
     plt.figure(figsize=(12, 7))
     
     colors = {
@@ -792,7 +794,7 @@ def run_experiments():
         'SCSO': '#10AC84',
         'PSO': '#4ECDC4',
         'GA': '#FFA07A',
-        'ACO': '#576574',
+        # 'ACO': '#576574',
     }
     
     linestyles = {
@@ -801,7 +803,7 @@ def run_experiments():
         'SCSO': ':',
         'PSO': '-.',
         'GA': (0, (3, 1, 1, 1)),
-        'ACO': (0, (5, 10)),
+        # 'ACO': (0, (5, 10)),
     }
     
     for alg_name, df in results.items():
@@ -812,16 +814,18 @@ def run_experiments():
     
     plt.xlabel('Iteration', fontsize=12, fontweight='bold')
     plt.ylabel('Best Fitness', fontsize=12, fontweight='bold')
-    plt.title('So sánh hiệu năng với Tour 3 ngày Singapore\n',
+    plt.title('So sánh hiệu năng với Tour 3 ngày Việt Nam (24K Data)\n',
              fontsize=14, fontweight='bold')
     plt.legend(fontsize=11)
     plt.grid(True, alpha=0.3)
     plt.tight_layout()
     
     # Lưu biểu đồ
-    chart_file = os.path.join(script_dir, './Tour/images_converge_tour/tour_singapore_comparison_chart.png')
+    img_dir = os.path.join(script_dir, 'images_converge_tour')
+    os.makedirs(img_dir, exist_ok=True)
+    chart_file = os.path.join(img_dir, 'Vietnam_tour_comparison_chart_24kData.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
-    print("✓ Đã lưu biểu đồ: tour_comparison_chart.png")
+    print("Da luu bieu do: Vietnam_tour_comparison_chart_24kData.png")
     
     plt.show()
     
