@@ -6,7 +6,7 @@ from datetime import datetime
 
 def main():
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    csv_file = os.path.join(script_dir, 'data_converge_tour', 'tour_30runs_results_VN24K.csv')
+    csv_file = os.path.join(script_dir, 'data_converge_tour', 'tour_30runs_results_Q1_TPHCM.csv')
     
     if not os.path.exists(csv_file):
         print(f"File kết quả CSV không tồn tại: {csv_file}")
@@ -77,8 +77,7 @@ def main():
     
     img_dir = os.path.join(script_dir, 'images_converge_tour')
     os.makedirs(img_dir, exist_ok=True)
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    chart_file = os.path.join(img_dir, f'tour_30runs_boxplot_{timestamp}.png')
+    chart_file = os.path.join(img_dir, f'tour_30runs_boxplot_Q1_TPHCM.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
     print(f"✓ Đã lưu biểu đồ: {chart_file}")
     

@@ -982,7 +982,7 @@ def run_30_experiments():
     
     # Load dữ liệu
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, 'data_locations', 'DuLieuDuLich_OSM.json')
+    data_file = os.path.join(script_dir, 'data_locations', 'vietnam_tour_final.json')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
@@ -1068,7 +1068,7 @@ def run_30_experiments():
     df_results = pd.DataFrame(all_results)
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     os.makedirs(csv_dir, exist_ok=True)
-    csv_file = os.path.join(csv_dir, 'tour_30runs_results_VN24K.csv')
+    csv_file = os.path.join(csv_dir, 'tour_30runs_results_Q1_TPHCM.csv')
     df_results.to_csv(csv_file, index=False)
     print(f"\n✓ Đã lưu kết quả 30 lần chạy vào: {csv_file}")
     
