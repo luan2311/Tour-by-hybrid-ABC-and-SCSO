@@ -82,16 +82,16 @@ export default function EditTourPage() {
   const nights = tour.nights ?? (tour.num_days ? tour.num_days - 1 : 0);
 
   return (
-    <div className="max-w-[1600px] mx-auto w-full">
+    <div className="max-w-[1600px] mx-auto w-full font-['Manrope']">
       {/* Page Header */}
       <div className="px-12 pt-12 pb-6 flex justify-between items-end">
         <div>
           <nav className="flex items-center gap-2 text-outline mb-2 uppercase tracking-widest font-label text-[10px]">
             <span>Tour Manager</span>
             <span className="material-symbols-outlined text-[12px]">chevron_right</span>
-            <span className="text-primary font-bold">Xem Tour</span>
+            <span className="text-primary font-bold">Chi tiết Tour</span>
           </nav>
-          <h2 className="text-4xl font-extrabold text-on-surface font-headline tracking-tight">
+          <h2 className="text-4xl font-extrabold text-on-surface tracking-tight">
             {tour.title}
           </h2>
           <p className="text-slate-500 text-sm mt-1">
@@ -139,7 +139,7 @@ export default function EditTourPage() {
 
           {/* Route Plan / Itinerary */}
           <section className="space-y-4">
-            <h3 className="text-xl font-bold font-headline flex items-center gap-3">
+            <h3 className="text-xl font-bold flex items-center gap-3">
               <span className="material-symbols-outlined text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>route</span>
               Lịch Trình Chi Tiết (ABC-SCSO)
             </h3>
@@ -253,7 +253,7 @@ export default function EditTourPage() {
           )}
 
           <div className="bg-surface-container-lowest p-6 rounded-xl shadow-sm space-y-4">
-            <h3 className="text-lg font-bold font-headline">Thông tin tour</h3>
+            <h3 className="text-lg font-bold">Thông tin tour</h3>
             <div className="space-y-2 text-sm">
               <div className="flex justify-between">
                 <span className="text-slate-500">Thuật toán</span>

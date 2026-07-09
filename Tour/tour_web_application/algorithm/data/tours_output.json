@@ -1,6 +1,515 @@
 {
-  "generated_at": "2026-06-27T20:37:20.882312",
+  "generated_at": "2026-06-28T10:21:22.724598",
   "tours": [
+    {
+      "id": "AN_GIANG_1D0N_1783602960",
+      "destination": "An Giang",
+      "num_days": 1,
+      "nights": 0,
+      "theme": "all",
+      "title": "Tour An Giang 1 Ngày 0 Đêm",
+      "fitness": 553.2795925024545,
+      "total_cost": 553280,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn xuất phát (An Giang)",
+              "type": "Hotel"
+            },
+            {
+              "time": "09:00 - 10:30",
+              "activity": "Tham quan bắt buộc: Chùa Vạn Hòa",
+              "location": "Chùa Vạn Hòa",
+              "details": {
+                "id": 45,
+                "type": "Visit",
+                "rating": 0,
+                "x": 104.5340372,
+                "y": 10.2921765,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:00 - 10:30",
+              "activity": "Tham quan bắt buộc: Công viên chùa Láng Cát",
+              "location": "Công viên chùa Láng Cát",
+              "details": {
+                "id": 535,
+                "type": "Visit",
+                "rating": 0,
+                "x": 105.0945667,
+                "y": 9.9989096,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "08:00 - 08:24",
+              "activity": "Di chuyển (12.31 km, ~24 phút)",
+              "location": "Từ Khách sạn xuất phát (An Giang) đến Núi Đèn",
+              "type": "Travel"
+            },
+            {
+              "time": "08:24 - 09:09",
+              "activity": "Tham quan và trải nghiệm: Núi Đèn",
+              "location": "Núi Đèn",
+              "details": {
+                "id": 103,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.44443,
+                "y": 10.365727
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:09 - 09:18",
+              "activity": "Di chuyển (4.98 km, ~9 phút)",
+              "location": "Từ Núi Đèn đến Công viên",
+              "type": "Travel"
+            },
+            {
+              "time": "09:18 - 10:03",
+              "activity": "Tham quan và trải nghiệm: Công viên",
+              "location": "Công viên",
+              "details": {
+                "id": 473,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4839346,
+                "y": 10.388067
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:03 - 10:04",
+              "activity": "Di chuyển (0.68 km, ~1 phút)",
+              "location": "Từ Công viên đến Công viên",
+              "type": "Travel"
+            },
+            {
+              "time": "10:04 - 10:49",
+              "activity": "Tham quan và trải nghiệm: Công viên",
+              "location": "Công viên",
+              "details": {
+                "id": 472,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.489253,
+                "y": 10.3849533
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:49 - 10:49",
+              "activity": "Di chuyển (0.42 km, ~0 phút)",
+              "location": "Từ Công viên đến Công viên Trần Hầu",
+              "type": "Travel"
+            },
+            {
+              "time": "10:49 - 11:34",
+              "activity": "Tham quan và trải nghiệm: Công viên Trần Hầu",
+              "location": "Công viên Trần Hầu",
+              "details": {
+                "id": 400,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4888508,
+                "y": 10.3812212
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:34 - 12:37",
+              "activity": "Di chuyển (31.60 km, ~63 phút)",
+              "location": "Từ Công viên Trần Hầu đến Pier and View of the Bay",
+              "type": "Travel"
+            },
+            {
+              "time": "12:37 - 13:07",
+              "activity": "Tham quan và trải nghiệm: Pier and View of the Bay",
+              "location": "Pier and View of the Bay",
+              "details": {
+                "id": 287,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.6389715,
+                "y": 10.1378289
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:07 - 13:17",
+              "activity": "Di chuyển (5.49 km, ~10 phút)",
+              "location": "Từ Pier and View of the Bay đến Seafront Viewpoint",
+              "type": "Travel"
+            },
+            {
+              "time": "13:17 - 13:47",
+              "activity": "Tham quan và trải nghiệm: Seafront Viewpoint",
+              "location": "Seafront Viewpoint",
+              "details": {
+                "id": 288,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.6694712,
+                "y": 10.1771702
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:47 - 16:36",
+              "activity": "Di chuyển (84.50 km, ~169 phút)",
+              "location": "Từ Seafront Viewpoint đến Công viên Khu dân cư Mỹ Hòa",
+              "type": "Travel"
+            },
+            {
+              "time": "16:36 - 17:21",
+              "activity": "Tham quan và trải nghiệm: Công viên Khu dân cư Mỹ Hòa",
+              "location": "Công viên Khu dân cư Mỹ Hòa",
+              "details": {
+                "id": 429,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.4151183,
+                "y": 10.3794859
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "17:21 - 17:24",
+              "activity": "Di chuyển (1.54 km, ~3 phút)",
+              "location": "Từ Công viên Khu dân cư Mỹ Hòa đến Công viên Bình Khánh",
+              "type": "Travel"
+            },
+            {
+              "time": "17:24 - 18:09",
+              "activity": "Tham quan và trải nghiệm: Công viên Bình Khánh",
+              "location": "Công viên Bình Khánh",
+              "details": {
+                "id": 426,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.4162242,
+                "y": 10.3933311
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "18:09 - 18:15",
+              "activity": "Di chuyển (3.03 km, ~6 phút)",
+              "location": "Từ Công viên Bình Khánh đến Công viên Nguyễn Huệ",
+              "type": "Travel"
+            },
+            {
+              "time": "18:15 - 19:00",
+              "activity": "Tham quan và trải nghiệm: Công viên Nguyễn Huệ",
+              "location": "Công viên Nguyễn Huệ",
+              "details": {
+                "id": 395,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.4416482,
+                "y": 10.382434
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "19:00 - 19:02",
+              "activity": "Di chuyển (1.26 km, ~2 phút)",
+              "location": "Từ Công viên Nguyễn Huệ đến Công viên Tôn Đức Thắng",
+              "type": "Travel"
+            },
+            {
+              "time": "19:02 - 19:47",
+              "activity": "Tham quan và trải nghiệm: Công viên Tôn Đức Thắng",
+              "location": "Công viên Tôn Đức Thắng",
+              "details": {
+                "id": 422,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.4335055,
+                "y": 10.3904817
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "19:47 - 23:22",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (107.70 km, ~215 phút)",
+              "location": "Từ Công viên Tôn Đức Thắng đến Khách sạn xuất phát (An Giang)",
+              "type": "Travel"
+            },
+            {
+              "time": "23:22",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn xuất phát (An Giang)",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-07-09T20:16:00.802052",
+      "hero_image": null
+    },
+    {
+      "id": "AN_GIANG_1D0N_1783599015",
+      "destination": "An Giang",
+      "num_days": 1,
+      "nights": 0,
+      "title": "Tour An Giang 1 Ngày 0 Đêm",
+      "fitness": 604.2997446696281,
+      "total_cost": 604300,
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Khách sạn xuất phát (An Giang)",
+              "type": "Hotel"
+            },
+            {
+              "time": "09:00 - 10:30",
+              "activity": "Tham quan bắt buộc: chú 2 Kiên Giang",
+              "location": "chú 2 Kiên Giang",
+              "details": {
+                "id": 291,
+                "type": "Visit",
+                "rating": 0,
+                "x": 105.1616131,
+                "y": 9.4979465,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:00 - 10:30",
+              "activity": "Tham quan bắt buộc: Chùa mộ bà cô",
+              "location": "Chùa mộ bà cô",
+              "details": {
+                "id": 185,
+                "type": "Visit",
+                "rating": 0,
+                "x": 104.4796985,
+                "y": 10.3856699,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "08:00 - 08:26",
+              "activity": "Di chuyển (13.07 km, ~26 phút)",
+              "location": "Từ Khách sạn xuất phát (An Giang) đến Công viên Mạc Cửu",
+              "type": "Travel"
+            },
+            {
+              "time": "08:26 - 09:11",
+              "activity": "Tham quan và trải nghiệm: Công viên Mạc Cửu",
+              "location": "Công viên Mạc Cửu",
+              "details": {
+                "id": 442,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4917406,
+                "y": 10.3680391
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:11 - 09:11",
+              "activity": "Di chuyển (0.00 km, ~0 phút)",
+              "location": "Từ Công viên Mạc Cửu đến Công viên Mạc Cửu",
+              "type": "Travel"
+            },
+            {
+              "time": "09:11 - 09:56",
+              "activity": "Tham quan và trải nghiệm: Công viên Mạc Cửu",
+              "location": "Công viên Mạc Cửu",
+              "details": {
+                "id": 442,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4917406,
+                "y": 10.3680391
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:56 - 10:01",
+              "activity": "Di chuyển (2.79 km, ~5 phút)",
+              "location": "Từ Công viên Mạc Cửu đến Công viên Tao Đàn",
+              "type": "Travel"
+            },
+            {
+              "time": "10:01 - 10:46",
+              "activity": "Tham quan và trải nghiệm: Công viên Tao Đàn",
+              "location": "Công viên Tao Đàn",
+              "details": {
+                "id": 439,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4786498,
+                "y": 10.3896268
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:46 - 10:47",
+              "activity": "Di chuyển (0.60 km, ~1 phút)",
+              "location": "Từ Công viên Tao Đàn đến Công viên",
+              "type": "Travel"
+            },
+            {
+              "time": "10:47 - 11:32",
+              "activity": "Tham quan và trải nghiệm: Công viên",
+              "location": "Công viên",
+              "details": {
+                "id": 473,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4839346,
+                "y": 10.388067
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:32 - 13:22",
+              "activity": "Di chuyển (55.22 km, ~110 phút)",
+              "location": "Từ Công viên đến Hồ Tà Pạ",
+              "type": "Travel"
+            },
+            {
+              "time": "13:22 - 14:07",
+              "activity": "Tham quan và trải nghiệm: Hồ Tà Pạ",
+              "location": "Hồ Tà Pạ",
+              "details": {
+                "id": 314,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.9890713,
+                "y": 10.4135342
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:07 - 15:11",
+              "activity": "Di chuyển (32.44 km, ~64 phút)",
+              "location": "Từ Hồ Tà Pạ đến Công viên",
+              "type": "Travel"
+            },
+            {
+              "time": "15:11 - 15:56",
+              "activity": "Tham quan và trải nghiệm: Công viên",
+              "location": "Công viên",
+              "details": {
+                "id": 460,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.241383,
+                "y": 10.5679152
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:56 - 15:56",
+              "activity": "Di chuyển (0.23 km, ~0 phút)",
+              "location": "Từ Công viên đến Công viên",
+              "type": "Travel"
+            },
+            {
+              "time": "15:56 - 16:41",
+              "activity": "Tham quan và trải nghiệm: Công viên",
+              "location": "Công viên",
+              "details": {
+                "id": 459,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.2434492,
+                "y": 10.5680925
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:41 - 17:43",
+              "activity": "Di chuyển (31.11 km, ~62 phút)",
+              "location": "Từ Công viên đến Công viên huyện Tri Tôn",
+              "type": "Travel"
+            },
+            {
+              "time": "17:43 - 18:28",
+              "activity": "Tham quan và trải nghiệm: Công viên huyện Tri Tôn",
+              "location": "Công viên huyện Tri Tôn",
+              "details": {
+                "id": 408,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 105.0010932,
+                "y": 10.4205418
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "18:28 - 20:21",
+              "activity": "Di chuyển (56.94 km, ~113 phút)",
+              "location": "Từ Công viên huyện Tri Tôn đến Tháp 7 tầng",
+              "type": "Travel"
+            },
+            {
+              "time": "20:21 - 21:21",
+              "activity": "Tham quan và trải nghiệm: Tháp 7 tầng",
+              "location": "Tháp 7 tầng",
+              "details": {
+                "id": 184,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4805595,
+                "y": 10.3879752
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "21:21 - 21:21",
+              "activity": "Di chuyển (0.27 km, ~0 phút)",
+              "location": "Từ Tháp 7 tầng đến Chùa mộ bà cô",
+              "type": "Travel"
+            },
+            {
+              "time": "21:21 - 22:21",
+              "activity": "Tham quan và trải nghiệm: Chùa mộ bà cô",
+              "location": "Chùa mộ bà cô",
+              "details": {
+                "id": 185,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 104.4796985,
+                "y": 10.3856699
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "22:21 - 22:50",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (14.66 km, ~29 phút)",
+              "location": "Từ Chùa mộ bà cô đến Khách sạn xuất phát (An Giang)",
+              "type": "Travel"
+            },
+            {
+              "time": "22:50",
+              "activity": "Về đến khách sạn tĩnh dưỡng",
+              "location": "Khách sạn xuất phát (An Giang)",
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-07-09T19:10:15.352667",
+      "hero_image": null
+    },
     {
       "id": "TÂY_NINH_3D2N_1782493911",
       "destination": "Tây Ninh",

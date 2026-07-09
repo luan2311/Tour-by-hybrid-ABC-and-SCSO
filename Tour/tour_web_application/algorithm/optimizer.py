@@ -3,7 +3,7 @@ import numpy as np
 import random
 import os
 import csv
-from typing import List, Dict
+from typing import List, Dict, Optional
 import unicodedata
 import re
 
@@ -71,6 +71,44 @@ def classify_poi_type(poi: Dict) -> str:
         return 'dining'
         
     return 'attraction'
+
+def filter_pois_for_theme(pois: List[Dict], theme: str) -> List[Dict]:
+    """
+    Lọc POIs theo chủ đề du lịch
+    
+    Args:
+        pois: Danh sách POIs
+        theme: Chủ đề (hành_hương, thiên_nhiên, bảo_tàng, lịch_sử, v.v.)
+    
+    Returns:
+        Danh sách POIs đã lọc
+    """
+    theme_lower = theme.lower()
+    
+    # Định nghĩa keywords cho từng theme
+    theme_keywords = {
+        "hành_hương": ["chùa", "nhà thờ", "đền", "miếu", "phủ", "thánh đường", "chúa", "phật", "tịnh xá", "tự viện"],
+        "thiên_nhiên": ["núi", "hồ", "thác", "biển", "đảo", "vườn", "rừng", "hang", "động", "suối", "cảnh quan", "park", "garden", "lake", "mountain", "beach", "island"],
+        "bảo_tàng": ["bảo tàng", "museum", "triển lãm", "gallery", "exhibition"],
+        "lịch_sử": ["lịch sử", "di tích", "cổ", "truyền thống", "văn hóa", "historical", "heritage", "ruin", "ancient"],
+        "vui_chơi": ["công viên", "trò chơi", "giải trí", "theme park", "amusement", "zoo", "thủy cung"],
+        "ăn_uống": ["nhà hàng", "quán ăn", "cafe", "cà phê", "ẩm thực", "restaurant", "food", "coffee"],
+        "biển": ["biển", "bãi biển", "bờ biển", "đảo", "cù lao", "cồn", "bãi tắm", "resort biển", "tắm biển", "beach", "island", "sea", "ocean"]
+    }
+    
+    if theme_lower not in theme_keywords:
+        return pois
+    
+    keywords = theme_keywords[theme_lower]
+    
+    # Lọc POIs có tên chứa ít nhất 1 keyword
+    filtered = []
+    for poi in pois:
+        name_lower = poi.get("name", "").lower()
+        if any(kw in name_lower for kw in keywords):
+            filtered.append(poi)
+    
+    return filtered if len(filtered) > 0 else pois  # Trả về danh sách gốc nếu không có kết quả
 
 # Constants
 N = 50          # Số cá thể
@@ -234,6 +272,75 @@ def make_monotonic(fitness_log):
             current_best = entry['Best_Fitness']
         monotonic_log.append({'Iteration': entry['Iteration'], 'Best_Fitness': current_best})
     return monotonic_log
+
+def insert_required_places_into_route(route_plan: Dict, required_places: List[str], pois: List[Dict]) -> Dict:
+    """
+    Chèn các địa điểm bắt buộc vào lộ trình
+    
+    Args:
+        route_plan: Kế hoạch tour hiện tại
+        required_places: Danh sách tên các địa điểm bắt buộc
+        pois: Danh sách tất cả POIs
+    
+    Returns:
+        route_plan đã được cập nhật với các địa điểm bắt buộc
+    """
+    if not required_places or len(required_places) == 0:
+        return route_plan
+    
+    # Tạo mapping từ tên POI sang index
+    poi_name_to_idx = {poi['name'].lower(): idx for idx, poi in enumerate(pois)}
+    
+    # Tìm index của các địa điểm bắt buộc
+    required_indices = []
+    for place_name in required_places:
+        place_name_lower = place_name.lower().strip()
+        if place_name_lower in poi_name_to_idx:
+            required_indices.append(poi_name_to_idx[place_name_lower])
+    
+    if len(required_indices) == 0:
+        return route_plan
+    
+    # Chèn các địa điểm bắt buộc vào ngày đầu tiên
+    for day in route_plan['route_plan']:
+        if 'timeline' in day:
+            # Tìm vị trí chèn sau khởi hành từ khách sạn
+            insert_pos = 1  # Sau dòng "Khởi hành từ khách sạn"
+            
+            for req_idx in required_indices:
+                if req_idx < len(pois):
+                    poi = pois[req_idx]
+                    
+                    # Tạo timeline entry cho địa điểm bắt buộc
+                    poi_type = classify_poi_type(poi)
+                    if poi_type == 'dining':
+                        activity = f"Dùng bữa bắt buộc: {poi['name']}"
+                        p_type = "Dining"
+                    else:
+                        activity = f"Tham quan bắt buộc: {poi['name']}"
+                        p_type = "Visit"
+                    
+                    timeline_entry = {
+                        "time": "09:00 - 10:30",
+                        "activity": activity,
+                        "location": poi['name'],
+                        "details": {
+                            "id": poi.get("id", req_idx),
+                            "type": p_type,
+                            "rating": poi.get("rating", 0),
+                            "x": poi["x"],
+                            "y": poi["y"],
+                            "required": True
+                        },
+                        "type": p_type
+                    }
+                    
+                    day['timeline'].insert(insert_pos, timeline_entry)
+                    insert_pos += 1
+            
+            break  # Chỉ chèn vào ngày đầu tiên
+    
+    return route_plan
 
 def ABC_Tour(N, T, pois, num_days=3, PopPos_in=None):
     dim = num_days * 10
@@ -602,7 +709,7 @@ def load_pois_from_csv(csv_path: str, province_name: str) -> List[Dict]:
     
     return pois
 
-def generate_tour_plan(destination: str, num_days: int) -> Dict:
+def generate_tour_plan(destination: str, num_days: int, required_place: Optional[List[str]] = None, theme: str = "all") -> Dict:
     N_param = 50
     T_param = 100
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -655,6 +762,13 @@ def generate_tour_plan(destination: str, num_days: int) -> Dict:
             elif p_type == 'attraction':
                 attractions.append(p)
             # loại 'hotel' bị loại bỏ hoàn toàn
+        
+        # Lọc POIs theo chủ đề (theme) nếu được chỉ định
+        if theme and theme.lower() != "all":
+            filtered_attractions = filter_pois_for_theme(attractions, theme)
+            # Nếu lọc ra kết quả hợp lệ thì mới áp dụng, nếu không giữ nguyên
+            if len(filtered_attractions) >= num_days:
+                attractions = filtered_attractions
             
         # Nếu thiếu địa điểm ăn uống, tự động tạo để thuật toán hoạt động và không vi phạm ràng buộc
         while len(dinings) < num_days:
@@ -708,10 +822,20 @@ def generate_tour_plan(destination: str, num_days: int) -> Dict:
             "day": d + 1,
             "timeline": day_timeline
         })
+    
+    # Chèn các địa điểm bắt buộc vào lộ trình
+    if required_place:
+        places_list = required_place if isinstance(required_place, list) else [required_place]
+        days_routes = insert_required_places_into_route(
+            {"route_plan": days_routes},
+            places_list,
+            pois
+        )["route_plan"]
         
     return {
         "destination": destination,
         "num_days": num_days,
+        "theme": theme if theme and theme.lower() != "all" else "all",
         "fitness": float(best_f),
         "route_plan": days_routes,
         "log": monotonic_log
