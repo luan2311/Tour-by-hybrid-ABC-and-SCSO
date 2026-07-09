@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-06-27T20:37:20.882312",
+  "generated_at": "2026-06-28T10:21:22.724598",
   "tours": [
     {
-      "id": "TÂY_NINH_3D2N_1782493911",
-      "destination": "Tây Ninh",
+      "id": "LONG_AN_3D2N_1782616882",
+      "destination": "Long An",
       "num_days": 3,
       "nights": 2,
-      "title": "Tour Tây Ninh 3 Ngày 2 Đêm",
-      "fitness": 819.6345738396609,
-      "total_cost": 819635,
+      "title": "Tour Long An 3 Ngày 2 Đêm",
+      "fitness": 673.90330226398,
+      "total_cost": 673903,
       "route_plan": [
         {
           "day": 1,
@@ -16,116 +16,173 @@
             {
               "time": "08:00",
               "activity": "Khởi hành từ khách sạn",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             },
             {
-              "time": "08:00 - 09:16",
-              "activity": "Di chuyển (38.52 km, ~77 phút)",
-              "location": "Từ Khách sạn xuất phát (Tây Ninh) đến Báo Ân Từ - Điện Thờ Phật Mẫu",
+              "time": "08:00 - 08:39",
+              "activity": "Di chuyển (19.66 km, ~39 phút)",
+              "location": "Từ Khách sạn xuất phát (Long An) đến Dinh Quận Đức Hoà",
               "type": "Travel"
             },
             {
-              "time": "09:16 - 10:01",
-              "activity": "Tham quan và trải nghiệm: Báo Ân Từ - Điện Thờ Phật Mẫu",
-              "location": "Báo Ân Từ - Điện Thờ Phật Mẫu",
+              "time": "08:39 - 09:39",
+              "activity": "Tham quan và trải nghiệm: Dinh Quận Đức Hoà",
+              "location": "Dinh Quận Đức Hoà",
               "details": {
-                "id": 121,
+                "id": 67,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1325648,
-                "y": 11.2998098
+                "x": 106.4570692,
+                "y": 10.8243055
               },
               "type": "Visit"
             },
             {
-              "time": "10:01 - 10:01",
-              "activity": "Di chuyển (0.48 km, ~0 phút)",
-              "location": "Từ Báo Ân Từ - Điện Thờ Phật Mẫu đến Cửu Trùng Thiên",
+              "time": "09:39 - 09:39",
+              "activity": "Di chuyển (0.10 km, ~0 phút)",
+              "location": "Từ Dinh Quận Đức Hoà đến Công viên Võ Văn Tần",
               "type": "Travel"
             },
             {
-              "time": "10:01 - 11:01",
-              "activity": "Tham quan và trải nghiệm: Cửu Trùng Thiên",
-              "location": "Cửu Trùng Thiên",
-              "details": {
-                "id": 47,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.1314412,
-                "y": 11.3040222
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "11:01 - 11:01",
-              "activity": "Di chuyển (0.38 km, ~0 phút)",
-              "location": "Từ Cửu Trùng Thiên đến Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "type": "Travel"
-            },
-            {
-              "time": "11:01 - 11:46",
-              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "location": "Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "details": {
-                "id": 2001,
-                "type": "Dining",
-                "rating": 0,
-                "x": 106.12800582353836,
-                "y": 11.30472589824359
-              },
-              "type": "Dining"
-            },
-            {
-              "time": "11:46 - 11:48",
-              "activity": "Di chuyển (0.89 km, ~1 phút)",
-              "location": "Từ Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa đến Đầu Sư Đường",
-              "type": "Travel"
-            },
-            {
-              "time": "11:48 - 12:33",
-              "activity": "Tham quan và trải nghiệm: Đầu Sư Đường",
-              "location": "Đầu Sư Đường",
-              "details": {
-                "id": 68,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.1340315,
-                "y": 11.2992677
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "12:33 - 12:34",
-              "activity": "Di chuyển (0.55 km, ~1 phút)",
-              "location": "Từ Đầu Sư Đường đến Cột Phướn",
-              "type": "Travel"
-            },
-            {
-              "time": "12:34 - 13:19",
-              "activity": "Tham quan và trải nghiệm: Cột Phướn",
-              "location": "Cột Phướn",
+              "time": "09:39 - 10:24",
+              "activity": "Tham quan và trải nghiệm: Công viên Võ Văn Tần",
+              "location": "Công viên Võ Văn Tần",
               "details": {
                 "id": 46,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1324159,
-                "y": 11.3039807
+                "x": 106.4574911,
+                "y": 10.8251237
               },
               "type": "Visit"
             },
             {
-              "time": "13:19 - 15:06",
-              "activity": "Di chuyển (53.85 km, ~107 phút)",
-              "location": "Từ Cột Phướn đến Công viên Văn hóa Võ Tấn Đồ",
+              "time": "10:24 - 10:33",
+              "activity": "Di chuyển (4.89 km, ~9 phút)",
+              "location": "Từ Công viên Võ Văn Tần đến Euvipharm Pharmaceutical J.S.C",
               "type": "Travel"
             },
             {
-              "time": "15:06 - 15:51",
+              "time": "10:33 - 11:03",
+              "activity": "Tham quan và trải nghiệm: Euvipharm Pharmaceutical J.S.C",
+              "location": "Euvipharm Pharmaceutical J.S.C",
+              "details": {
+                "id": 10,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4917898,
+                "y": 10.7967892
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:03 - 11:03",
+              "activity": "Di chuyển (0.00 km, ~0 phút)",
+              "location": "Từ Euvipharm Pharmaceutical J.S.C đến Euvipharm Pharmaceutical J.S.C",
+              "type": "Travel"
+            },
+            {
+              "time": "11:03 - 11:33",
+              "activity": "Tham quan và trải nghiệm: Euvipharm Pharmaceutical J.S.C",
+              "location": "Euvipharm Pharmaceutical J.S.C",
+              "details": {
+                "id": 10,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4917898,
+                "y": 10.7967892
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:33 - 11:42",
+              "activity": "Di chuyển (4.83 km, ~9 phút)",
+              "location": "Từ Euvipharm Pharmaceutical J.S.C đến Ngã tư Đức Hòa",
+              "type": "Travel"
+            },
+            {
+              "time": "11:42 - 12:42",
+              "activity": "Tham quan và trải nghiệm: Ngã tư Đức Hòa",
+              "location": "Ngã tư Đức Hòa",
+              "details": {
+                "id": 39,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4571306,
+                "y": 10.823892
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:42 - 13:02",
+              "activity": "Di chuyển (10.44 km, ~20 phút)",
+              "location": "Từ Ngã tư Đức Hòa đến Nhà hàng ẩm thực gần Khu A Hậu nghĩa",
+              "type": "Travel"
+            },
+            {
+              "time": "13:02 - 13:47",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Khu A Hậu nghĩa",
+              "location": "Nhà hàng ẩm thực gần Khu A Hậu nghĩa",
+              "details": {
+                "id": 2002,
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.39405677119336,
+                "y": 10.89470431024073
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:47 - 13:47",
+              "activity": "Di chuyển (0.46 km, ~0 phút)",
+              "location": "Từ Nhà hàng ẩm thực gần Khu A Hậu nghĩa đến Khu A Hậu nghĩa",
+              "type": "Travel"
+            },
+            {
+              "time": "13:47 - 14:47",
+              "activity": "Tham quan và trải nghiệm: Khu A Hậu nghĩa",
+              "location": "Khu A Hậu nghĩa",
+              "details": {
+                "id": 14,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.3912139,
+                "y": 10.8977861
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:47 - 14:48",
+              "activity": "Di chuyển (0.73 km, ~1 phút)",
+              "location": "Từ Khu A Hậu nghĩa đến Trung Tâm Văn Hóa",
+              "type": "Travel"
+            },
+            {
+              "time": "14:48 - 15:33",
+              "activity": "Tham quan và trải nghiệm: Trung Tâm Văn Hóa",
+              "location": "Trung Tâm Văn Hóa",
+              "details": {
+                "id": 29,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.3978273,
+                "y": 10.8965914
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:33 - 15:33",
+              "activity": "Di chuyển (0.19 km, ~0 phút)",
+              "location": "Từ Trung Tâm Văn Hóa đến Công viên Văn hóa Võ Tấn Đồ",
+              "type": "Travel"
+            },
+            {
+              "time": "15:33 - 16:18",
               "activity": "Tham quan và trải nghiệm: Công viên Văn hóa Võ Tấn Đồ",
               "location": "Công viên Văn hóa Võ Tấn Đồ",
               "details": {
-                "id": 109,
+                "id": 51,
                 "type": "Attraction",
                 "rating": 0,
                 "x": 106.3987152,
@@ -134,55 +191,17 @@
               "type": "Visit"
             },
             {
-              "time": "15:51 - 15:51",
-              "activity": "Di chuyển (0.19 km, ~0 phút)",
-              "location": "Từ Công viên Văn hóa Võ Tấn Đồ đến Trung Tâm Văn Hóa",
+              "time": "16:18 - 16:18",
+              "activity": "Di chuyển (0.04 km, ~0 phút)",
+              "location": "Từ Công viên Văn hóa Võ Tấn Đồ đến Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "type": "Travel"
             },
             {
-              "time": "15:51 - 16:36",
-              "activity": "Tham quan và trải nghiệm: Trung Tâm Văn Hóa",
-              "location": "Trung Tâm Văn Hóa",
-              "details": {
-                "id": 56,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.3978273,
-                "y": 10.8965914
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "16:36 - 16:36",
-              "activity": "Di chuyển (0.00 km, ~0 phút)",
-              "location": "Từ Trung Tâm Văn Hóa đến Trung Tâm Văn Hóa",
-              "type": "Travel"
-            },
-            {
-              "time": "16:36 - 17:21",
-              "activity": "Tham quan và trải nghiệm: Trung Tâm Văn Hóa",
-              "location": "Trung Tâm Văn Hóa",
-              "details": {
-                "id": 56,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.3978273,
-                "y": 10.8965914
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "17:21 - 17:21",
-              "activity": "Di chuyển (0.22 km, ~0 phút)",
-              "location": "Từ Trung Tâm Văn Hóa đến Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
-              "type": "Travel"
-            },
-            {
-              "time": "17:21 - 18:06",
+              "time": "16:18 - 17:03",
               "activity": "Tham quan và trải nghiệm: Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "location": "Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "details": {
-                "id": 57,
+                "id": 30,
                 "type": "Attraction",
                 "rating": 0,
                 "x": 106.3991094,
@@ -191,34 +210,15 @@
               "type": "Visit"
             },
             {
-              "time": "18:06 - 18:06",
-              "activity": "Di chuyển (0.04 km, ~0 phút)",
-              "location": "Từ Công viên Võ Tấn Đồ (Cv Hậu Nghĩa) đến Công viên Văn hóa Võ Tấn Đồ",
+              "time": "17:03 - 17:50",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (23.66 km, ~47 phút)",
+              "location": "Từ Công viên Võ Tấn Đồ (Cv Hậu Nghĩa) đến Khách sạn xuất phát (Long An)",
               "type": "Travel"
             },
             {
-              "time": "18:06 - 18:51",
-              "activity": "Tham quan và trải nghiệm: Công viên Văn hóa Võ Tấn Đồ",
-              "location": "Công viên Văn hóa Võ Tấn Đồ",
-              "details": {
-                "id": 109,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.3987152,
-                "y": 10.8950729
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "18:51 - 19:27",
-              "activity": "Kết thúc ngày, di chuyển về khách sạn (18.13 km, ~36 phút)",
-              "location": "Từ Công viên Văn hóa Võ Tấn Đồ đến Khách sạn xuất phát (Tây Ninh)",
-              "type": "Travel"
-            },
-            {
-              "time": "19:27",
+              "time": "17:50",
               "activity": "Về đến khách sạn tĩnh dưỡng",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             }
           ]
@@ -229,135 +229,21 @@
             {
               "time": "08:00",
               "activity": "Khởi hành từ khách sạn",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             },
             {
-              "time": "08:00 - 09:16",
-              "activity": "Di chuyển (38.57 km, ~77 phút)",
-              "location": "Từ Khách sạn xuất phát (Tây Ninh) đến The office of Defender of Dharma Area",
+              "time": "08:00 - 08:46",
+              "activity": "Di chuyển (23.66 km, ~47 phút)",
+              "location": "Từ Khách sạn xuất phát (Long An) đến Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "type": "Travel"
             },
             {
-              "time": "09:16 - 10:01",
-              "activity": "Tham quan và trải nghiệm: The office of Defender of Dharma Area",
-              "location": "The office of Defender of Dharma Area",
-              "details": {
-                "id": 122,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.132548,
-                "y": 11.3003504
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "10:01 - 10:03",
-              "activity": "Di chuyển (0.51 km, ~1 phút)",
-              "location": "Từ The office of Defender of Dharma Area đến Cửa Chánh Môn",
-              "type": "Travel"
-            },
-            {
-              "time": "10:03 - 11:03",
-              "activity": "Tham quan và trải nghiệm: Cửa Chánh Môn",
-              "location": "Cửa Chánh Môn",
-              "details": {
-                "id": 44,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.1294985,
-                "y": 11.3038911
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "11:03 - 11:03",
-              "activity": "Di chuyển (0.19 km, ~0 phút)",
-              "location": "Từ Cửa Chánh Môn đến Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "type": "Travel"
-            },
-            {
-              "time": "11:03 - 11:48",
-              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "location": "Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "details": {
-                "id": 2001,
-                "type": "Dining",
-                "rating": 0,
-                "x": 106.12800582353836,
-                "y": 11.30472589824359
-              },
-              "type": "Dining"
-            },
-            {
-              "time": "11:48 - 11:55",
-              "activity": "Di chuyển (3.83 km, ~7 phút)",
-              "location": "Từ Nhà hàng ẩm thực gần Thái Tử Tất Đạt Đa Cưỡi Ngựa đến Công viên Thắng Lợi",
-              "type": "Travel"
-            },
-            {
-              "time": "11:55 - 12:40",
-              "activity": "Tham quan và trải nghiệm: Công viên Thắng Lợi",
-              "location": "Công viên Thắng Lợi",
-              "details": {
-                "id": 89,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.0944928,
-                "y": 11.3151179
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "12:40 - 12:42",
-              "activity": "Di chuyển (1.36 km, ~2 phút)",
-              "location": "Từ Công viên Thắng Lợi đến Công viên Xuân Hồng",
-              "type": "Travel"
-            },
-            {
-              "time": "12:42 - 13:27",
-              "activity": "Tham quan và trải nghiệm: Công viên Xuân Hồng",
-              "location": "Công viên Xuân Hồng",
-              "details": {
-                "id": 85,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.103134,
-                "y": 11.3239244
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "13:27 - 15:20",
-              "activity": "Di chuyển (56.75 km, ~113 phút)",
-              "location": "Từ Công viên Xuân Hồng đến Khu A Hậu nghĩa",
-              "type": "Travel"
-            },
-            {
-              "time": "15:20 - 16:20",
-              "activity": "Tham quan và trải nghiệm: Khu A Hậu nghĩa",
-              "location": "Khu A Hậu nghĩa",
-              "details": {
-                "id": 32,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.3912139,
-                "y": 10.8977861
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "16:20 - 16:21",
-              "activity": "Di chuyển (0.91 km, ~1 phút)",
-              "location": "Từ Khu A Hậu nghĩa đến Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
-              "type": "Travel"
-            },
-            {
-              "time": "16:21 - 17:06",
+              "time": "08:46 - 09:31",
               "activity": "Tham quan và trải nghiệm: Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "location": "Công viên Võ Tấn Đồ (Cv Hậu Nghĩa)",
               "details": {
-                "id": 57,
+                "id": 30,
                 "type": "Attraction",
                 "rating": 0,
                 "x": 106.3991094,
@@ -366,72 +252,186 @@
               "type": "Visit"
             },
             {
-              "time": "17:06 - 17:06",
-              "activity": "Di chuyển (0.22 km, ~0 phút)",
-              "location": "Từ Công viên Võ Tấn Đồ (Cv Hậu Nghĩa) đến Trung Tâm Văn Hóa",
+              "time": "09:31 - 09:45",
+              "activity": "Di chuyển (6.85 km, ~13 phút)",
+              "location": "Từ Công viên Võ Tấn Đồ (Cv Hậu Nghĩa) đến Công viên thập cẩm effen",
               "type": "Travel"
             },
             {
-              "time": "17:06 - 17:51",
-              "activity": "Tham quan và trải nghiệm: Trung Tâm Văn Hóa",
-              "location": "Trung Tâm Văn Hóa",
+              "time": "09:45 - 10:45",
+              "activity": "Tham quan và trải nghiệm: Công viên thập cẩm effen",
+              "location": "Công viên thập cẩm effen",
               "details": {
-                "id": 56,
+                "id": 24,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.3978273,
-                "y": 10.8965914
+                "x": 106.4616575,
+                "y": 10.9008132
               },
               "type": "Visit"
             },
             {
-              "time": "17:51 - 17:51",
-              "activity": "Di chuyển (0.00 km, ~0 phút)",
-              "location": "Từ Trung Tâm Văn Hóa đến Trung Tâm Văn Hóa",
+              "time": "10:45 - 11:07",
+              "activity": "Di chuyển (11.70 km, ~23 phút)",
+              "location": "Từ Công viên thập cẩm effen đến Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
               "type": "Travel"
             },
             {
-              "time": "17:51 - 18:36",
-              "activity": "Tham quan và trải nghiệm: Trung Tâm Văn Hóa",
-              "location": "Trung Tâm Văn Hóa",
+              "time": "11:07 - 11:52",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
+              "location": "Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
               "details": {
-                "id": 56,
+                "id": 2000,
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.49531997974792,
+                "y": 10.800747345751697
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "11:52 - 12:48",
+              "activity": "Di chuyển (28.10 km, ~56 phút)",
+              "location": "Từ Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C đến Tượng đài Chiến thắng Long An",
+              "type": "Travel"
+            },
+            {
+              "time": "12:48 - 13:33",
+              "activity": "Tham quan và trải nghiệm: Tượng đài Chiến thắng Long An",
+              "location": "Tượng đài Chiến thắng Long An",
+              "details": {
+                "id": 34,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.3978273,
-                "y": 10.8965914
+                "x": 106.4174221,
+                "y": 10.5594009
               },
               "type": "Visit"
             },
             {
-              "time": "18:36 - 18:56",
-              "activity": "Di chuyển (10.26 km, ~20 phút)",
-              "location": "Từ Trung Tâm Văn Hóa đến Công viên Võ Văn Tần",
+              "time": "13:33 - 13:37",
+              "activity": "Di chuyển (2.02 km, ~4 phút)",
+              "location": "Từ Tượng đài Chiến thắng Long An đến THÀNH PHỐ TÂN AN",
               "type": "Travel"
             },
             {
-              "time": "18:56 - 19:41",
-              "activity": "Tham quan và trải nghiệm: Công viên Võ Văn Tần",
-              "location": "Công viên Võ Văn Tần",
+              "time": "13:37 - 14:37",
+              "activity": "Tham quan và trải nghiệm: THÀNH PHỐ TÂN AN",
+              "location": "THÀNH PHỐ TÂN AN",
               "details": {
-                "id": 97,
+                "id": 18,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.4574911,
-                "y": 10.8251237
+                "x": 106.405184,
+                "y": 10.5457337
               },
               "type": "Visit"
             },
             {
-              "time": "19:41 - 20:36",
-              "activity": "Kết thúc ngày, di chuyển về khách sạn (27.74 km, ~55 phút)",
-              "location": "Từ Công viên Võ Văn Tần đến Khách sạn xuất phát (Tây Ninh)",
+              "time": "14:37 - 14:41",
+              "activity": "Di chuyển (1.67 km, ~3 phút)",
+              "location": "Từ THÀNH PHỐ TÂN AN đến Công viên Ao Quan",
               "type": "Travel"
             },
             {
-              "time": "20:36",
+              "time": "14:41 - 15:26",
+              "activity": "Tham quan và trải nghiệm: Công viên Ao Quan",
+              "location": "Công viên Ao Quan",
+              "details": {
+                "id": 44,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4182847,
+                "y": 10.5379954
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:26 - 15:50",
+              "activity": "Di chuyển (12.91 km, ~25 phút)",
+              "location": "Từ Công viên Ao Quan đến Công viên Bến Đá",
+              "type": "Travel"
+            },
+            {
+              "time": "15:50 - 16:36",
+              "activity": "Tham quan và trải nghiệm: Công viên Bến Đá",
+              "location": "Công viên Bến Đá",
+              "details": {
+                "id": 52,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4775789,
+                "y": 10.6386555
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:36 - 16:55",
+              "activity": "Di chuyển (9.63 km, ~19 phút)",
+              "location": "Từ Công viên Bến Đá đến Khu di tích lịch sử Vàm Nhựt Tảo",
+              "type": "Travel"
+            },
+            {
+              "time": "16:55 - 17:40",
+              "activity": "Tham quan và trải nghiệm: Khu di tích lịch sử Vàm Nhựt Tảo",
+              "location": "Khu di tích lịch sử Vàm Nhựt Tảo",
+              "details": {
+                "id": 66,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.5173607,
+                "y": 10.5611774
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "17:40 - 17:56",
+              "activity": "Di chuyển (8.23 km, ~16 phút)",
+              "location": "Từ Khu di tích lịch sử Vàm Nhựt Tảo đến Công viên Rạch Kiến",
+              "type": "Travel"
+            },
+            {
+              "time": "17:56 - 18:41",
+              "activity": "Tham quan và trải nghiệm: Công viên Rạch Kiến",
+              "location": "Công viên Rạch Kiến",
+              "details": {
+                "id": 43,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.5886622,
+                "y": 10.5854408
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "18:41 - 19:18",
+              "activity": "Di chuyển (19.50 km, ~38 phút)",
+              "location": "Từ Công viên Rạch Kiến đến Công viên Phường 5",
+              "type": "Travel"
+            },
+            {
+              "time": "19:18 - 20:03",
+              "activity": "Tham quan và trải nghiệm: Công viên Phường 5",
+              "location": "Công viên Phường 5",
+              "details": {
+                "id": 45,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4143328,
+                "y": 10.5468272
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "20:03 - 20:38",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (17.86 km, ~35 phút)",
+              "location": "Từ Công viên Phường 5 đến Khách sạn xuất phát (Long An)",
+              "type": "Travel"
+            },
+            {
+              "time": "20:38",
               "activity": "Về đến khách sạn tĩnh dưỡng",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             }
           ]
@@ -442,215 +442,215 @@
             {
               "time": "08:00",
               "activity": "Khởi hành từ khách sạn",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             },
             {
-              "time": "08:00 - 08:20",
-              "activity": "Di chuyển (10.62 km, ~21 phút)",
-              "location": "Từ Khách sạn xuất phát (Tây Ninh) đến Công viên Mũi Dùi",
+              "time": "08:00 - 08:39",
+              "activity": "Di chuyển (20.40 km, ~40 phút)",
+              "location": "Từ Khách sạn xuất phát (Long An) đến Euvipharm Pharmaceutical J.S.C",
               "type": "Travel"
             },
             {
-              "time": "08:20 - 09:05",
-              "activity": "Tham quan và trải nghiệm: Công viên Mũi Dùi",
-              "location": "Công viên Mũi Dùi",
+              "time": "08:39 - 09:09",
+              "activity": "Tham quan và trải nghiệm: Euvipharm Pharmaceutical J.S.C",
+              "location": "Euvipharm Pharmaceutical J.S.C",
               "details": {
-                "id": 53,
+                "id": 10,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.3083158,
-                "y": 10.8949283
+                "x": 106.4917898,
+                "y": 10.7967892
               },
               "type": "Visit"
             },
             {
-              "time": "09:05 - 10:41",
-              "activity": "Di chuyển (48.32 km, ~96 phút)",
-              "location": "Từ Công viên Mũi Dùi đến Cửa Số 07",
+              "time": "09:09 - 09:18",
+              "activity": "Di chuyển (4.89 km, ~9 phút)",
+              "location": "Từ Euvipharm Pharmaceutical J.S.C đến Công viên Võ Văn Tần",
               "type": "Travel"
             },
             {
-              "time": "10:41 - 11:41",
-              "activity": "Tham quan và trải nghiệm: Cửa Số 07",
-              "location": "Cửa Số 07",
+              "time": "09:18 - 10:03",
+              "activity": "Tham quan và trải nghiệm: Công viên Võ Văn Tần",
+              "location": "Công viên Võ Văn Tần",
               "details": {
-                "id": 12,
+                "id": 46,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1340754,
-                "y": 11.2952165
+                "x": 106.4574911,
+                "y": 10.8251237
               },
               "type": "Visit"
             },
             {
-              "time": "11:41 - 11:43",
-              "activity": "Di chuyển (0.63 km, ~1 phút)",
-              "location": "Từ Cửa Số 07 đến Nhà hàng ẩm thực gần Cửa Số 07",
+              "time": "10:03 - 10:03",
+              "activity": "Di chuyển (0.00 km, ~0 phút)",
+              "location": "Từ Công viên Võ Văn Tần đến Công viên Võ Văn Tần",
               "type": "Travel"
             },
             {
-              "time": "11:43 - 12:28",
-              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Cửa Số 07",
-              "location": "Nhà hàng ẩm thực gần Cửa Số 07",
+              "time": "10:03 - 10:48",
+              "activity": "Tham quan và trải nghiệm: Công viên Võ Văn Tần",
+              "location": "Công viên Võ Văn Tần",
               "details": {
-                "id": 2002,
+                "id": 46,
+                "type": "Attraction",
+                "rating": 0,
+                "x": 106.4574911,
+                "y": 10.8251237
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:48 - 10:58",
+              "activity": "Di chuyển (4.93 km, ~9 phút)",
+              "location": "Từ Công viên Võ Văn Tần đến Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
+              "type": "Travel"
+            },
+            {
+              "time": "10:58 - 11:43",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
+              "location": "Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C",
+              "details": {
+                "id": 2000,
                 "type": "Dining",
                 "rating": 0,
-                "x": 106.129896432908,
-                "y": 11.299134997185755
+                "x": 106.49531997974792,
+                "y": 10.800747345751697
               },
               "type": "Dining"
             },
             {
-              "time": "12:28 - 12:29",
-              "activity": "Di chuyển (0.55 km, ~1 phút)",
-              "location": "Từ Nhà hàng ẩm thực gần Cửa Số 07 đến Thái Tử Tất Đạt Đa Cưỡi Ngựa",
+              "time": "11:43 - 12:46",
+              "activity": "Di chuyển (31.84 km, ~63 phút)",
+              "location": "Từ Nhà hàng ẩm thực gần Euvipharm Pharmaceutical J.S.C đến Công viên Tân Trụ",
               "type": "Travel"
             },
             {
-              "time": "12:29 - 13:29",
-              "activity": "Tham quan và trải nghiệm: Thái Tử Tất Đạt Đa Cưỡi Ngựa",
-              "location": "Thái Tử Tất Đạt Đa Cưỡi Ngựa",
+              "time": "12:46 - 13:31",
+              "activity": "Tham quan và trải nghiệm: Công viên Tân Trụ",
+              "location": "Công viên Tân Trụ",
               "details": {
-                "id": 11,
+                "id": 49,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1305602,
-                "y": 11.3040112
+                "x": 106.5067829,
+                "y": 10.5141006
               },
               "type": "Visit"
             },
             {
-              "time": "13:29 - 13:29",
-              "activity": "Di chuyển (0.33 km, ~0 phút)",
-              "location": "Từ Thái Tử Tất Đạt Đa Cưỡi Ngựa đến Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
+              "time": "13:31 - 13:51",
+              "activity": "Di chuyển (10.29 km, ~20 phút)",
+              "location": "Từ Công viên Tân Trụ đến Công viên phường Long An",
               "type": "Travel"
             },
             {
-              "time": "13:29 - 14:14",
-              "activity": "Tham quan và trải nghiệm: Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
-              "location": "Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
+              "time": "13:51 - 14:36",
+              "activity": "Tham quan và trải nghiệm: Công viên phường Long An",
+              "location": "Công viên phường Long An",
               "details": {
-                "id": 124,
+                "id": 38,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1335638,
-                "y": 11.3039949
+                "x": 106.4145405,
+                "y": 10.533171
               },
               "type": "Visit"
             },
             {
-              "time": "14:14 - 14:14",
-              "activity": "Di chuyển (0.00 km, ~0 phút)",
-              "location": "Từ Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ đến Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
+              "time": "14:36 - 14:51",
+              "activity": "Di chuyển (7.58 km, ~15 phút)",
+              "location": "Từ Công viên phường Long An đến Cống Rạch Đào",
               "type": "Travel"
             },
             {
-              "time": "14:14 - 14:59",
-              "activity": "Tham quan và trải nghiệm: Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
-              "location": "Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ",
+              "time": "14:51 - 15:36",
+              "activity": "Tham quan và trải nghiệm: Cống Rạch Đào",
+              "location": "Cống Rạch Đào",
               "details": {
-                "id": 124,
+                "id": 23,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1335638,
-                "y": 11.3039949
+                "x": 106.3932627,
+                "y": 10.5981429
               },
               "type": "Visit"
             },
             {
-              "time": "14:59 - 15:03",
-              "activity": "Di chuyển (2.36 km, ~4 phút)",
-              "location": "Từ Khu vực của Tòa Thánh Đại Đạo Tam Kỳ Phổ Độ đến Long Hoa Thị",
+              "time": "15:36 - 16:08",
+              "activity": "Di chuyển (16.08 km, ~32 phút)",
+              "location": "Từ Cống Rạch Đào đến Công viên Gò Đen (Chợ cũ)",
               "type": "Travel"
             },
             {
-              "time": "15:03 - 16:03",
-              "activity": "Tham quan và trải nghiệm: Long Hoa Thị",
-              "location": "Long Hoa Thị",
+              "time": "16:08 - 16:53",
+              "activity": "Tham quan và trải nghiệm: Công viên Gò Đen (Chợ cũ)",
+              "location": "Công viên Gò Đen (Chợ cũ)",
               "details": {
-                "id": 71,
+                "id": 72,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1298125,
-                "y": 11.2830625
+                "x": 106.5344246,
+                "y": 10.6396704
               },
               "type": "Visit"
             },
             {
-              "time": "16:03 - 16:07",
-              "activity": "Di chuyển (2.34 km, ~4 phút)",
-              "location": "Từ Long Hoa Thị đến Cây Bồ Đề Giác Ngộ",
+              "time": "16:53 - 17:16",
+              "activity": "Di chuyển (11.96 km, ~23 phút)",
+              "location": "Từ Công viên Gò Đen (Chợ cũ) đến đất c Phương",
               "type": "Travel"
             },
             {
-              "time": "16:07 - 16:52",
-              "activity": "Tham quan và trải nghiệm: Cây Bồ Đề Giác Ngộ",
-              "location": "Cây Bồ Đề Giác Ngộ",
+              "time": "17:16 - 17:46",
+              "activity": "Tham quan và trải nghiệm: đất c Phương",
+              "location": "đất c Phương",
               "details": {
-                "id": 70,
+                "id": 31,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1321518,
-                "y": 11.3040009
+                "x": 106.6432797,
+                "y": 10.6265838
               },
               "type": "Visit"
             },
             {
-              "time": "16:52 - 16:52",
-              "activity": "Di chuyển (0.45 km, ~0 phút)",
-              "location": "Từ Cây Bồ Đề Giác Ngộ đến Báo Ân Từ",
+              "time": "17:46 - 18:07",
+              "activity": "Di chuyển (10.84 km, ~21 phút)",
+              "location": "Từ đất c Phương đến Sân bóng đá Hồng Nguyên Phát",
               "type": "Travel"
             },
             {
-              "time": "16:52 - 17:37",
-              "activity": "Tham quan và trải nghiệm: Báo Ân Từ",
-              "location": "Báo Ân Từ",
+              "time": "18:07 - 18:52",
+              "activity": "Tham quan và trải nghiệm: Sân bóng đá Hồng Nguyên Phát",
+              "location": "Sân bóng đá Hồng Nguyên Phát",
               "details": {
-                "id": 66,
+                "id": 33,
                 "type": "Attraction",
                 "rating": 0,
-                "x": 106.1331912,
-                "y": 11.3000484
+                "x": 106.6830286,
+                "y": 10.5370779
               },
               "type": "Visit"
             },
             {
-              "time": "17:37 - 19:14",
-              "activity": "Di chuyển (48.84 km, ~97 phút)",
-              "location": "Từ Báo Ân Từ đến Công viên Mũi Dùi",
+              "time": "18:52 - 20:14",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (41.14 km, ~82 phút)",
+              "location": "Từ Sân bóng đá Hồng Nguyên Phát đến Khách sạn xuất phát (Long An)",
               "type": "Travel"
             },
             {
-              "time": "19:14 - 19:59",
-              "activity": "Tham quan và trải nghiệm: Công viên Mũi Dùi",
-              "location": "Công viên Mũi Dùi",
-              "details": {
-                "id": 53,
-                "type": "Attraction",
-                "rating": 0,
-                "x": 106.3083158,
-                "y": 10.8949283
-              },
-              "type": "Visit"
-            },
-            {
-              "time": "19:59 - 20:20",
-              "activity": "Kết thúc ngày, di chuyển về khách sạn (10.62 km, ~21 phút)",
-              "location": "Từ Công viên Mũi Dùi đến Khách sạn xuất phát (Tây Ninh)",
-              "type": "Travel"
-            },
-            {
-              "time": "20:20",
+              "time": "20:14",
               "activity": "Về đến khách sạn tĩnh dưỡng",
-              "location": "Khách sạn xuất phát (Tây Ninh)",
+              "location": "Khách sạn xuất phát (Long An)",
               "type": "Hotel"
             }
           ]
         }
       ],
-      "generated_at": "2026-06-27T00:11:51.298723",
+      "generated_at": "2026-06-28T10:21:22.723637",
       "hero_image": null
     },
     {
