@@ -41,12 +41,16 @@ export const abcToursService = {
     const res = await api.get(`/abc-tours/${id}`);
     return res.data;
   },
-  generate: async (destination, numDays) => {
-    const res = await api.post('/abc-tours/generate', { destination, num_days: numDays });
+  generate: async (destination, numDays, tourType, requiredPlace, theme) => {
+    const res = await api.post('/abc-tours/generate', { destination, num_days: numDays, tourType, requiredPlace, theme: theme || 'all' });
     return res.data;
   },
   deleteTour: async (id) => {
     const res = await api.delete(`/abc-tours/${id}`);
+    return res.data;
+  },
+  getPois: async (destination, theme, query) => {
+    const res = await api.get('/pois', { params: { destination, theme, q: query } });
     return res.data;
   },
 };

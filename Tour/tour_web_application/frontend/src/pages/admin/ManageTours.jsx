@@ -25,6 +25,17 @@ const DAYS_OPTIONS = [
   { value: 3, label: "3 ngày 2 đêm" },
 ];
 
+const THEMES = [
+  { value: "all", label: "Tất cả (Mặc định)", icon: "travel_explore" },
+  { value: "hành_hương", label: "Hành hương", icon: "temple_buddhist" },
+  { value: "thiên_nhiên", label: "Thiên nhiên", icon: "forest" },
+  { value: "bảo_tàng", label: "Bảo tàng", icon: "museum" },
+  { value: "lịch_sử", label: "Lịch sử", icon: "history_edu" },
+  { value: "biển", label: "Biển", icon: "beach_access" },
+];
+
+const THEME_LABELS = THEMES.reduce((acc, t) => { acc[t.value] = t.label; return acc; }, {});
+
 const PROVINCE_IMAGES = {
   "An Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-an-giang-phan-van-travel-2.webp?v=1762164736520",
   "Bà Rịa - Vũng Tàu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-vung-tau-phan-van-travel-2.webp?v=1763784157770",
@@ -60,28 +71,47 @@ const PROVINCE_IMAGES = {
 const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
 
 export default function ManageTours() {
-  const [showModal, setShowModal] = useState(false);
+  const [showCreateModal, setShowCreateModal] = useState(false);
   const [tours, setTours] = useState([]);
   const [loading, setLoading] = useState(true);
   const [generating, setGenerating] = useState(false);
   const [destination, setDestination] = useState(PROVINCES[0]);
   const [numDays, setNumDays] = useState(3);
+  const [selectedTheme, setSelectedTheme] = useState("all");
   const [selectedTourForDetails, setSelectedTourForDetails] = useState(null);
   const [selectedTourForDelete, setSelectedTourForDelete] = useState(null);
-
+  const [selectedDayIndex, setSelectedDayIndex] = useState(0);
+  const [hasError, setHasError] = useState(false); // New state for error
+  
+  // Required places multi-select
+  const [requiredPlaces, setRequiredPlaces] = useState([]);
+  const [requiredPlaceInput, setRequiredPlaceInput] = useState("");
+  const [poiSuggestions, setPoiSuggestions] = useState([]);
+  const [loadingSuggestions, setLoadingSuggestions] = useState(false);
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  
   const fetchTours = async () => {
     setLoading(true);
+    setHasError(false); // Reset error state on new fetch attempt
     try {
       const data = await abcToursService.getAll();
-      if (data.success) setTours(data.data || []);
+      if (data.success) {
+        setTours(data.data || []);
+      } else {
+        // If success is false but no error thrown, still an issue
+        console.error("Failed to load ABC tours, success was false:", data);
+        setHasError(true);
+        setTours([]); // Clear tours on error
+      }
     } catch (err) {
-      console.error("Failed to load ABC tours:", err);
+      console.error("Failed to load ABC tours from ABC service:", err);
       // Fallback: try MongoDB tours
       try {
         const fallback = await tourService.getTours();
-        if (fallback.success) setTours(fallback.data || []);
+        if (fallback.success) setTours(fallback.data || []); // Fallback success
       } catch (e) {
         toast.error("Không thể tải danh sách tour");
+        setHasError(true); // Set error if fallback also fails
       }
     } finally {
       setLoading(false);
@@ -89,6 +119,45 @@ export default function ManageTours() {
   };
 
   useEffect(() => { fetchTours(); }, []);
+
+  // Fetch POI suggestions for autocomplete
+  const fetchPoiSuggestions = async (query) => {
+    if (!query || query.length < 2) {
+      setPoiSuggestions([]);
+      return;
+    }
+    
+    setLoadingSuggestions(true);
+    try {
+      console.log(`[FRONTEND] fetchPoiSuggestions called: destination=${destination}, query=${query}`);
+      const res = await abcToursService.getPois(destination, "all", query);
+      console.log("[FRONTEND] POI suggestions response:", res);
+      
+      if (res.success && res.data) {
+        console.log("[FRONTEND] POI data:", res.data);
+        // Filter out already selected places
+        const selectedNames = requiredPlaces.map(p => p.name.toLowerCase());
+        const filtered = res.data.filter(poi => !selectedNames.includes(poi.name.toLowerCase()));
+        console.log("[FRONTEND] Filtered suggestions:", filtered);
+        setPoiSuggestions(filtered);
+      }
+    } catch (err) {
+      console.error("[FRONTEND] Error fetching POI suggestions:", err);
+    } finally {
+      setLoadingSuggestions(false);
+    }
+  };
+
+  const addRequiredPlace = (poi) => {
+    setRequiredPlaces([...requiredPlaces, { name: poi.name, type: poi.type, theme: poi.theme }]);
+    setRequiredPlaceInput("");
+    setPoiSuggestions([]);
+    setShowSuggestions(false);
+  };
+
+  const removeRequiredPlace = (index) => {
+    setRequiredPlaces(requiredPlaces.filter((_, i) => i !== index));
+  };
 
   const handleGenerate = async () => {
     if (!destination || !numDays) {
@@ -98,10 +167,18 @@ export default function ManageTours() {
     setGenerating(true);
     try {
       toast.loading(`Thuật toán Hybrid ABC-SCSO đang tối ưu tour ${destination}...`, { id: "gen" });
-      const result = await abcToursService.generate(destination, numDays);
+      
+      const requiredPlaceParam = requiredPlaces.length > 0
+        ? requiredPlaces.map(p => p.name)
+        : "";
+      
+      const result = await abcToursService.generate(destination, numDays, "all", requiredPlaceParam, selectedTheme);
       if (result.success) {
         toast.success(`Đã tạo tour ${destination} thành công!`, { id: "gen" });
-        setShowModal(false);
+        setShowCreateModal(false);
+        setRequiredPlaces([]);
+        setRequiredPlaceInput("");
+        setSelectedTheme("all");
         await fetchTours();
       }
     } catch (err) {
@@ -151,16 +228,16 @@ export default function ManageTours() {
   };
 
   return (
-    <div className="flex-1 max-w-[1600px] mx-auto w-full">
+    <div className="flex-1 max-w-[1600px] mx-auto w-full font-['Manrope']">
       {/* Header Section */}
-      <div className="flex justify-between items-end mb-10">
+      <div className="flex justify-between items-end mb-10 font-['Manrope']">
         <div>
           <nav className="flex text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-2 gap-2">
             <span>Dashboard</span>
             <span>/</span>
             <span className="text-primary">Tours</span>
           </nav>
-          <h2 className="text-4xl font-extrabold text-on-surface tracking-tight font-headline">
+          <h2 className="text-4xl font-extrabold text-on-surface tracking-tight">
             Quản lý Tour
           </h2>
           <p className="text-slate-500 text-sm mt-1">
@@ -176,7 +253,7 @@ export default function ManageTours() {
             Làm mới
           </button>
           <button
-            onClick={() => setShowModal(true)}
+            onClick={() => setShowCreateModal(true)}
             className="bg-primary text-white px-5 py-2.5 rounded-xl flex items-center gap-2 text-sm font-bold hover:bg-primary-container transition-all"
           >
             <span className="material-symbols-outlined text-lg">auto_awesome</span>
@@ -190,6 +267,21 @@ export default function ManageTours() {
         <div className="flex justify-center items-center py-24">
           <div className="h-12 w-12 animate-spin rounded-full border-4 border-primary border-t-transparent"></div>
         </div>
+      ) : hasError ? ( // Display error message if hasError is true
+        <div className="flex flex-col items-center justify-center py-24 text-center">
+          <span className="material-symbols-outlined text-6xl text-red-400 mb-4">error</span>
+          <h3 className="text-2xl font-bold text-red-700 mb-2">Đã xảy ra lỗi khi tải tour</h3>
+          <p className="text-slate-500 mb-6 max-w-md">
+            Vui lòng kiểm tra kết nối mạng hoặc thử lại sau. Nếu vấn đề vẫn tiếp diễn, hãy liên hệ quản trị viên.
+          </p>
+          <button
+            onClick={fetchTours}
+            className="bg-red-500 text-white px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-opacity flex items-center gap-2"
+          >
+            <span className="material-symbols-outlined">refresh</span>
+            Thử lại
+          </button>
+        </div>
       ) : tours.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-24 text-center">
           <span className="material-symbols-outlined text-6xl text-primary/30 mb-4">route</span>
@@ -198,7 +290,7 @@ export default function ManageTours() {
             Nhấn <strong>"Tạo Tour Mới"</strong> để chạy thuật toán Hybrid ABC-SCSO và tạo lịch trình tối ưu đầu tiên.
           </p>
           <button
-            onClick={() => setShowModal(true)}
+            onClick={() => setShowCreateModal(true)}
             className="bg-primary text-white px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-opacity flex items-center gap-2"
           >
             <span className="material-symbols-outlined">auto_awesome</span>
@@ -224,6 +316,13 @@ export default function ManageTours() {
                     ABC-SCSO
                   </span>
                 </div>
+                {tour.theme && tour.theme !== "all" && (
+                  <div className="absolute top-4 left-4 mt-7">
+                    <span className="bg-amber-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">
+                      {THEME_LABELS[tour.theme] || tour.theme}
+                    </span>
+                  </div>
+                )}
                 <div className="absolute top-4 right-4">
                   <span className="bg-black/50 text-white text-[10px] font-bold px-3 py-1 rounded-full">
                     {tour.num_days || tour.days}N
@@ -258,7 +357,10 @@ export default function ManageTours() {
                   {/* Action Buttons */}
                   <div className="flex gap-1.5 shrink-0">
                     <button
-                      onClick={() => setSelectedTourForDetails(tour)}
+                      onClick={() => {
+                        setSelectedTourForDetails(tour);
+                        setSelectedDayIndex(0); // Reset to first day
+                      }}
                       className="w-8 h-8 flex items-center justify-center bg-blue-50 text-blue-500 rounded-lg hover:bg-blue-500 hover:text-white transition-all shadow-sm"
                       title="Xem"
                     >
@@ -280,16 +382,16 @@ export default function ManageTours() {
       )}
 
       {/* Generate Tour Modal */}
-      {showModal && (
+      {showCreateModal && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center p-6">
           <div
             className="absolute inset-0 bg-on-surface/40 backdrop-blur-sm"
-            onClick={() => !generating && setShowModal(false)}
+            onClick={() => !generating && setShowCreateModal(false)}
           ></div>
-          <div className="relative w-full max-w-lg bg-surface-container-lowest rounded-[1.5rem] shadow-2xl overflow-hidden border border-white/20">
+          <div className="relative w-full max-w-3xl bg-surface-container-lowest rounded-[1.5rem] shadow-2xl overflow-hidden border border-white/20">
             <div className="p-8 border-b border-outline-variant/15 flex justify-between items-center">
               <div>
-                <h2 className="text-2xl font-extrabold text-on-surface font-headline tracking-tight flex items-center gap-2">
+                <h2 className="text-2xl font-extrabold text-on-surface tracking-tight flex items-center gap-2">
                   <span className="material-symbols-outlined text-primary">auto_awesome</span>
                   Tạo Tour Mới
                 </h2>
@@ -299,7 +401,7 @@ export default function ManageTours() {
               </div>
               {!generating && (
                 <button
-                  onClick={() => setShowModal(false)}
+                  onClick={() => setShowCreateModal(false)}
                   className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors"
                 >
                   <span className="material-symbols-outlined text-outline">close</span>
@@ -348,6 +450,110 @@ export default function ManageTours() {
                 </div>
               </div>
 
+              {/* Theme Selector */}
+              <div>
+                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
+                  Chủ đề Tour
+                </label>
+                <div className="grid grid-cols-3 gap-2">
+                  {THEMES.map((t) => (
+                    <button
+                      key={t.value}
+                      type="button"
+                      onClick={() => !generating && setSelectedTheme(t.value)}
+                      disabled={generating}
+                      className={`flex items-center justify-center gap-1.5 p-2.5 rounded-xl border-2 text-center transition-all text-xs font-semibold ${selectedTheme === t.value
+                        ? "border-primary bg-primary/10 text-primary"
+                        : "border-outline-variant/20 hover:border-primary/40 text-on-surface"
+                        }`}
+                    >
+                      <span className="material-symbols-outlined text-[18px]">{t.icon}</span>
+                      {t.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Required Places Multi-Select */}
+              <div>
+                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
+                  Điểm bắt buộc (Tùy chọn)
+                </label>
+                <div className="relative">
+                  <input
+                    type="text"
+                    value={requiredPlaceInput}
+                    onChange={(e) => {
+                      setRequiredPlaceInput(e.target.value);
+                      fetchPoiSuggestions(e.target.value);
+                      setShowSuggestions(true);
+                    }}
+                    onFocus={() => {
+                      if (requiredPlaceInput.length >= 2) {
+                        fetchPoiSuggestions(requiredPlaceInput);
+                        setShowSuggestions(true);
+                      }
+                    }}
+                    onBlur={() => {
+                      // Delay to allow click on suggestion
+                      setTimeout(() => setShowSuggestions(false), 200);
+                    }}
+                    placeholder="Gõ ≥ 2 ký tự để tìm địa điểm..."
+                    disabled={generating}
+                    className="w-full h-12 bg-surface-container-high border-none rounded-xl px-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all"
+                  />
+                  
+                  {/* Suggestions Dropdown */}
+                  {showSuggestions && poiSuggestions.length > 0 && (
+                    <div className="absolute z-[80] w-full mt-2 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-xl max-h-60 overflow-y-auto">
+                      {poiSuggestions.map((poi, idx) => (
+                        <div
+                          key={idx}
+                          onMouseDown={() => addRequiredPlace(poi)}
+                          className="px-4 py-3 hover:bg-primary/10 cursor-pointer border-b border-outline-variant/10 last:border-b-0 transition-colors"
+                        >
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <p className="text-sm font-bold text-on-surface">{poi.name}</p>
+                              <p className="text-[10px] text-slate-500 uppercase tracking-wider">{poi.type}</p>
+                            </div>
+                            <span className="material-symbols-outlined text-primary">add_circle</span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  
+                  {loadingSuggestions && (
+                    <div className="absolute right-3 top-1/2 -translate-y-1/2">
+                      <div className="h-5 w-5 animate-spin rounded-full border-2 border-primary border-t-transparent"></div>
+                    </div>
+                  )}
+                </div>
+                
+                {/* Selected Places Tags */}
+                {requiredPlaces.length > 0 && (
+                  <div className="flex flex-wrap gap-2 mt-3">
+                    {requiredPlaces.map((place, idx) => (
+                      <span
+                        key={idx}
+                        className="inline-flex items-center gap-1.5 bg-primary/10 text-primary text-xs font-bold px-3 py-1.5 rounded-lg border border-primary/20"
+                      >
+                        <span className="material-symbols-outlined text-sm">place</span>
+                        {place.name}
+                        <button
+                          onMouseDown={() => removeRequiredPlace(idx)}
+                          disabled={generating}
+                          className="hover:text-red-500 transition-colors"
+                        >
+                          <span className="material-symbols-outlined text-sm">close</span>
+                        </button>
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+
               {/* Algorithm info */}
               <div className="bg-primary/5 border border-primary/10 rounded-xl p-4">
                 <p className="text-xs font-bold text-primary uppercase tracking-widest mb-1">Về thuật toán</p>
@@ -362,7 +568,7 @@ export default function ManageTours() {
             <div className="p-8 bg-surface-container-low flex justify-end items-center gap-4">
               {!generating && (
                 <button
-                  onClick={() => setShowModal(false)}
+                  onClick={() => setShowCreateModal(false)}
                   className="text-on-surface font-bold text-sm hover:text-primary transition-colors"
                 >
                   Huỷ bỏ
@@ -429,130 +635,131 @@ export default function ManageTours() {
       {selectedTourForDetails && (
         <div className="fixed inset-0 z-[70] flex items-center justify-center p-6">
           <div
-            className="absolute inset-0 bg-on-surface/60 backdrop-blur-sm"
-            onClick={() => setSelectedTourForDetails(null)}
+            className="absolute inset-0 bg-on-surface/60 backdrop-blur-sm font-['Manrope']"
+            onClick={() => {
+              setSelectedTourForDetails(null);
+              setSelectedDayIndex(0);
+            }}
           ></div>
-          <div className="relative w-full max-w-4xl max-h-[90vh] flex flex-col bg-surface-container-lowest rounded-[1.5rem] shadow-2xl border border-white/20">
+          <div className="relative w-full max-w-6xl h-[90vh] flex flex-col bg-surface-container-lowest rounded-[1.5rem] shadow-2xl border border-white/20 font-['Manrope']">
             {/* Modal Header */}
-            <div className="p-6 md:p-8 border-b border-outline-variant/15 flex justify-between items-start sticky top-0 bg-surface-container-lowest z-10 rounded-t-[1.5rem]">
-              <div className="flex-1 pr-6">
+            <div className="p-6 border-b border-outline-variant/15 flex justify-between items-start shrink-0">
+              <div className="flex-1 pr-4">
                 <span className="bg-primary/10 text-primary text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">
                   Chi tiết Lịch trình
                 </span>
-                <h2 className="text-2xl font-extrabold text-on-surface font-headline leading-tight">
+                <h2 className="text-3xl font-extrabold text-on-surface leading-tight tracking-tight">
                   {selectedTourForDetails.title}
                 </h2>
-                
-                <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 mt-6 p-4 bg-surface-container-high/30 rounded-2xl border border-outline-variant/10">
-                  <div className="flex-1 text-center md:text-left">
-                    <p className="text-[11px] text-slate-400 uppercase font-extrabold mb-1">Chi phí ước tính</p>
-                    <p className="text-xl font-bold text-slate-400 flex items-center justify-center md:justify-start gap-2">
-                      <span className="material-symbols-outlined text-xl">analytics</span>
-                      {formatCost(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0))}
-                    </p>
-                  </div>
-                  <div className="hidden md:block h-12 w-[1px] bg-outline-variant/30"></div>
-                  <div className="flex-1 text-center md:text-right bg-primary/10 px-8 py-4 rounded-xl border border-primary/20 scale-105 shadow-lg shadow-primary/5">
-                    <p className="text-[11px] text-primary font-black uppercase mb-1">Giá kinh doanh niêm yết</p>
-                    <p className="text-3xl font-black text-primary flex items-center justify-center md:justify-end gap-2">
-                      <span className="material-symbols-outlined text-3xl">payments</span>
-                      {formatCost(calculateBusinessPrice(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0)))}
-                    </p>
-                  </div>
-                </div>
               </div>
               <button
-                onClick={() => setSelectedTourForDetails(null)}
+                onClick={() => {
+                  setSelectedTourForDetails(null);
+                  setSelectedDayIndex(0);
+                }}
                 className="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low hover:bg-surface-container transition-colors shrink-0 outline-none"
               >
                 <span className="material-symbols-outlined text-outline">close</span>
               </button>
             </div>
 
-            {/* Modal Body - Timeline */}
-            <div className="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-1 bg-surface-container-lowest rounded-b-[1.5rem]">
-              {!selectedTourForDetails.route_plan || selectedTourForDetails.route_plan.length === 0 ? (
-                <div className="text-center py-10 text-slate-500">
-                  <span className="material-symbols-outlined text-4xl mb-3 opacity-50">event_busy</span>
-                  <p>Không có dữ liệu lịch trình chi tiết cho tour này.</p>
+            {/* Modal Body - 2 Columns */}
+            <div className="flex-1 grid grid-cols-12 gap-0 overflow-hidden">
+              {/* Left Column: Day Selector & Info */}
+              <div className="col-span-4 bg-surface-container-low p-6 flex flex-col border-r border-outline-variant/15">
+                <div className="shrink-0 mb-4">
+                  <h3 className="text-sm font-bold text-outline uppercase tracking-widest mb-4">Hành trình</h3>
+                  <div className="grid grid-cols-3 gap-3">
+                    {(selectedTourForDetails.route_plan || []).map((dayPlan, index) => (
+                      <button
+                        key={index}
+                        type="button"
+                        onClick={() => setSelectedDayIndex(index)}
+                        className={`h-12 rounded-xl border-2 font-bold transition-all ${selectedDayIndex === index
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "border-outline-variant/20 bg-surface-container text-on-surface hover:border-primary/40"
+                        }`}
+                      >
+                        Ngày {dayPlan.day}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              ) : (
-                <div className="space-y-10">
-                  {selectedTourForDetails.route_plan.map((dayPlan, index) => (
-                    <div key={index} className="relative">
-                      {/* Day Header */}
-                      <div className="sticky top-0 z-10 bg-surface-container-lowest/90 backdrop-blur-md py-3 border-b-2 border-primary/20 mb-6">
-                        <h3 className="text-lg font-bold text-primary flex items-center gap-2">
-                          <span className="material-symbols-outlined shrink-0 text-xl">today</span>
-                          Ngày {dayPlan.day || index + 1}
-                        </h3>
-                      </div>
 
-                      {/* Timeline Events */}
-                      <div className="relative pl-6 md:pl-8 space-y-6">
-                        {/* Vertical line connecting events */}
-                        <div className="absolute top-2 bottom-6 left-[11px] md:left-[15px] w-0.5 bg-outline-variant/30"></div>
-
-                        {dayPlan.timeline && dayPlan.timeline
-                          .filter(event => event.type !== 'Travel' && event.type !== 'Wait')
-                          .map((event, eIndex) => {
-                            const isHotel = event.type === 'Hotel';
-                            const isVisit = event.type === 'Visit';
-                            const isLunch = event.type === 'Lunch';
-
-                            let icon = 'location_on';
-                            let iconColor = 'bg-primary text-white';
-
-                            if (isLunch) {
-                              icon = 'restaurant';
-                              iconColor = 'bg-orange-500 text-white';
-                            } else if (isHotel) {
-                              icon = 'hotel';
-                              iconColor = 'bg-blue-500 text-white';
-                            } else if (isVisit) {
-                              icon = 'tour';
-                              iconColor = 'bg-green-500 text-white';
-                            }
-
-                            return (
-                              <div key={eIndex} className="relative group">
-                                {/* Timeline dot/icon */}
-                                <div className={`absolute -left-6 md:-left-8 w-6 h-6 md:w-8 md:h-8 rounded-full flex items-center justify-center z-10 shadow-sm border-2 border-white transform transition-transform group-hover:scale-110 ${iconColor}`}>
-                                  <span className="material-symbols-outlined text-[14px] md:text-[18px]">{icon}</span>
-                                </div>
-
-                                {/* Event Content */}
-                                <div className={`bg-surface-container-lowest rounded-xl p-4 md:p-5 border border-outline-variant/20 shadow-sm transition-all hover:shadow-md hover:border-outline-variant/50`}>
-                                  <div className="flex flex-col md:flex-row md:items-start gap-2 md:gap-4">
-                                    {/* Time block */}
-                                    <div className="shrink-0 w-32">
-                                      <span className="inline-block px-3 py-1 bg-surface-container-high rounded-md text-xs font-bold text-on-surface tracking-wider">
-                                        {event.time}
-                                      </span>
-                                    </div>
-
-                                    {/* Details */}
-                                    <div className="flex-1">
-                                      <h4 className="text-base font-bold text-on-surface mb-1">
-                                        {event.activity}
-                                      </h4>
-                                      {event.location && (
-                                        <p className="text-sm text-slate-500 flex items-start gap-1">
-                                          <span className="material-symbols-outlined text-[16px] shrink-0 mt-0.5">place</span>
-                                          <span>{event.location}</span>
-                                        </p>
-                                      )}
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            );
-                          })}
-                      </div>
-                    </div>
-                  ))}
+                <div className="flex-1 overflow-y-auto custom-scrollbar -mr-6 pr-4">
+                  {/* This space can be used for other info if needed, or just to push the price down */}
                 </div>
-              )}
+
+                <div className="mt-auto space-y-4">
+                  <div className="bg-surface-container p-4 rounded-xl">
+                    <p className="text-[10px] text-outline uppercase font-bold mb-1">Chi phí ước tính</p>
+                    <p className="text-xl font-bold text-on-surface-variant">
+                      {formatCost(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0))}
+                    </p>
+                  </div>
+                  <div className="bg-primary/10 border border-primary/20 p-4 rounded-xl">
+                    <p className="text-[10px] text-primary uppercase font-bold mb-1">Giá kinh doanh</p>
+                    <p className="text-2xl font-extrabold text-primary">
+                      {formatCost(calculateBusinessPrice(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0)))}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Column: Timeline Details */}
+              <div className="col-span-8 p-8 overflow-y-auto custom-scrollbar">
+                {!selectedTourForDetails.route_plan || selectedTourForDetails.route_plan.length === 0 ? (
+                  <div className="text-center py-10 text-slate-500 h-full flex flex-col items-center justify-center">
+                    <span className="material-symbols-outlined text-5xl mb-3 opacity-50">event_busy</span>
+                    <p className="font-bold text-lg">Không có dữ liệu lịch trình</p>
+                    <p className="text-sm">Lịch trình chi tiết cho tour này không có sẵn.</p>
+                  </div>
+                ) : (
+                  <div className="relative">
+                    {/* Vertical line */}
+                    <div className="absolute left-[18px] top-0 bottom-0 w-0.5 bg-primary/10 rounded-full"></div>
+
+                    {(selectedTourForDetails.route_plan[selectedDayIndex]?.timeline || [])
+                      .filter(item => item.type !== 'Travel') // Lọc bỏ các mục "Travel"
+                      .map((item, idx) => {
+                      const getIconForType = (type) => ({
+                        Hotel: "hotel", Travel: "directions_car", Visit: "place",
+                        Dining: "restaurant", Wait: "schedule",
+                      }[type] || "info");
+  
+                      const getColorForType = (type) => ({
+                        Hotel: "bg-blue-100 text-blue-600", Travel: "bg-amber-100 text-amber-600",
+                        Visit: "bg-primary/10 text-primary", Dining: "bg-green-100 text-green-600",
+                        Wait: "bg-slate-100 text-slate-500",
+                      }[type] || "bg-slate-100 text-slate-500");
+  
+                      return (
+                        <div key={idx} className="relative flex items-start gap-4 pb-8 last:pb-0">
+                          {/* Icon */}
+                          <div className={`relative shrink-0 w-10 h-10 rounded-full flex items-center justify-center z-10 border-4 border-surface-container-lowest ${getColorForType(item.type)}`}>
+                            <span className="material-symbols-outlined text-lg font-semibold">
+                              {getIconForType(item.type)}
+                            </span>
+                          </div>
+
+                          {/* Content */}
+                          <div className="flex-1">
+                            <p className="text-xs font-bold text-outline uppercase tracking-wider mb-1 pt-1">
+                              {item.time}
+                            </p>
+                            <p className="text-base font-bold text-on-surface mb-1">
+                              {item.activity}
+                            </p>
+                            <p className="text-sm text-slate-500">
+                              {item.location}
+                            </p>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         </div>

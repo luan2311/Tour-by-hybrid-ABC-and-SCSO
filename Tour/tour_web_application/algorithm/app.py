@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 from typing import List, Optional
 import bcrypt
 
-from optimizer import generate_tour_plan
+from optimizer import generate_tour_plan, remove_accents, load_pois_from_csv, filter_pois_for_theme, classify_poi_type, load_data, get_json_filename, normalize_destination
 
 # --- Configurations ---
 SECRET_KEY = "tour_secret_key"
@@ -61,6 +61,9 @@ class RegisterRequest(BaseModel):
 class TourRequest(BaseModel):
     destination: str
     num_days: int
+    tourType: Optional[str] = "all"
+    theme: Optional[str] = "all"
+    requiredPlace: Optional[List[str]] = []
 
 # --- Helper Functions ---
 def get_users():
@@ -207,7 +210,9 @@ async def generate_tour(request: TourRequest):
         # 1. Run the AI Optimization Algorithm
         result = generate_tour_plan(
             destination=request.destination,
-            num_days=request.num_days
+            num_days=request.num_days,
+            required_place=request.requiredPlace if request.requiredPlace else None,
+            theme=request.theme if request.theme else "all"
         )
         
         # 2. Extract results
@@ -221,6 +226,7 @@ async def generate_tour(request: TourRequest):
             "destination": route_plan["destination"],
             "num_days": route_plan["num_days"],
             "nights": nights,
+            "theme": route_plan.get("theme", "all"),
             "title": f"Tour {request.destination} {request.num_days} Ngày {nights} Đêm",
             "fitness": route_plan["fitness"],
             "total_cost": round(route_plan["fitness"] * 1000),
@@ -245,6 +251,71 @@ async def generate_tour(request: TourRequest):
         raise HTTPException(status_code=404, detail=str(e))
     except Exception as e:
         print(f"Algorithm Error: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/api/pois")
+async def get_pois(destination: str, theme: str = "all", q: Optional[str] = None):
+    """Endpoint để lấy danh sách POIs cho autocomplete"""
+    try:
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        base_data_path = os.path.join(script_dir, '../../data_locations')
+        
+        pois = []
+        norm_dest = normalize_destination(destination)
+        
+        # Try loading from JSON first
+        json_filename = get_json_filename(destination)
+        json_filepath = os.path.join(base_data_path, json_filename)
+        
+        if os.path.exists(json_filepath):
+            data = load_data(json_filepath)
+            pois = data.get('POIs', [])
+        
+        # Fallback to CSV
+        if len(pois) == 0:
+            csv_file = os.path.join(base_data_path, 'DuLieuDuLich_OSM.csv')
+            if os.path.exists(csv_file):
+                pois = load_pois_from_csv(csv_file, norm_dest)
+        
+        if len(pois) == 0:
+            return {"success": True, "data": []}
+        
+        # Filter out hotels (id == 0)
+        filtered_pois = [poi for poi in pois if poi.get("id") != 0]
+        
+        # Filter by theme if specified
+        if theme != "all":
+            filtered_pois = filter_pois_for_theme(filtered_pois, theme)
+        
+        # Search by query (case-insensitive, accent-insensitive)
+        if q:
+            q_lower = remove_accents(q.lower())
+            filtered_pois = [
+                poi for poi in filtered_pois
+                if q_lower in remove_accents(poi.get("name", "").lower())
+            ]
+        
+        # Limit to 20 results
+        filtered_pois = filtered_pois[:20]
+        
+        # Format response
+        result = []
+        for poi in filtered_pois:
+            poi_type = classify_poi_type(poi)
+            result.append({
+                "id": poi.get("id"),
+                "name": poi.get("name"),
+                "type": poi_type,
+                "theme": poi.get("type", "attraction"),
+                "rating": poi.get("rating", 0),
+                "x": poi.get("x"),
+                "y": poi.get("y")
+            })
+        
+        return {"success": True, "data": result}
+        
+    except Exception as e:
+        print(f"Error in /api/pois: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
 _cached_provinces = None

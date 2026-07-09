@@ -1,10 +1,10 @@
 export default function AdminDashboard() {
   return (
-    <div className="space-y-12 max-w-[1600px] mx-auto w-full">
+    <div className="space-y-12 max-w-[1600px] mx-auto w-full font-['Manrope']">
       {/* Header Section */}
       <div className="flex justify-between items-end">
         <div>
-          <h2 className="text-4xl font-black text-on-surface tracking-tight font-headline">
+          <h2 className="text-4xl font-black text-on-surface tracking-tight">
             Dashboard Overview
           </h2>
           <p className="text-on-surface-variant mt-2 font-medium">
@@ -50,7 +50,7 @@ export default function AdminDashboard() {
           <p className="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">
             Total Revenue
           </p>
-          <p className="text-2xl font-black font-headline text-on-surface leading-tight">
+          <p className="text-2xl font-black text-on-surface leading-tight">
             1.25B VNĐ
           </p>
         </div>
@@ -73,7 +73,7 @@ export default function AdminDashboard() {
           <p className="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">
             Active Bookings
           </p>
-          <p className="text-2xl font-black font-headline text-on-surface leading-tight">
+          <p className="text-2xl font-black text-on-surface leading-tight">
             145
           </p>
         </div>
@@ -93,7 +93,7 @@ export default function AdminDashboard() {
           <p className="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">
             Best Selling Tour
           </p>
-          <p className="text-xl font-black font-headline text-on-surface leading-tight truncate">
+          <p className="text-xl font-black text-on-surface leading-tight truncate">
             Khám phá Paris hoa lệ
           </p>
         </div>
@@ -143,7 +143,7 @@ export default function AdminDashboard() {
           <p className="text-[10px] text-outline font-bold uppercase tracking-widest mb-1">
             Customer Satisfaction
           </p>
-          <p className="text-2xl font-black font-headline text-on-surface leading-tight">
+          <p className="text-2xl font-black text-on-surface leading-tight">
             4.8 / 5.0
           </p>
         </div>
@@ -155,7 +155,7 @@ export default function AdminDashboard() {
         <div className="lg:col-span-8 bg-surface-container-low p-8 rounded-xl relative overflow-hidden">
           <div className="flex justify-between items-start mb-12">
             <div>
-              <h3 className="text-xl font-bold font-headline mb-1">
+              <h3 className="text-xl font-bold mb-1">
                 Revenue Performance
               </h3>
               <p className="text-sm text-outline">
@@ -221,7 +221,7 @@ export default function AdminDashboard() {
         {/* Category Popularity */}
         <div className="lg:col-span-4 bg-surface-container-low p-8 rounded-xl flex flex-col items-center">
           <div className="w-full mb-8">
-            <h3 className="text-xl font-bold font-headline mb-1">
+            <h3 className="text-xl font-bold mb-1">
               Tour Popularity
             </h3>
             <p className="text-sm text-outline">By duration category</p>
@@ -280,7 +280,7 @@ export default function AdminDashboard() {
       {/* Recent Bookings Table Section */}
       <section className="space-y-6">
         <div className="flex justify-between items-center">
-          <h3 className="text-2xl font-black font-headline tracking-tight">
+          <h3 className="text-2xl font-black tracking-tight">
             Recent Bookings
           </h3>
           <button className="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
@@ -320,7 +320,7 @@ export default function AdminDashboard() {
               </thead>
               <tbody className="divide-y divide-outline-variant/10">
                 <tr className="hover:bg-surface-container-low/50 transition-colors">
-                  <td className="px-8 py-5 font-headline font-bold text-primary">
+                  <td className="px-8 py-5 font-bold text-primary">
                     #DV-9482
                   </td>
                   <td className="px-6 py-5">
@@ -359,7 +359,7 @@ export default function AdminDashboard() {
                   </td>
                 </tr>
                 <tr className="bg-surface-container-low/20 hover:bg-surface-container-low/50 transition-colors">
-                  <td className="px-8 py-5 font-headline font-bold text-primary">
+                  <td className="px-8 py-5 font-bold text-primary">
                     #DV-9481
                   </td>
                   <td className="px-6 py-5">
@@ -398,7 +398,7 @@ export default function AdminDashboard() {
                   </td>
                 </tr>
                 <tr className="hover:bg-surface-container-low/50 transition-colors">
-                  <td className="px-8 py-5 font-headline font-bold text-primary">
+                  <td className="px-8 py-5 font-bold text-primary">
                     #DV-9480
                   </td>
                   <td className="px-6 py-5">
