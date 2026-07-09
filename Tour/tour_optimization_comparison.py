@@ -915,7 +915,7 @@ def Hybrid_PSO_GA_Tour(N, T, pois, num_days=3, k=K):
 def run_experiments():
     """Chạy tất cả các thuật toán và so sánh"""
     print("="*70)
-    print("BẮT ĐẦU THỰC NGHIỆM TỐI ƯU TOUR VIỆT NAM")
+    print("BẮT ĐẦU THỰC NGHIỆM TỐI ƯU TOUR SINGAPORE")
     print("="*70)
     print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, k={K}")
     print("="*70)
@@ -923,12 +923,12 @@ def run_experiments():
     # Load dữ liệu
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, './data_locations/vietnam_tour_final.json')
+    data_file = os.path.join(script_dir, './data_locations/singapore_tour_final.json.')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ Singapore")
     print(f"Tối ưu tour {num_days} ngày\n")
     
     # Dictionary để lưu kết quả
@@ -999,9 +999,9 @@ def run_experiments():
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     os.makedirs(csv_dir, exist_ok=True)  # Tạo thư mục nếu chưa có
     for alg_name, df in results.items():
-        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_Q1_TPHCM.csv')
+        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_Singapore.csv')
         df.to_csv(output_file, index=False)
-        print(f"✓ Đã lưu {alg_name}_tour_result_Q1_TPHCM.csv")
+        print(f"✓ Đã lưu {alg_name}_tour_result_Singapore.csv")
     
     print("\n" + "="*70)
     print("HOÀN THÀNH TẤT CẢ THỰC NGHIỆM!")

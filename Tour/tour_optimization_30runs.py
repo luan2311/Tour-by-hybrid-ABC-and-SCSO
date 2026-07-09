@@ -974,7 +974,7 @@ def run_30_experiments():
     Chạy 30 lần thực nghiệm độc lập và in kết quả thống kê ra terminal.
     """
     print("=" * 70)
-    print("THỰC NGHIỆM 30 LẦN ĐỘC LẬP - TỐI ƯU TOUR VIET NAM")
+    print("THỰC NGHIỆM 30 LẦN ĐỘC LẬP - TỐI ƯU TOUR SINGAPORE")
     print("=" * 70)
     print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, k={K}")
     print(f"Số lần chạy độc lập: {NUM_RUNS}")
@@ -982,12 +982,12 @@ def run_30_experiments():
     
     # Load dữ liệu
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, 'data_locations', 'vietnam_tour_final.json')
+    data_file = os.path.join(script_dir, 'data_locations', 'singapore_tour_final.json')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ Singapore")
     print(f"Tối ưu tour {num_days} ngày\n")
     
     # Danh sách thuật toán
@@ -1068,7 +1068,7 @@ def run_30_experiments():
     df_results = pd.DataFrame(all_results)
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     os.makedirs(csv_dir, exist_ok=True)
-    csv_file = os.path.join(csv_dir, 'tour_30runs_results_Q1_TPHCM.csv')
+    csv_file = os.path.join(csv_dir, 'tour_30runs_results_Singapore.csv')
     df_results.to_csv(csv_file, index=False)
     print(f"\n✓ Đã lưu kết quả 30 lần chạy vào: {csv_file}")
     
@@ -1079,7 +1079,7 @@ def run_30_experiments():
 
 # =============================================================================
 # 11. CHƯƠNG TRÌNH CHÍNH
-# =============================================================================
+# ============================================================================= 
 
 if __name__ == "__main__":
     run_30_experiments()

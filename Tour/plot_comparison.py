@@ -56,7 +56,7 @@ def main():
     
     plotted_any = False
     for alg_name in colors.keys():
-        file_path = os.path.join(csv_dir, f'{alg_name}_tour_result_Q1_TPHCM.csv')
+        file_path = os.path.join(csv_dir, f'{alg_name}_tour_result_Singapore.csv')
         if os.path.exists(file_path):
             try:
                 df = pd.read_csv(file_path)
@@ -67,11 +67,11 @@ def main():
                         marker=markers.get(alg_name),
                         markevery=10)
                 plotted_any = True
-                print(f"   ✓ Đọc dữ liệu: {alg_name}_tour_result_Q1_TPHCM.csv")
+                print(f"   ✓ Đọc dữ liệu: {alg_name}_tour_result_Singapore.csv")
             except Exception as e:
                 print(f"   ✗ Lỗi khi đọc {file_path}: {e}")
         else:
-            print(f"   ! Không tìm thấy: {alg_name}_tour_result_Q1_TPHCM.csv (bỏ qua)")
+            print(f"   ! Không tìm thấy: {alg_name}_tour_result_Singapore.csv (bỏ qua)")
 
     if not plotted_any:
         print("Không vẽ được biểu đồ nào vì không tìm thấy file dữ liệu CSV hợp lệ.")
@@ -79,7 +79,7 @@ def main():
 
     plt.xlabel('Iteration', fontsize=12, fontweight='bold')
     plt.ylabel('Best Fitness', fontsize=12, fontweight='bold')
-    plt.title('So sánh hiệu năng với Tour 3 ngày Quận 1 TPHCM (276 POIs)\n',
+    plt.title('So sánh hiệu năng với Tour 3 ngày Singapore (110 POIs)\n',
              fontsize=14, fontweight='bold')
     plt.legend(fontsize=11)
     plt.grid(True, alpha=0.3)
@@ -88,7 +88,7 @@ def main():
     # Lưu biểu đồ
     img_dir = os.path.join(script_dir, 'images_converge_tour')
     os.makedirs(img_dir, exist_ok=True)
-    chart_file = os.path.join(img_dir, 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
+    chart_file = os.path.join(img_dir, 'Singapore_tour_comparison_chart.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
     print(f"\nDa luu bieu do: {chart_file}")
     
