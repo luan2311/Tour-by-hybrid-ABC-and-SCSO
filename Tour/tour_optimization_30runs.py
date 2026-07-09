@@ -1,6 +1,6 @@
 import json
 import numpy as np
-import matplotlib.pyplot as plt
+import pandas as pd
 import random
 import os
 from datetime import datetime
@@ -399,17 +399,20 @@ def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K):
 # 7. THUẬT TOÁN PSO (Particle Swarm Optimization)
 # =============================================================================
 
-def PSO_Tour(N, T, pois, num_days=3):
+def PSO_Tour(N, T, pois, num_days=3, PopPos_in=None):
     dim = num_days * 10
     
-    PopPos = np.zeros((N, dim))
+    if PopPos_in is not None:
+        PopPos = PopPos_in.copy()
+    else:
+        PopPos = np.zeros((N, dim))
+        for i in range(N):
+            available_pois = list(range(1, len(pois)))
+            random.shuffle(available_pois)
+            tour_length = min(len(available_pois), dim)
+            PopPos[i, :tour_length] = available_pois[:tour_length]
+            
     Velocity = np.zeros((N, dim))
-    
-    for i in range(N):
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        PopPos[i, :tour_length] = available_pois[:tour_length]
     
     pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
     
@@ -465,7 +468,7 @@ def PSO_Tour(N, T, pois, num_days=3):
         
         history.append({'Iteration': it + 1, 'Best_Fitness': gBest_fit})
     
-    return gBest_fit, gBest, history
+    return gBest_fit, PopPos, history
 
 # =============================================================================
 # 8. THUẬT TOÁN ACO (Ant Colony Optimization)
@@ -554,15 +557,18 @@ def ACO_Tour(N, T, pois, num_days=3):
 # 9. THUẬT TOÁN GA (Genetic Algorithm)
 # =============================================================================
 
-def GA_Tour(N, T, pois, num_days=3):
+def GA_Tour(N, T, pois, num_days=3, PopPos_in=None):
     dim = num_days * 10
     
-    PopPos = np.zeros((N, dim))
-    for i in range(N):
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        PopPos[i, :tour_length] = available_pois[:tour_length]
+    if PopPos_in is not None:
+        PopPos = PopPos_in.copy()
+    else:
+        PopPos = np.zeros((N, dim))
+        for i in range(N):
+            available_pois = list(range(1, len(pois)))
+            random.shuffle(available_pois)
+            tour_length = min(len(available_pois), dim)
+            PopPos[i, :tour_length] = available_pois[:tour_length]
     
     pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
     
@@ -619,7 +625,291 @@ def GA_Tour(N, T, pois, num_days=3):
         
         history.append({'Iteration': it + 1, 'Best_Fitness': best_f})
     
-    return best_f, best_x, history
+    return best_f, PopPos, history
+
+# =============================================================================
+# CÁC THUẬT TOÁN LAI MỚI
+# =============================================================================
+
+def Hybrid_ABC_PSO_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai ABC-PSO"""
+    dim = num_days * 10
+    pop1 = np.zeros((N, dim))
+    pop2 = np.zeros((N, dim))
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i, :min(len(avail1), dim)] = avail1[:min(len(avail1), dim)]
+        
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i, :min(len(avail2), dim)] = avail2[:min(len(avail2), dim)]
+        
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = ABC_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        rand1_idx = np.random.randint(0, N)
+        pop1[rand1_idx] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        rand2_idx = np.random.randint(0, N)
+        pop2[rand2_idx] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_SCSO_PSO_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai SCSO-PSO"""
+    dim = num_days * 10
+    pop1 = np.zeros((N, dim))
+    pop2 = np.zeros((N, dim))
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i, :min(len(avail1), dim)] = avail1[:min(len(avail1), dim)]
+        
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i, :min(len(avail2), dim)] = avail2[:min(len(avail2), dim)]
+        
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        rand1_idx = np.random.randint(0, N)
+        pop1[rand1_idx] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        rand2_idx = np.random.randint(0, N)
+        pop2[rand2_idx] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_ABC_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai ABC-GA"""
+    dim = num_days * 10
+    pop1 = np.zeros((N, dim))
+    pop2 = np.zeros((N, dim))
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i, :min(len(avail1), dim)] = avail1[:min(len(avail1), dim)]
+        
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i, :min(len(avail2), dim)] = avail2[:min(len(avail2), dim)]
+        
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = ABC_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        rand1_idx = np.random.randint(0, N)
+        pop1[rand1_idx] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        rand2_idx = np.random.randint(0, N)
+        pop2[rand2_idx] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_SCSO_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai SCSO-GA"""
+    dim = num_days * 10
+    pop1 = np.zeros((N, dim))
+    pop2 = np.zeros((N, dim))
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i, :min(len(avail1), dim)] = avail1[:min(len(avail1), dim)]
+        
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i, :min(len(avail2), dim)] = avail2[:min(len(avail2), dim)]
+        
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        rand1_idx = np.random.randint(0, N)
+        pop1[rand1_idx] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        rand2_idx = np.random.randint(0, N)
+        pop2[rand2_idx] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_PSO_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai PSO-GA"""
+    dim = num_days * 10
+    pop1 = np.zeros((N, dim))
+    pop2 = np.zeros((N, dim))
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i, :min(len(avail1), dim)] = avail1[:min(len(avail1), dim)]
+        
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i, :min(len(avail2), dim)] = avail2[:min(len(avail2), dim)]
+        
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        rand1_idx = np.random.randint(0, N)
+        pop1[rand1_idx] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        rand2_idx = np.random.randint(0, N)
+        pop2[rand2_idx] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
 
 # =============================================================================
 # 10. CHẠY THỰC NGHIỆM 30 LẦN ĐỘC LẬP VÀ TÍNH THỐNG KÊ
@@ -639,6 +929,22 @@ def run_single_experiment(pois, num_days, run_id, seed):
     # 1. Hybrid ABC-SCSO
     best_fit, _, _ = Hybrid_ABC_SCSO_Tour(N, T, pois, num_days)
     results['Hybrid_ABC_SCSO'] = best_fit
+    
+    # 1b. New Hybrids
+    best_fit, _, _ = Hybrid_ABC_PSO_Tour(N, T, pois, num_days)
+    results['Hybrid_ABC_PSO'] = best_fit
+
+    best_fit, _, _ = Hybrid_SCSO_PSO_Tour(N, T, pois, num_days)
+    results['Hybrid_SCSO_PSO'] = best_fit
+
+    best_fit, _, _ = Hybrid_ABC_GA_Tour(N, T, pois, num_days)
+    results['Hybrid_ABC_GA'] = best_fit
+
+    best_fit, _, _ = Hybrid_SCSO_GA_Tour(N, T, pois, num_days)
+    results['Hybrid_SCSO_GA'] = best_fit
+
+    best_fit, _, _ = Hybrid_PSO_GA_Tour(N, T, pois, num_days)
+    results['Hybrid_PSO_GA'] = best_fit
     
     # 2. ABC
     best_fit, _, _ = ABC_Tour(N, T, pois, num_days)
@@ -685,7 +991,18 @@ def run_30_experiments():
     print(f"Tối ưu tour {num_days} ngày\n")
     
     # Danh sách thuật toán
-    algorithm_names = ['Hybrid_ABC_SCSO', 'ABC', 'SCSO', 'PSO', 'GA']
+    algorithm_names = [
+        'Hybrid_ABC_SCSO', 
+        'Hybrid_ABC_PSO', 
+        'Hybrid_SCSO_PSO', 
+        'Hybrid_ABC_GA', 
+        'Hybrid_SCSO_GA', 
+        'Hybrid_PSO_GA', 
+        'ABC', 
+        'SCSO', 
+        'PSO', 
+        'GA'
+    ]
     
     # Tạo 30 random seeds khác nhau (cố định để tái lặp được)
     base_seed = 42
@@ -747,59 +1064,13 @@ def run_30_experiments():
 
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     print(f"\nTổng thời gian chạy: {total_elapsed:.1f}s ({total_elapsed/60:.1f} phút)")
-    
-    # =====================================================================
-    # VẼ BIỂU ĐỒ BOXPLOT SO SÁNH
-    # =====================================================================
-    print("\n📊 Đang vẽ biểu đồ boxplot...")
-    
-    fig, axes = plt.subplots(1, 2, figsize=(16, 7))
-    
-    # --- Boxplot ---
-    box_data = [all_results[alg] for alg in algorithm_names]
-    colors_list = ['#FF6B6B', '#5F27CD', '#10AC84', '#4ECDC4', '#FFA07A', '#576574']
-    
-    bp = axes[0].boxplot(box_data, labels=algorithm_names, patch_artist=True,
-                         medianprops=dict(color='black', linewidth=2))
-    for patch, color in zip(bp['boxes'], colors_list):
-        patch.set_facecolor(color)
-        patch.set_alpha(0.7)
-    
-    axes[0].set_ylabel('Best Fitness', fontsize=12, fontweight='bold')
-    axes[0].set_title(f'Boxplot: Phân phối Best Fitness',
-                      fontsize=13, fontweight='bold')
-    axes[0].grid(True, alpha=0.3, axis='y')
-    axes[0].tick_params(axis='x', rotation=30)
-    
-    # --- Bar chart Mean ± Std ---
-    means = [np.mean(all_results[alg]) for alg in algorithm_names]
-    stds = [np.std(all_results[alg], ddof=0) for alg in algorithm_names]
-    
-    x_pos = np.arange(len(algorithm_names))
-    bars = axes[1].bar(x_pos, means, yerr=stds, capsize=5,
-                       color=colors_list, alpha=0.8, edgecolor='black')
-    axes[1].set_xticks(x_pos)
-    axes[1].set_xticklabels(algorithm_names, rotation=30, ha='right')
-    axes[1].set_ylabel('Best Fitness (Mean ± Std)', fontsize=12, fontweight='bold')
-    axes[1].set_title(f'Mean ± Std',
-                      fontsize=13, fontweight='bold')
-    axes[1].grid(True, alpha=0.3, axis='y')
-    
-    # Ghi giá trị lên mỗi cột
-    for bar, m, s in zip(bars, means, stds):
-        axes[1].text(bar.get_x() + bar.get_width()/2., bar.get_height() + s + 0.5,
-                     f'{m:.2f}\n±{s:.2f}', ha='center', va='bottom', fontsize=9,
-                     fontweight='bold')
-    
-    plt.tight_layout()
-    
-    img_dir = os.path.join(script_dir, 'images_converge_tour')
-    os.makedirs(img_dir, exist_ok=True)
-    chart_file = os.path.join(img_dir, f'tour_30runs_boxplot_{timestamp}.png')
-    plt.savefig(chart_file, dpi=300, bbox_inches='tight')
-    print(f"✓ Đã lưu biểu đồ: {chart_file}")
-    
-    plt.show()
+    # Lưu kết quả thô của 30 lần chạy vào file CSV
+    df_results = pd.DataFrame(all_results)
+    csv_dir = os.path.join(script_dir, 'data_converge_tour')
+    os.makedirs(csv_dir, exist_ok=True)
+    csv_file = os.path.join(csv_dir, 'tour_30runs_results_VN24K.csv')
+    df_results.to_csv(csv_file, index=False)
+    print(f"\n✓ Đã lưu kết quả 30 lần chạy vào: {csv_file}")
     
     print("\n" + "=" * 70)
     print("HOÀN THÀNH THỰC NGHIỆM 30 LẦN ĐỘC LẬP!")
