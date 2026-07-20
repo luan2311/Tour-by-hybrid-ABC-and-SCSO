@@ -9,7 +9,7 @@ import json
 import time
 import jwt
 from datetime import datetime, timedelta
-from typing import List, Optional
+from typing import List, Optional, Union
 import bcrypt
 
 from optimizer import generate_tour_plan, remove_accents, load_pois_from_csv, filter_pois_for_theme, classify_poi_type, load_data, get_json_filename, normalize_destination
@@ -63,7 +63,7 @@ class TourRequest(BaseModel):
     num_days: int
     tourType: Optional[str] = "all"
     theme: Optional[str] = "all"
-    requiredPlace: Optional[List[str]] = []
+    requiredPlace: Optional[Union[List[str], str]] = []
 
 # --- Helper Functions ---
 def get_users():
@@ -207,11 +207,21 @@ async def delete_abc_tour(tour_id: str):
 @app.post("/api/abc-tours/generate")
 async def generate_tour(request: TourRequest):
     try:
+        # Normalize requiredPlace to a list of strings
+        required_places = request.requiredPlace
+        if isinstance(required_places, str):
+            if required_places.strip() == "":
+                required_places = []
+            else:
+                required_places = [required_places.strip()]
+        elif required_places is None:
+            required_places = []
+
         # 1. Run the AI Optimization Algorithm
         result = generate_tour_plan(
             destination=request.destination,
             num_days=request.num_days,
-            required_place=request.requiredPlace if request.requiredPlace else None,
+            required_place=required_places if required_places else None,
             theme=request.theme if request.theme else "all"
         )
         

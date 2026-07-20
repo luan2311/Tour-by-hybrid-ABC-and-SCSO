@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5a8aa0dcdc0c51d27d108f65978037b2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5a8aa0dcdc0c51d27d108f65978037b2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5a8aa0dcdc0c51d27d108f65978037b2 = L.map(
+                "map_5a8aa0dcdc0c51d27d108f65978037b2",
+                {
+                    center: [1.2996590927381249, 103.84006095910382],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fe5fee506ceef01c4e4e20af4535a036 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fe5fee506ceef01c4e4e20af4535a036.addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            var circle_marker_269ef96be8986f7cd9a9bb902d49d2f4 = L.circleMarker(
+                [1.2902, 103.8519],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_269ef96be8986f7cd9a9bb902d49d2f4.bindTooltip(
+                `<div>
+                     Starting Hotel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_80daa5a653eee0ca73f1b955fb7d93a9 = L.circleMarker(
+                [1.2900000000285456, 103.85135599973535],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_80daa5a653eee0ca73f1b955fb7d93a9.bindTooltip(
+                `<div>
+                     National Gallery Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c6df72082d160f0e8ad6bbc7d3f7b90 = L.circleMarker(
+                [1.3020000004260976, 103.85917100028674],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0c6df72082d160f0e8ad6bbc7d3f7b90.bindTooltip(
+                `<div>
+                     Sultan Mosque (Masjid Sultan) Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_306eee73fd6c2ff284d347ef24a7bc62 = L.circleMarker(
+                [1.2820000002937373, 103.84538000018904],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_306eee73fd6c2ff284d347ef24a7bc62.bindTooltip(
+                `<div>
+                     Sri Mariamman Temple: Hindu Temple in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f8800c432d707039dc25de202fa0902 = L.circleMarker(
+                [1.2930000003953066, 103.84966000032438],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5f8800c432d707039dc25de202fa0902.bindTooltip(
+                `<div>
+                     Armenian Church in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb83fef042bb7909fa1c21416c3e49ea = L.circleMarker(
+                [1.2950000001195543, 103.85168000024267],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_bb83fef042bb7909fa1c21416c3e49ea.bindTooltip(
+                `<div>
+                     CHIJMES Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b2a2015f684dd10c6e7be12b728383e = L.circleMarker(
+                [1.2920000003645002, 103.85230999960987],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5b2a2015f684dd10c6e7be12b728383e.bindTooltip(
+                `<div>
+                     St Andrewâ€™s Cathedral- Singapore Architecture Landmark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_660142ecfb894b80f45e07e073f3498e = L.circleMarker(
+                [1.2811980001643042, 103.84358529987428],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_660142ecfb894b80f45e07e073f3498e.bindTooltip(
+                `<div>
+                     Kreta Ayer Square
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c56a65ed7879ef570ef4e248ac210618 = L.circleMarker(
+                [1.2995489004045309, 103.85348479978057],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c56a65ed7879ef570ef4e248ac210618.bindTooltip(
+                `<div>
+                     Albert Mall Trishaw Park 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b7a2bb5edec5550793b62fce1018ae46 = L.circleMarker(
+                [1.2825532995782902, 103.84379239960526],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_b7a2bb5edec5550793b62fce1018ae46.bindTooltip(
+                `<div>
+                     Chinatown Food Street 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84ef4eb1738a12527f50332ada183078 = L.circleMarker(
+                [1.2839999998153107, 103.84435000038138],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_84ef4eb1738a12527f50332ada183078.bindTooltip(
+                `<div>
+                     Chinatown Heritage Centre, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32a7a0737889a443b46470a094c206fa = L.circleMarker(
+                [1.2809999998118309, 103.8476300001705],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_32a7a0737889a443b46470a094c206fa.bindTooltip(
+                `<div>
+                     Thian Hock Keng Temple, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_598900f19691c4084a117dc16949ec66 = L.circleMarker(
+                [1.3099999998793554, 103.8994200000771],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_598900f19691c4084a117dc16949ec66.bindTooltip(
+                `<div>
+                     Eurasian Heritage Centre: Singapore Attraction
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aeb936befc736658e69a1cca088b0341 = L.circleMarker(
+                [1.276999999876382, 103.8373360000777],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_aeb936befc736658e69a1cca088b0341.bindTooltip(
+                `<div>
+                     Shophouses
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d41dd0627d3cd3b6fba6fde973b388ce = L.circleMarker(
+                [1.2940000004493357, 103.8515699997292],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d41dd0627d3cd3b6fba6fde973b388ce.bindTooltip(
+                `<div>
+                     Capitol Building Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a5c207e700631ff79be888016245457 = L.circleMarker(
+                [1.2899999997642684, 103.8552800002768],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5a5c207e700631ff79be888016245457.bindTooltip(
+                `<div>
+                     Esplanade Theatre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_46444c15d061cc46143c0dce953a71eb = L.circleMarker(
+                [1.2819999996692497, 103.8636129995887],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_46444c15d061cc46143c0dce953a71eb.bindTooltip(
+                `<div>
+                     Gardens by the Bay 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ecbe862527ff07588de0ec764497f876 = L.circleMarker(
+                [1.2819999996256088, 103.80305000014201],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_ecbe862527ff07588de0ec764497f876.bindTooltip(
+                `<div>
+                     The Interlace 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7cffe21e8dddfd9873c811970495725 = L.circleMarker(
+                [1.2859999996480584, 103.84652200044346],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d7cffe21e8dddfd9873c811970495725.bindTooltip(
+                `<div>
+                     PARKROYAL on Pickering
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd142791162602fc5c9a461e93186cf8 = L.circleMarker(
+                [1.3029999996442767, 103.85160000018641],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_fd142791162602fc5c9a461e93186cf8.bindTooltip(
+                `<div>
+                     Lasalle College of the Arts
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f0160b0d70ca83e6523d392293b3ee2 = L.circleMarker(
+                [1.418999999932186, 103.75749000006692],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5f0160b0d70ca83e6523d392293b3ee2.bindTooltip(
+                `<div>
+                     Kranji War Memorial Landmark in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1d22d381488dc76312b0679b9c93d03b = L.circleMarker(
+                [1.2899999997232254, 103.85421699970863],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_1d22d381488dc76312b0679b9c93d03b.bindTooltip(
+                `<div>
+                     Indian National Army (INA) Monument in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9b88222f78f774410c21628520e4dc3b = L.circleMarker(
+                [1.2800000003925769, 103.79432999969906],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_9b88222f78f774410c21628520e4dc3b.bindTooltip(
+                `<div>
+                     Reflections at Bukit Chandu: Singapore War Memorial 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7282096aef0b01e2a6e5651fdffcc163 = L.circleMarker(
+                [1.2900000001118352, 103.85383800032336],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7282096aef0b01e2a6e5651fdffcc163.bindTooltip(
+                `<div>
+                     The Cenotaph - a Singapore War Memorial Landmark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_437e9ceb67f24c688c23c0995003a15c = L.circleMarker(
+                [1.2929999996111916, 103.85461799967786],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_437e9ceb67f24c688c23c0995003a15c.bindTooltip(
+                `<div>
+                     The Civilian War Memorial park in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f1952716f84847907fd0cb5996857386 = L.circleMarker(
+                [1.3079999996066878, 103.85257999969205],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f1952716f84847907fd0cb5996857386.bindTooltip(
+                `<div>
+                     Sri Veeramakaliamman Temple: Hindu Temple in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f9382bce9047cfd6821d4b7b3dcb40d = L.circleMarker(
+                [1.2980000004431316, 103.85081000006583],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_3f9382bce9047cfd6821d4b7b3dcb40d.bindTooltip(
+                `<div>
+                     Maghain Aboth Synagogue
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c07f5b791cb17db20266656ffb3f9791 = L.circleMarker(
+                [1.2899999996647205, 103.85128000020117],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c07f5b791cb17db20266656ffb3f9791.bindTooltip(
+                `<div>
+                     Old Supreme Court Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1e309f2b6112478042bd0158770c4d14 = L.circleMarker(
+                [1.2840000001747696, 103.83360000005707],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_1e309f2b6112478042bd0158770c4d14.bindTooltip(
+                `<div>
+                     SIT Flats Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0db2f00e48cc52fd55254ab464690862 = L.circleMarker(
+                [1.2809999996676307, 103.85043999993232],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0db2f00e48cc52fd55254ab464690862.bindTooltip(
+                `<div>
+                     Lau Pa Sat Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d337b6f625bcba87a23fa160b5a7cb90 = L.circleMarker(
+                [1.302999999904892, 103.85986000025427],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d337b6f625bcba87a23fa160b5a7cb90.bindTooltip(
+                `<div>
+                     Malay Heritage Centre, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd01595f3495e2182afb98b69f45c38f = L.circleMarker(
+                [1.294000000202201, 103.84920000039304],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_dd01595f3495e2182afb98b69f45c38f.bindTooltip(
+                `<div>
+                     Peranakan Museum Singapore: History & Culture
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6353677bf78ea83901846142dd327ae = L.circleMarker(
+                [1.2960000003582115, 103.85403999971999],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c6353677bf78ea83901846142dd327ae.bindTooltip(
+                `<div>
+                     Raffles Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0de2dc847615a75c46c8bb0aa15a2817 = L.circleMarker(
+                [1.2780000000841434, 103.80458999962369],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0de2dc847615a75c46c8bb0aa15a2817.bindTooltip(
+                `<div>
+                     Gillman Barracks â€“ YourSingapore 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a598755110f8ec174bd8392947abb53 = L.circleMarker(
+                [1.2859999997006601, 103.85929000007607],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7a598755110f8ec174bd8392947abb53.bindTooltip(
+                `<div>
+                     ArtScience Museum Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ce70dccce665135dd3f1445a2ed9233b = L.circleMarker(
+                [1.297000000128204, 103.85168000025745],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_ce70dccce665135dd3f1445a2ed9233b.bindTooltip(
+                `<div>
+                     SAM at 8Q & Singapore Art Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b49f86aeaa794fbc659da5992ba36c3 = L.circleMarker(
+                [1.28300000012288, 103.84553999962162],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0b49f86aeaa794fbc659da5992ba36c3.bindTooltip(
+                `<div>
+                     Jamae Mosque (Masjid Chulia) Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_556d1236ccfa77d46256a7ffb6b3ac77 = L.circleMarker(
+                [1.3029999996442767, 103.85160000018641],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_556d1236ccfa77d46256a7ffb6b3ac77.bindTooltip(
+                `<div>
+                     Institute of Contemporary Arts Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_64accacf7292db763ab8cd4aa8fb6366 = L.circleMarker(
+                [1.2890000003342243, 103.86313699997287],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_64accacf7292db763ab8cd4aa8fb6366.bindTooltip(
+                `<div>
+                     Singapore Flyer
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9456b077a7862cd407d39e81b777e00 = L.circleMarker(
+                [1.2830000003284543, 103.86081000028442],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d9456b077a7862cd407d39e81b777e00.bindTooltip(
+                `<div>
+                     Marina Bay SandsÂ®
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_edfefd9599e28bed7424d9ff8e3b3f5b = L.circleMarker(
+                [1.2810000003603013, 103.87158999958272],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_edfefd9599e28bed7424d9ff8e3b3f5b.bindTooltip(
+                `<div>
+                     Marina Barrage
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2022749d783a0d278db450167c86e409 = L.circleMarker(
+                [1.2759999999166904, 103.81525399985189],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_2022749d783a0d278db450167c86e409.bindTooltip(
+                `<div>
+                     Henderson Waves Bridge
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3366022bc63a00fff09f25272194f1b4 = L.circleMarker(
+                [1.274999999753642, 103.84141999971553],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_3366022bc63a00fff09f25272194f1b4.bindTooltip(
+                `<div>
+                     Pinnacle@Duxton 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_865b2fbb402c2546ba5244d5857e937d = L.circleMarker(
+                [1.3029999998983477, 103.86285000001742],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_865b2fbb402c2546ba5244d5857e937d.bindTooltip(
+                `<div>
+                     Hajjah Fatimah Mosque 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b28f8c34141122c1ef6c62c39d79f6aa = L.circleMarker(
+                [1.286000000346512, 103.78313999984512],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_b28f8c34141122c1ef6c62c39d79f6aa.bindTooltip(
+                `<div>
+                     Haw Par Villa: Singapore Theme Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53d8e72bf3942edbe5de9397a97818dd = L.circleMarker(
+                [1.2769999999169914, 103.83731000001244],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_53d8e72bf3942edbe5de9397a97818dd.bindTooltip(
+                `<div>
+                     NUS Baba House - Singapore Peranakan Architecture 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98f7e7a924d6a5dd584b6ca2682098fd = L.circleMarker(
+                [1.2930000001957573, 103.8412220004295],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_98f7e7a924d6a5dd584b6ca2682098fd.bindTooltip(
+                `<div>
+                     Hong San See Temple Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7bc7a1a5f4b071a6d37b3c2cc02be8ea = L.circleMarker(
+                [1.3440000000974517, 103.68398000019575],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7bc7a1a5f4b071a6d37b3c2cc02be8ea.bindTooltip(
+                `<div>
+                     Chinese Heritage Centre, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b3b6d75418f912e5acb1dd24804fa59 = L.circleMarker(
+                [1.3019999997246097, 103.85950000007281],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0b3b6d75418f912e5acb1dd24804fa59.bindTooltip(
+                `<div>
+                     Kampong Glam & Malay Culture in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_13aeb049e2089cef3d08adf277f91a7f = L.circleMarker(
+                [1.275000000179779, 103.80449999961294],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_13aeb049e2089cef3d08adf277f91a7f.bindTooltip(
+                `<div>
+                     Contemporary Arts Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8d0c9d39a00ead45bbcba8cad0fcaf4 = L.circleMarker(
+                [1.294000000221489, 103.84933999966081],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_b8d0c9d39a00ead45bbcba8cad0fcaf4.bindTooltip(
+                `<div>
+                     The Substation, Singapore Contemporary Art Centre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1216f95f28dd0fc36ec0bf7e3a0bc0d8 = L.circleMarker(
+                [1.277999999836356, 103.84571999971159],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_1216f95f28dd0fc36ec0bf7e3a0bc0d8.bindTooltip(
+                `<div>
+                     Red Dot Design Museum, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c76d458b9a62633eb3bc63a92856da27 = L.circleMarker(
+                [1.2969999999964028, 103.85106800020363],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c76d458b9a62633eb3bc63a92856da27.bindTooltip(
+                `<div>
+                     Singapore Art Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f24e7faebed8ca1403040c61760324ea = L.circleMarker(
+                [1.2899999997642684, 103.8552800002768],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f24e7faebed8ca1403040c61760324ea.bindTooltip(
+                `<div>
+                     Esplanade Theatres on the Bay
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2393150bd5701ab26242cf80dba142d = L.circleMarker(
+                [1.2989999996335708, 103.85350999960747],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d2393150bd5701ab26242cf80dba142d.bindTooltip(
+                `<div>
+                     National Design Centre, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc4555613c2159121c9aeb027fef383b = L.circleMarker(
+                [1.2879999996701443, 103.85164100010331],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_cc4555613c2159121c9aeb027fef383b.bindTooltip(
+                `<div>
+                     Victoria Theatre Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ce9a0bd82edb6cdcc98ef02e220e381c = L.circleMarker(
+                [1.3020000001066534, 103.77268600037716],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_ce9a0bd82edb6cdcc98ef02e220e381c.bindTooltip(
+                `<div>
+                     NUS University Museum, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7cf6cef588d19da48f57380c4bcb7a2f = L.circleMarker(
+                [1.3280000004372896, 103.84691999995587],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7cf6cef588d19da48f57380c4bcb7a2f.bindTooltip(
+                `<div>
+                     Sun Yat Sen Memorial Hall
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6cab8753abe52fe42569d92359396675 = L.circleMarker(
+                [1.2870000003613598, 103.85172300005618],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_6cab8753abe52fe42569d92359396675.bindTooltip(
+                `<div>
+                     Asian Civilisations Museum & Singapore Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6a704e84c126d9fa07b4d09d54549ed = L.circleMarker(
+                [1.297000000312191, 103.84882999956713],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_a6a704e84c126d9fa07b4d09d54549ed.bindTooltip(
+                `<div>
+                     National Museum of Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b95f302b86620922181df389fd6bfaa = L.circleMarker(
+                [1.3640000004237094, 103.87583999995009],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_1b95f302b86620922181df389fd6bfaa.bindTooltip(
+                `<div>
+                     The Japanese Cemetery Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_01003ed5fb29dfe1393208940ebf090a = L.circleMarker(
+                [1.287000000031055, 103.8523800002118],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_01003ed5fb29dfe1393208940ebf090a.bindTooltip(
+                `<div>
+                     Dalhousie Obelisk, a Singapore Landmark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db3c83d15ffbb247c3a26bce1fad3f82 = L.circleMarker(
+                [1.287999999873069, 103.85084499992789],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_db3c83d15ffbb247c3a26bce1fad3f82.bindTooltip(
+                `<div>
+                     Raffles Statue â€“ Sir Stamford Raffles Landing Site 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73a3227098b894a9064d3761dd00c1c5 = L.circleMarker(
+                [1.2930000000949322, 103.84870000020112],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_73a3227098b894a9064d3761dd00c1c5.bindTooltip(
+                `<div>
+                     Singapore Philatelic Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbbb003a9745a66e4276ef1ce55712a0 = L.circleMarker(
+                [1.3519999997259542, 103.76883000026213],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_bbbb003a9745a66e4276ef1ce55712a0.bindTooltip(
+                `<div>
+                     Old Ford Factory Singapore Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e1d33c22321eaf56f49aa00e2508558d = L.circleMarker(
+                [1.2830000002936524, 103.844519999686],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_e1d33c22321eaf56f49aa00e2508558d.bindTooltip(
+                `<div>
+                     Singapore Coins and Notes Museum & Museum Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd5c0a18f46d8fb08a0953cbe9317fb5 = L.circleMarker(
+                [1.2800000002552012, 103.8451299996125],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_dd5c0a18f46d8fb08a0953cbe9317fb5.bindTooltip(
+                `<div>
+                     Singapore City Gallery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2aed8c89c1231403985bff22b6cafc6 = L.circleMarker(
+                [1.361999999672771, 103.97402999980378],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_a2aed8c89c1231403985bff22b6cafc6.bindTooltip(
+                `<div>
+                     Changi Museum Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9aa77952002d148522bcb670e4b64d8b = L.circleMarker(
+                [1.2960000001675374, 103.85439000040034],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_9aa77952002d148522bcb670e4b64d8b.bindTooltip(
+                `<div>
+                     MINT Museum of Toys Singapore & Toy Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa1ad4b82e7e6925c0affe11562bdaec = L.circleMarker(
+                [1.28800000012399, 103.85302700009542],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_fa1ad4b82e7e6925c0affe11562bdaec.bindTooltip(
+                `<div>
+                     Lim Bo Seng Memorial
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b92a76b492dcf95569fb4db2dd688a9 = L.circleMarker(
+                [1.254000000047537, 103.82380800006612],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5b92a76b492dcf95569fb4db2dd688a9.bindTooltip(
+                `<div>
+                     Universal Studios Singaporeâ„¢ Theme Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_67dda8671c4bf4ebc878c303c8512ac5 = L.circleMarker(
+                [1.3330000002550502, 103.73587200016765],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_67dda8671c4bf4ebc878c303c8512ac5.bindTooltip(
+                `<div>
+                     Singapore Science Centre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_207aa366f780fa8a8ace59889b04fdf1 = L.circleMarker(
+                [1.2830000000414445, 103.84886999959404],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_207aa366f780fa8a8ace59889b04fdf1.bindTooltip(
+                `<div>
+                     Fuk Tak Chi Museum & Places of Interest
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_51a4c6503d542ab9542a33e20db5b072 = L.circleMarker(
+                [1.3070000004423514, 103.90714000043164],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_51a4c6503d542ab9542a33e20db5b072.bindTooltip(
+                `<div>
+                     Katong Antique House Singapore: Peranakan Heritage
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f782503ad1120eaa614d64de153b8b44 = L.circleMarker(
+                [1.3390000002544793, 103.7299999996923],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f782503ad1120eaa614d64de153b8b44.bindTooltip(
+                `<div>
+                     Chinese Garden Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e0fd919a2ffb116049c278102408227 = L.circleMarker(
+                [1.3010000001624495, 103.91218699991474],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_9e0fd919a2ffb116049c278102408227.bindTooltip(
+                `<div>
+                     East Coast Park Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0449e17ba64e5e41674c5eb40e3011c0 = L.circleMarker(
+                [1.294999999918433, 103.84650899995276],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0449e17ba64e5e41674c5eb40e3011c0.bindTooltip(
+                `<div>
+                     Fort Canning Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eddf0f4e9b48e2854fc7f54ee3f30468 = L.circleMarker(
+                [1.223000000366299, 103.86052300023823],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_eddf0f4e9b48e2854fc7f54ee3f30468.bindTooltip(
+                `<div>
+                     Kusu Island, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f15b95f5a21d4f695d81ac6262dc1f35 = L.circleMarker(
+                [1.3189999996204014, 103.70644199958227],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f15b95f5a21d4f695d81ac6262dc1f35.bindTooltip(
+                `<div>
+                     Jurong Bird Park, Singapore: Attractions & Things to Do
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0975292ac0e3482db0c1c1bba7d4a87 = L.circleMarker(
+                [1.2789999999040045, 103.79972399991794],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_d0975292ac0e3482db0c1c1bba7d4a87.bindTooltip(
+                `<div>
+                     HortPark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_518b34eaaa7f9cea70e87045f3524a64 = L.circleMarker(
+                [1.2570000004048696, 103.81952500018511],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_518b34eaaa7f9cea70e87045f3524a64.bindTooltip(
+                `<div>
+                     Adventure Cove Waterparkâ„¢ Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_40d1cd96a4dc9082b84c0014fe0072ab = L.circleMarker(
+                [1.3029999996442767, 103.85160000018641],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_40d1cd96a4dc9082b84c0014fe0072ab.bindTooltip(
+                `<div>
+                     Lasalle College of the Arts
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61051778689fefad2fb094363a73b622 = L.circleMarker(
+                [1.2880000004068544, 103.84676000002159],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_61051778689fefad2fb094363a73b622.bindTooltip(
+                `<div>
+                     Singapore River: History & Culture Tours
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98f7daa5f988179f2c45724192cf7cd4 = L.circleMarker(
+                [1.3060000002637855, 103.90447999980002],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_98f7daa5f988179f2c45724192cf7cd4.bindTooltip(
+                `<div>
+                     Joo Chiat/Katong: Singapore Peranakan Neighbourhood
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7aa6f1cd80012951c7143791bf514c2c = L.circleMarker(
+                [1.2489999998116283, 103.82809000041743],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7aa6f1cd80012951c7143791bf514c2c.bindTooltip(
+                `<div>
+                     Sentosa Island, Singapore: Leisure & Attractions
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_55e63ad9815ab10f7b3cc34cea75fd41 = L.circleMarker(
+                [1.2820000001680132, 103.84377099955947],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_55e63ad9815ab10f7b3cc34cea75fd41.bindTooltip(
+                `<div>
+                     Chinatown Singapore: History & Culture
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cf76946177a3c9df8d254c1ca0b6fc05 = L.circleMarker(
+                [1.2820000003099785, 103.84438000032263],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_cf76946177a3c9df8d254c1ca0b6fc05.bindTooltip(
+                `<div>
+                     Buddha Tooth Relic Temple & Museum in Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3250a6425b5e8ab93cfdff92e6b576ee = L.circleMarker(
+                [1.2660000003513552, 103.80194400025553],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_3250a6425b5e8ab93cfdff92e6b576ee.bindTooltip(
+                `<div>
+                     Labrador Nature Reserve
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1445815d649c01b6343fc75a29b0f68f = L.circleMarker(
+                [1.2799999995467486, 103.85645400029692],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_1445815d649c01b6343fc75a29b0f68f.bindTooltip(
+                `<div>
+                     Marina Bay Singapore: Attractions & Things to do
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f85a8584754c3163b78d3fc8e5a36c5a = L.circleMarker(
+                [1.2839999999560643, 103.85898999984691],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f85a8584754c3163b78d3fc8e5a36c5a.bindTooltip(
+                `<div>
+                     Marina Bay Sands, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7763200e54f47cd92358e61b3b6d2557 = L.circleMarker(
+                [1.4079999997246015, 103.96371000011354],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_7763200e54f47cd92358e61b3b6d2557.bindTooltip(
+                `<div>
+                     Chek Jawa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a4490f5e479aa7b8f01c3db94ca4f6a = L.circleMarker(
+                [1.2869999999610218, 103.85455199965341],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5a4490f5e479aa7b8f01c3db94ca4f6a.bindTooltip(
+                `<div>
+                     Merlion Park, Singapore: Attractions & Things to Do
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0494244d8f7b30c8c8d39e499744162e = L.circleMarker(
+                [1.2830000003284543, 103.86081000028442],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0494244d8f7b30c8c8d39e499744162e.bindTooltip(
+                `<div>
+                     Marina Bay SandsÂ® SkyPark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91be2f78c8bc1d01876590f397c8cb21 = L.circleMarker(
+                [1.2570000000417383, 103.82033000043589],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_91be2f78c8bc1d01876590f397c8cb21.bindTooltip(
+                `<div>
+                     Resorts World Sentosa, Singapore 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_163717ce018c328b72b00ea3672c6b36 = L.circleMarker(
+                [1.2810000003160744, 103.81758899996797],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_163717ce018c328b72b00ea3672c6b36.bindTooltip(
+                `<div>
+                     Singapore Garden & Singapore Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f564adce3f2b46427a20047ec26ca0a4 = L.circleMarker(
+                [1.4469999996456566, 103.73014900005393],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_f564adce3f2b46427a20047ec26ca0a4.bindTooltip(
+                `<div>
+                     Sungei Buloh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2cae046faf497f53395ddf9bafddbdd5 = L.circleMarker(
+                [1.2570000002343933, 103.81949299993633],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_2cae046faf497f53395ddf9bafddbdd5.bindTooltip(
+                `<div>
+                     S.E.A. Aquarium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5100681dcab4c8822a7b0b556835ca56 = L.circleMarker(
+                [1.3139999997177145, 103.81591400037976],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5100681dcab4c8822a7b0b556835ca56.bindTooltip(
+                `<div>
+                     Singapore Botanic Gardens
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c0fe5d3e54363ed57ea8dfa2dd8c3d87 = L.circleMarker(
+                [1.4040000000626178, 103.79302299990539],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c0fe5d3e54363ed57ea8dfa2dd8c3d87.bindTooltip(
+                `<div>
+                     Singapore Zoo: Attractions & Things to Do
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59555f6efef53d0fd34c5b1fe5915030 = L.circleMarker(
+                [1.4039999999307053, 103.78942299961993],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_59555f6efef53d0fd34c5b1fe5915030.bindTooltip(
+                `<div>
+                     River Safari Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b46225562d495a8682184c04b3bf00f0 = L.circleMarker(
+                [1.2709999998354296, 103.81920600027753],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_b46225562d495a8682184c04b3bf00f0.bindTooltip(
+                `<div>
+                     Cable Car Singapore & Mount Faber
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f4f6b3c7d3ea4e22c8c6e8169617974 = L.circleMarker(
+                [1.4019999995871437, 103.78806100013595],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_0f4f6b3c7d3ea4e22c8c6e8169617974.bindTooltip(
+                `<div>
+                     Night Safari, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_47c767e89698682a7f2b086457917a94 = L.circleMarker(
+                [1.413999999772592, 103.9592610004016],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_47c767e89698682a7f2b086457917a94.bindTooltip(
+                `<div>
+                     Pulau Ubin & Singapore Islands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8faccdd60959fbf148784f57a5c2c1c = L.circleMarker(
+                [1.3070000000134547, 103.84982000024839],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_c8faccdd60959fbf148784f57a5c2c1c.bindTooltip(
+                `<div>
+                     Little India Singapore: History & Culture
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5fcfbc4fa3f4bb9029327eb2cb7f9620 = L.circleMarker(
+                [1.3039999996704363, 103.83248999988604],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5fcfbc4fa3f4bb9029327eb2cb7f9620.bindTooltip(
+                `<div>
+                     Orchard Road, Singapore: Asia's Most Famous Shopping Street
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8229112c05745b9d914d367faafd3d09 = L.circleMarker(
+                [1.3449999999405355, 103.8223460002478],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_8229112c05745b9d914d367faafd3d09.bindTooltip(
+                `<div>
+                     MacRitchie Singapore & Singapore Nature Reserve
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ba6d0da925b4714b8d93b30f6f01b75d = L.circleMarker(
+                [1.2819999996692497, 103.8636129995887],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_ba6d0da925b4714b8d93b30f6f01b75d.bindTooltip(
+                `<div>
+                     Gardens by the Bay
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5575951c597dd3dd14650d9461c8c24b = L.circleMarker(
+                [1.292999999711766, 103.85222000003073],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_5575951c597dd3dd14650d9461c8c24b.bindTooltip(
+                `<div>
+                     Civic District, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e5d4a3f38d671d2f22162edd6db1abe = L.circleMarker(
+                [1.2650000000524553, 103.8205700001771],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_4e5d4a3f38d671d2f22162edd6db1abe.bindTooltip(
+                `<div>
+                     HarbourFront, Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b44fb8e4695467b0ec1a0accc116d630 = L.circleMarker(
+                [1.3009999996153456, 103.85624000008437],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#A894F0", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_5a8aa0dcdc0c51d27d108f65978037b2);
+        
+    
+            circle_marker_b44fb8e4695467b0ec1a0accc116d630.bindTooltip(
+                `<div>
+                     Bras Basah.Bugis, Singapore Cultural District
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
