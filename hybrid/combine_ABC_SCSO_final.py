@@ -35,7 +35,7 @@ os.makedirs(IMAGE_DIR, exist_ok=True)
 
 N = 50          # Số cá thể
 T = 1000        # Số vòng lặp
-dim = 30       # Số chiều
+dim = 50       # Số chiều
 
 
 # CÁC HÀM BENCHMARK
