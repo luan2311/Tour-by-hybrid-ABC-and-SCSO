@@ -1,5 +1,15 @@
+import os
+import sys
+import argparse
 import numpy as np
 import pandas as pd
+import matplotlib.pyplot as plt
+
+# Đảm bảo import được module trong cùng thư mục dù chạy từ bất kỳ đâu
+_current_dir = os.path.dirname(os.path.abspath(__file__))
+if _current_dir not in sys.path:
+    sys.path.insert(0, _current_dir)
+
 from benchmark_func import (
     sphere, schwefel_2_22, schwefel_2_21, max_absolute, quartic_noise, 
     generalized_power, weighted_sphere, composite_quadratic, quartic_noise_simple, 
@@ -7,9 +17,22 @@ from benchmark_func import (
     weierstrass, michalewicz_modified, multimodal, branin
 )
 
+# Đảm bảo in tiếng Việt trên console Windows không bị lỗi encoding
+if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+
 # =============================================================================
 # 1. CẤU HÌNH VÀ THIẾT LẬP CƠ BẢN
 # =============================================================================
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+DATA_DIR = os.path.join(BASE_DIR, "data_csv_benchmark")
+IMAGE_DIR = os.path.join(BASE_DIR, "images_benchmark")
+os.makedirs(DATA_DIR, exist_ok=True)
+os.makedirs(IMAGE_DIR, exist_ok=True)
+
 N = 50          # Số cá thể
 T = 1000        # Số vòng lặp
 dim = 30       # Số chiều
@@ -66,11 +89,16 @@ def make_monotonic(fitness_log):
 # =============================================================================
 # 2. KHỞI TẠO QUẦN THỂ ĐỐI CHỨNG (Fair Start)
 # =============================================================================
-lb_gen, ub_gen = set_bounds(7, dim)  # Dùng composite_quadratic (index 7) để init bounds
-PopPos_init_root = np.random.rand(N, dim) * (ub_gen - lb_gen) + lb_gen
+def init_populations(dim_val=None):
+    global dim, Init_Pops
+    if dim_val is not None:
+        dim = dim_val
+    lb_gen, ub_gen = set_bounds(7, dim)  # Dùng composite_quadratic (index 7) để init bounds
+    PopPos_init_root = np.random.rand(N, dim) * (ub_gen - lb_gen) + lb_gen
+    Init_Pops = [PopPos_init_root.copy() for _ in range(10)]
+    return Init_Pops
 
-# Mỗi PA và thuật toán gốc sẽ dùng một bản copy riêng để đảm bảo khách quan
-Init_Pops = [PopPos_init_root.copy() for _ in range(10)]
+Init_Pops = init_populations(dim)
 
 # =============================================================================
 # 3. THUẬT TOÁN GỐC
@@ -698,19 +726,88 @@ def run_experiment(pa_name, pa_logic_func):
     for idx_position, idx in enumerate(BENCHMARK_INDICES):
         lb, ub = set_bounds(idx, dim)
         fobj = lambda x: benchmark_functions(x, idx)
-        print(f"Đang chạy {pa_name} - {benchmark_names[idx_position]}...")
+        print(f"Đang chạy {pa_name} - {benchmark_names[idx_position]} (dim={dim})...")
         
         log = pa_logic_func(idx, lb, ub, fobj)
         df = pd.DataFrame(log)
         df['Function'] = benchmark_names[idx_position]
         all_results.append(df)
     
-    pd.concat(all_results).to_csv(f'./data_csv_benchmark/{pa_name}_{dim}D_final.csv', index=False)
-    print(f"✓ Đã lưu ./data_csv_benchmark/{pa_name}_{dim}D_final.csv")
+    csv_filename = f"{pa_name}_{dim}D_final.csv"
+    csv_path = os.path.join(DATA_DIR, csv_filename)
+    pd.concat(all_results).to_csv(csv_path, index=False)
+    print(f"✓ Đã lưu {csv_path}")
+
+def save_visualization(target_dim):
+    """Vẽ và lưu biểu đồ hội tụ cho số chiều target_dim vào thư mục images_benchmark"""
+    def load_csv(path):
+        if os.path.exists(path):
+            return pd.read_csv(path)
+        alt = path.replace("D_final.csv", "_final.csv")
+        if os.path.exists(alt):
+            return pd.read_csv(alt)
+        return None
+
+    data_sources = [
+        ("ABC", load_csv(os.path.join(DATA_DIR, f"ORIGINAL_ABC_{target_dim}D_final.csv")), "#1f77b4", "-."),
+        ("SCSO", load_csv(os.path.join(DATA_DIR, f"ORIGINAL_SCSO_{target_dim}D_final.csv")), "#ff7f0e", "--"),
+        # ("PA1 ABC→SCSO", load_csv(os.path.join(DATA_DIR, f"PA1_abc_scso_{target_dim}D_final.csv")), "#2ca02c", "-"),
+        # ("PA2 SCSO→ABC", load_csv(os.path.join(DATA_DIR, f"PA2_scso_abc_{target_dim}D_final.csv")), "#d62728", "--"),
+        # ("PA3 Interleave ABC", load_csv(os.path.join(DATA_DIR, f"PA3_interleaved_abc_{target_dim}D_final.csv")), "#4adf99", "-"),
+        # ("PA4 Interleave SCSO", load_csv(os.path.join(DATA_DIR, f"PA4_interleaved_scso_{target_dim}D_final.csv")), "#8c564b", "-"),
+        ("BSCO", load_csv(os.path.join(DATA_DIR, f"PA5_parallel_share_{target_dim}D_final.csv")), "#6c26d5", "-"),
+        # ("PA6 Adaptive Rescue", load_csv(os.path.join(DATA_DIR, f"PA6_adaptive_rescue_{target_dim}D_final.csv")), "#cf17c3", ":"),
+        # ("PA7 Dual-Phase", load_csv(os.path.join(DATA_DIR, f"PA7_adaptive_dual_phase_{target_dim}D_final.csv")), "#17becf", "-"),
+        # ("PA8 Final Polish", load_csv(os.path.join(DATA_DIR, f"PA8_scso_abc_final_polish_{target_dim}D_final.csv")), "#00FF00", "-"),
+    ]
+
+    has_data = any(df is not None for _, df, _, _ in data_sources)
+    if not has_data:
+        print(f"[WARN] Không tìm thấy dữ liệu để lưu ảnh cho dim = {target_dim}")
+        return
+
+    plt.figure(figsize=(18, 10))
+    for i, func in enumerate(benchmark_names):
+        ax = plt.subplot(2, 3, i + 1)
+        for label, df, color, style in data_sources:
+            if df is None:
+                continue
+            df_func = df[df["Function"] == func]
+            if df_func.empty:
+                continue
+            ax.plot(
+                df_func["Iteration"],
+                np.log10(df_func["Best_Fitness"].where(df_func["Best_Fitness"] > 0)),
+                label=label,
+                color=color,
+                linestyle=style,
+                linewidth=1.5,
+            )
+        ax.set_title(f"{func} (Dim={target_dim})")
+        ax.set_xlabel("Iteration")
+        ax.set_ylabel("log10(Best Fitness)")
+        ax.grid(True, linestyle="--", linewidth=0.5, alpha=0.6)
+        ax.legend(loc="best", fontsize=7, framealpha=0.9)
+
+    plt.tight_layout()
+    img_name = f"ABC_SCSO_all_methods_{target_dim}D_final.png"
+    img_path = os.path.join(IMAGE_DIR, img_name)
+    plt.savefig(img_path, dpi=150)
+    plt.close()
+    print(f"✓ Đã lưu biểu đồ vào: {img_path}")
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Chạy thực nghiệm Combine ABC-SCSO Final")
+    parser.add_argument("pos_dim", nargs="?", type=int, help="Số chiều (dim)")
+    parser.add_argument("--dim", "-d", type=int, default=None, help="Số chiều (dim)")
+    args, _ = parser.parse_known_args()
+
+    selected_dim = args.dim if args.dim is not None else (args.pos_dim if args.pos_dim is not None else dim)
+    if selected_dim != dim:
+        init_populations(selected_dim)
+
     print("="*60)
-    print("BẮT ĐẦU THỰC NGHIỆM COMBINE ABC-SCSO FINAL")
+    print(f"BẮT ĐẦU THỰC NGHIỆM COMBINE ABC-SCSO FINAL (DIM = {dim})")
     print("Các hàm benchmark FINAL được chọn:")
     print("  1. Schwefel 2.21")
     print("  2. Ackley")
@@ -732,5 +829,9 @@ if __name__ == "__main__":
     # run_experiment("PA8_scso_abc_final_polish", logic_pa8_scso_abc_final_polish)
     
     print("\n" + "="*60)
-    print("--- HOÀN TẤT TẤT CẢ 10 PHƯƠNG ÁN (ABC, SCSO, PA1-PA8) FINAL ---")
+    print(f"--- HOÀN TẤT THỰC NGHIỆM CHO DIM = {dim} ---")
     print("="*60)
+
+    # Tự động xuất biểu đồ vào images_benchmark
+    print(f"\nĐang tạo và lưu biểu đồ so sánh vào {IMAGE_DIR}...")
+    save_visualization(dim)
