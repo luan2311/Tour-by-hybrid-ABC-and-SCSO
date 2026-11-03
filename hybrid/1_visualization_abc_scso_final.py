@@ -23,7 +23,7 @@ os.makedirs(IMAGE_DIR, exist_ok=True)
 
 # Bạn có thể chỉ định cố định số chiều (vd: DIM = 30 hoặc DIM = 50)
 # Nếu để DIM = None, script sẽ tự động quét và hiển thị tất cả các dim có sẵn trong data_csv_benchmark
-DIM = None
+DIM = 30
 DEFAULT_DIM = 30
 
 # Danh sách hàm benchmark FINAL
