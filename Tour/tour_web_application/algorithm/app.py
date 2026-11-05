@@ -64,6 +64,8 @@ class TourRequest(BaseModel):
     tourType: Optional[str] = "all"
     theme: Optional[str] = "all"
     requiredPlace: Optional[Union[List[str], str]] = []
+    hotelId: Optional[int] = None
+    hotelName: Optional[str] = None
 
 # --- Helper Functions ---
 def get_users():
@@ -222,7 +224,9 @@ async def generate_tour(request: TourRequest):
             destination=request.destination,
             num_days=request.num_days,
             required_place=required_places if required_places else None,
-            theme=request.theme if request.theme else "all"
+            theme=request.theme if request.theme else "all",
+            start_hotel_id=request.hotelId,
+            start_hotel_name=request.hotelName
         )
         
         # 2. Extract results

@@ -709,7 +709,7 @@ def load_pois_from_csv(csv_path: str, province_name: str) -> List[Dict]:
     
     return pois
 
-def generate_tour_plan(destination: str, num_days: int, required_place: Optional[List[str]] = None, theme: str = "all") -> Dict:
+def generate_tour_plan(destination: str, num_days: int, required_place: Optional[List[str]] = None, theme: str = "all", start_hotel_id: Optional[int] = None, start_hotel_name: Optional[str] = None) -> Dict:
     N_param = 50
     T_param = 100
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -746,22 +746,57 @@ def generate_tour_plan(destination: str, num_days: int, required_place: Optional
             if len(pois) == 0:
                  raise FileNotFoundError(f"Không tìm thấy dữ liệu cho điểm đến: {destination}")
 
-    # Lọc bỏ các khách sạn trung gian và chuẩn bị địa điểm ăn uống
+    # Bắt buộc chọn 1 địa điểm là khách sạn làm điểm xuất phát (start_hotel)
     if len(pois) > 0:
-        start_hotel = pois[0]
-        other_pois = pois[1:]
+        hotels = [p for p in pois if classify_poi_type(p) == 'hotel']
         
-        filtered_pois = []
+        start_hotel = None
+        if start_hotel_id is not None:
+            for h in hotels:
+                if h.get('id') == start_hotel_id:
+                    start_hotel = h
+                    break
+        elif start_hotel_name:
+            norm_target = remove_accents(start_hotel_name.lower())
+            for h in hotels:
+                if norm_target in remove_accents(h.get('name', '').lower()):
+                    start_hotel = h
+                    break
+
+        if start_hotel is None:
+            if hotels:
+                start_hotel = random.choice(hotels)
+            else:
+                avg_x = sum(p['x'] for p in pois) / len(pois)
+                avg_y = sum(p['y'] for p in pois) / len(pois)
+                start_hotel = {
+                    'id': 0,
+                    'name': f'Khách sạn xuất phát ({destination})',
+                    'x': avg_x,
+                    'y': avg_y,
+                    'entry': 0,
+                    'visit': 0,
+                    'open': 0.0,
+                    'close': 24.0
+                }
+        
+        start_hotel = dict(start_hotel)
+        start_hotel['entry'] = 0
+        start_hotel['visit'] = 0
+        start_hotel['open'] = 0.0
+        start_hotel['close'] = 24.0
+
         dinings = []
         attractions = []
         
-        for p in other_pois:
+        for p in pois:
+            if p.get('id') == start_hotel.get('id'):
+                continue
             p_type = classify_poi_type(p)
             if p_type == 'dining':
                 dinings.append(p)
             elif p_type == 'attraction':
                 attractions.append(p)
-            # loại 'hotel' bị loại bỏ hoàn toàn
         
         # Lọc POIs theo chủ đề (theme) nếu được chỉ định
         if theme and theme.lower() != "all":
