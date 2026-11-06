@@ -1,17 +1,18 @@
 import os
+import sys
 import pandas as pd
 import matplotlib.pyplot as plt
 
-def main():
+sys.stdout.reconfigure(encoding='utf-8')
+
+def plot_dataset(suffix='Q1_TPHCM', title='Tour 3 ngày Quận 1, TP.HCM (275 POIs)', out_name='Vietnam_tour_comparison_chart_Q1_TPHCM.png'):
     script_dir = os.path.dirname(os.path.abspath(__file__))
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     
     if not os.path.exists(csv_dir):
         print(f"Thư mục chứa kết quả CSV không tồn tại: {csv_dir}")
-        print("Hãy chạy 'tour_optimization_comparison.py' trước để tạo dữ liệu.")
         return
 
-    # Danh sách các thuật toán và cấu hình biểu đồ
     colors = {
         'Hybrid_ABC_SCSO': '#FF6B6B',
         'Hybrid_ABC_PSO': '#d35400',
@@ -27,7 +28,7 @@ def main():
     
     linestyles = {
         'Hybrid_ABC_SCSO': '-',
-        'Hybrid_ABC_PSO': '-..',
+        'Hybrid_ABC_PSO': (0, (3, 1, 1, 1)),
         'Hybrid_SCSO_PSO': '-.',
         'Hybrid_ABC_GA': '--',
         'Hybrid_SCSO_GA': ':',
@@ -38,25 +39,12 @@ def main():
         'GA': (0, (3, 1, 1, 1)),
     }
 
-    markers = {
-        'Hybrid_ABC_SCSO': None,
-        'Hybrid_ABC_PSO': None,
-        'Hybrid_SCSO_PSO': None,
-        'Hybrid_ABC_GA': None,
-        'Hybrid_SCSO_GA': None,
-        'Hybrid_PSO_GA': None,
-        'ABC': None,
-        'SCSO': None,
-        'PSO': None,
-        'GA': None,
-    }
-
-    print("Đang đọc dữ liệu từ các file CSV...")
+    print(f"\nĐang đọc dữ liệu từ các file CSV ({suffix})...")
     plt.figure(figsize=(12, 7))
     
     plotted_any = False
     for alg_name in colors.keys():
-        file_path = os.path.join(csv_dir, f'{alg_name}_tour_result_Singapore.csv')
+        file_path = os.path.join(csv_dir, f'{alg_name}_tour_result_{suffix}.csv')
         if os.path.exists(file_path):
             try:
                 df = pd.read_csv(file_path)
@@ -64,35 +52,37 @@ def main():
                         label=alg_name, linewidth=2, 
                         color=colors[alg_name],
                         linestyle=linestyles[alg_name],
-                        marker=markers.get(alg_name),
                         markevery=10)
                 plotted_any = True
-                print(f"   ✓ Đọc dữ liệu: {alg_name}_tour_result_Singapore.csv")
+                print(f"   ✓ Đọc dữ liệu: {alg_name}_tour_result_{suffix}.csv")
             except Exception as e:
                 print(f"   ✗ Lỗi khi đọc {file_path}: {e}")
         else:
-            print(f"   ! Không tìm thấy: {alg_name}_tour_result_Singapore.csv (bỏ qua)")
+            print(f"   ! Không tìm thấy: {alg_name}_tour_result_{suffix}.csv (bỏ qua)")
 
     if not plotted_any:
-        print("Không vẽ được biểu đồ nào vì không tìm thấy file dữ liệu CSV hợp lệ.")
+        print(f"Không vẽ được biểu đồ nào cho {suffix}.")
         return
 
     plt.xlabel('Iteration', fontsize=12, fontweight='bold')
     plt.ylabel('Best Fitness', fontsize=12, fontweight='bold')
-    plt.title('So sánh hiệu năng với Tour 3 ngày Singapore (110 POIs)\n',
-             fontsize=14, fontweight='bold')
+    plt.title(f'So sánh hiệu năng các thuật toán - {title}\n', fontsize=14, fontweight='bold')
     plt.legend(fontsize=11)
     plt.grid(True, alpha=0.3)
     plt.tight_layout()
     
-    # Lưu biểu đồ
     img_dir = os.path.join(script_dir, 'images_converge_tour')
     os.makedirs(img_dir, exist_ok=True)
-    chart_file = os.path.join(img_dir, 'Singapore_tour_comparison_chart.png')
+    chart_file = os.path.join(img_dir, out_name)
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
-    print(f"\nDa luu bieu do: {chart_file}")
-    
-    plt.show()
+    plt.close()
+    print(f"✓ Đã lưu biểu đồ: {chart_file}")
+
+def main():
+    # Vẽ biểu đồ cho Q1_TPHCM
+    plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
+    # Vẽ biểu đồ cho Singapore nếu có
+    # plot_dataset('Singapore', 'Tour 3 ngày Singapore (110 POIs)', 'Singapore_tour_comparison_chart.png')
 
 if __name__ == "__main__":
     main()
