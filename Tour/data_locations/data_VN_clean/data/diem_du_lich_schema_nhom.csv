@@ -1,0 +1,1756 @@
+﻿Id,name,X,Y,entry,visit,open,close,type,category,province,status
+VN00001,Khu đền tháp Mỹ Sơn,108.11667,15.76667,100000,120,06:00,17:00,attraction,worship,Thành phố Đà Nẵng,active
+VN00002,Vườn quốc gia Phong Nha - Kẻ Bàng,106.15125,17.53722,196000,360,07:00,17:00,attraction,nature,Tỉnh Quảng Trị,active
+VN00003,Thành nhà Hồ,105.60472,20.07806,40000,60,07:30,18:00,attraction,historic,Tỉnh Thanh Hóa,active
+VN00005,Địa đạo Củ Chi,106.526,11.061,35000,180,07:00,17:00,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00004,Vịnh Hạ Long,107.2,20.9,310000,240,08:00,17:00,attraction,nature,Thành phố Quảng Ninh,active
+VN00006,Vườn quốc gia Cát Tiên,107.15139,11.34722,60000,480,07:00,17:00,attraction,nature,Thành phố Đồng Nai,active
+VN00009,Di tích khảo cổ Sa Huỳnh ở Quảng Ngãi,108.81173,15.12387,,60,08:00,17:00,attraction,historic,Tỉnh Quảng Ngãi,active
+VN00007,Quần thể danh thắng Tràng An,105.91799,20.25331,300000,180,07:00,17:00,attraction,nature,Tỉnh Ninh Bình,active
+VN00010,Dinh Độc Lập,106.69544,10.77711,65000,60,07:00,18:00,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00011,Khu trung tâm Hoàng thành Thăng Long - Hà Nội,105.83972,21.0325,100000,120,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN00012,Văn Miếu - Quốc Tử Giám,105.83556,21.02861,70000,60,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN00013,Hồ Hoàn Kiếm và Đền Ngọc Sơn,105.8525,21.02889,50000,60,07:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN00014,Cố đô Hoa Lư,105.95417,20.25528,20000,60,07:00,17:00,attraction,historic,Tỉnh Ninh Bình,active
+VN00016,Óc Eo – Ba Thê,105.16299,10.23294,,60,07:30,17:30,attraction,historic,Tỉnh An Giang,active
+VN00015,Cúc Phương,105.60833,20.31667,60000,480,07:00,17:00,attraction,nature,Tỉnh Ninh Bình,active
+VN00018,"Cảnh quan văn hóa - sinh thái, Voọc mông trắng Vân Long - Kim Bảng - Tam Chúc",105.875,20.37222,70000,480,07:30,16:30,attraction,nature,Tỉnh Ninh Bình,active
+VN00020,Khu lưu niệm Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch,105.83355,21.0379,0,90,07:30,11:00,attraction,museum,Thành phố Hà Nội,cần kiểm
+VN00019,Ngũ Hành Sơn,108.26353,16.0043,40000,60,07:00,17:30,attraction,nature,Thành phố Đà Nẵng,active
+VN00021,Nhà tù Côn Đảo,106.6148,8.6889,60000,90,08:00,18:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00017,Ba Bể,105.61528,22.40528,70000,480,07:00,19:00,attraction,nature,Tỉnh Thái Nguyên,active
+VN00185,Tháp Bà Pô Nagar,109.19517,12.26529,30000,45,06:00,18:00,attraction,worship,Tỉnh Khánh Hòa,active
+VN00023,Cao nguyên đá Đồng Văn,105.36397,23.28095,,60,07:00,23:30,attraction,nature,Tỉnh Tuyên Quang,active
+VN00022,Cổ Loa,105.87062,21.11404,30000,60,07:30,11:30,attraction,historic,Thành phố Hà Nội,active
+VN00025,Tháp Pô Klong Garai,108.94429,11.60183,20000,60,07:30,17:30,attraction,historic,Tỉnh Khánh Hòa,active
+VN00024,Bạch Mã,107.86667,16.2,60000,480,07:00,17:00,attraction,nature,Thành phố Huế,active
+VN00026,Khu lăng mộ và đền thờ các vị vua triều Lý,105.96016,21.10716,0,45,07:00,17:00,attraction,worship,Thành phố Bắc Ninh,active
+VN00028,Quần thể Hương Sơn ( Chùa Hương ),105.7475,20.61833,490000,45,00:00,23:59,attraction,worship,Thành phố Hà Nội,active
+VN00029,Đền Hùng,105.32144,21.36822,10000,45,07:00,18:00,attraction,worship,Tỉnh Phú Thọ,active
+VN00030,Đình Bảng,105.95175,21.10833,0,45,06:30,23:59,attraction,worship,Thành phố Bắc Ninh,active
+VN00031,Chùa Dâu,106.04162,21.03719,0,45,00:00,23:59,attraction,worship,Thành phố Bắc Ninh,active
+VN00032,Ba Vì,105.35833,21.07806,60000,480,07:00,17:30,attraction,nature,Thành phố Hà Nội,active
+VN00033,Côn Đảo,106.63333,8.69167,60000,480,07:00,17:00,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00034,Chùa Keo,106.29722,20.36056,0,30,00:00,23:59,attraction,worship,Tỉnh Hưng Yên,active
+VN00036,Hoàng Liên,103.77514,22.30344,0,480,07:00,17:00,attraction,nature,Tỉnh Lai Châu,active
+VN00037,Mũi Cà Mau,104.72276,8.60585,30000,480,08:00,20:00,attraction,nature,Tỉnh Cà Mau,active
+VN00035,Xuân Thủy,106.517,20.23,250000,480,07:00,17:00,attraction,nature,Tỉnh Ninh Bình,active
+VN00038,Khu bãi đá chạm khắc cổ tại Sa Pa,103.8983,22.30333,,60,08:00,17:00,attraction,historic,Tỉnh Lào Cai,active
+VN00040,Đô thị cổ Hội An,108.33333,15.88333,80000,240,00:00,23:59,attraction,historic,Thành phố Đà Nẵng,active
+VN00041,Thành cổ Quảng Trị và những địa điểm lưu niệm sự kiện 81 ngày đêm năm 1972,107.18677,16.75167,0,60,07:00,17:00,attraction,historic,Tỉnh Quảng Trị,active
+VN00039,Bidoup Núi Bà,108.56667,12.18333,40000,360,09:00,15:00,attraction,nature,Tỉnh Lâm Đồng,active
+VN00047,Pù Mát,104.66667,18.98333,30000,480,08:00,22:00,attraction,nature,Tỉnh Nghệ An,active
+VN00045,Tràm Chim,105.517,10.725,20000,480,06:00,20:00,attraction,nature,Tỉnh Đồng Tháp,active
+VN00044,Núi Chúa,109.15278,11.70028,40000,480,05:00,17:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00043,Yok Đôn,107.671,12.8038,60000,480,07:00,17:00,attraction,nature,Tỉnh Đắk Lắk,active
+VN00042,U Minh Thượng,105.083,9.58333,10000,480,07:00,16:30,attraction,nature,Tỉnh An Giang,active
+VN00046,Chùa Bút Tháp,106.0222,21.06083,0,45,07:00,23:59,attraction,worship,Thành phố Bắc Ninh,active
+VN00048,Di tích lịch sử Nhà ngục Kon Tum,107.99102,14.3435,,90,07:30,17:00,attraction,museum,Tỉnh Quảng Ngãi,active
+VN00051,Chư Mom Ray,107.63333,14.46667,0,480,00:00,23:59,attraction,nature,Tỉnh Quảng Ngãi,active
+VN00050,Thành Điện Hải,108.22178,16.07634,20000,60,07:30,16:30,attraction,historic,Thành phố Đà Nẵng,active
+VN00049,Đình Chèm,105.77432,21.09415,0,45,06:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN00052,Bạch Đằng,106.6317,20.8442,0,60,07:30,17:30,attraction,historic,Thành phố Hải Phòng,active
+VN00053,"Chùa Thầy và khu núi đá Sài Sơn, Hoàng Xá, Phượng Cách",105.6433,21.02282,10000,45,06:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN01393,Trận địa pháo 105mm của Đại đội 805,103.04931,21.42824,,90,08:00,17:00,attraction,museum,Tỉnh Điện Biên,active
+VN00054,Hệ thống di tích lưu niệm Chủ tịch Hồ Chí Minh tại Thừa Thiên – Huế,107.58062,16.47562,0,90,08:00,11:00,attraction,museum,Thành phố Huế,active
+VN00061,Côn Sơn - Kiếp Bạc,106.38166,21.151,20000,60,00:00,23:59,attraction,historic,Thành phố Hải Phòng,active
+VN00057,Nhà tù Phú Quốc,104.01818,10.04395,0,60,07:00,17:00,attraction,historic,Tỉnh An Giang,active
+VN00058,Địa điểm Chiến thắng Đăk Tô-Tân Cảnh,107.8377,14.71947,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Quảng Ngãi,active
+VN00066,Bù Gia Mập,107.19028,12.17694,70000,480,08:00,21:00,attraction,nature,Thành phố Đồng Nai,active
+VN00067,Phú Quốc,103.95,10.325,0,480,00:00,23:59,attraction,nature,Tỉnh An Giang,active
+VN00063,Phước Bình,108.75056,12.07111,20000,480,09:00,17:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00062,Cát Tiên,107.39889,11.52833,,60,07:20,17:00,attraction,historic,Tỉnh Lâm Đồng,active
+VN00064,Vườn quốc gia Kon Ka Kinh,108.36667,14.33333,60000,480,07:00,17:00,attraction,nature,Tỉnh Gia Lai,active
+VN00068,Địa đạo Vĩnh Mốc và hệ thống làng hầm Vĩnh Linh,107.111,17.073,50000,60,07:00,17:00,attraction,historic,Tỉnh Quảng Trị,active
+VN00069,Chư Yang Sin,108.43806,12.87694,25000,480,07:00,17:00,attraction,nature,Tỉnh Đắk Lắk,active
+VN00070,Lò Gò – Xa Mát,106.00833,11.40833,0,480,07:00,17:00,attraction,nature,Tỉnh Tây Ninh,active
+VN00072,U Minh Hạ,104.94528,9.25139,10000,480,07:30,17:00,attraction,nature,Tỉnh Cà Mau,active
+VN00076,Văn miếu Mao Điền,106.18611,20.935,0,60,07:00,18:00,attraction,historic,Thành phố Hải Phòng,active
+VN00074,Đền - Chùa - Đình Hai Bà Trưng,105.85679,21.01235,0,45,06:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN00071,Chùa Tây Phương,105.58304,21.02901,10000,45,06:00,17:30,attraction,worship,Thành phố Hà Nội,active
+VN00075,Chùa Phật Tích,106.0125,21.10667,0,45,05:00,18:00,attraction,worship,Thành phố Bắc Ninh,active
+VN00073,Khu di tích Lam Kinh,105.40709,19.92985,30000,60,06:30,17:30,attraction,historic,Tỉnh Thanh Hóa,active
+VN00080,Yên Tử,106.72957,21.13013,230000,60,07:00,18:00,attraction,historic,Thành phố Quảng Ninh,active
+VN00079,Đôi bờ Hiền Lương - Bến Hải,107.05144,17.00389,50000,60,00:00,23:59,attraction,historic,Tỉnh Quảng Trị,active
+VN00078,Tháp Nhạn,109.3018,13.08247,0,45,06:30,22:30,attraction,worship,Tỉnh Đắk Lắk,active
+VN00081,Đền Cửa Ông,107.37,21.027,0,45,06:00,18:00,attraction,worship,Thành phố Quảng Ninh,active
+VN00085,Khu lưu niệm Chủ tịch Hồ Chí Minh tại Kim Liên,105.552,18.67986,0,90,07:30,12:00,attraction,museum,Tỉnh Nghệ An,active
+VN00089,Tháp Hòa Lai,109.03605,11.67638,0,45,00:00,23:59,attraction,worship,Tỉnh Khánh Hòa,active
+VN00083,Chùa Đọi Sơn,105.97428,20.58723,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00088,Đền Hai Bà Trưng,105.73472,21.15565,0,45,06:30,18:30,attraction,worship,Thành phố Hà Nội,active
+VN00084,Bái Tử Long,107.63333,21.1,,480,07:00,17:00,attraction,nature,Thành phố Quảng Ninh,active
+VN00086,Khu di tích Bà Triệu,105.8195,19.9293,0,45,06:00,18:00,attraction,worship,Tỉnh Thanh Hóa,active
+VN00087,Đền Trần và Chùa Phổ Minh,106.16599,20.45543,0,45,06:30,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00090,Hang Con Moong và các di tích phụ cận,105.605,20.2875,40000,120,07:00,16:30,attraction,cave,Tỉnh Thanh Hóa,active
+VN00082,Đền Phù Đổng,105.96,21.055,0,45,00:00,23:59,attraction,worship,Thành phố Hà Nội,active
+VN00093,Tháp Chăm Dương Long,108.99039,13.92499,15000,45,07:30,11:30,attraction,worship,Tỉnh Gia Lai,active
+VN00092,Di tích khảo cổ Vĩnh Hưng,105.57818,9.39308,0,45,00:00,23:59,attraction,worship,Tỉnh Cà Mau,active
+VN00091,Gò Tháp,105.82495,10.59742,0,60,07:30,17:30,attraction,historic,Tỉnh Đồng Tháp,active
+VN00094,Tà Đùng,107.91667,11.89,0,480,07:00,17:00,attraction,nature,Tỉnh Lâm Đồng,active
+VN00095,Gành Đá Đĩa,109.298,13.335,40000,60,00:00,23:59,attraction,nature,Tỉnh Đắk Lắk,active
+VN00096,Đình Thổ Tang,105.4897,21.25464,0,45,06:00,18:00,attraction,worship,Tỉnh Phú Thọ,active
+VN00098,Bến En,105.525,19.61667,20000,480,07:00,17:00,attraction,nature,Tỉnh Thanh Hóa,active
+VN00097,Đình Trà Cổ,108.0157,21.47698,0,45,06:00,18:00,attraction,worship,Thành phố Quảng Ninh,active
+VN00099,Xuân Sơn,104.933,21.15,20000,480,07:00,17:00,attraction,nature,Tỉnh Phú Thọ,active
+VN00101,Vũ Quang,105.40833,18.29167,,480,07:00,17:00,attraction,nature,Tỉnh Hà Tĩnh,active
+VN00102,Pác Bó,106.054,22.978,0,60,07:30,17:30,attraction,historic,Tỉnh Cao Bằng,active
+VN00115,Di tích lịch sử Các địa điểm khởi nghĩa Trương Định,105.48256,21.17988,0,45,06:00,18:00,attraction,worship,Tỉnh Phú Thọ,active
+VN00113,Đền Trần Thương,106.10611,20.57611,0,45,07:00,20:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00103,Địa điểm Chiến thắng Rạch Gầm - Xoài Mút,106.24792,10.32506,8000,60,06:00,20:00,attraction,park,Tỉnh Đồng Tháp,active
+VN00110,Rừng Trần Hưng Đạo,106.04101,22.59165,0,60,00:00,23:59,attraction,historic,Tỉnh Cao Bằng,active
+VN00105,Khu lưu niệm Nguyễn Du,105.76669,18.66499,10000,60,00:00,23:59,attraction,historic,Tỉnh Hà Tĩnh,active
+VN00106,Nhà tù Sơn La,103.90642,21.33075,30000,60,07:30,11:30,attraction,historic,Tỉnh Sơn La,active
+VN00112,Di tích lịch sử Mộ cụ Phó bảng Nguyễn Sinh Sắc,105.63192,10.4483,0,60,07:00,17:00,attraction,park,Tỉnh Đồng Tháp,active
+VN00104,Đền Xưa - Chùa Giám - Đền Bia,106.24416,20.97178,0,45,00:00,23:59,attraction,worship,Thành phố Hải Phòng,active
+VN00109,Đình So,105.67694,20.97533,0,45,08:00,17:30,attraction,worship,Thành phố Hà Nội,active
+VN00111,Cụm đình Hương Canh,105.65518,21.26631,0,45,00:00,23:59,attraction,worship,Tỉnh Phú Thọ,active
+VN00116,Mộ và Khu tưởng niệm Nguyễn Đình Chiểu,106.58231,10.03708,0,45,07:00,17:00,attraction,worship,Tỉnh Vĩnh Long,active
+VN00126,Khởi nghĩa Bắc Sơn,106.117,21.8,0,60,08:00,17:00,attraction,historic,Tỉnh Lạng Sơn,active
+VN00124,Chùa Bổ Đà,106.05222,21.2425,0,45,06:00,18:00,attraction,worship,Thành phố Bắc Ninh,active
+VN00132,Chiến trường Điện Biên Phủ,103.01556,21.38694,100000,60,07:00,18:00,attraction,historic,Tỉnh Điện Biên,active
+VN09927,Chiến khu Tân Trào,105.27384,21.57045,40000,60,08:00,17:00,attraction,historic,Tỉnh Tuyên Quang,active
+VN00123,Chùa Keo Hành Thiện,106.32167,20.34222,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN09912,Quần thể An Phụ - Kính Chủ - Nhẫm Dương,106.49265,21.01431,10000,60,07:30,17:30,attraction,historic,Thành phố Hải Phòng,active
+VN09920,Mộ cự thạch Hàng Gòn,107.23061,10.86436,,60,09:00,17:00,attraction,historic,Thành phố Đồng Nai,active
+VN00134,Căn cứ Trung ương cục miền Nam,105.96472,11.58722,,60,07:30,17:30,attraction,historic,Tỉnh Tây Ninh,active
+VN00121,Khu lưu niệm Chủ tịch Tôn Đức Thắng tại Mỹ Hòa Hưng,105.40478,10.38754,0,60,07:30,11:00,attraction,historic,Tỉnh An Giang,active
+VN00133,Chùa Vĩnh Nghiêm,106.32361,21.21472,0,45,06:00,18:00,attraction,worship,Thành phố Bắc Ninh,active
+VN00131,Nhà đày Buôn Ma Thuột,108.04715,12.67683,20000,60,07:30,16:30,attraction,historic,Tỉnh Đắk Lắk,active
+VN09915,Đền Sóc,105.82266,21.28173,0,45,00:00,23:59,attraction,worship,Thành phố Hà Nội,active
+VN09929,Cụm di tích Từ Lương Xâm - Căn cứ bản doanh của Ngô Quyền năm 938,106.73624,20.83617,,60,07:30,17:30,attraction,historic,Thành phố Hải Phòng,active
+VN00108,Đình Tường Phiêu,105.73483,20.7199,0,45,06:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN09916,Đồng Khởi Bến Tre,106.37588,10.24132,,60,07:30,17:30,attraction,historic,Tỉnh Vĩnh Long,active
+VN09925,Di tích lịch sử và kiến trúc nghệ thuật Chùa Cổ Lễ,106.26387,20.3219,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00130,Bãi biển Sầm Sơn,105.89186,19.72631,0,60,07:30,17:30,attraction,beach,Tỉnh Thanh Hóa,active
+VN00122,Núi Non Nước,105.98261,20.26187,5000,60,07:30,17:30,attraction,historic,Tỉnh Ninh Bình,active
+VN09930,Khu bảo tồn thiên nhiên Na Hang – Lâm Bình,105.30294,22.32034,50000,60,08:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN00120,Địa điểm Chiến thắng Xương Giang,106.21498,21.29136,,60,08:00,18:00,attraction,historic,Thành phố Bắc Ninh,active
+VN09913,Đền thờ Nguyễn Bỉnh Khiêm,106.53186,20.66094,0,45,06:00,18:00,attraction,worship,Thành phố Hải Phòng,active
+VN09914,Khu di tích Phố Hiến,106.06353,20.65973,0,60,07:30,17:30,attraction,historic,Tỉnh Hưng Yên,active
+VN09926,Ruộng bậc thang Mù Cang Chải,104.15191,21.79408,0,60,08:00,17:00,attraction,nature,Tỉnh Lào Cai,active
+VN00117,Đình Tây Đằng,105.42,21.2,0,45,00:00,23:59,attraction,worship,Thành phố Hà Nội,active
+VN09922,Địa điểm Chiến thắng Biên giới năm 1950,106.43315,22.42985,0,60,07:30,17:30,attraction,historic,Tỉnh Cao Bằng,active
+VN00107,Địa điểm khởi nghĩa Ba Tơ,108.80326,15.13266,0,60,07:30,17:30,attraction,historic,Tỉnh Quảng Ngãi,active
+VN09919,Đền thờ Lê Hoàn,105.53402,19.97385,0,45,06:00,18:00,attraction,worship,Tỉnh Thanh Hóa,active
+VN09921,Căn cứ Cái Chanh,105.32964,9.51992,,60,00:00,23:59,attraction,historic,Tỉnh Cà Mau,active
+VN00128,Đền An Xá,106.10512,20.68176,0,45,06:00,18:00,attraction,worship,Tỉnh Hưng Yên,active
+VN09928,Cụm di tích liên quan đến nhà Mạc ở Dương Kinh,106.67566,20.71528,,60,07:00,17:00,attraction,historic,Thành phố Hải Phòng,active
+VN09923,"Di tích kiến trúc nghệ thuật Quần thể di tích đình, chùa, từ chỉ Thổ Hà",106.04235,21.20305,0,45,06:00,18:00,attraction,worship,Thành phố Bắc Ninh,active
+VN00127,Địa điểm Chiến thắng Ấp Bắc,106.19528,10.43833,8000,60,09:00,17:00,attraction,historic,Tỉnh Đồng Tháp,active
+VN00129,Thương cảng Vân Đồn,107.50293,20.88736,,60,07:30,17:30,attraction,historic,Thành phố Quảng Ninh,active
+VN00135,An toàn khu (ATK) Định Hóa,105.63361,21.89722,0,60,07:30,17:30,attraction,historic,Tỉnh Thái Nguyên,active
+VN09918,Khu đền thờ Tây Sơn Tam Kiệt,108.92084,13.92396,50000,45,07:00,15:00,attraction,worship,Tỉnh Gia Lai,active
+VN09917,Khu lăng mộ và đền thờ các vị vua triều Trần,106.14369,20.60186,0,45,00:00,23:59,attraction,worship,Tỉnh Hưng Yên,active
+VN00136,Du Già,105.21667,22.95,,480,07:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN00138,Động Thiên Đường,106.22304,17.5192,250000,120,07:00,16:30,attraction,cave,Tỉnh Quảng Trị,active
+VN00143,Nhà tù Hỏa Lò,105.84651,21.02542,50000,90,08:00,17:00,attraction,museum,Thành phố Hà Nội,active
+VN00144,Nhà thờ Đức Bà Sài Gòn,106.69904,10.77977,0,45,08:30,10:30,attraction,worship,Thành phố Hồ Chí Minh,cần kiểm
+VN00146,Chùa Một Cột,105.83361,21.03586,0,45,07:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN00147,Bảo tàng Chứng tích Chiến tranh,106.69228,10.77937,60000,120,07:30,17:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00148,Hoàng Thành Huế,107.57813,16.46897,200000,240,06:30,17:30,attraction,museum,Thành phố Huế,active
+VN00149,Cầu Rồng,108.2279,16.06117,0,60,00:00,23:59,attraction,landmark,Thành phố Đà Nẵng,active
+VN00153,Chùa Hoằng Phúc,106.735,17.18,0,45,00:00,23:59,attraction,worship,Tỉnh Quảng Trị,active
+VN00154,Nhà hát Thành phố,106.70325,10.77674,0,60,08:30,16:30,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00156,Biệt thự Hằng Nga (Crazy House),108.43051,11.93456,60000,90,08:30,19:00,attraction,museum,Tỉnh Lâm Đồng,active
+VN00155,Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh,106.70092,10.77659,0,60,07:00,11:30,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00157,Nhà hát Lớn,105.85783,21.0242,120000,60,08:00,17:00,attraction,landmark,Thành phố Hà Nội,active
+VN00158,Bảo tàng Thành phố Hồ Chí Minh,106.69962,10.77591,60000,90,08:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00159,Thác Bản Giốc,106.72194,22.85639,45000,90,07:00,17:00,attraction,waterfall,Tỉnh Cao Bằng,active
+VN00161,Bảo tàng Mỹ thuật Việt Nam,105.83704,21.03064,40000,90,08:30,17:00,attraction,museum,Thành phố Hà Nội,active
+VN00164,Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh,106.69927,10.7696,60000,90,08:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00165,Bảo tàng Hồ Chí Minh,105.83263,21.03562,40000,90,08:00,12:00,attraction,museum,Thành phố Hà Nội,active
+VN00163,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,106.70496,10.78797,60000,90,13:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00166,Quảng trường Ba Đình,105.83579,21.03699,0,45,06:00,18:00,attraction,historic,Thành phố Hà Nội,active
+VN00167,Bảo tàng Phụ nữ Việt Nam,105.8516,21.02335,40000,90,08:00,17:00,attraction,museum,Thành phố Hà Nội,active
+VN00170,Khu du lịch Suối Tiên,106.80259,10.8619,150000,360,00:00,23:59,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00171,Đèo Hải Vân,108.13072,16.18745,0,30,06:00,18:00,attraction,viewpoint,Thành phố Huế,active
+VN00205,Nhà thờ Cửa Bắc,105.84051,21.04144,0,45,08:30,12:00,attraction,worship,Thành phố Hà Nội,active
+VN00173,Bảo tàng Dân tộc học Việt Nam,105.79884,21.04008,40000,90,08:30,17:30,attraction,museum,Thành phố Hà Nội,active
+VN00172,Bưu điện Trung tâm Sài Gòn,106.69999,10.77996,0,60,07:30,18:00,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00175,Bảo tàng Lịch sử Quốc gia Việt Nam,105.85976,21.02414,40000,90,08:00,17:00,attraction,museum,Thành phố Hà Nội,cần kiểm
+VN00174,Bảo tàng Nghệ thuật Điêu khắc Chăm Đà Nẵng,108.22308,16.06012,60000,90,07:00,17:00,attraction,museum,Thành phố Đà Nẵng,active
+VN00176,Đồi A Bia (Hamburger Hill),107.17381,16.25238,0,60,07:30,17:30,attraction,historic,Thành phố Huế,active
+VN00179,Bắc Bộ Phủ,105.85526,21.02662,0,60,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN00177,Bảo tàng Hà Nội,105.78631,21.01001,30000,90,09:00,17:00,attraction,museum,Thành phố Hà Nội,active
+VN00178,Cầu Sông Hàn,108.22681,16.07214,0,60,08:00,20:00,attraction,landmark,Thành phố Đà Nẵng,active
+VN00181,Lăng Khải Định,107.59028,16.39895,150000,60,07:00,17:30,attraction,historic,Thành phố Huế,active
+VN00180,Tượng Chúa Kitô Vua,107.08452,10.3265,0,60,07:00,17:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00182,Bảo tàng Precious Heritage (Hội An),108.33424,15.87717,0,90,08:00,20:00,attraction,museum,Thành phố Đà Nẵng,active
+VN00184,Bảo tàng Lịch sử Quân sự Việt Nam,105.75471,21.01159,40000,90,08:00,16:30,attraction,museum,Thành phố Hà Nội,active
+VN00183,Chùa Thiên Mụ,107.54458,16.45372,0,45,07:00,17:30,attraction,worship,Thành phố Huế,active
+VN00186,Động Phong Nha,106.28308,17.58137,196000,150,07:00,16:30,attraction,cave,Tỉnh Quảng Trị,active
+VN00189,Vườn thú Hà Nội (Công viên Thủ Lệ),105.8067,21.03054,50000,120,06:00,22:00,attraction,zoo,Thành phố Hà Nội,active
+VN00188,Công viên Văn hóa Đầm Sen,106.63872,10.76432,140000,360,09:00,18:00,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00187,Chứng tích nhà thờ Tam tòa,106.62335,17.475,0,45,06:00,21:00,attraction,worship,Tỉnh Quảng Trị,active
+VN00192,Cầu Trần Thị Lý,108.22938,16.05018,0,60,00:00,23:59,attraction,landmark,Thành phố Đà Nẵng,active
+VN00195,Bảo tàng Cổ vật Cung đình Huế,107.58194,16.47131,50000,90,07:00,17:30,attraction,museum,Thành phố Huế,active
+VN00196,Thác Voi,108.3349,11.82351,20000,90,08:00,17:00,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00198,Thảo Cầm Viên Sài Gòn,106.70633,10.78784,60000,120,07:00,18:30,attraction,zoo,Thành phố Hồ Chí Minh,active
+VN00199,Bãi biển Mỹ Khê,108.24688,16.07562,0,120,00:00,23:59,attraction,beach,Thành phố Đà Nẵng,active
+VN00197,Chùa Trấn Quốc,105.83684,21.04788,0,45,07:30,11:00,attraction,worship,Thành phố Hà Nội,active
+VN00204,Bào Tàng Alexandre Yersin,109.19613,12.25092,26000,90,07:30,11:30,attraction,museum,Tỉnh Khánh Hòa,active
+VN00201,Bảo tàng Hồ Chí Minh,106.70681,10.76825,20000,90,07:30,11:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00206,Bảo tàng thành phố Cần Thơ,105.78684,10.03491,30000,90,08:00,11:00,attraction,museum,Thành phố Cần Thơ,active
+VN00203,Nhà thờ Lớn,105.84886,21.02865,0,45,08:00,11:00,attraction,worship,Thành phố Hà Nội,active
+VN00209,Lý Sơn,109.1175,15.38083,213000,60,08:00,17:00,attraction,nature,Tỉnh Quảng Ngãi,active
+VN00210,Cầu Long Biên,105.85889,21.04333,0,60,08:00,17:00,attraction,landmark,Thành phố Hà Nội,active
+VN00211,Hang Sửng Sốt,107.09126,20.844,250000,120,07:00,17:00,attraction,cave,Thành phố Quảng Ninh,active
+VN00213,Cung Văn hóa Lao động Hữu nghị Việt Xô,105.84429,21.02237,0,60,09:00,17:00,attraction,landmark,Thành phố Hà Nội,active
+VN00212,Bảo tàng Phòng không - Không quân,105.82924,20.99954,15000,90,08:00,11:00,attraction,museum,Thành phố Hà Nội,active
+VN00217,Thác Pongour,108.2655,11.68929,20000,90,08:00,17:00,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00219,Nhà thờ Chính tòa Nha Trang,109.18814,12.24673,0,45,08:00,16:00,attraction,worship,Tỉnh Khánh Hòa,active
+VN00216,Bảo tàng Thành phố Đồng Nai,106.82981,10.95849,15000,90,07:00,11:00,attraction,museum,Thành phố Đồng Nai,active
+VN00225,Nhà thờ chính tòa Phát Diệm,106.07947,20.093,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00223,Đền Quán Thánh,105.83659,21.04301,10000,45,06:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN00224,Đền Bảo Hà,104.35161,22.17099,0,45,00:00,23:59,attraction,worship,Tỉnh Lào Cai,active
+VN00228,Thác Datanla,108.44898,11.90124,50000,90,07:30,16:30,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00227,Khu du lịch Văn Thánh,106.71563,10.79829,0,60,07:00,21:00,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00230,Núi Sam,105.07667,10.6776,0,60,06:00,23:30,attraction,nature,Tỉnh An Giang,active
+VN00231,Địa Đạo Bến Dược,106.46321,11.14325,35000,90,07:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00234,Chùa Giác Lâm,106.64921,10.77826,0,45,13:30,20:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00232,Khu du lịch quốc gia Tam Chúc,105.80417,20.56369,200000,60,08:00,17:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00233,Núi Sơn Trà,108.28665,16.11959,0,60,07:30,23:59,attraction,nature,Thành phố Đà Nẵng,active
+VN00235,Phố đường tàu Hà Nội,105.84332,21.02958,0,60,08:00,17:00,attraction,landmark,Thành phố Hà Nội,active
+VN00236,Chùa Ngọc Hoàng,106.69769,10.79153,0,45,07:00,18:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00237,Cát Cát,103.83468,22.32853,90000,60,08:00,17:00,attraction,village,Tỉnh Lào Cai,active
+VN00244,Bảo tàng Quân khu 5,108.21736,16.04785,0,90,08:00,17:00,attraction,museum,Thành phố Đà Nẵng,active
+VN00245,Thác Prenn,108.4701,11.87652,50000,90,07:30,17:00,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00239,Bảo tàng Thiên nhiên Việt Nam,105.80054,21.04807,0,90,08:30,11:30,attraction,museum,Thành phố Hà Nội,active
+VN00238,Thác Dambri,107.74283,11.64219,250000,90,07:00,17:00,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00249,Đền Sri Mariamman,106.69556,10.77229,0,45,07:30,21:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00250,Chùa Phật Đà,106.68449,10.77522,0,45,07:00,21:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00251,Xác máy bay B52,105.82709,21.03794,,60,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN00259,Cột cờ Hà Nội,105.83977,21.03256,100000,60,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN00258,Tam Cốc - Bích Động,105.91484,20.21662,350000,150,00:00,23:59,attraction,cave,Tỉnh Ninh Bình,active
+VN00256,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,106.66574,10.79941,0,90,07:30,11:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00263,Công viên Bãi Trước,107.07444,10.34395,0,120,00:00,23:59,attraction,beach,Thành phố Hồ Chí Minh,active
+VN00265,Bảo tàng Quảng Ninh,107.09756,20.94868,40000,90,08:00,12:00,attraction,museum,Thành phố Quảng Ninh,active
+VN00257,Cù lao Chàm,108.53688,15.95611,400000,60,08:00,17:00,attraction,nature,Thành phố Đà Nẵng,active
+VN00266,Làng gốm Thanh Hà,108.30092,15.87771,35000,60,08:00,18:30,attraction,village,Thành phố Đà Nẵng,active
+VN00255,Chùa Báo Quốc,107.57966,16.45427,0,45,06:00,18:00,attraction,worship,Thành phố Huế,active
+VN00264,Ga Đà Lạt,108.45423,11.94156,10000,60,00:00,23:59,attraction,landmark,Tỉnh Lâm Đồng,active
+VN00260,CƠ SỞ BẢO TỒN GẤU Ninh Bình,105.76336,20.20785,0,60,09:00,17:00,attraction,zoo,Tỉnh Ninh Bình,active
+VN00191,Đền chính - Đền Voi Phục,105.80421,21.03063,0,45,08:00,20:00,attraction,worship,Thành phố Hà Nội,active
+VN00261,Động Ngườm Ngao,106.70605,22.84636,30000,120,07:30,17:00,attraction,cave,Tỉnh Cao Bằng,active
+VN00262,Cô Tô,107.76554,20.97171,300000,60,08:00,17:00,attraction,nature,Thành phố Quảng Ninh,active
+VN00268,Bảo tàng Dệt may Việt Nam,106.16993,20.42489,60000,90,00:00,23:59,attraction,museum,Tỉnh Ninh Bình,active
+VN00271,Nhà thờ Tân Định,106.69064,10.78836,0,45,07:30,11:30,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00269,Thành cổ Sơn Tây,105.50451,21.1392,20000,60,06:00,22:00,attraction,historic,Thành phố Hà Nội,active
+VN00273,Đền Bạch Mã,105.85099,21.03593,0,45,09:00,17:30,attraction,worship,Thành phố Hà Nội,active
+VN00276,Nhà thờ chính tòa Đà Lạt,108.43767,11.93652,0,45,06:00,18:00,attraction,worship,Tỉnh Lâm Đồng,active
+VN00284,Bảo tàng Thế giới Cà phê,108.04452,12.69086,150000,90,07:00,18:00,attraction,museum,Tỉnh Đắk Lắk,active
+VN00296,Đài quan sát Lotte Skywalk,105.81233,21.0322,230000,60,09:30,22:30,attraction,viewpoint,Thành phố Hà Nội,active
+VN00288,Trung tâm Tinh hoa làng nghề Việt,105.91627,20.97308,60000,90,08:00,18:00,attraction,museum,Tỉnh Hưng Yên,active
+VN00293,Bảo Tàng Chùa Ba Vàng,106.76378,21.06881,0,90,06:00,18:30,attraction,museum,Thành phố Quảng Ninh,active
+VN00299,Bảo tàng Không quân phía Nam,106.66058,10.80525,0,90,07:00,11:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00286,Chùa Quán Sứ,105.84542,21.02447,0,45,07:30,11:30,attraction,worship,Thành phố Hà Nội,active
+VN00292,Chùa Bái Đính cổ,105.86701,20.27066,0,45,06:00,21:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00295,Đồi chè Tân Cương,105.75996,21.54414,0,60,00:00,23:59,attraction,farm,Tỉnh Thái Nguyên,active
+VN00302,Bảo Tàng FITO,106.67197,10.77628,180000,90,08:30,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00294,Làng gốm Phù Lãng,106.2555,21.14986,0,60,00:00,23:59,attraction,village,Thành phố Bắc Ninh,active
+VN00303,HANG THẮM NÀNG MÀN,104.90363,19.03599,0,120,07:00,16:30,attraction,cave,Tỉnh Nghệ An,active
+VN00277,Trung tâm Nghệ thuật Điềm Phùng Thị,107.58957,16.46696,30000,90,08:00,11:30,attraction,museum,Thành phố Huế,active
+VN00283,Nhà 48 phố Hàng Ngang,105.85044,21.03433,,90,08:00,17:00,attraction,museum,Thành phố Hà Nội,active
+VN00307,Khu du lịch Núi Bà Đen,106.1723,11.38254,460000,240,08:00,17:30,attraction,amusement,Tỉnh Tây Ninh,active
+VN00308,Lăng Tự Đức,107.56459,16.43318,150000,120,07:00,17:30,attraction,historic,Thành phố Huế,active
+VN00309,Thành cổ Vinh,105.66948,18.67068,0,60,07:00,22:00,attraction,historic,Tỉnh Nghệ An,active
+VN00313,Nhà thờ Domaine de Marie,108.43014,11.94966,0,45,07:30,11:30,attraction,worship,Tỉnh Lâm Đồng,active
+VN00311,Hội quán Phước An,106.65887,10.755,0,45,07:00,17:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00347,Bảo tàng Chiến thắng B52,105.82609,21.03555,0,90,08:00,16:30,attraction,museum,Thành phố Hà Nội,cần kiểm
+VN00348,Bảo tàng Phụ nữ Nam Bộ,106.68738,10.78415,0,90,07:30,11:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00346,Văn miếu Trấn Biên,106.80159,10.96451,0,45,06:15,22:00,attraction,worship,Thành phố Đồng Nai,active
+VN00341,Bãi biển Nhật Lệ,106.583,17.467,0,120,05:00,19:00,attraction,beach,Tỉnh Quảng Trị,active
+VN00362,Đồi Độc Lập,103.00659,21.42129,,60,00:00,23:59,attraction,historic,Tỉnh Điện Biên,active
+VN00391,Suối nước nóng Kênh Gà,105.83002,20.32877,15000,60,08:00,17:00,attraction,amusement,Tỉnh Ninh Bình,active
+VN00343,Công viên nước Aquatopia,104.01586,9.95641,850000,180,09:00,17:00,attraction,amusement,Tỉnh An Giang,active
+VN00365,Làng Văn hóa - Du lịch các Dân tộc Việt Nam,105.46268,21.0416,30000,180,08:00,17:30,attraction,amusement,Thành phố Hà Nội,active
+VN00338,Bảo tàng Yên Bái,104.91443,21.71924,0,90,08:00,11:00,attraction,museum,Tỉnh Lào Cai,active
+VN00395,Bảo tàng Hồ Chí Minh,108.09533,10.92864,,90,07:30,11:30,attraction,museum,Tỉnh Lâm Đồng,active
+VN00349,Bảo tàng Hải Phòng,106.6827,20.86197,0,90,08:00,11:00,attraction,museum,Thành phố Hải Phòng,active
+VN00331,Chùa Vĩnh Nghiêm,106.68238,10.7904,0,45,00:00,23:59,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00316,Bảo tàng Mỹ thuật Đà Nẵng,108.21769,16.07137,40000,90,08:00,17:00,attraction,museum,Thành phố Đà Nẵng,active
+VN00377,Khu chứng tích Sơn Mỹ,108.87292,15.17726,,90,08:00,16:30,attraction,museum,Tỉnh Quảng Ngãi,active
+VN00381,Bảo tàng Đà Nẵng,108.22393,16.07501,20000,90,08:00,17:00,attraction,museum,Thành phố Đà Nẵng,active
+VN00396,Bãi Trường Beach,103.98088,10.11458,0,120,00:00,23:59,attraction,beach,Tỉnh An Giang,active
+VN00378,Bảo Tàng Sapa,103.8401,22.33554,0,90,07:00,19:00,attraction,museum,Tỉnh Lào Cai,active
+VN00368,Vườn quốc gia Tam Đảo,105.58483,21.52888,40000,480,00:00,23:59,attraction,nature,Tỉnh Phú Thọ,active
+VN00393,Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ,106.89928,10.52796,60000,480,07:00,17:00,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00389,Đồi cát bay Mũi Né,108.29536,10.94907,0,60,00:00,23:59,attraction,nature,Tỉnh Lâm Đồng,active
+VN00390,Chợ nổi Cái Răng,105.74439,10.0024,50000,60,00:00,23:59,attraction,market,Thành phố Cần Thơ,active
+VN00383,Rừng Ngập Mặn Vàm Sát,106.79582,10.48944,35000,60,08:00,17:00,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00327,Hang Phượng Hoàng,106.12001,21.77952,50000,120,00:00,23:59,attraction,cave,Tỉnh Thái Nguyên,active
+VN00333,Cầu Đi Bộ Số 7,106.65433,10.74583,0,60,00:00,23:59,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00322,Động Tam Thanh,106.7468,21.85557,20000,120,07:00,16:30,attraction,cave,Tỉnh Lạng Sơn,active
+VN00342,Bảo tàng Hồ Chí Minh,107.58111,16.45962,0,90,07:30,11:30,attraction,museum,Thành phố Huế,active
+VN00394,Nhà Trưng bày Hoàng Sa,108.2512,16.09346,0,90,08:00,11:30,attraction,museum,Thành phố Đà Nẵng,active
+VN00324,Bảo Tàng Lâm Đồng,108.4599,11.94058,10000,90,07:30,11:30,attraction,museum,Tỉnh Lâm Đồng,active
+VN00328,Cửa Chánh Môn,106.1295,11.30389,0,60,08:00,17:00,attraction,worship,Tỉnh Tây Ninh,active
+VN00344,Hang Tối,106.25417,17.57378,450000,120,06:30,17:00,attraction,cave,Tỉnh Quảng Trị,active
+VN00351,Sun World Bà Nà Hills,107.98907,15.99586,1000000,450,08:00,22:00,attraction,amusement,Thành phố Đà Nẵng,active
+VN00350,Nhà trưng bày nông cụ Thanh Toàn,107.64212,16.46678,20000,90,07:00,18:00,attraction,museum,Thành phố Huế,active
+VN00336,Chùa Phổ Lại,107.3884,16.5244,0,45,00:00,23:59,attraction,worship,Thành phố Huế,active
+VN00318,VinWonders Phú Quốc,103.85468,10.3384,1050000,480,09:00,19:30,attraction,amusement,Tỉnh An Giang,active
+VN00398,Động Âm Phủ,108.26391,16.0032,20000,120,07:00,16:30,attraction,cave,Thành phố Đà Nẵng,active
+VN00326,Vạn Thủy Tú,108.10005,10.92319,0,60,07:30,11:30,attraction,worship,Tỉnh Lâm Đồng,active
+VN00358,Bảo tàng Địa chất Việt Nam,105.85877,21.02355,0,90,08:00,12:00,attraction,museum,Thành phố Hà Nội,active
+VN00246,Vĩnh Hy,109.20198,11.7165,80000,60,08:00,17:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00409,Vườn thú Mỹ Quỳnh,106.43363,10.94826,100000,120,08:00,18:00,attraction,zoo,Tỉnh Tây Ninh,active
+VN00408,Công viên Hồ Tây,105.81647,21.07399,210000,180,09:30,18:30,attraction,amusement,Thành phố Hà Nội,active
+VN00420,Tháp Po Sah Inư,108.14612,10.93605,0,45,06:45,17:30,attraction,worship,Tỉnh Lâm Đồng,active
+VN00407,Chùa Vĩnh Tràng,106.37357,10.36284,0,45,06:30,19:00,attraction,worship,Tỉnh Đồng Tháp,active
+VN00417,Khu du lịch The Amazing Bay,106.87042,10.87457,450000,180,08:00,17:00,attraction,amusement,Thành phố Đồng Nai,active
+VN00419,Tòa Thánh Cao Đài Tây Ninh,106.13357,11.304,0,60,00:00,23:59,attraction,worship,Tỉnh Tây Ninh,active
+VN00414,Nhà thờ Mằng Lăng,109.22595,13.33418,0,45,06:00,18:00,attraction,worship,Tỉnh Đắk Lắk,active
+VN00427,Núi Thủng,106.31129,22.77821,,60,00:00,23:59,attraction,nature,Tỉnh Cao Bằng,active
+VN00406,Việt Nam Quốc tự,106.67328,10.77207,0,45,15:00,19:30,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00429,Chùa Long Sơn,109.18064,12.25131,0,45,00:00,23:59,attraction,worship,Tỉnh Khánh Hòa,active
+VN00436,Hội quán Quảng Triệu,106.69898,10.76527,0,45,07:00,16:30,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00441,Hội quán Nghĩa Nhuận,106.65439,10.74937,0,45,09:00,17:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00440,Đền Kim Liên,105.83814,21.01068,0,45,08:00,11:00,attraction,worship,Thành phố Hà Nội,active
+VN00435,Hội quán Việt Đông,105.85228,21.03635,0,45,08:00,12:00,attraction,worship,Thành phố Hà Nội,active
+VN00434,Ô Quan Chưởng,105.85221,21.03733,,60,07:30,17:30,attraction,historic,Thành phố Hà Nội,active
+VN00442,Núi Tà Cú,107.88333,10.81667,100000,60,06:00,22:00,attraction,nature,Tỉnh Lâm Đồng,active
+VN00437,Chùa Bái Đính,105.86503,20.27498,0,45,07:00,20:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00760,Hải Vọng Đài,107.85756,16.19956,0,30,00:00,23:59,attraction,viewpoint,Thành phố Huế,active
+VN00936,Làng sinh thái Triêm Tây,108.30559,15.87213,50000,60,07:00,22:00,attraction,village,Thành phố Đà Nẵng,active
+VN00648,Nhà lao thiếu nhi Đà Lạt,108.47075,11.95209,15000,90,07:15,11:30,attraction,museum,Tỉnh Lâm Đồng,active
+VN00680,Quốc Tử Giám,107.58249,16.4706,,60,09:00,20:00,attraction,historic,Thành phố Huế,active
+VN00720,Cột cờ Lũng Cú,105.31633,23.36346,40000,60,00:00,23:59,attraction,historic,Tỉnh Tuyên Quang,active
+VN00906,đồng sen Tháp mười,105.82107,10.60442,20000,60,07:30,17:00,attraction,nature,Tỉnh Đồng Tháp,active
+VN00908,Hầm chỉ huy chiến dịch,103.01068,21.38494,20000,60,08:00,17:00,attraction,historic,Tỉnh Điện Biên,active
+VN00893,Khu du lịch Suối nước Moọc,106.23678,17.55612,65000,180,08:00,16:00,attraction,amusement,Tỉnh Quảng Trị,active
+VN00894,Đền tưởng niệm các chiến sỹ Trường Sơn,106.62293,17.32564,0,45,07:00,17:00,attraction,worship,Tỉnh Quảng Trị,active
+VN00519,Khu Du Lịch Sinh Thái Mỹ Khánh,105.70526,9.99303,139000,180,07:30,17:00,attraction,amusement,Thành phố Cần Thơ,active
+VN00522,Bãi biển Tiên Sa,108.221,16.12437,0,120,00:00,23:59,attraction,beach,Thành phố Đà Nẵng,active
+VN00925,chung cư 42 Nguyễn Huệ,106.70421,10.77413,0,60,08:00,17:00,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00940,Chùa Hội Khánh,106.6591,10.98163,0,45,04:30,21:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00872,Bãi tắm Long Hải,107.23506,10.38504,0,120,08:00,20:00,attraction,beach,Thành phố Hồ Chí Minh,active
+VN00873,Dinh Cô,107.23425,10.38668,0,60,04:00,17:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN00668,Bãi Sau,107.09589,10.34256,0,120,05:00,19:00,attraction,beach,Thành phố Hồ Chí Minh,active
+VN00464,Suối Voi,107.98933,16.24212,15000,60,08:00,17:00,attraction,nature,Thành phố Huế,active
+VN00508,Chùa Dơi (Mahatup),105.97244,9.57897,0,45,07:00,17:00,attraction,worship,Thành phố Cần Thơ,active
+VN00587,Bãi Dứa,107.08033,10.32752,0,120,05:00,19:00,attraction,beach,Thành phố Hồ Chí Minh,active
+VN00588,Bạch Dinh,107.06864,10.35074,30000,60,07:00,11:30,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00725,Bãi Thơm,104.04601,10.40932,0,120,10:00,16:00,attraction,beach,Tỉnh An Giang,active
+VN00726,Bãi Sao,104.03519,10.05247,0,120,00:00,23:59,attraction,beach,Tỉnh An Giang,active
+VN00727,Bãi biển Quan Lạn,107.49658,20.8676,0,120,05:00,19:00,attraction,beach,Thành phố Quảng Ninh,active
+VN00564,Bãi biển Minh Châu,107.53905,20.91719,0,120,05:00,19:00,attraction,beach,Thành phố Quảng Ninh,active
+VN00642,Đền vua Đinh Tiên Hoàng,105.90514,20.28461,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00645,Đền vua Lê Đại Hành,105.90573,20.28618,20000,45,08:00,17:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00637,Chùa Diệu Đế,107.58742,16.47786,0,60,05:30,21:00,attraction,worship,Thành phố Huế,active
+VN00596,Bãi Ông,108.49715,15.95983,0,120,05:00,19:00,attraction,beach,Thành phố Đà Nẵng,active
+VN00574,Bãi biển Dốc Lết,109.23165,12.55938,0,120,05:00,19:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN00478,Bảo tàng dân tộc tỉnh Lai Châu,103.47162,22.39156,20000,90,13:30,17:00,attraction,museum,Tỉnh Lai Châu,active
+VN00446,Bảo tàng Công an nhân dân,105.84555,21.02254,0,90,08:30,16:30,attraction,museum,Thành phố Hà Nội,cần kiểm
+VN00897,Triển lãm Tranh dân gian Việt Nam,105.84011,21.0364,,90,08:00,18:00,attraction,museum,Thành phố Hà Nội,active
+VN00537,Khu bảo tồn thiên nhiên Bình Châu - Phước Bửu,107.51396,10.55655,20000,480,07:00,17:00,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00540,Bảo tàng Bà Rịa-Vũng Tàu,107.06974,10.35052,60000,90,07:30,11:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00541,Nhà Tròn,107.16748,10.49738,,60,00:00,23:59,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00489,Bãi tắm Hàm Tiến,108.26916,10.9454,0,120,00:00,23:59,attraction,beach,Tỉnh Lâm Đồng,active
+VN00731,Bảo tàng Chiến dịch Hồ Chí Minh,106.70424,10.78698,0,90,07:30,11:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00723,Bãi Môn,109.45215,12.89678,0,120,05:00,19:00,attraction,beach,Tỉnh Đắk Lắk,active
+VN00578,Bãi Dương,106.66097,8.67502,0,120,05:00,19:00,attraction,beach,Thành phố Hồ Chí Minh,active
+VN00514,Công viên nước Vũng Tàu,107.08476,10.36574,199000,180,08:00,16:00,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00449,Trung tâm Giao lưu văn hóa phố cổ Hà Nội,105.85278,21.03551,20000,90,08:00,17:30,attraction,museum,Thành phố Hà Nội,active
+VN00450,Bãi biển Đồ Sơn,106.7954,20.68596,0,120,05:00,19:00,attraction,beach,Thành phố Hải Phòng,active
+VN00527,Nhà Lớn Long Sơn,107.09621,10.45432,0,90,08:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00943,Vườn chim Bạc Liêu,105.71636,9.24004,30000,480,06:00,22:00,attraction,nature,Tỉnh Cà Mau,cần kiểm
+VN00766,Bảo tàng chiến thắng Khe Sanh,106.72422,16.65388,40000,90,08:00,17:00,attraction,museum,Tỉnh Quảng Trị,active
+VN00738,Khu bảo tồn thiên nhiên Lung Ngọc Hoàng,105.69225,9.72066,60000,480,07:00,17:00,attraction,nature,Thành phố Cần Thơ,cần kiểm
+VN00739,Khu bảo tồn thiên nhiên Hòn Bà,108.96694,12.11786,30000,480,07:00,17:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00491,Đài Liệt sĩ,107.09271,10.34891,0,60,00:00,23:59,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00492,Thác Yang Bay,108.91091,12.18906,150000,90,08:00,17:00,attraction,waterfall,Tỉnh Khánh Hòa,active
+VN00553,Hang Thẩm Lín,105.30298,23.01199,,120,00:00,23:59,attraction,cave,Tỉnh Tuyên Quang,active
+VN00453,Biển vô cực,106.60065,20.55312,0,120,00:00,23:59,attraction,beach,Tỉnh Hưng Yên,active
+VN00516,Trạm Tôn,103.76072,22.35507,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Lai Châu,active
+VN00585,Bảo tàng Tôn Đức Thắng,106.70643,10.77745,20000,90,07:30,11:30,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00910,Bảo tàng Bắc Ninh,106.07474,21.18412,0,90,08:00,11:00,attraction,museum,Thành phố Bắc Ninh,active
+VN00857,Bảo tàng Vĩnh Long,105.97136,10.25723,0,90,07:30,11:00,attraction,museum,Tỉnh Vĩnh Long,active
+VN00581,KDL Sinh Thái Cao Nguyên Hoa Đà Lạt,108.37153,11.92656,100000,180,07:00,16:30,attraction,amusement,Tỉnh Lâm Đồng,active
+VN00462,Minera Hot Springs Bình Châu,107.55844,10.6031,165000,60,08:00,17:00,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00790,Sách đá vàn chải,105.18453,23.15954,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00743,Bãi tắm Non Nước,108.2688,16.00567,0,120,00:00,23:59,attraction,beach,Thành phố Đà Nẵng,active
+VN00555,Bảo tàng Lịch Sử Phan Thiết,108.0979,10.92998,,90,07:00,17:00,attraction,museum,Tỉnh Lâm Đồng,active
+VN00560,Di tích Minh Đạm,107.26107,10.40572,0,60,07:00,18:00,attraction,historic,Thành phố Hồ Chí Minh,active
+VN00563,Dinh vua Bảo Đại,106.79297,20.68766,20000,60,08:00,21:00,attraction,historic,Thành phố Hải Phòng,active
+VN00878,Thác Bảo Đại,108.35031,11.60618,0,90,00:00,23:59,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN00607,Mũi Sa Vĩ,108.06918,21.49242,0,30,07:00,18:00,attraction,viewpoint,Thành phố Quảng Ninh,active
+VN00674,Đầm Ô Loan,109.25136,13.26857,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Đắk Lắk,active
+VN00618,Đèo Thung Khe,105.08528,20.67687,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Phú Thọ,active
+VN00620,Đèo Mã Pì Lèng,105.41208,23.24062,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00595,Núi Bà Rá,106.99988,11.81753,200000,60,08:00,17:00,attraction,nature,Thành phố Đồng Nai,active
+VN00663,Hòn Lao Mái Nhà,109.33505,13.28106,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Đắk Lắk,active
+VN00670,Khu Du Lịch Cầu Kính Rồng Mây,103.75729,22.3727,500000,60,07:00,18:00,attraction,amusement,Tỉnh Lai Châu,active
+VN00745,Làng bích họa Đà Nẵng,108.22003,16.06071,0,60,08:00,21:30,attraction,village,Thành phố Đà Nẵng,active
+VN00584,Khu bảo tồn đất ngập nước Láng Sen,105.71648,10.76608,50000,480,07:00,17:00,attraction,nature,Tỉnh Tây Ninh,active
+VN00887,"Bãi biển Cát Cò (Cát Cò 1, 2, 3)",107.05304,20.71812,0,120,05:00,19:00,attraction,beach,Thành phố Hải Phòng,active
+VN00889,Vườn quốc gia Phja Oắc - Phja Đén,105.88494,22.59559,0,480,07:00,17:00,attraction,nature,Tỉnh Cao Bằng,active
+VN00896,Bãi Tắm Hòn Chồng,109.2026,12.2748,22000,120,07:00,19:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN00504,Hồ Tuyền Lâm,108.4373,11.89955,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Lâm Đồng,active
+VN00899,Buôn Akõ Dhông,108.04913,12.69646,,60,08:00,17:00,attraction,village,Tỉnh Đắk Lắk,active
+VN00886,Đồi Đức Mẹ Giang Sơn,108.19228,12.50729,0,60,06:00,19:00,attraction,worship,Tỉnh Đắk Lắk,active
+VN00718,Cầu treo Tà Leng,103.54988,22.42675,,60,08:00,17:00,attraction,landmark,Tỉnh Lai Châu,active
+VN00918,Nhà thờ Chính tòa Đà Nẵng,108.22306,16.06668,0,45,08:00,11:30,attraction,worship,Thành phố Đà Nẵng,active
+VN00919,Bãi Gành Dầu,103.85431,10.3761,0,120,05:00,19:00,attraction,beach,Tỉnh An Giang,active
+VN00898,Bãi Trà Cổ,108.03436,21.48185,0,120,05:00,19:00,attraction,beach,Thành phố Quảng Ninh,active
+VN00458,Hòn Nước,109.19317,14.24888,0,30,08:00,16:00,attraction,viewpoint,Tỉnh Gia Lai,active
+VN00934,Sân chim Vàm Hồ,106.61509,10.16435,150000,480,00:00,23:59,attraction,nature,Tỉnh Vĩnh Long,active
+VN00660,Kỳ Co,109.29233,13.85012,0,120,07:30,17:00,attraction,beach,Tỉnh Gia Lai,active
+VN00649,Động Tiên Sơn,106.28207,17.58025,80000,120,07:30,17:00,attraction,cave,Tỉnh Quảng Trị,active
+VN00534,Chùa Ốc (Nha Trang),109.1479,11.9101,0,60,00:00,23:59,attraction,worship,Tỉnh Khánh Hòa,active
+VN00909,"Sâm Sơn Linh từ, Đền thượng, Tuyên quang",105.22439,21.83106,0,45,06:00,18:00,attraction,worship,Tỉnh Tuyên Quang,cần kiểm
+VN00487,Hoành Sơn Quan,106.46969,17.95634,,60,00:00,23:59,attraction,historic,Tỉnh Hà Tĩnh,active
+VN00467,Dinh Vua Mèo,105.26209,23.25625,20000,90,08:00,17:00,attraction,museum,Tỉnh Tuyên Quang,active
+VN00473,Hoang mạc Đá vôi Xà Phìn,105.25697,23.26086,,60,08:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN00474,Rừng đá Lũng Táo,105.27593,23.28862,,60,08:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN00476,Hồ Sơn Thọ,107.5882,16.35158,0,60,00:00,23:59,attraction,nature,Thành phố Huế,active
+VN00477,Phố cổ Đồng Văn,105.36078,23.27967,50000,60,07:00,23:30,attraction,historic,Tỉnh Tuyên Quang,active
+VN00529,Động trung trang,106.99744,20.78877,120000,120,07:00,17:00,attraction,cave,Thành phố Hải Phòng,active
+VN00448,Thạch Kỳ Điếu Tẩu,108.92235,15.20444,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Quảng Ngãi,active
+VN00885,Khu bảo tồn thiên nhiên Đakrông,106.87952,16.61068,,60,00:00,23:59,attraction,nature,Tỉnh Quảng Trị,active
+VN00892,Đường Sách Vũng Tàu,107.0736,10.34765,0,60,08:00,17:00,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN00900,Cáp treo Vũng Tàu,107.06636,10.35111,400000,60,08:00,22:00,attraction,amusement,Thành phố Hồ Chí Minh,active
+VN00763,Bãi Hỏm,109.16802,11.63533,,480,00:00,23:59,attraction,nature,Tỉnh Khánh Hòa,active
+VN00750,Hồ Thăng Hen,106.29706,22.7589,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Cao Bằng,active
+VN00937,Đồi chè trái tim Mộc Châu,104.6834,20.88721,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Sơn La,active
+VN00469,Pha Đin Lộng Gió,103.51932,21.55584,30000,60,08:00,17:00,attraction,viewpoint,Tỉnh Điện Biên,active
+VN00488,Hòn Chồng – Hòn Vợ,109.20564,12.27078,30000,60,06:00,18:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00513,Thác Tác Tình,103.61346,22.34763,,90,00:00,23:59,attraction,waterfall,Tỉnh Lai Châu,active
+VN00613,Bờ kè Xóm Rớ,109.33792,13.07171,0,60,00:00,23:59,attraction,landmark,Tỉnh Đắk Lắk,active
+VN00545,Đảo Khỉ Cần Giờ,106.88977,10.40478,35000,60,07:30,16:30,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00654,Cồn Phụng,106.3635,10.3354,40000,60,07:00,17:00,attraction,nature,Tỉnh Vĩnh Long,active
+VN00616,Nhà cổ Cai Cường,106.01034,10.28065,20000,60,08:00,17:00,attraction,historic,Tỉnh Vĩnh Long,cần kiểm
+VN00615,Đảo Điệp Sơn,109.28878,12.70337,30000,60,08:00,17:00,attraction,nature,Tỉnh Khánh Hòa,active
+VN00710,Dốc Chín Khoanh,105.19517,23.20986,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00463,Vườn dâu Công nghệ cao Bình Yên,108.42714,11.94884,0,60,00:00,23:59,attraction,farm,Tỉnh Lâm Đồng,active
+VN00712,Thung Lũng Tình Yêu,108.44992,11.97818,0,30,07:30,17:00,attraction,viewpoint,Tỉnh Lâm Đồng,active
+VN00643,Thác Cây Đu,109.17851,13.48878,20000,90,07:00,17:00,attraction,waterfall,Tỉnh Đắk Lắk,active
+VN00783,Biển Gò Công,106.78073,10.29025,0,120,00:00,23:59,attraction,beach,Tỉnh Đồng Tháp,active
+VN00639,Nhà của Pao,105.20236,23.22714,0,30,07:00,23:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00685,Cổng Trời Quản Bạ,104.99302,23.04932,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00806,Bãi Xép,109.30201,13.19064,20000,60,08:00,17:00,attraction,beach,Tỉnh Đắk Lắk,active
+VN00735,Động Vái Giời,105.90087,20.21599,150000,60,08:00,17:00,attraction,cave,Tỉnh Ninh Bình,active
+VN00605,Khu du lịch Quýt Hồng Lai Vung,105.60857,10.27773,50000,60,08:00,17:00,attraction,farm,Tỉnh Đồng Tháp,active
+VN00606,Khu bảo tồn thiên nhiên Pù Luông,105.2013,20.49896,0,480,00:00,23:59,attraction,nature,Tỉnh Thanh Hóa,active
+VN00702,Cồn Quy,106.38464,10.33426,,60,08:00,17:00,attraction,nature,Tỉnh Vĩnh Long,active
+VN00703,Cồn Tân Long,106.37669,10.34642,,60,08:00,17:00,attraction,nature,Tỉnh Đồng Tháp,active
+VN00789,Bãi biển Cửa Đại,108.36623,15.89806,0,60,00:00,23:59,attraction,beach,Thành phố Đà Nẵng,active
+VN00699,Bảo tàng Vũ khí cổ Robert Taylor,107.0748,10.35113,70000,90,08:00,17:00,attraction,museum,Thành phố Hồ Chí Minh,active
+VN00479,Bãi Rạch Vẹm,103.93573,10.36943,0,120,05:00,19:00,attraction,beach,Tỉnh An Giang,active
+VN00692,Dốc Bắc Sum,104.9359,22.98817,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00719,Thẩm Mã,105.19415,23.16893,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00695,Đức mẹ Măng Đen,108.29786,14.60094,0,60,00:00,23:59,attraction,worship,Tỉnh Quảng Ngãi,active
+VN00844,Di tích lịch sử tàu không số.,109.4194,12.8774,20000,90,08:00,18:00,attraction,museum,Tỉnh Đắk Lắk,active
+VN00771,Bảo tàng Xô viết Nghệ Tĩnh,105.66938,18.67208,0,90,07:30,17:00,attraction,museum,Tỉnh Nghệ An,active
+VN00736,Cổng Trời – Heaven Gate,104.99692,23.05951,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00842,Mo So,104.61643,10.22788,0,60,08:00,17:00,attraction,cave,Tỉnh An Giang,active
+VN00847,Trường Quốc Học Huế,107.58253,16.46094,,60,07:45,11:15,attraction,historic,Thành phố Huế,active
+VN00861,Núi Thần Tài,108.01963,15.96813,430000,60,08:30,17:30,attraction,amusement,Thành phố Đà Nẵng,active
+VN00814,Pháo đài Đồn Cao,105.36165,23.28025,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN00824,Bãi biển nhân tạo Cần Thơ,105.79581,10.04337,0,120,05:00,19:00,attraction,beach,Thành phố Cần Thơ,active
+VN00868,Khu du lịch sinh thái Thung Nham,105.89138,20.22068,250000,60,06:00,19:00,attraction,nature,Tỉnh Ninh Bình,active
+VN00833,Phá Tam Giang,107.50224,16.61405,,60,08:00,17:00,attraction,nature,Thành phố Huế,active
+VN00591,Hang động Pusamcap,103.40998,22.38594,30000,120,00:00,23:59,attraction,cave,Tỉnh Lai Châu,active
+VN00495,Vịnh Lan Hạ,107.10428,20.75157,120000,60,08:00,17:00,attraction,nature,Thành phố Hải Phòng,active
+VN00496,Tà Xùa,104.43261,21.27964,,60,08:00,17:00,attraction,nature,Tỉnh Sơn La,active
+VN00767,Rừng đặc dụng Bà Nà - Núi Chúa,107.94215,16.17268,,480,07:00,17:00,attraction,nature,Thành phố Đà Nẵng,active
+VN00867,Tuyệt Tình Cốc,106.57156,21.00076,10000,60,08:00,17:00,attraction,nature,Thành phố Hải Phòng,active
+VN00891,Đường hầm điêu khắc,108.41122,11.88287,120000,60,07:00,17:00,attraction,amusement,Tỉnh Lâm Đồng,active
+VN00903,Tượng đài Quan Thế Âm Bồ Tát,107.58419,16.39208,0,60,00:00,23:59,attraction,worship,Thành phố Huế,active
+VN00905,Chùa Nhất Trụ,105.90743,20.28785,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN00877,Động Thiên Cung,107.01721,20.91268,310000,120,07:00,16:30,attraction,cave,Thành phố Quảng Ninh,active
+VN00667,Lăng Cô,108.09283,16.22521,0,30,00:00,23:59,attraction,viewpoint,Thành phố Huế,active
+VN00761,Hòn Gà chọi,107.02613,20.89049,310000,60,08:00,17:00,attraction,nature,Thành phố Quảng Ninh,active
+VN00755,Hồ cá Trí Nguyên,109.22581,12.19511,170000,180,07:30,16:00,attraction,amusement,Tỉnh Khánh Hòa,cần kiểm
+VN00969,Lâu đài Hoàng A Tưởng,104.29556,22.541,20000,90,08:00,17:00,attraction,museum,Tỉnh Lào Cai,active
+VN00797,Nhà thờ chính tòa Kon Tum,108.01323,14.34508,0,45,00:00,23:59,attraction,worship,Tỉnh Quảng Ngãi,active
+VN00798,Trại rắn Đồng Tâm,106.29637,10.35091,70000,120,07:00,17:00,attraction,zoo,Tỉnh Đồng Tháp,active
+VN00923,Cầu đi bộ Ninh Kiều,105.79124,10.03703,0,60,00:00,23:59,attraction,landmark,Thành phố Cần Thơ,active
+VN00805,Bãi Dài,103.84907,10.33593,0,120,00:00,23:59,attraction,beach,Tỉnh An Giang,active
+VN00831,Cửa Cạn,103.92356,10.27758,0,120,05:00,19:00,attraction,beach,Tỉnh An Giang,active
+VN01080,Núi Rào Cỏ,105.58333,18.15,,60,08:00,17:00,attraction,nature,Tỉnh Hà Tĩnh,active
+VN01077,Hồ Thác Bà,104.9225,21.89194,,60,08:00,17:00,attraction,nature,Tỉnh Lào Cai,active
+VN01006,Bảo tàng tỉnh Hưng Yên,106.0504,20.65786,40000,90,08:00,16:30,attraction,museum,Tỉnh Hưng Yên,active
+VN01079,Văn miếu Xích Đằng,106.04889,20.66194,,60,00:00,23:59,attraction,historic,Tỉnh Hưng Yên,active
+VN00990,Đèo Ngang,106.46778,17.95611,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Hà Tĩnh,active
+VN01088,Chùa Chuông,106.05045,20.65579,0,45,06:00,18:00,attraction,worship,Tỉnh Hưng Yên,active
+VN01105,Hoành Sơn (dãy núi),106.3381,17.9911,,60,08:00,17:00,attraction,nature,Tỉnh Hà Tĩnh,active
+VN01111,Hồ Núi Cốc,105.69389,21.57944,130000,60,08:00,17:00,attraction,nature,Tỉnh Thái Nguyên,active
+VN00411,Hòn Bà,107.08917,10.32389,,60,00:00,23:59,attraction,nature,Thành phố Hồ Chí Minh,active
+VN00938,Bàu Sấu Nam Cát Tiên,107.34543,11.45887,250000,60,00:00,23:59,attraction,nature,Thành phố Đồng Nai,active
+VN02096,Suối khoáng nóng U Va,102.99605,21.28368,50000,60,08:00,17:00,attraction,amusement,Tỉnh Điện Biên,active
+VN01329,Đỉnh Nà Lay (Bắc Sơn),106.33462,21.89891,0,30,00:00,23:59,attraction,viewpoint,Tỉnh Lạng Sơn,cần kiểm
+VN01535,Khu Tưởng Niêm Chủ Tịch Hồ Chí Minh,105.13586,9.18393,0,60,07:00,17:00,attraction,historic,Tỉnh Cà Mau,active
+VN01487,A Pa Chải,102.16476,22.40402,,60,08:00,17:00,attraction,landmark,Tỉnh Điện Biên,active
+VN01846,Bãi Tắm Hoàng Hậu,109.21556,13.74254,0,120,05:00,19:00,attraction,beach,Tỉnh Gia Lai,active
+VN02017,Đền Mẫu Đồng Đăng,106.69634,21.95155,0,45,06:00,18:00,attraction,worship,Tỉnh Lạng Sơn,active
+VN01799,Bảo tàng Chiến thắng lịch sử Điện Biên Phủ,103.01519,21.38074,100000,90,07:00,11:00,attraction,museum,Tỉnh Điện Biên,active
+VN01349,Bảo tàng Văn hóa các dân tộc Việt Nam,105.83863,21.59723,40000,90,07:30,11:30,attraction,museum,Tỉnh Thái Nguyên,active
+VN01179,Vinpearl Hà Tĩnh,105.89337,18.48877,150000,480,09:00,18:00,attraction,amusement,Tỉnh Hà Tĩnh,active
+VN01128,Công Viên Nước TTC,106.39792,10.23601,115000,180,08:30,17:30,attraction,amusement,Tỉnh Vĩnh Long,active
+VN02047,Khu du lịch Mẫu Sơn,106.91723,21.84969,0,60,08:00,17:00,attraction,nature,Tỉnh Lạng Sơn,active
+VN02316,Hang Thẩm Khuyên,106.41389,21.92361,0,120,07:00,16:30,attraction,cave,Tỉnh Lạng Sơn,active
+VN02512,Thác Bản Coóng,105.81694,22.37694,,90,07:00,17:00,attraction,waterfall,Tỉnh Thái Nguyên,active
+VN02530,Đồi Him Lam,103.02351,21.40465,,60,00:00,23:59,attraction,historic,Tỉnh Điện Biên,active
+VN03574,Vương Cung Thánh Đường Đức Mẹ La Vang,107.19586,16.70546,0,45,06:00,18:00,attraction,worship,Tỉnh Quảng Trị,active
+VN02529,Đồi A1,103.01599,21.38322,20000,60,07:30,17:30,attraction,historic,Tỉnh Điện Biên,active
+VN09380,Nhà thờ Giáo xứ Thánh Phanxicô Xaviê,106.65395,10.75204,0,45,06:00,18:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN09883,Nhà thờ Đá Sa Pa,103.84225,22.3352,0,45,06:00,21:00,attraction,worship,Tỉnh Lào Cai,active
+DN00001,Cửa Hàng Bánh Tôm Hồ Tây,105.83763,21.04732,250000,60,09:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00002,Nhà Hàng Chay Phương Nam,105.84695,21.02223,250000,60,16:30,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00003,Sushi Tiger,105.80616,21.02852,250000,60,17:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00004,Sen Tây Hồ,105.81547,21.07415,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00005,Nha Hang CUNG DING Restaurant,107.60372,16.48394,250000,60,11:30,21:00,dining,restaurant,Thành phố Huế,active
+DN00013,Puku,105.84354,21.02949,250000,60,00:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00014,Nhà Hàng Ba Ba,105.80098,21.04604,250000,60,09:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00016,Khu Biệt Thự Nguyễn Viết Xuân,108.43107,11.93429,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00020,Sao Bien Restaurant,108.08271,16.22793,250000,60,07:00,22:00,dining,restaurant,Thành phố Huế,active
+DN00021,Song Bien Quan,104.04858,10.40639,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00022,Bach Tung Vien,106.37119,10.3632,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đồng Tháp,active
+DN00023,Nhà hàng Đông Thành,105.50561,21.13602,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00026,Nhà Hàng Hải Cảng,106.70776,10.76629,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00027,nhà hàng Long Phụng,105.78632,10.0347,250000,60,10:00,21:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00028,Nhà Hàng Lion Beer,106.70391,10.77662,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00029,Phong Nha,107.56458,16.43618,250000,60,08:00,22:00,dining,restaurant,Thành phố Huế,active
+DN00030,Omar's Indian Restaurant,109.19937,12.22804,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00031,Morning Glory,108.32779,15.87662,250000,60,11:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00032,Nhà Hàng Hoằng Long,106.70381,10.77683,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00033,My Son Valley Restaurant,108.11963,15.76856,250000,60,06:00,17:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00034,Nhà Hàng Cafe CitroNella,108.32578,15.87707,250000,60,08:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00035,The Pear Tree,108.3318,15.87747,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00036,Nhà Hàng Trang Đỏ,106.71466,10.79785,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00037,Nhà Hàng Bông Súng,106.71569,10.79769,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00038,Nhà Hàng Kitchen,106.71584,10.79794,250000,60,06:00,10:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00042,Cơm Tấm Đêm Thanh,106.64943,10.7768,50000,60,10:00,21:00,dining,food_court,Thành phố Hồ Chí Minh,active
+DN00043,Kitaguni,105.80743,21.0292,250000,60,10:00,22:30,dining,restaurant,Thành phố Hà Nội,active
+DN00044,Ofukuro,105.80621,21.02851,250000,60,16:00,22:30,dining,restaurant,Thành phố Hà Nội,active
+DN00045,Lẩu Dê Kỳ Đồng,106.69723,10.7918,250000,60,11:00,22:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00046,Phở Thanh Hà,107.1693,10.4965,250000,60,06:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00047,Market,108.33078,15.87736,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00049,Ốc Tý,106.70716,10.78687,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00051,Vic Travel Restaurant,105.96988,20.25668,250000,60,09:00,17:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00052,Quán Ăn Nhanh Lam Giang,105.78308,20.97905,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00053,Biệt Phủ Thảo Nhi,107.58836,16.40978,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00055,Phương Thủy,105.97135,10.25794,250000,60,10:00,21:00,dining,restaurant,Tỉnh Vĩnh Long,cần kiểm
+DN00059,BBQ World,107.07355,10.34066,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00060,Cafe Sambal,107.07502,10.34919,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00061,Huê Anh,107.07585,10.34212,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00062,Phở Cô Thảo,107.07671,10.36965,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00063,Bò viên Hải Long,107.07673,10.36973,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00064,Bánh xèo Ngọc,107.23115,10.39308,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00066,Nhà Hàng Bon,106.69926,10.76899,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00067,Nhà Hàng Kỳ Hoà 2,106.67166,10.77442,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00068,Maxim's,107.08513,10.36638,250000,60,08:00,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00070,San Ho,105.84526,21.0249,250000,60,17:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00072,Casa Italia,108.32773,15.87631,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00073,Nhà Hàng Món Huế,106.69059,10.78908,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00075,Vegetarian Restaurant,103.02116,21.39773,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00076,Mai Ly,103.90472,21.33405,250000,60,07:00,22:30,dining,restaurant,Tỉnh Sơn La,active
+DN00077,Kim Cuong Seafood,104.04922,10.18104,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00078,Nhà Hàng Hương Lài,106.70025,10.77734,250000,60,18:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00079,Hoa Su,105.79165,10.0388,250000,60,08:00,22:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00080,Spices,105.79351,10.03938,250000,60,06:00,22:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00082,Quán Cơm Tấm 390,106.67205,10.78309,250000,60,08:00,23:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00086,Việt Hà,105.63045,10.44516,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đồng Tháp,active
+DN00087,Nhà hàng Minh Sáu,108.03037,21.48357,250000,60,06:59,01:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00088,Sông Hồng Restaurant,103.01972,21.38589,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00089,Pizza Hut,106.68351,20.85165,250000,60,10:00,22:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00090,Gà rán 5*,106.37539,10.24028,120000,60,09:00,22:00,dining,fast_food,Tỉnh Vĩnh Long,active
+DN00091,phở phú gia,108.22193,16.07754,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00092,Nhà Hàng Saigon Green House,106.69583,10.77247,250000,60,10:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00093,Nem nướng Minh Hiếu,108.10248,10.92673,250000,60,15:00,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00094,Nhà Hàng ATMan,105.78435,21.09155,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00095,La Luna,108.26528,16.00318,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00096,Bánh Tầm Cari Cay,105.14799,9.18051,250000,60,07:00,21:00,dining,restaurant,Tỉnh Cà Mau,active
+DN00097,Curry House Maiya,105.85223,21.03711,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00098,Triều Phát,105.14781,9.1826,250000,60,08:00,20:00,dining,restaurant,Tỉnh Cà Mau,active
+DN00099,Vườn sinh thái Ngọc Linh,105.81552,21.27186,250000,60,07:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00100,mien tay riverside restaurant,106.37767,10.33098,250000,60,08:30,16:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00102,Sunshine Bar,109.19548,12.26646,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00104,Bao Anh,105.97746,20.25202,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00105,Vạn Chài,107.09355,10.34799,250000,60,09:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00107,Hùng bẩy,106.69124,20.84661,120000,60,10:00,21:00,dining,fast_food,Thành phố Hải Phòng,active
+DN00109,Nhà Hàng My Bahn Mi,106.70058,10.7795,250000,60,09:30,19:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00111,The Hung Snake Rétaurant,105.89821,21.05605,250000,60,09:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00112,Au Lac,108.21746,16.07119,250000,60,13:00,19:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00117,Cửa Hàng Bít Tết Hai Tý,105.85086,21.03565,250000,60,11:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00119,Ha Linh,105.90886,20.28422,250000,60,06:00,18:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00121,Tuấn thảo,106.69012,20.84664,250000,60,09:00,17:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00124,Phong Van Quan,105.14428,23.11769,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00127,Thang Long Restaurant,107.6025,16.47689,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00129,Paolo & Chi Pizzeria Old Quarter,105.85218,21.03609,250000,60,11:00,01:00,dining,restaurant,Thành phố Hà Nội,active
+DN00130,Hi Korea,105.97011,20.26025,250000,60,10:00,21:30,dining,restaurant,Tỉnh Ninh Bình,cần kiểm
+DN00131,Bình An,106.77998,10.28944,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đồng Tháp,active
+DN00132,quan pho hong,108.22177,16.07755,250000,60,06:30,20:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00135,vuon nam kha,108.3304,15.87766,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00136,Bánh Canh. Hů Tiêu Bánh Mỳ Ôp La,108.10121,10.92944,250000,60,06:00,09:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00137,Tường Vĩ Restaurant,106.73911,16.63991,250000,60,00:00,23:59,dining,restaurant,Tỉnh Quảng Trị,active
+DN00138,Nhà hàng Dân Tộc Quán,103.0124,21.38137,250000,60,07:00,23:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00139,Nhà hàng Ngọc Mai,103.01689,21.3886,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00140,Nhà hàng Tay Muong,103.01205,21.38141,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00141,Ốc Bụi,106.59708,10.89723,250000,60,00:00,23:59,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00143,vụ ân restaurant,103.02015,21.3825,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00144,Cơm gà xối mỡ,106.38258,10.2362,250000,60,12:30,20:30,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00145,Cafe Kim Ba - Ga Doi,107.02025,20.76972,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00146,Nha Hang Cat Vang,109.06514,14.64964,250000,60,10:00,22:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00147,Ngọc-Danh Quyên,103.93175,10.26704,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00148,Nhà hàng Panda Chan,106.17174,20.41812,250000,60,16:30,21:30,dining,restaurant,Tỉnh Ninh Bình,active
+DN00150,Cơm rang Vân Anh,105.2101,21.81861,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,cần kiểm
+DN00152,Minh Vinh restaurant,105.91727,20.21841,250000,60,00:00,23:59,dining,restaurant,Tỉnh Ninh Bình,active
+DN00153,Ben trăng an,105.918,20.25254,250000,60,07:30,17:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00155,Nhà hàng song nhi sapa,103.77832,22.36082,250000,60,00:00,23:59,dining,restaurant,Tỉnh Lào Cai,active
+DN00156,Lotteria,105.85345,21.03148,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00157,Quán Cơm Chay Bồ Đề,105.84509,21.02421,250000,60,07:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00158,Nhà Hàng Sơn Thuỷ,104.9835,22.8328,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00159,Golden BBQ Buffet,104.98202,22.83543,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00161,Thuy Ta Song Que,108.30992,15.87237,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00162,Vân,108.33127,15.87727,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00163,Saigon Ban Gioc Restaurant,106.72653,22.8501,250000,60,10:00,21:00,dining,restaurant,Tỉnh Cao Bằng,active
+DN00164,Phúc Hung (Lu'u Hòa),107.58213,16.47237,250000,60,07:30,17:30,dining,restaurant,Thành phố Huế,active
+DN00165,May Misa,103.93876,10.26138,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00167,quán phở bà béo,105.50333,21.14309,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00170,Mr. Park,107.07342,10.34071,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00172,Bia Hơi 102,103.83951,22.33531,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00173,Nhà Hàng Heritage,105.83914,21.03311,250000,60,07:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00174,Quán Chay 71,106.37538,10.2397,250000,60,08:00,22:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00176,Amitaba Cafe - Ẩm Thực Chay,106.6975,10.76506,250000,60,07:00,14:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00178,Hoang Ahn Fruit Garden,105.69071,9.99928,250000,60,10:00,21:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00179,cam chay Thiên Tâm,107.17334,10.49296,250000,60,00:00,23:59,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00180,Cơm chay Viên An,108.99016,11.56272,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,cần kiểm
+DN00181,Blue Gecko,108.33316,15.87747,250000,60,09:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00182,Pho Ganh Dam Trau,105.86441,21.0122,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00183,Nhà Hàng Frozen Yogurt,105.85217,21.03609,250000,60,10:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00184,Cháo dinh dưỡng Tương Lai,106.64771,10.77498,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00188,quán ốc,106.37629,10.35334,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đồng Tháp,active
+DN00191,Yen Ninh,103.02051,21.39606,250000,60,08:00,22:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00192,The Lagoon Cafeterià,108.07798,16.23868,250000,60,08:00,18:00,dining,restaurant,Thành phố Huế,active
+DN00193,Lẩu cá đuối Hai Béo,106.73518,10.74309,250000,60,16:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00194,"Mót, Hoi An",108.32729,15.87716,250000,60,09:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00198,Bánh Bao Bến Tre - 3 Của,106.59347,10.04161,120000,60,04:00,23:59,dining,fast_food,Tỉnh Vĩnh Long,active
+DN00200,Bánh Ép (cạnh nhà thờ),107.58833,16.47932,120000,60,10:00,21:00,dining,fast_food,Thành phố Huế,active
+DN00201,quán góc hà nội,105.85369,21.03079,250000,60,00:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00203,Nha Hang Dong Thien Duong,106.22781,17.52991,250000,60,07:00,16:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00204,Chi huong,108.09557,10.9285,120000,60,10:00,21:00,dining,fast_food,Tỉnh Lâm Đồng,active
+DN00206,Sơn Thuỷ Ngư Quán,107.08216,10.44413,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00207,Tt thác damri,107.74231,11.64022,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00208,Nhà Hàng New York Sports Bar,105.85086,21.02364,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00209,Nhà Hàng T-Bone,103.84205,22.33431,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00210,Sapa Paradise View Restaurant,103.84229,22.33426,250000,60,06:00,22:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00211,Nhà hàng Lục Thuỷ,105.85124,21.02863,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00212,Dô Nhung - Com Phò Bún,104.96426,23.01885,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00213,Bà Hà - Bánh cuốn nóng,105.36105,23.279,250000,60,06:00,11:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00214,street food,109.14636,11.91717,120000,60,10:00,21:00,dining,fast_food,Tỉnh Khánh Hòa,active
+DN00218,Long Chuyên - Lẩu,108.02882,21.4828,250000,60,10:00,21:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00222,Nha Hang Viet The Restaurant,103.91854,21.32462,250000,60,10:00,21:00,dining,restaurant,Tỉnh Sơn La,active
+DN00223,Duc Giang Thit Cho Met,103.91874,21.32491,250000,60,00:00,23:59,dining,restaurant,Tỉnh Sơn La,active
+DN00224,Cơm,106.06159,20.65405,250000,60,10:00,21:00,dining,restaurant,Tỉnh Hưng Yên,active
+DN00225,Cơm Chay Nàng Tấm,105.84694,21.02234,250000,60,10:00,14:00,dining,restaurant,Thành phố Hà Nội,active
+DN00226,Mart,108.09825,10.93068,120000,60,10:00,21:00,dining,fast_food,Tỉnh Lâm Đồng,active
+DN00229,Bò Nướng,107.96321,21.53079,250000,60,10:00,21:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00230,Nhà Hàng Amato,105.85834,21.02416,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00232,Minh,108.30847,15.87947,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00233,Thực Dơn Phở Thái,104.63868,20.84858,250000,60,10:00,21:00,dining,restaurant,Tỉnh Sơn La,active
+DN00235,Hai san bai duong,109.2056,12.26917,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,cần kiểm
+DN00238,Hai (Mì Quang - Cao Lâu),108.33431,15.8774,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00241,Quán lá_ cao tốc chợ mới thái nguyên,105.7982,21.91399,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00242,Nhà Hàng,103.85318,10.37639,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00243,Dairy Queen,105.78585,10.03441,120000,60,10:00,21:00,dining,fast_food,Thành phố Cần Thơ,active
+DN00244,Nhà Hàng Food House,106.68882,10.78512,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN00246,QUAN THAO ANH,106.62132,17.4804,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00247,Quán Cô Ba bánh canh -Bún- Chả cá - nem nướng,106.80352,10.85556,120000,60,00:00,23:59,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00248,bánh canh nam phổ,107.58921,16.46644,250000,60,11:15,20:00,dining,restaurant,Thành phố Huế,active
+DN00249,bà hai,108.13733,10.94036,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00251,thanh hảo,108.12957,10.93811,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00252,Mango Bay Restaurant,103.93574,10.25848,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00253,resort đại dương,108.27231,10.94468,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00256,Quán Cây Xoài,107.23423,10.40401,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00257,cầu quan,108.13996,10.94042,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00258,anh toàn(đồi cát),108.29894,10.94911,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00259,đồng tháp(đồi cát),108.29964,10.94938,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00260,Nha hang Boom,107.05106,20.7207,250000,60,00:00,23:59,dining,restaurant,Thành phố Hải Phòng,active
+DN00261,vạn chài mũi né,108.26662,10.94675,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00262,KFB-Vua ăn vặt & thức uống,106.74153,16.63531,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00266,Bún Riêu 6 Tòng,107.09537,10.45287,250000,60,13:00,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00267,Cơm,106.06054,20.68294,250000,60,10:00,21:00,dining,restaurant,Tỉnh Hưng Yên,active
+DN00269,Ben Bon,108.26706,10.94645,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00270,Local food,109.12026,15.37074,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00272,Soup kitchen,105.8457,21.02568,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00273,Pepper farm,103.9553,10.32763,250000,60,09:00,17:00,dining,restaurant,Tỉnh An Giang,active
+DN00275,Bánh cuốn chả,103.45439,22.40102,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lai Châu,active
+DN00277,"Hum Vegetarian, Lounge & Restaurant",106.70608,10.77669,250000,60,10:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00280,Cửa Hàng Bánh Mì Hội An,105.85094,21.03571,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00281,tiem banh mi,105.85529,21.02482,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00282,Hong Phúc 2,108.32798,15.8765,250000,60,10:00,23:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00283,Viet Chay Sala,108.80915,15.11931,250000,60,00:00,23:59,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00284,Lắk Kêu Quán,106.64417,10.76064,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN00288,Ba Chì,105.79284,10.04493,250000,60,16:00,23:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00294,The Pizza Company,105.67398,18.66899,120000,60,10:00,21:00,dining,fast_food,Tỉnh Nghệ An,active
+DN00295,Ba Tan,105.67266,18.67466,250000,60,10:00,21:00,dining,restaurant,Tỉnh Nghệ An,active
+DN00297,Bà Ván Quán,106.59787,17.46796,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00298,Nhán Dăt Tiêc,106.59782,17.46824,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00299,Quán öc bình dân,109.19408,12.25124,250000,60,07:00,22:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00302,CH Tiến Nhung,106.17216,20.4307,120000,60,10:00,21:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00303,CH cô Bình,106.17229,20.43085,120000,60,10:00,21:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00305,trái cây,106.65931,10.9786,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00306,Cuon Yen,104.29189,22.53497,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00311,Memory Lounge,108.22517,16.07267,250000,60,07:00,22:30,dining,restaurant,Thành phố Đà Nẵng,active
+DN00312,Hue Pub,108.32557,15.87693,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00313,An Hien Com Ga,108.33294,15.88193,250000,60,16:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00315,Huy Lùn,104.99536,23.06575,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00316,Pho,105.6721,18.67638,250000,60,10:00,21:00,dining,restaurant,Tỉnh Nghệ An,active
+DN00317,Quy Nhon Sports Bar,109.21395,13.74768,250000,60,16:00,23:30,dining,restaurant,Tỉnh Gia Lai,active
+DN00319,Lotteria,105.8367,21.01114,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00320,Phủi Quán,105.83507,21.02917,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00321,Nhà hàng Cảnh Hồ,105.83038,21.00007,250000,60,09:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00322,Hạnh Cấp,108.29039,14.60153,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00323,Có Phōng,107.59985,16.4701,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00325,Nhà Hàng Moonview,105.84757,21.04082,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00326,Khánh Ly Quán,103.46525,22.39104,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lai Châu,active
+DN00329,An Khánh,107.08371,10.36449,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00334,Phở Hưng,106.67242,10.77245,250000,60,06:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00339,Nathalie's,107.05607,10.37981,250000,60,07:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00340,Hòn Rù Rì,107.06753,10.35033,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00341,Phó Bien,109.21563,13.75203,250000,60,10:00,21:00,dining,restaurant,Tỉnh Gia Lai,active
+DN00342,Bùi A Són,107.58047,16.47539,250000,60,10:00,23:00,dining,restaurant,Thành phố Huế,active
+DN00343,Hủ Tíu Hưng Ký,107.07653,10.36989,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00344,Lẩu Dê 69,107.1452,10.50055,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00345,Bê Thui Nóng,107.15636,10.50025,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00346,Bun Cha Oc,103.02154,21.39778,250000,60,10:00,21:00,dining,restaurant,Tỉnh Điện Biên,active
+DN00348,Rù Rì,107.06666,10.35069,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00349,Yen Ngoc,104.9955,23.06574,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00350,Nhà Hàng Vườn Phố,106.66655,10.80121,250000,60,09:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00352,loving hut - vegan restaurant,108.24948,16.02522,250000,60,06:00,19:30,dining,restaurant,Thành phố Đà Nẵng,active
+DN00355,Ẩm thực Ớt Ta,108.32736,15.87719,250000,60,09:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00356,Vịt gà nướng và gỏi chân gà,107.58125,16.47556,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00357,"Quán Hương Đồng, Thủy Phương, Hương Thủy, Thừa Thiên Huế",107.62492,16.45885,250000,60,08:00,22:00,dining,restaurant,Thành phố Huế,active
+DN00358,Nam nguyen restorant,105.316,23.35959,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00362,Thóc Cafe,105.9699,10.2571,250000,60,07:00,22:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00363,Pizza place,105.77299,20.97881,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00364,Cà Phê iCoffee,106.79997,10.84929,250000,60,09:00,17:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00366,Thiên Nhân,107.58086,16.45472,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00367,bánh canh vĩnh trung,105.42187,10.39434,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00368,King Chicken,105.82152,21.58423,250000,60,08:00,22:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00369,Nhà hàng Thuận Yến 2,105.82166,21.58425,250000,60,08:00,23:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00370,Lotteria,105.83637,21.04395,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00371,Chân Gà Út Quỳnh,105.82235,21.5846,250000,60,00:00,12:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00372,Phongnha Vegan,106.28646,17.59431,250000,60,09:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00373,Chè Ngon,106.20364,21.28385,250000,60,08:00,22:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00374,"Bánh xèo, Bún thịt nướng k25/16",108.2231,16.06611,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00375,Korean 30-17 Tran phu,108.22266,16.07397,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00376,Forgotten Land,107.05827,20.73206,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,cần kiểm
+DN00377,Cơm Tấm Đất Đỏ,107.26413,10.48775,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00379,Nhà Hàng Le Beaulieu,105.85574,21.02594,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00380,Hào hoa,107.584,16.46862,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00382,Quán Út Bánh Xèo,105.9783,20.25166,250000,60,14:30,20:30,dining,restaurant,Tỉnh Ninh Bình,active
+DN00383,Mama Moo,109.19543,12.2529,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,cần kiểm
+DN00385,Temple Da Nang,108.24593,16.07413,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00387,Nhà Hàng Garden House 2,105.85248,21.0361,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00388,Anh Tuān,106.25459,17.57948,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00389,Suói Ngang Quán,105.81397,20.54475,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00390,Yaourt muối Cây Bàng,108.23404,16.05182,250000,60,10:00,23:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00392,Bánh căn Nhà Chung,108.43846,11.93645,250000,60,06:00,10:00,dining,restaurant,Tỉnh Lâm Đồng,cần kiểm
+DN00393,Do an nhanh,105.83888,20.34703,120000,60,10:00,21:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00394,Do An Nhanh,105.83887,20.34705,120000,60,10:00,21:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00396,Quán Bún Cô Nga,108.23219,16.0311,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00397,Quán Thúy,106.61107,8.68999,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00398,Bún thịt nướng,107.60424,16.47013,250000,60,13:00,20:00,dining,restaurant,Thành phố Huế,active
+DN00399,Thu Phuong 2,103.9342,10.26615,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00400,Nhà Hàng Chay Tâm An,105.83764,21.01193,250000,60,08:30,14:30,dining,restaurant,Thành phố Hà Nội,active
+DN00401,Phung’s Special Noodle,103.95845,10.21969,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00402,Nhà Hàng Dê Ngon An Thới,104.01727,10.03987,250000,60,10:00,23:00,dining,restaurant,Tỉnh An Giang,active
+DN00404,bánh bèo cô Dung,106.6247,17.48473,250000,60,05:00,08:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00405,Cat Ba Oasis Bar 2,107.05144,20.72124,250000,60,07:00,02:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00406,Bánh xèo - Nem cuốn - Quẩy,105.84969,21.03406,250000,60,14:00,19:00,dining,restaurant,Thành phố Hà Nội,active
+DN00407,Pyzzi Pizza,106.17795,20.43915,250000,60,08:00,22:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00409,A vinh quán,107.59877,16.47018,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00410,Quan Chay,108.21685,16.07134,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00411,Hąnh Phúóng,108.50464,15.95784,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00412,Coffee Fast food,106.99,20.79339,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00413,Dân tri,108.50683,15.95731,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00414,Banh My Paté Restaurant,105.78669,21.89446,120000,60,10:00,21:00,dining,fast_food,Tỉnh Thái Nguyên,active
+DN00415,Cà Phê Nguyên,105.36118,23.27931,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00416,Nocturnal Artist,108.33285,15.87762,250000,60,10:30,23:59,dining,restaurant,Thành phố Đà Nẵng,active
+DN00419,Sơn Đoòng,107.099,20.94981,250000,60,10:00,22:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00424,Tiệm Cơ Nam Thạnh Lầu,108.09768,10.92747,250000,60,06:00,20:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00428,Nhà hàng Trúc Lâm,105.79867,21.04008,250000,60,07:00,22:30,dining,restaurant,Thành phố Hà Nội,active
+DN00429,Banh Mi Pate,106.68234,20.86102,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00430,Ladybird Restaurant & Hotel,103.843,22.33581,250000,60,06:45,22:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00432,Loi Song Moi,106.33113,20.43913,250000,60,10:00,21:00,dining,restaurant,Tỉnh Hưng Yên,active
+DN00433,Minh Hóa,104.99144,23.06478,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00434,óc miu,107.16546,10.49692,250000,60,15:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00435,bò lá lốp,107.16539,10.49693,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00436,Dung map,108.13091,16.18708,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00439,Quán nhậu Ba Hào,104.76434,8.59788,250000,60,10:00,21:00,dining,restaurant,Tỉnh Cà Mau,active
+DN00440,Quán Chay Thanh Tâm,108.21698,16.07106,250000,60,08:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00444,Tiệm 3 Tấn,106.13237,11.3076,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tây Ninh,cần kiểm
+DN00445,Nhà hàng Lan Phương,106.13645,11.30557,250000,60,09:00,22:00,dining,restaurant,Tỉnh Tây Ninh,active
+DN00446,Lò bánh mì Hồng Đào,106.13101,11.28345,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tây Ninh,cần kiểm
+DN00448,Quán ăn Trinh,106.12827,11.28283,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tây Ninh,active
+DN00449,Duc’s Chicken Rice,108.99021,11.5678,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00451,Cháo Canh 24,106.62095,17.48035,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00452,Nhà Hàng Cháo Sườn Sụn 101,105.82636,21.03476,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00454,Sinh tố Kem,104.99718,23.05816,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00457,Nhà Hàng Ha Noi Xura,105.85301,21.0356,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00458,Nhà Hàng Phuot,105.14309,23.11758,120000,60,10:00,21:00,dining,fast_food,Tỉnh Tuyên Quang,active
+DN00459,Không Gian Xanh,108.32679,15.87737,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00460,High Bar,105.22475,22.9326,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,cần kiểm
+DN00462,Quán Thắng Lơ Khơ,105.95158,21.11288,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,cần kiểm
+DN00463,Lẩu Cua Đức Béo,105.95158,21.11278,250000,60,08:00,22:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00464,Sinh Tố Phúc Long,106.66492,10.79788,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00465,Huy Voc restaurant,105.67806,22.3526,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00466,Red Dzao,103.83986,22.33613,250000,60,10:00,21:30,dining,restaurant,Tỉnh Lào Cai,active
+DN00467,Cao Cao,108.36563,15.89743,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00468,Nhà Hàng Ando,105.91219,20.97463,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00469,Vinh Hung,108.3266,15.87696,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00470,Cửa Hàng Bánh Mì Hội An,105.84415,21.02342,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00471,Com Chay Restaurant,109.19769,12.2167,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00472,Cuong Ly,106.6302,17.47285,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00473,Mr. Banh Mi,108.22282,16.06615,250000,60,06:30,23:45,dining,restaurant,Thành phố Đà Nẵng,active
+DN00475,Veggie Castle,105.82475,21.07099,250000,60,11:00,21:30,dining,restaurant,Thành phố Hà Nội,active
+DN00476,Nhà hàng- nhà nghỉ Hiền Thực,105.8576,20.27647,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00477,Gacmangre,107.58124,16.47093,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00478,Domino's Pizza,106.64078,10.76741,250000,60,09:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00480,Đạt Thuần Chay,105.66446,18.66891,250000,60,11:00,20:00,dining,restaurant,Tỉnh Nghệ An,active
+DN00482,Cơm gà Nhung 2,108.7984,15.12383,250000,60,09:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00485,Nhà Hàng & Cà Phê Joc,105.85855,21.0246,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00486,Top of Hanoi,105.8127,21.03221,250000,60,17:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00487,Oasis 2 Restaurant,107.0514,20.72113,250000,60,07:00,02:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00489,Tâm Chay,105.7833,21.00987,250000,60,10:30,21:30,dining,restaurant,Thành phố Hà Nội,active
+DN00491,Nha Hang Samu,104.28776,22.53477,250000,60,18:00,22:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00492,Nhà Hàng Chusa,105.84885,21.02897,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00493,Bún Chả Que Tre Bà Bảy,106.69938,10.76897,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00494,Maison Long Hai,107.25969,10.38568,250000,60,06:30,21:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00497,Làng Bia Quán Mộc,105.86517,21.03975,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00499,Moc Viet,109.2137,13.75294,250000,60,09:30,21:00,dining,restaurant,Tỉnh Gia Lai,active
+DN00500,La Garden,108.04816,12.69483,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,cần kiểm
+DN00503,Ốc Ben,107.09103,10.46455,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00504,Mỹ Cảnh,107.17156,10.49281,250000,60,07:30,18:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00505,The Pizza Company,106.68308,20.85174,120000,60,10:00,21:00,dining,fast_food,Thành phố Hải Phòng,active
+DN00510,thời,109.13852,11.91819,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00511,Ngoc Anh,105.74405,10.00014,250000,60,06:00,22:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00512,Khu du lịch sinh thái Làng Bè,106.35126,10.32761,250000,60,07:30,21:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00514,Ớt,106.60339,8.68107,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00518,Gem Coffee Art,103.83487,22.33093,250000,60,07:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00519,My Ly,108.36572,15.89748,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00520,Cửa Hàng Bánh Mì Phố,105.85347,21.03143,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00521,Jollibee,105.20532,21.81913,120000,60,10:00,21:00,dining,fast_food,Tỉnh Tuyên Quang,active
+DN00522,Nhà hàng chay CƠ SỞ BẢO TỒN GẤU Ninh Bình,105.76314,20.20795,250000,60,09:00,17:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00523,Mango Rooms,108.33402,15.87689,250000,60,08:00,23:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00524,Bùi Viện,107.07551,10.34259,250000,60,00:00,23:59,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00526,Bánh Mì Bamidon,108.22293,16.06614,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00527,The Blue Wave,108.36571,15.89747,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00528,Xôi Anh,108.21995,16.08718,250000,60,10:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00532,Linh Ngoan Quán Phở,106.6968,22.85922,250000,60,05:00,18:00,dining,restaurant,Tỉnh Cao Bằng,active
+DN00533,Thiên Duyêt Com Chay,109.18016,12.25034,250000,60,06:30,20:30,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00534,Anh Xi,108.3291,15.87961,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00535,Nhà Hàng Funny Beef,106.70422,10.77415,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00536,Mrs Tuat Banh Can,108.33244,15.8777,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,cần kiểm
+DN00539,Quan Duy Hung,105.90882,20.28377,250000,60,08:00,18:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00540,Chè Hai Lúa,105.86463,21.00886,250000,60,09:00,23:30,dining,restaurant,Thành phố Hà Nội,active
+DN00541,Giai Khat,105.90884,20.284,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00542,Nhà Hàng Green Farm,105.85281,21.03575,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00545,Nhà Hàng Chez Dugong,104.0349,10.05375,250000,60,08:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00546,Nhà Hàng La Chapelle,105.84898,21.02903,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00551,Nhà Hàng Nam Bít Tết,105.8509,21.03576,250000,60,16:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00553,Cơm tấm Thảo,106.60402,8.68311,250000,60,06:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00554,"Bánh xèo, cháo vịt Kiều Tâm",106.61157,8.68777,250000,60,08:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00555,Bar 200,106.60452,8.68621,250000,60,07:30,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00558,Miến gà Tháp Chàm,108.94679,11.5976,250000,60,06:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00559,Quinza - 15A Ngoc Thuy,105.86499,21.04632,250000,60,11:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00560,Golden dragon,108.22682,16.04837,250000,60,17:30,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00561,Cape Nao Beach Club,108.27116,15.99962,250000,60,11:00,23:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00563,La Sirena,107.09501,10.34362,250000,60,17:00,22:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00564,Nhà hàng New Wave,107.0935,10.33985,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00566,Thuyền Sao Mai,107.05546,10.37964,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00568,QA-Cô Nga-DT744-Xóm Bến- Thanh Tuyền-TT.Dầu Tiếng-Bình Dương-0918081576,106.46158,11.16305,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00571,Nhà Ăn Bến Thuyền Tu Sản,105.42662,23.23088,250000,60,00:00,23:59,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00572,gạo Tẻ,105.96513,9.59436,250000,60,10:00,22:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00573,Phố Hàng Rong Bách Tùng Diệp,106.69874,10.77638,50000,60,10:00,21:00,dining,food_court,Thành phố Hồ Chí Minh,active
+DN00574,Nem Nướng Xuân Dần,105.8265,21.03485,250000,60,10:30,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00575,Đá Đen,107.97748,21.43753,250000,60,07:00,22:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00576,Nhà Hàng Phố núi,105.64567,21.45782,250000,60,00:00,23:59,dining,restaurant,Tỉnh Phú Thọ,active
+DN00577,Spice Kitchen,106.61303,8.68604,250000,60,06:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00580,Lẩu Thắng Cố,105.36148,23.27892,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00581,Núi Rồng,105.3163,23.3607,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00582,Hoàng Hôn,104.74519,8.60568,250000,60,00:00,23:59,dining,restaurant,Tỉnh Cà Mau,active
+DN00583,Ngọc Diễm,106.57056,8.66006,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00584,WELLMART Restaurant,109.21057,12.19791,250000,60,07:30,22:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00585,Безлемитный буфет,103.9704,10.21779,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00590,Quán ốc sông lam,105.73599,21.05244,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00591,Nhà Hàng A Béo Lẩu Nướng Buffet 99k,105.736,21.05269,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00593,Tiệm bánh An's Cake,105.14772,9.18517,250000,60,08:00,20:00,dining,restaurant,Tỉnh Cà Mau,active
+DN00594,DÊ NÚI LINH LAN,106.16232,20.43491,250000,60,10:00,22:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00595,Căn tin,108.15823,16.04903,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00597,Nhà bè Tình Yêu,103.92911,10.36984,250000,60,00:00,23:59,dining,restaurant,Tỉnh An Giang,active
+DN00599,Chợ bắc hà,104.2932,22.53558,250000,60,07:30,21:30,dining,restaurant,Tỉnh Lào Cai,active
+DN00600,Nhà Hàng Ru Nam D'or,106.69897,10.77924,250000,60,07:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00601,Nhà Hàng Biển Dương 6,106.68455,10.77601,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00602,Nhà Hàng Ái Huê,106.65982,10.75201,250000,60,17:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00603,Nhà Hàng Hải Sản Phi Phố Biển,106.67184,10.77518,250000,60,09:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00604,Quán Ốc Khánh,106.70385,10.78783,250000,60,11:30,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00605,K-Pub Trần Phú,105.78292,20.97655,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00607,German House,108.44615,11.97691,250000,60,14:00,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00613,Cá lóc,106.25799,17.5936,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN00616,Pho Bo Hanoi,107.67052,16.4144,120000,60,10:00,21:00,dining,fast_food,Thành phố Huế,active
+DN00620,Zenith,105.82508,21.06982,250000,60,08:00,20:00,dining,restaurant,Thành phố Hà Nội,active
+DN00621,Nhà hàng Gia Nguyễn,105.78322,21.00947,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00624,Tokachiya Ramen,105.80698,21.02912,250000,60,11:00,22:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00625,Itaewon Dakgalbi,105.80667,21.02912,250000,60,10:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00626,Kungfu Noodle,107.98764,15.99752,250000,60,09:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00627,Vườn Bia 69,106.72358,20.83466,250000,60,08:00,22:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00628,Bai Dinh Bamboo Coffee & Restaurant,105.87015,20.26334,250000,60,07:00,23:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00629,Com nieu Ngon,109.31645,13.08792,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00631,Com Ga 47,104.02517,10.06106,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00632,Gió,106.70893,10.7882,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00633,Ban beo quan,109.29996,13.08287,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00634,bah beo quand con mai,109.29997,13.083,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00636,Lotteria,105.81286,21.03203,120000,60,08:00,21:30,dining,fast_food,Thành phố Hà Nội,active
+DN00638,Vi Lai,105.84559,21.02408,250000,60,10:30,14:00,dining,restaurant,Thành phố Hà Nội,active
+DN00642,Restaurant,107.42887,11.42306,250000,60,10:00,21:00,dining,restaurant,Thành phố Đồng Nai,active
+DN00643,Lotteria,106.84348,10.95779,120000,60,10:00,21:00,dining,fast_food,Thành phố Đồng Nai,active
+DN00644,Vuon Thuong,108.435,11.90035,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00645,Sushi BBQ Lau Atiso,108.43483,11.90049,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00646,Nhật Tân Glamping,105.82064,21.08698,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00647,Nhà Hàng Bảo Vy,105.81509,21.08807,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00650,Hương Quỳnh - Trâu Ngon 36 Món,105.40384,21.21493,250000,60,00:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00652,Thanh Nga,108.08329,16.22987,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00653,Quán Ăn Sân Vườn Trường Mai,108.31767,16.13614,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00657,Cac Hong,105.93661,20.23036,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00659,Viet’s Choice Coffee & Restaurant,105.86179,20.28402,120000,60,07:00,23:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00661,Nhà hàng du thuyền Cần Thơ,105.79,10.03531,250000,60,17:00,22:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00664,Hải sản Bình Châu,107.55461,10.58147,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00667,Nhà hàng Biển Đông 1,106.79462,20.68661,250000,60,00:00,23:59,dining,restaurant,Thành phố Hải Phòng,active
+DN00668,Nhà Hàng Phú Hương,106.79432,20.68791,250000,60,07:30,22:00,dining,restaurant,Thành phố Hải Phòng,active
+DN00671,Street food (Pho),109.18926,12.24604,120000,60,10:00,21:00,dining,fast_food,Tỉnh Khánh Hòa,active
+DN00673,El Fresco,107.98803,15.99739,120000,60,09:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00675,Le Table,107.98796,15.99687,250000,60,06:30,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00676,Lotteria,107.98738,15.99754,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00677,Vietnamese Restaurant,107.9869,15.99748,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00678,KOTO Van Mieu restaurant,105.83643,21.02837,250000,60,08:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN00683,Nhà hàng Trọng Thức 1,106.79603,20.68376,250000,60,00:00,23:59,dining,restaurant,Thành phố Hải Phòng,active
+DN00684,BẾP NHÀ BỘT,103.91094,21.32942,250000,60,09:00,21:00,dining,restaurant,Tỉnh Sơn La,active
+DN00685,宇奈とと,106.69578,10.77253,250000,60,11:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00686,Truong Son,107.5663,16.43117,250000,60,08:00,17:30,dining,restaurant,Thành phố Huế,active
+DN00688,Cháo dinh dưỡng Bé Bo,107.58682,16.45744,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00689,Nhà hàng Xuân Thắng,105.92009,20.25247,250000,60,06:00,22:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00691,Bamichao,105.85191,21.03764,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00692,Good morning house,106.72857,10.81679,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN00693,Nhà hàng,106.72895,10.81677,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00696,Bò khô Phương Dung,105.84785,21.03957,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00700,nhà hàng thịnh lùn,105.61793,21.02319,250000,60,00:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00702,Cháo lòng bánh hỏi Ngân Sơn,109.21027,13.32418,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00707,Tiệm Nướng Ú Nu,108.45145,11.97224,250000,60,10:00,23:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00708,Buffet Rau - Green Bean,108.45219,11.97241,250000,60,10:00,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00711,Nhà Hàng Gành Dầu Cảng,103.85132,10.37694,250000,60,09:00,23:00,dining,restaurant,Tỉnh An Giang,active
+DN00712,Quán Thống Đen - Chòi ẩm thực ngoài biển,103.85248,10.3773,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00713,Seashell,103.85182,10.33074,250000,60,06:00,10:30,dining,restaurant,Tỉnh An Giang,active
+DN00714,Nemo,103.85135,10.33156,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00715,Beach House Restaurant,103.84973,10.33644,250000,60,11:00,23:00,dining,restaurant,Tỉnh An Giang,active
+DN00718,Abracado,105.84583,21.02518,250000,60,10:00,16:00,dining,restaurant,Thành phố Hà Nội,active
+DN00719,Quán ăn cô phưởng,108.33119,15.87774,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00720,Bếp Khói - Sườn Cay Khổng Lồ Đà Lạt,108.4654,11.95117,250000,60,16:30,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00722,Bêp Cúa Bò Sông Quán,106.52917,11.06509,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00723,Quán bia Thuý Bình,105.02536,20.61107,250000,60,10:00,21:00,dining,restaurant,Tỉnh Phú Thọ,active
+DN00724,Xéo Quán,104.63897,20.84764,250000,60,06:00,22:00,dining,restaurant,Tỉnh Sơn La,active
+DN00726,Căng tin,106.06061,21.19117,250000,60,07:00,21:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00729,Nhà hàng Hoa Lư,105.83198,21.03511,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN00730,Bánh canh cá lóc bác Bốn,107.39189,10.66193,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00731,THỰC DƯỠNG ÁNH MINH,108.21818,16.09023,250000,60,06:30,20:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00732,ONE MORE CRAFT BEER,108.22175,16.07525,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00734,The Pizza Company,108.2226,16.06085,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00735,McDonald's,108.22229,16.06079,120000,60,10:00,21:00,dining,fast_food,Thành phố Đà Nẵng,active
+DN00742,Luong Thao,105.63927,21.90037,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00745,Phja Dén Quán,105.871,22.5662,250000,60,00:00,23:59,dining,restaurant,Tỉnh Cao Bằng,active
+DN00748,Panorama restaurant and hostel,105.41792,23.22699,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00749,Suki Food & Drink,106.623,17.47461,120000,60,10:00,21:00,dining,fast_food,Tỉnh Quảng Trị,active
+DN00750,King Roti,105.85058,21.03243,250000,60,07:00,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN00753,MAY STEAK BISTRO AND COFFE,106.33859,20.44339,250000,60,08:00,22:30,dining,restaurant,Tỉnh Hưng Yên,active
+DN00754,Nhà hàng Kỳ Co,109.29123,13.85174,250000,60,10:00,21:00,dining,restaurant,Tỉnh Gia Lai,active
+DN00755,Pho Ga 26,105.85054,21.03266,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN00756,Minh Quân Restaurant,105.90997,20.22825,250000,60,09:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00757,Quán nước,108.2312,12.4816,250000,60,10:00,21:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00758,Trang Nhi,105.84358,21.02923,250000,60,00:00,23:59,dining,restaurant,Thành phố Hà Nội,active
+DN00760,Phở Lý Quốc Sư,104.9195,21.71933,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00762,Tartine,106.69564,10.77266,250000,60,07:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00763,Bánh xèo bánh căn 448,108.96216,11.59076,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00764,Vietnamese Restaurant - Hue specialty Restaurant - FastFood 22 - Coffee&Smothies & Restaurant,107.58252,16.4676,250000,60,09:00,19:00,dining,restaurant,Thành phố Huế,active
+DN00765,Kebab Torki,108.93016,10.52576,120000,60,10:00,21:00,dining,fast_food,Tỉnh Lâm Đồng,active
+DN00766,Thiện Quang 2,106.70541,10.78397,250000,60,10:00,14:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00767,Hikari,106.70568,10.78426,250000,60,08:30,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00768,Bánh Canh Cua Châu Lan,106.65112,10.74892,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00769,Madame Hà - Vegan & Vegetarian Restaurant,106.60631,8.68705,250000,60,08:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00770,TYNA FOOD & COFFEE,106.62623,8.72707,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00772,Bún Đỏ Thu,108.04603,12.67785,250000,60,06:00,23:30,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00775,Om,106.6909,10.78908,250000,60,10:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00776,Bún Khô,108.01088,14.34547,120000,60,10:00,21:00,dining,fast_food,Tỉnh Quảng Ngãi,active
+DN00777,Chuối Chiên Chảnh Kim Thanh,108.01506,14.34689,120000,60,10:00,21:00,dining,fast_food,Tỉnh Quảng Ngãi,active
+DN00778,Com Le Na - Chuyên Ẩm thực Ê - ĐÊ,108.04776,12.69613,250000,60,10:00,22:00,dining,restaurant,Tỉnh Đắk Lắk,active
+DN00780,Quán Ăn Minh Ký,105.96926,9.5959,250000,60,10:00,21:00,dining,restaurant,Thành phố Cần Thơ,active
+DN00781,Tam Vegan,107.55232,16.45409,250000,60,08:57,12:57,dining,restaurant,Thành phố Huế,active
+DN00783,Ram thit nuong duoi cong,108.80924,15.12117,250000,60,11:00,20:30,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00785,Chay Thiên Phước Vegetarian,109.19667,12.26713,250000,60,06:30,20:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00787,"Vegetarian Pho, Bun, Chao",109.19662,12.21217,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00788,Bếp Linh,107.58599,16.4772,250000,60,06:30,11:30,dining,restaurant,Thành phố Huế,active
+DN00791,Loan Bánh Canh Cá Lóc,107.58091,16.456,250000,60,14:30,22:00,dining,restaurant,Thành phố Huế,active
+DN00796,Hoàng Liêm,105.61853,22.40163,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00797,Bà Cúc bánh cuốn,105.65487,22.43849,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00800,Bún Phở Khánh Vy,106.76099,21.84558,250000,60,05:30,13:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN00801,Dương Hải,106.75673,21.85949,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN00802,Ẩm Thực Chay Tuệ,106.69833,10.79201,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN00805,Kim Thành Quán,108.09954,10.92715,250000,60,08:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00806,Quan Chay,108.3086,15.86926,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00809,Nhà hàng sinh thái MeKong,106.37364,10.33027,250000,60,08:00,21:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00810,Chao,105.97979,20.2571,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00811,Thuy Anh,108.2967,10.94469,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00812,Non Nuoc,108.26739,16.00757,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00814,Nam trang food,104.91603,21.72156,250000,60,08:00,21:00,dining,restaurant,Tỉnh Lào Cai,active
+DN00815,蕎麦処　美桜,106.70876,10.78915,250000,60,17:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00816,Curry House,105.93963,20.23177,250000,60,10:00,21:30,dining,restaurant,Tỉnh Ninh Bình,active
+DN00819,Ẩm thực KiM DƯƠNG - Vịt nấu chao - Cà phê câu cá,106.4044,10.24147,250000,60,09:00,21:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN00820,Phở Bò A Lủ,105.07164,10.67243,250000,60,17:00,23:59,dining,restaurant,Tỉnh An Giang,active
+DN00821,Bún Đậu Mắm Tôm Tiến Đạt,106.12806,21.15967,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,cần kiểm
+DN00825,Nhà Hàng Chay Bà Xã,106.67188,10.77658,250000,60,09:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00830,Nhà Hàng Chay Sân Mây,106.67234,10.77195,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00831,Santorini Coffee & Veggies,106.70895,10.7886,250000,60,08:00,21:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00832,Le’Garden,108.2446,16.07447,250000,60,11:00,20:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00833,Phuoc My,108.2449,16.07596,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00835,Quán Bánh Xèo Chay Miền Tây,106.64843,10.78412,250000,60,08:00,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00836,Chay 365,106.73598,10.75044,250000,60,07:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00837,Ẩm thực làng gốm,106.25769,21.14942,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00838,Quán Hà Lý,106.25309,21.15471,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00842,Quán Chay Đồng Hạnh,108.33486,15.88493,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00843,KFC,109.17734,12.25195,120000,60,10:00,21:00,dining,fast_food,Tỉnh Khánh Hòa,active
+DN00845,Nhà Hàng Khách Sạn Mỹ Khê,108.89441,15.19081,250000,60,00:00,23:59,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00846,Flamme Buffalo,106.84343,10.9584,250000,60,10:00,21:00,dining,restaurant,Thành phố Đồng Nai,active
+DN00847,Nhà hàng Buffet Sen Á Đông,107.06275,20.96036,250000,60,17:00,22:00,dining,restaurant,Thành phố Quảng Ninh,active
+DN00849,Bia Tâm Hưng 2,107.06753,20.95602,250000,60,00:00,23:59,dining,restaurant,Thành phố Quảng Ninh,active
+DN00850,Bánh Mì Chay Khôi,106.67484,10.78157,250000,60,06:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00851,Cá hồi cô ba Đà Lạt,108.42832,11.95114,120000,60,10:00,21:00,dining,fast_food,Tỉnh Lâm Đồng,active
+DN00863,Furin,108.43151,11.94862,250000,60,11:00,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00864,Bánh Cuốn Tây Hồ 127,106.69699,10.79075,250000,60,05:30,21:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00866,O Quy Ho,103.76499,22.35247,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lai Châu,active
+DN00867,Buffet Dookki,106.75773,21.84796,250000,60,10:30,22:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN00868,21 Grams Chay,106.70426,10.7741,250000,60,10:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00869,Bia Hơi Hà Nội - ANN Restaurant,104.00685,10.03618,250000,60,06:30,23:30,dining,restaurant,Tỉnh An Giang,active
+DN00871,Bánh Cuốn Sáng,106.70212,22.85452,250000,60,05:00,08:30,dining,restaurant,Tỉnh Cao Bằng,active
+DN00873,Quán chay Thôi Kệ,106.79675,10.8462,250000,60,06:00,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00874,Cơm chay Thiện Tâm,106.79838,10.84217,250000,60,06:30,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00879,Nhà Hàng Chay Vĩnh Nghiêm,106.68263,10.79042,250000,60,07:00,14:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00880,Quán chay Thôi Kệ,106.67259,10.77146,250000,60,07:00,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00881,Bếp Chay Ở Đong,107.92564,11.87464,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00888,Thirty3,108.32966,15.87729,250000,60,07:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00889,Goody Fruits,107.58098,16.46021,120000,60,10:00,21:00,dining,fast_food,Thành phố Huế,active
+DN00893,Thực Đơn Chay 380,106.68365,10.79105,250000,60,08:30,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00894,Bếp Chay Phạm Hồng Phước,106.68538,10.77539,250000,60,07:00,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00895,Poison Cafe,108.3257,15.87694,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,cần kiểm
+DN00896,Nhà hàng Riêu Việt,106.69646,21.95554,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN00898,Cave Restaurant,106.70184,22.85323,250000,60,10:00,21:00,dining,restaurant,Tỉnh Cao Bằng,active
+DN00899,Com Tam Suon,105.841,21.04098,250000,60,10:30,14:00,dining,restaurant,Thành phố Hà Nội,active
+DN00900,Tiệm bò cây Mít,106.20002,21.28074,250000,60,07:30,22:30,dining,restaurant,Thành phố Bắc Ninh,cần kiểm
+DN00901,An Yên Chay,106.64981,10.77706,250000,60,07:00,14:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00902,Hong Minh Quan,105.8712,20.27504,250000,60,06:00,19:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00904,D'AMI,105.98105,20.95601,250000,60,00:00,23:59,dining,restaurant,Tỉnh Hưng Yên,active
+DN00907,Mona Lisa Restaurant,105.93903,20.23134,250000,60,10:30,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00908,Leng Keng,107.6022,16.47446,250000,60,10:00,23:59,dining,restaurant,Thành phố Huế,active
+DN00909,Sunrise Con Dao,106.59839,8.66706,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00910,Nakichi,103.98292,10.11542,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00911,The Crab Shack Central,106.69864,10.76649,250000,60,11:00,21:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00913,Bar 200,106.60313,8.67967,250000,60,07:30,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00917,Jules Ferry,107.58993,16.46666,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00920,Com Tam,107.08727,10.33198,120000,60,10:00,21:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN00923,Bếp Cậu Ba,108.43027,11.93505,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00924,Bếp Nhà Chin,106.06231,21.17816,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00926,Nhà Hàng Phong Thủy,105.89163,21.05587,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,cần kiểm
+DN00927,Bún chả Việt Khiêm,105.86466,21.04359,250000,60,11:00,14:00,dining,restaurant,Thành phố Hà Nội,active
+DN00928,Café Moon,107.58331,16.41698,250000,60,07:00,21:00,dining,restaurant,Thành phố Huế,active
+DN00930,Mom's Kitchen Restaurant,105.91448,20.26248,250000,60,11:30,22:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00935,H’mong Restaurant,105.22292,22.93073,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN00941,Anh Tuyet,108.26521,16.00301,250000,60,07:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00943,Quan An Thao Nguyen,107.43698,11.42311,250000,60,10:00,21:00,dining,restaurant,Thành phố Đồng Nai,active
+DN00944,BBQ,107.43372,11.42488,250000,60,10:00,21:00,dining,restaurant,Thành phố Đồng Nai,active
+DN00945,Four Seasons,107.99,15.99543,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00946,Nhà hàng Thùy Linh,106.06129,21.17741,250000,60,10:00,21:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00947,Mì Cay SanU An Nhơn,109.11944,13.88453,250000,60,08:30,22:00,dining,restaurant,Tỉnh Gia Lai,active
+DN00950,Hoian Cusine,108.32937,15.87723,250000,60,09:00,21:30,dining,restaurant,Thành phố Đà Nẵng,active
+DN00952,Goki BBQ,105.4083,19.91162,250000,60,09:00,22:00,dining,restaurant,Tỉnh Thanh Hóa,active
+DN00953,COCONUT BAR,104.01283,9.96261,120000,60,10:00,21:00,dining,fast_food,Tỉnh An Giang,active
+DN00955,Coco Beach House,104.03169,10.03889,250000,60,11:00,22:00,dining,restaurant,Tỉnh An Giang,active
+DN00957,Bun Bao Hue,105.97617,20.26383,120000,60,10:00,21:00,dining,fast_food,Tỉnh Ninh Bình,active
+DN00958,Restaurant with vegetarian options,105.64632,21.91239,250000,60,10:00,21:00,dining,restaurant,Tỉnh Thái Nguyên,active
+DN00959,Vôï Restaurant,105.90974,20.22949,250000,60,00:00,23:59,dining,restaurant,Tỉnh Ninh Bình,active
+DN00961,Vento Restaurant,103.9384,10.2606,250000,60,11:00,22:00,dining,restaurant,Tỉnh An Giang,active
+DN00963,Bún riêu Mỹ Linh,106.07281,21.18406,250000,60,06:30,19:00,dining,restaurant,Thành phố Bắc Ninh,active
+DN00965,Dookki Bắc Ninh 2 [두끼 박닌 2호점],106.06526,21.1941,250000,60,10:30,22:30,dining,restaurant,Thành phố Bắc Ninh,active
+DN00968,Cơm Chay Tâm Phúc,106.67324,10.78212,250000,60,07:00,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00969,Quán Bún chả Hà Nội Thanh Nga,108.24408,16.02796,250000,60,06:30,14:30,dining,restaurant,Thành phố Đà Nẵng,active
+DN00971,Anrizon Steakhouse Nha Trang,109.20243,12.27353,250000,60,06:00,22:30,dining,restaurant,Tỉnh Khánh Hòa,active
+DN00974,Al dente,108.45949,11.94319,250000,60,18:00,22:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00975,Nhậu Nhậu Nhậu,108.45379,11.94075,250000,60,15:00,02:30,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00976,Vivu Nướng,107.0916,10.3494,250000,60,15:00,22:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00978,Com,109.06277,14.65583,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN00979,mango,104.01658,9.95437,250000,60,11:00,14:30,dining,restaurant,Tỉnh An Giang,active
+DN00981,Nhà hàng An Lạc,105.7938,20.5528,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN00985,Nhà hàng Như Ngọc,108.43824,11.9378,250000,60,10:30,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN00987,Hammock,108.50697,15.95718,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN00989,Bánh canh Quảng Trị,106.66437,10.798,250000,60,07:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN00996,Sailing Club Phu Quoc,103.98192,10.11495,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN00997,Mom's Vegan Kitchen by Chickpea Eatery,108.24874,16.08935,250000,60,08:30,18:30,dining,restaurant,Thành phố Đà Nẵng,active
+DN01000,PHỞ HOUSE,108.22972,16.0348,250000,60,10:00,22:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN01002,BALI coffee,107.573,16.46979,250000,60,07:00,02:00,dining,restaurant,Thành phố Huế,active
+DN01003,Quán cơm Linh Đà Lạt,108.46144,11.94188,250000,60,10:30,15:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN01006,Tiệm Chay Nhà Mình,105.8431,21.02285,250000,60,08:00,17:00,dining,restaurant,Thành phố Hà Nội,active
+DN01007,Jollibee,106.20845,21.26664,120000,60,10:00,21:00,dining,fast_food,Thành phố Bắc Ninh,active
+DN01008,Lan Xinh Bun Cha,106.75644,21.84608,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN01009,Com tam nha gao,106.75474,21.85515,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN01013,Sailing Sapa,103.9005,22.30203,250000,60,08:00,20:00,dining,restaurant,Tỉnh Lào Cai,active
+DN01014,Napolis pizza,105.91632,20.21866,250000,60,11:00,22:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01015,Tam Coc Lion Kings,105.91036,20.22595,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01019,Chay Thiên Thành,106.64861,10.78404,250000,60,06:00,19:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01020,Nhà Hàng Cường Dê,105.83872,21.59498,250000,60,08:30,23:59,dining,restaurant,Tỉnh Thái Nguyên,active
+DN01024,Restaurant_Chimtodan Stories 2,105.88231,20.89456,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN01025,Tuyen beo,107.05894,20.73295,250000,60,00:00,23:59,dining,restaurant,Thành phố Hải Phòng,active
+DN01026,trường phát,107.05926,20.73378,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,active
+DN01028,Nhà hàng Ocean Palace,106.7045,10.78735,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN01029,Căng-tin ở Bống,105.59763,20.34828,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01033,Eden,108.21665,16.04844,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN01034,Nhà Hàng Restaurant,107.74204,11.64001,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN01035,Quán 3 Con Khỉ,107.74178,11.64089,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lâm Đồng,active
+DN01036,OMG,107.08414,10.33015,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,cần kiểm
+DN01037,Noodles & Rice,106.52931,11.06237,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01041,Phu Quoc Seafood,103.97953,10.12861,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN01042,Elisa Floating Restaurant,106.70772,10.76806,250000,60,10:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01044,Van Chai Seafood Restaurant,107.09351,10.34758,250000,60,09:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01045,Nhà hàng Tây Trường Sơn,107.4906,15.88677,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN01049,Hồ Cô Tiên Palace,107.09657,20.9527,250000,60,00:00,23:59,dining,restaurant,Thành phố Quảng Ninh,active
+DN01051,Nhà Hàng Việt Phố,106.68807,10.78353,250000,60,06:30,23:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01052,Palace Long Hai Resort,107.23227,10.38972,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01056,Bánh hỏi An Nhứt,107.24663,10.48648,250000,60,08:00,20:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01058,The Secret Restaurant,106.61275,8.68514,250000,60,11:00,22:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01060,Highlands Bưu Điện Thành Phố,106.69948,10.78009,250000,60,06:00,23:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01061,Yummy Food,106.63463,10.76825,120000,60,08:00,22:00,dining,fast_food,Thành phố Hồ Chí Minh,active
+DN01062,Hoa Cương,105.36324,23.27827,250000,60,10:00,21:00,dining,restaurant,Tỉnh Tuyên Quang,active
+DN01063,Nhà hàng Hoàng Khuyên,109.09554,15.38076,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN01064,LETO,109.21094,12.19614,250000,60,10:00,21:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN01065,La Sea Esta,109.21157,12.19587,250000,60,07:00,23:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN01066,Cửa hàng vịt quay,105.77146,21.08638,120000,60,10:00,21:00,dining,fast_food,Thành phố Hà Nội,active
+DN01067,Nhà hàng nổi Phố Biển,106.62601,17.46815,250000,60,07:00,22:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN01069,Bay Buffet,105.83817,21.05025,250000,60,10:00,21:00,dining,restaurant,Thành phố Hà Nội,active
+DN01070,Nhà hàng Cảnh Hồ,105.83034,20.99993,250000,60,09:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01073,Lẩu dê Vườn Xoài 15,106.84659,10.96466,250000,60,08:00,22:00,dining,restaurant,Thành phố Đồng Nai,active
+DN01075,Nhà hàng Du Long,106.79131,10.96212,250000,60,07:30,17:30,dining,restaurant,Thành phố Đồng Nai,active
+DN01078,Wind Chimes restaurant,105.86673,20.27459,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01079,Khu Ẩm Thực TTC,106.39951,10.23592,250000,60,06:30,21:00,dining,restaurant,Tỉnh Vĩnh Long,active
+DN01080,Rừng Sác,106.88932,10.40469,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01081,Hava Restaurant,106.25306,17.57481,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN01082,Mooc Spring Restaurant,106.23582,17.55578,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Trị,active
+DN01083,Indochine Palace,108.00177,14.34552,250000,60,10:00,21:00,dining,restaurant,Tỉnh Quảng Ngãi,active
+DN01085,Độc Quán,106.80864,10.95622,250000,60,10:00,21:00,dining,restaurant,Thành phố Đồng Nai,active
+DN01086,Lê Art,105.83731,21.03056,250000,60,07:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01087,km 17 checkpoint,107.85328,16.19405,250000,60,10:00,21:00,dining,restaurant,Thành phố Huế,active
+DN01089,Sunshine,104.0182,9.95549,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN01091,Lotteria,103.97127,10.2171,120000,60,10:00,21:00,dining,fast_food,Tỉnh An Giang,active
+DN01096,Quán ăn sáng Đam Mê,106.14107,21.16588,250000,60,00:00,23:59,dining,restaurant,Thành phố Bắc Ninh,active
+DN01097,McDonald's,105.75337,21.00633,120000,60,10:00,21:30,dining,fast_food,Thành phố Hà Nội,active
+DN01098,Nét Huế,105.75375,21.0063,250000,60,10:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01099,Guigui BBQ,105.75385,21.00624,250000,60,09:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01100,La Maison 1888,108.30602,16.1221,250000,60,18:30,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN01103,Bánh Xèo Đại Đức,104.01826,10.17549,250000,60,06:30,20:00,dining,restaurant,Tỉnh An Giang,active
+DN01104,Nhà hàng Tâm An,105.79373,20.55431,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01105,Nhà hàng Ẩm thực ven sông,106.63329,20.82394,250000,60,10:00,21:00,dining,restaurant,Thành phố Hải Phòng,active
+DN01106,Bò Bít Tết Only,106.83358,10.95838,120000,60,06:00,21:30,dining,fast_food,Thành phố Đồng Nai,active
+DN01110,Quán Ăn Bình Dân Lê Trang,105.72555,9.98524,250000,60,10:00,21:00,dining,restaurant,Thành phố Cần Thơ,active
+DN01111,Bình Minh Quán - Cơm Văn Phòng,105.85679,21.09675,250000,60,07:00,19:00,dining,restaurant,Thành phố Hà Nội,active
+DN01112,M. Nhi Family,105.91907,20.2255,250000,60,10:00,21:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01114,Binh Minh Restaurant,108.42979,15.77828,250000,60,10:00,21:00,dining,restaurant,Thành phố Đà Nẵng,active
+DN01115,Tam Cốc Pet Coffee,105.91658,20.22499,250000,60,08:00,18:00,dining,restaurant,Tỉnh Ninh Bình,active
+DN01116,Bia hơi Hải Xồm,105.82845,20.99863,250000,60,09:30,23:00,dining,restaurant,Thành phố Hà Nội,active
+DN01117,Lai Ký Mì Gia,106.65413,10.75297,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01121,Đông Nguyên,106.65834,10.75282,250000,60,09:00,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01122,Cơm gà Đông Nguyên,106.65856,10.75288,250000,60,09:00,20:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01123,Opa,103.85543,10.33775,250000,60,10:00,21:00,dining,restaurant,Tỉnh An Giang,active
+DN01124,Shrimp Garden Buffet,109.19862,12.22959,250000,60,17:00,22:00,dining,restaurant,Tỉnh Khánh Hòa,active
+DN01125,NHÀ HÀNG KHÁCH SẠN TRUNG XUÂN,106.75592,21.85288,250000,60,10:00,21:00,dining,restaurant,Tỉnh Lạng Sơn,active
+DN01126,Diamond Center - Hoàng Lộc 3,108.04745,12.67887,250000,60,07:30,22:30,dining,restaurant,Tỉnh Đắk Lắk,active
+DN01127,Trung Tâm Hội Nghị - Tiệc Cưới Đệ Nhất,109.17197,13.82518,250000,60,10:00,21:00,dining,restaurant,Tỉnh Gia Lai,active
+DN01128,Cơm Chay Thôi Kệ,106.63401,10.7594,250000,60,10:00,21:00,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01129,Há cảo Bàn Cờ,106.66045,10.75446,250000,60,16:00,21:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01130,Hủ tiếu Nam Vang,106.66033,10.75444,250000,60,07:00,22:30,dining,restaurant,Thành phố Hồ Chí Minh,active
+DN01132,Hatoyama,105.83804,21.03413,250000,60,17:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01133,Thế Giới Hải Sản,105.83796,21.03422,250000,60,08:00,22:00,dining,restaurant,Thành phố Hà Nội,active
+DN01134,Nhà Hàng Cường Dê,105.83869,21.59447,250000,60,08:30,23:59,dining,restaurant,Tỉnh Thái Nguyên,active
+HT00001,Vinpearl Bắc Ninh,106.07414,21.17741,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00002,Khách sạn Mường Thanh Luxury Bắc Ninh,106.06602,21.18288,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00003,GLORY HOTEL,106.07152,21.17639,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00004,Mandala Hotel & Spa Bac Ninh,106.07671,21.18872,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00005,Phoenix International Hotel,106.07529,21.19097,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00006,KHÁCH SẠN NASA BẮC NINH,106.06055,21.17347,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00007,Glory 3 Hotel,106.06017,21.17316,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00008,Luxury Hotel - 欢悦酒店,106.0594,21.17288,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00009,APA HOTEL BAC NINH-喜悦酒店,106.05928,21.17309,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00010,Khách sạn Queen Hotel,106.05915,21.17325,1530000,0,00:00,23:59,hotel,hotel,Thành phố Bắc Ninh,active
+HT00011,Mường Thanh Hotel,105.79028,10.04258,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00012,Khách sạn IRIS,105.77621,10.0267,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00013,Ninh Kiều Riverside Hotel,105.78958,10.0366,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00014,Tru by Hilton Can Tho Cai Khe,105.78343,10.04789,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00015,Tru by Hilton Hau Giang City Centre,105.46883,9.78125,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00016,West Hotel,105.78693,10.02873,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00017,Thiên Lý Hotel,105.7838,10.04855,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00018,Kiều Khanh,105.79441,10.00638,250000,0,00:00,23:59,hotel,guest_house,Thành phố Cần Thơ,active
+HT00019,Quách Xuyên,105.77943,10.03251,150000,0,00:00,23:59,hotel,hostel,Thành phố Cần Thơ,active
+HT00020,Hotel & Massage To Chau,105.7494,9.99509,1530000,0,00:00,23:59,hotel,hotel,Thành phố Cần Thơ,active
+HT00021,Khách sạn Indochine Palace,107.59794,16.46142,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00022,La Résidence,107.58015,16.45909,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00023,Silk Path Grand Hue Hotel,107.57992,16.45769,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00024,Imperial,107.59176,16.46601,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00025,Camellia,107.59497,16.46524,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00026,Hong Thien Ruby Hotel,107.59636,16.46943,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00027,Thai Binh 2,107.59079,16.46562,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00028,Ibiza Guest House,107.59671,16.46879,250000,0,00:00,23:59,hotel,guest_house,Thành phố Huế,active
+HT00029,Tre Xanh **,107.59431,16.46386,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00030,Than Thien - Friendly Hotel,107.59539,16.47203,1530000,0,00:00,23:59,hotel,hotel,Thành phố Huế,active
+HT00031,InterContinental Hanoi Westlake,105.83159,21.05847,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00032,Hilton Hanoi Opera,105.85766,21.02329,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00033,InterContinental Hanoi Landmark72,105.78369,21.01699,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00034,Khách sạn Hà Nội Daewoo,105.81154,21.03111,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00035,Khách sạn Grand Plaza Hanoi,105.79687,21.00742,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00036,Pullman Hanoi,105.82881,21.02985,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00037,Somerset Grand Hanoi,105.84637,21.02583,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00038,Dolce by Wyndham Hanoi Golden Lake,105.82105,21.02958,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00039,Pan Pacific Hanoi,105.84013,21.04961,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00040,Hotel du Parc Hanoi,105.84206,21.01797,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hà Nội,active
+HT00041,Monte Carlo Hai Phong Hotel,106.71216,20.84549,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00042,Tray Hotel,106.68984,20.84931,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00043,Huu Nghi Hotel,106.6843,20.86178,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00044,Khách sạn Camela,106.64352,20.87603,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00045,Camela Hotel& Resort,106.6375,20.87758,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00046,Khách sạn Hải Phòng,106.70272,20.83174,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00047,Khách sạn Việt Trung,106.71552,20.84676,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00048,Duyen Hai Hotel,106.68082,20.86328,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00049,Khách sạn Kim An,106.62415,20.81394,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00050,Ngoc Hoa Hotel,107.04887,20.72523,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hải Phòng,active
+HT00051,Majestic Hotel,106.70607,10.77293,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00052,Khách sạn Rex Sài Gòn,106.70107,10.77558,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00053,Khách sạn Park Hyatt Sài Gòn,106.70342,10.77753,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00054,Khách sạn Nikko Saigon,106.68296,10.76427,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00055,LEHA Saigon Hotel,106.66381,10.80601,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00056,Khách Sạn Eastin Grand Sài Gòn,106.67308,10.79628,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00057,Khách sạn Caravelle Saigon,106.70361,10.77615,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00058,Sales Gallery Charm Resort Hồ Tràm,107.40842,10.46902,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00059,The Wind Boutique Hotel,107.08115,10.33621,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00060,Hotel L'Odeon,106.70774,10.73086,1530000,0,00:00,23:59,hotel,hotel,Thành phố Hồ Chí Minh,active
+HT00061,Wyndham Garden Sonasea Vân Đồn,107.48218,21.10429,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00062,Khách sạn Mường Thanh Luxury Hạ Long Centre,107.04772,20.95583,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00063,Khách sạn Thăng Long,106.78766,21.03435,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00064,Legacy Yen Tu - MGallery,106.72454,21.13742,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00065,Khách sạn Hà Gia,107.12258,20.93974,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00066,Hùng vùòng,107.08033,20.95255,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00067,Khách sạn Mường Thanh Luxury Quảng Ninh,107.04918,20.95638,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00068,Central Luxury Hotel,106.99657,20.95942,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00069,Hạ long Khách sạn Vẻ đẹp tiềm ẩn,106.99412,20.93583,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00070,Gray Line Cruise,106.9819,20.92338,1530000,0,00:00,23:59,hotel,hotel,Thành phố Quảng Ninh,active
+HT00071,Furama Villas,108.25237,16.03626,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00072,Furama Resort,108.25134,16.03975,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00073,Four Seasons Resort,108.31738,15.92957,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00074,Crowne Plaza Danang City Centre by IHG,108.22184,16.07484,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00075,"NHAAN Resort & Spa Hoi An, Tapestry Collection by Hilton",108.36885,15.88642,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00076,Palm Garden Resort,108.35921,15.90078,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00077,SOCO Hotel,108.24461,16.05602,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00078,RMH Le Belhamy Beach Resort,108.32424,15.92355,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00079,Belle Maison Parosand Hotel,108.24486,16.06747,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00080,Yzistel Hoi An,108.32343,15.88001,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đà Nẵng,active
+HT00081,Khách sạn The Mira Central Park,106.83355,10.9597,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00082,Green Hope Lodge,107.43422,11.42681,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00083,Khu Nhà Nghỉ Dưỡng Hi Vọng Xanh,107.43456,11.42663,250000,0,00:00,23:59,hotel,guest_house,Thành phố Đồng Nai,active
+HT00084,Goody,107.27871,11.15941,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00085,Hotel Thai Duong,106.89316,11.52539,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00086,Thanh Sang,106.90229,11.53595,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00087,KHÁCH SẠN D & T,107.13913,10.94215,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00088,Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai,106.83478,10.96491,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00089,Khách sạn Aurora,106.84484,10.9574,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00090,Khách sạn Đồng Nai,106.83149,10.95813,1530000,0,00:00,23:59,hotel,hotel,Thành phố Đồng Nai,active
+HT00091,"La Festa Phu Quoc, Curio Collection by Hilton",104.00737,10.02949,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00092,Novotel Phu Quoc Resort,103.98048,10.12878,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00093,Mercury Phu Quoc Resort & Villas,103.9718,10.16132,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00094,Phoung Binh House,103.9639,10.19499,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00095,Arcadia Resort,103.96417,10.19556,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00096,Quynh Mai Resort,103.98461,10.18155,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00097,Lan Anh Garden Resort,103.96858,10.18944,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00098,Trung Huynh Bungalow,103.96852,10.20018,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00099,The Shells Resort & Spa,103.94939,10.24465,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00100,Khách sạn Alanis Phú Quốc,103.96255,10.22231,1530000,0,00:00,23:59,hotel,hotel,Tỉnh An Giang,active
+HT00101,Duc Trung Hotel,106.25808,22.66245,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00102,PrimRosé Homestay,106.25965,22.6635,1530000,0,06:00,23:00,hotel,hotel,Tỉnh Cao Bằng,active
+HT00103,KHUOI KY homestay,106.70123,22.85403,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00104,Saigon Ban Gioc Resort,106.72671,22.84998,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00105,Khách sạn Bằng Giang,106.26147,22.66562,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00106,Khách sạn Thành Loan,106.27127,22.65031,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00107,Khách Sạn DUY HƯƠNG,106.44316,22.6933,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00108,Tuyet Niem,106.43954,22.68702,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00109,Khuoi Ky communal house (not a homestay anymore),106.70124,22.85463,150000,0,00:00,23:59,hotel,hostel,Tỉnh Cao Bằng,active
+HT00110,nha nghi Tính tức,105.89341,22.64819,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cao Bằng,active
+HT00111,Dong Anh hotel,105.15569,9.17878,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00112,Anh Nguyet hotel,105.15822,9.17445,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00113,Khách Sạn Quốc Tế,105.15769,9.17438,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00114,Nguyễn Văn Nhuần,104.73591,8.61812,400000,0,00:00,23:59,hotel,motel,Tỉnh Cà Mau,active
+HT00115,Khách sạn Mường Thanh Luxury Cà Mau,105.14122,9.18938,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00116,Khách sạn Mường Thanh Luxury Cà Mau,105.14126,9.18942,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00117,Phu Cuong Hotel - Ca Mau,105.14753,9.1826,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00118,Nhà Nghĩ Hoàng Cung,105.13444,9.14448,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00119,Khách sạn Song Ngọc,105.14964,9.17417,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00120,Long Ty Hotel,105.16094,9.18337,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Cà Mau,active
+HT00121,ST Apartment - FLC SeaTower,109.21502,13.75568,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00122,Hoang Anh Gia Lai,108.01467,13.97241,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00123,TMS Quy Nhơn - Home ở đây!,109.23288,13.77017,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00124,Hata Hotel,109.21864,13.7638,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00125,Fleur De Lys Hotel Quy Nhon,109.23621,13.77113,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00126,Thanh Linh 1,109.22335,13.76435,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00127,Mento Hotel,109.22325,13.76401,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00128,L’Amor Boutique Hotel,109.21274,13.75521,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00129,FLC City Hotel,109.21665,13.75434,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00130,Aurora Villas,109.22136,13.71161,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Gia Lai,active
+HT00131,Kieu Anh,105.70544,18.17291,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00132,Hotel Duc Tai 2,105.68054,18.18415,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00133,Đại Bàng 3,105.90437,18.32834,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00134,Hong Chau Nha Nhgi,105.89752,18.33662,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00135,Khu chung cư Vincom,105.89518,18.33701,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00136,Vinpearl Ha Tinh,105.89518,18.33715,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00137,Bình Minh,105.89513,18.3384,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00138,Khách sạn Thành Sen,105.903,18.34006,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00139,KHách Sạn Tân Giang,105.903,18.34009,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00140,Hotel Thảo Quang,105.88852,18.3415,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hà Tĩnh,active
+HT00141,khách sạn White Palace,106.32743,20.44497,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00142,khách sạn Làng Việt,106.54455,20.39431,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00143,Hoa long,106.29345,20.53734,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00144,KHACH SAN HOÀNG GIA(correct location),106.32984,20.44674,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00145,White Palace,106.32898,20.4454,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00146,Golden Thai Binh Hotel,106.32723,20.44234,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00147,Khách sạn Petro Thái Bình,106.33664,20.44556,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00148,Khách sạn Melia Grand Hotel,106.0053,20.9545,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00149,Khách sạn Đức Nam,106.34365,20.42951,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00150,Tiny Cozy House,105.97309,20.9535,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Hưng Yên,active
+HT00151,Sheraton Nha Trang Hotel & Spa,109.19588,12.24626,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00152,Wyndham Garden,109.21274,12.03045,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00153,Lucky sun,109.19995,12.22588,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00154,Yasaka Saigon Nhatrang,109.19579,12.2487,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00155,Sunny Hotel,109.19872,12.22743,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00156,The Summer,109.19388,12.23649,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00157,Happy Light,109.19576,12.23844,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00158,Barcelona,109.19389,12.23642,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00159,Venue,109.19618,12.23748,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00160,Prime,109.19618,12.23759,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Khánh Hòa,active
+HT00161,Nhà nghỉ Lan Hương,103.48041,22.38177,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00162,Khách sạn Dung Phú,102.80336,22.38517,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00163,Nhà khách Hoa Ban,103.62491,22.32387,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00164,Putaleng Hotel,103.62291,22.32185,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00165,Ha Nhi,103.48462,22.38916,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00166,Nhà khách Hương Phong,103.47403,22.39307,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00167,Phuong Thanh hotel,103.45842,22.39931,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00168,Nam My,103.44452,22.39783,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00169,Lan Anh Hotel2,103.29653,22.54436,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00170,Phúc Thọ,103.25002,22.35991,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lai Châu,active
+HT00171,Thien Hai Hotel,103.97841,22.49158,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00172,Elegance,103.84086,22.33683,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00173,Khách sạn A27,104.27534,22.68879,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00174,Khách sạn Mường Khương,104.13419,22.76042,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00175,Bảo Son Hotel,103.96942,22.49397,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00176,Topas Ecolodge,103.96699,22.27638,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00177,Lagom Home - Bamboo Forest,103.91758,22.29779,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00178,Tru by Hilton Lao Cai City Riverside,103.96786,22.50173,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00179,Lao Cai Star hotel,103.96595,22.50065,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00180,Pu Hmong Eco Retreat,103.86347,22.31066,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lào Cai,active
+HT00181,Resort Hoàng Anh Da Lat,108.45914,11.94636,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00182,Golden Coast Resort&Spa,108.05291,10.86582,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00183,Muong Thanh Holiday Da Lat Hotel,108.44,11.94375,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00184,Ngọc Lan,108.43636,11.94074,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00185,Saigon-Dalat,108.42963,11.93929,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00186,Sammy,108.43282,11.93564,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00187,Saphir Dalat Hotel agoda,108.43454,11.94212,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00188,Golf 3,108.43764,11.94182,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00189,Novela Muine,108.21428,10.95242,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00190,Sunny Beach Resort,108.20772,10.94943,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lâm Đồng,active
+HT00191,Tru by Hilton Lang Son City Centre,106.77339,21.84679,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00192,Hữu Lũng Mountain Climbing Hostel,106.35107,21.60418,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00193,Bamboo Hill Resort,106.37582,21.70098,400000,0,00:00,23:59,hotel,motel,Tỉnh Lạng Sơn,active
+HT00194,white hotel,106.75378,21.85867,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00195,Khách sạn New Century Hotel,106.75566,21.86079,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00196,Lạng Sơn Marina Hotel,106.75725,21.85993,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00197,Hava Hostel,106.76043,21.84395,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00198,Hava Homestay,106.76296,21.84755,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00199,Imperial Hotel Lạng Sơn,106.76403,21.85939,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00200,Khách sạn Phú Quý,106.7678,21.84823,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Lạng Sơn,active
+HT00201,Vonga Tang Hotel,105.27443,19.04934,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00202,ks huu nghi,105.67513,18.68603,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00203,Sai gon Kim Lien,105.67394,18.67097,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00204,Sao Việt,105.66659,18.64758,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00205,Lá Dò Hotel,105.68429,18.68131,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00206,Khách Sạn Thanh Bình,105.71144,19.25247,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00207,Nhà anh Ten,105.7002,18.66937,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00208,Hoa Thu Homestay,104.88795,19.01425,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00209,Khách sạn Đại Thành,105.08974,18.93323,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00210,Bao La Hotel,105.1917,18.81319,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Nghệ An,active
+HT00211,Tru by Hilton Nam Dinh City Centre,106.17403,20.42876,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00212,Ninh Binh Legend Hotel,105.95873,20.27449,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00213,Hoalu Ecolodge Homestay,105.92123,20.26572,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00214,Quang Dũng Hotel,105.96151,20.21889,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00215,Thế Vĩnh Hotel,105.97123,20.24712,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00216,Xuân Hoa Hotel 2,105.97207,20.24774,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00217,Xuân Hoa Hotel 1,105.97208,20.24732,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00218,Mountainside Homestay,105.93283,20.24592,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00219,Dragon Boat Rock Homestay,105.92439,20.30998,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00220,Sonavie Hotel Ninh Bình,105.96136,20.26665,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Ninh Bình,active
+HT00221,Tru by Hilton Viet Tri City Centre,105.41816,21.30461,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00222,Khách sạn Sài Gòn - Phú Thọ,105.40069,21.32027,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00223,Tru by Hilton Hoa Binh City Centre,105.33629,20.82839,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00224,Hải Dương,105.34403,20.81784,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00225,Flamingo Đại Lải Resort,105.71301,21.33172,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00226,Flamingo Đại Lải Resort,105.71912,21.33899,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00227,Tam Dao Belvedere Resort,105.63893,21.45099,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00228,Camellia Luxury Hotel Tam Đảo,105.64526,21.45657,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00229,Little Mai Chau Homestay,105.06516,20.65566,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00230,Mai Châu Moment Hotel,105.06749,20.65267,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Phú Thọ,active
+HT00231,Khách sạn Cẩm Thành,108.80921,15.12433,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00232,Khách sạn Hưng Yên 2,108.27447,14.57947,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00233,Măng Diang Boutique Hotel,108.29306,14.61144,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00234,Konklor Hotel,108.03351,14.34986,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00235,Ngoc Hội Hotel,107.68488,14.70693,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00236,Central Hotel,109.09625,15.37923,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00237,Khách Sạn Hiệp Sĩ Lý Sơn,109.09731,15.37988,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00238,Khách Sạn Hùng Vương,108.80254,15.12336,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00239,Ninh Thọ,108.80932,15.11967,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00240,Tuan Hang,108.84926,15.04789,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Ngãi,active
+HT00241,Hoang Dat Hotel,106.59255,17.49706,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00242,LeNa Homestay Villa,106.62187,17.47738,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00243,Greenfield Ecostay,106.35286,17.62176,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00244,Mường Thanh Holiday Quảng Trị,106.62681,17.48636,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00245,Phong Nha Farmstay,106.38518,17.62423,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00246,Sy's Homestay,106.32404,17.61563,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00247,Hữu Nghị Hotel,107.09539,16.82191,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00248,Mường Thanh Grand Quang Tri Hotel,107.10545,16.81894,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Quảng Trị,active
+HT00249,Ước Mơ,106.62199,17.47347,400000,0,00:00,23:59,hotel,motel,Tỉnh Quảng Trị,active
+HT00250,Beachside Backpackers Hostel Restaurant Bar,106.62085,17.50116,150000,0,07:30,23:00,hotel,hostel,Tỉnh Quảng Trị,active
+HT00251,Huong Sen Hotel,104.64133,20.8468,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00252,Homestay,104.6284,20.82355,250000,0,00:00,23:59,hotel,guest_house,Tỉnh Sơn La,active
+HT00253,Homestay Hàng Đồng Ecolodge,104.47817,21.31202,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00254,Khách sạn Mường Thanh Luxury Sơn La,103.91276,21.32766,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00255,Thanh Binh Hotel,104.6103,20.85784,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00256,Sao Xanh Hotel,104.59627,20.86442,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00257,nha nghi sơn mến,104.63916,20.84479,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00258,Nha nghi tran anh,103.96985,20.92349,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00259,Khách sạn Hoa Anh Đào,103.9174,21.3244,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00260,nhà nghỉ ngọc sơn trần,103.62571,21.65896,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Sơn La,active
+HT00261,Khách sạn Phú Cường,105.39383,19.91967,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00262,Pù Luông Treehouse,105.15712,20.44763,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00263,Pu Luong Eco,105.12027,20.46852,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00264,Dai Lam Hotel,105.44742,19.66784,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00265,Khách Sạn Phương Đông,105.89856,19.73062,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00266,Puluong Retreat,105.15018,20.44517,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00267,Puluong Bocbondi Retreat,105.13649,20.45578,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00268,Central Hotel,105.80383,19.80651,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00269,Thăng Long Hotel,105.85742,20.08518,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00270,KS Tài nguyên Môi trường,105.90419,19.74089,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thanh Hóa,active
+HT00271,Sài Gòn - Ba Bể resort,105.63468,22.41767,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00272,Khách sạn Habana Thái Nguyên,105.81464,21.57796,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00273,khách sạn hoàng yến,105.82444,21.59852,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00274,khách sạn Dạ Hương,105.82397,21.59774,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00275,Khách sạn Hồng Châu,105.89919,21.42066,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00276,Kach San Nha Hang An Thao,105.63809,22.41967,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00277,Nha nghi hop hong,105.64204,22.42134,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00278,Nha nghi Hong ha,105.82586,21.59609,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00279,Trùng Nguyên,105.825,21.59281,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00280,Nhà Nghỉ Trọ,105.8248,21.59134,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Thái Nguyên,active
+HT00281,ngân hà homestay,104.98958,22.82341,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tuyên Quang,active
+HT00282,Aya Lodge by Local Vietnam,105.25802,23.11278,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tuyên Quang,active
+HT00283,Green Karst Hostel & Bar,105.36112,23.27886,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tuyên Quang,active
+HT00284,Hoa Cương,105.36303,23.27855,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tuyên Quang,active
+HT00285,Truong Xuan Ecolodge,105.01026,22.84885,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tuyên Quang,active
+HT00286,Nha Nghi Viet Nhật,105.40735,23.16308,400000,0,00:00,23:59,hotel,motel,Tỉnh Tuyên Quang,active
+HT00287,Mr. Hung Backpacker Hostek,105.36025,23.27726,150000,0,00:00,23:59,hotel,hostel,Tỉnh Tuyên Quang,active
+HT00288,No more service,105.36114,23.27892,400000,0,00:00,23:59,hotel,motel,Tỉnh Tuyên Quang,active
+HT00289,Nui da xanh,105.36454,23.27649,150000,0,00:00,23:59,hotel,hostel,Tỉnh Tuyên Quang,active
+HT00290,Nalien View Homestay,105.23509,22.93147,150000,0,00:00,23:59,hotel,hostel,Tỉnh Tuyên Quang,active
+HT00291,Indochina Hotel - Tây Ninh,106.101,11.32009,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00292,HOTEL Cây Thị - Khách Sạn Tây Ninh,106.1092,11.3218,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00293,BeauChamp Villa,106.32572,10.5814,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00294,Nhà Nghỉ Hiểu My,106.1312,11.30686,400000,0,00:00,23:59,hotel,motel,Tỉnh Tây Ninh,active
+HT00295,KS. Thảo Nghi,106.14154,11.30454,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00296,The Sun Hotel,106.11392,11.30185,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00297,Arina Hotel,106.10088,11.31971,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00298,Vinpearl hotel,106.1005,11.31939,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00299,Viet Phuong Hotel,106.09799,11.31521,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00300,Nhat Quy Hotel,106.09866,11.31791,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Tây Ninh,active
+HT00301,Khách sạn Cửu Long,105.97183,10.25764,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00302,Diamond Star Hotel,106.37551,10.23458,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00303,Khách sạn Sài Gòn - Vĩnh Long,105.96886,10.25626,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00304,Ben Tre Kiwi Oasis,106.36547,10.22955,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00305,Mekong Home,106.38929,10.15738,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00306,Coco Island,106.36983,10.33618,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00307,Mekong Chill Homestay,105.80971,10.04311,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00308,Green Homestay Bến Tre,106.37556,10.21804,250000,0,00:00,23:59,hotel,guest_house,Tỉnh Vĩnh Long,active
+HT00309,Khu nghỉ dưỡng Forever Green,106.25603,10.30704,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Vĩnh Long,active
+HT00310,Mékong Pottery Homestay,105.99603,10.25867,250000,0,00:00,23:59,hotel,guest_house,Tỉnh Vĩnh Long,active
+HT00311,Khách sạn Mường Thanh Holiday Điện Biên Phủ,103.0224,21.40054,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00312,Nhà nghỉ 51 - Chi nhánh 2,103.01559,21.39767,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00313,Khach San Nam Rom,103.01443,21.39217,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00314,MUONG PHANG HOTEL,103.0121,21.39359,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00315,Nha Khach Truc An,103.01265,21.39251,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00316,NHA NGHI PHUONG HI EN Guesthouse,103.01099,21.39231,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00317,Pharma Hotel,103.01666,21.39323,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00318,An Lộc Hotel,103.015,21.39101,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00319,Phuong Nam,103.0191,21.3971,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00320,Khách sạn Hương Bình,103.01441,21.39,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Điện Biên,active
+HT00321,Tru by Hilton Buon Ma Thuot City Centre,108.048,12.68002,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00322,Elephants Hotel,108.04884,12.68959,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00323,Nhà Ngoại Ô,109.28172,13.14179,1530000,0,08:00,22:00,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00324,Mạnh Hùng,108.03576,12.66676,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00325,Bãi San Hô,109.27457,13.54901,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00326,Dakruco Hotels,108.06609,12.69338,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00327,Khách sạn Tuấn Vũ,108.05618,12.69104,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00328,KS Hoàng Lộc,108.05191,12.68719,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00329,Khách sạn Cao Nguyên,108.04545,12.68449,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00330,Beezone hostel,108.0379,12.68831,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đắk Lắk,active
+HT00331,Khách Sạn Rạng Đông 1,106.36225,10.3531,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00332,Mekong Riverside Resort & Spa,106.01955,10.32483,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00333,Mekong Rustic Homestay,106.03528,10.31658,250000,0,00:00,23:59,hotel,guest_house,Tỉnh Đồng Tháp,active
+HT00334,Khach San Yen Nga,106.03468,10.34362,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00335,Riverside Cai Be Hotel,106.0312,10.33001,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00336,Khách Sạn Chương Dương 2,106.36552,10.35387,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00337,Nhà Hàng - Khách Sạn Chương Dương,106.3655,10.35238,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00338,Khách Sạn Công Đoàn,106.36624,10.35291,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00339,M Hotel,106.36692,10.35741,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+HT00340,Khách Sạn Sông Tiền Annex,106.36785,10.3535,1530000,0,00:00,23:59,hotel,hotel,Tỉnh Đồng Tháp,active
+VN09942,Sống lưng khủng long Tà Xùa,104.464096,21.304578,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Sơn La,active
+VN09943,Đèo Ô Quy Hồ,103.764824,22.352592,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Lai Châu,active
+VN09944,Đỉnh Pu Ta Leng,103.585663,22.353851,,480,07:00,17:00,attraction,nature,Tỉnh Lai Châu,active
+VN09945,Bản Sì Thâu Chải,103.471619,22.384626,0,60,08:00,17:00,attraction,village,Tỉnh Lai Châu,active
+VN09946,Bến Ninh Kiều,105.787994,10.031861,0,60,00:00,23:59,attraction,park,Thành phố Cần Thơ,active
+VN09947,Vườn ca cao Mười Cương,105.709091,9.989293,50000,60,07:00,12:00,attraction,farm,Thành phố Cần Thơ,cần kiểm
+VN09948,Nhà cổ Bình Thủy,105.749565,10.067004,15000,60,07:30,12:00,attraction,historic,Thành phố Cần Thơ,active
+VN09949,Thiền viện Trúc Lâm Phương Nam,105.644295,10.03953,0,45,00:00,23:59,attraction,worship,Thành phố Cần Thơ,active
+VN09950,Cồn Sơn,105.748245,10.086837,280000,480,07:00,17:00,attraction,nature,Thành phố Cần Thơ,active
+VN09951,Chùa Phật Học,105.774597,10.044007,0,45,06:30,20:30,attraction,worship,Thành phố Cần Thơ,active
+VN09952,Chùa Pôthi Somrôn,105.616943,10.110477,0,45,06:00,18:00,attraction,worship,Thành phố Cần Thơ,active
+VN09953,Khu du lịch sinh thái Lê Lộc,105.73925,9.978637,30000,480,06:00,15:00,attraction,nature,Thành phố Cần Thơ,active
+VN09954,Động Linh Sơn,105.86705,21.627998,,120,07:00,16:30,attraction,cave,Tỉnh Thái Nguyên,active
+VN09955,Chùa Hang (Kim Sơn Tự),105.841675,21.623173,0,45,06:00,18:00,attraction,worship,Tỉnh Thái Nguyên,active
+VN09956,Đền Đuổm,105.70726,21.755187,0,45,00:00,23:59,attraction,worship,Tỉnh Thái Nguyên,active
+VN09957,Thác Khuôn Tát,105.511475,21.793579,,90,09:00,17:00,attraction,waterfall,Tỉnh Thái Nguyên,active
+VN09958,Hồ Suối Lạnh,105.77253,21.405434,0,480,07:00,17:00,attraction,nature,Tỉnh Thái Nguyên,active
+VN09959,Biển Thiên Cầm,106.094734,18.279243,0,120,05:00,19:00,attraction,beach,Tỉnh Hà Tĩnh,active
+VN09960,Biển Xuân Thành,105.80674,18.642789,0,120,05:00,19:00,attraction,beach,Tỉnh Hà Tĩnh,active
+VN09961,Biển Thạch Hải,105.978561,18.401162,0,120,05:00,19:00,attraction,beach,Tỉnh Hà Tĩnh,active
+VN09962,Biển Kỳ Ninh,106.335602,18.126521,0,120,00:00,23:59,attraction,beach,Tỉnh Hà Tĩnh,active
+VN09963,Chùa Hương Tích,105.784996,18.528333,0,45,06:00,18:00,attraction,worship,Tỉnh Hà Tĩnh,active
+VN09964,Ngã ba Đồng Lộc,105.738617,18.398923,10000,60,07:00,18:00,attraction,historic,Tỉnh Hà Tĩnh,active
+VN09965,Chùa Chân Tiên,105.86026,18.522548,0,45,06:00,18:00,attraction,worship,Tỉnh Hà Tĩnh,active
+VN09966,Khu di tích Hải Thượng Lãn Ông,105.431442,18.534314,0,60,07:30,17:30,attraction,historic,Tỉnh Hà Tĩnh,active
+VN09967,Biển Hồ (Hồ T'Nưng),108.021118,14.033056,10000,480,00:00,23:59,attraction,nature,Tỉnh Gia Lai,active
+VN09968,Chùa Minh Thành,108.006569,13.966269,0,45,07:00,17:00,attraction,worship,Tỉnh Gia Lai,active
+VN09969,Thác Phú Cường,108.135826,13.661159,15000,90,08:00,17:00,attraction,waterfall,Tỉnh Gia Lai,active
+VN09970,Núi lửa Chư Đăng Ya,108.057312,14.125442,0,480,04:30,18:00,attraction,nature,Tỉnh Gia Lai,active
+VN09971,Làng Plei Ốp,108.021378,13.993748,0,60,08:00,17:00,attraction,village,Tỉnh Gia Lai,active
+VN09972,Thủy điện Yaly,107.829819,14.225341,0,60,09:00,17:00,attraction,landmark,Tỉnh Gia Lai,active
+VN09973,Eo Gió,109.295433,13.880212,25000,30,05:30,18:30,attraction,viewpoint,Tỉnh Gia Lai,active
+VN09974,Hòn Khô,109.298798,13.765027,80000,120,00:00,23:59,attraction,beach,Tỉnh Gia Lai,active
+VN09975,Hầm Hô,108.911903,13.909163,20000,480,00:00,23:59,attraction,nature,Tỉnh Gia Lai,active
+VN09976,Chùa Gò Kén,106.107445,11.274991,0,45,06:00,20:00,attraction,worship,Tỉnh Tây Ninh,active
+VN09977,Khu du lịch Long Điền Sơn,106.122437,11.359968,60000,180,08:00,17:30,attraction,amusement,Tỉnh Tây Ninh,active
+VN09978,Làng nổi Tân Lập,105.987312,10.714883,70000,480,07:00,17:00,attraction,nature,Tỉnh Tây Ninh,active
+VN09979,Khu di tích Vàm Nhựt Tảo,106.517799,10.560815,0,60,07:00,17:00,attraction,historic,Tỉnh Tây Ninh,active
+VN09980,Thành nhà Mạc,106.750328,21.858767,0,60,00:00,23:59,attraction,historic,Tỉnh Lạng Sơn,active
+VN09981,Ải Chi Lăng,106.542053,21.619947,,60,00:00,23:59,attraction,historic,Tỉnh Lạng Sơn,active
+VN09982,Thành cổ Lạng Sơn,106.755287,21.841208,,60,07:30,17:30,attraction,historic,Tỉnh Lạng Sơn,active
+VN09983,Đền Bắc Lệ,106.428894,21.5154,0,45,06:00,18:00,attraction,worship,Tỉnh Lạng Sơn,active
+VN09984,Đền Kỳ Cùng,106.75798,21.851368,0,45,06:00,18:00,attraction,worship,Tỉnh Lạng Sơn,active
+VN09985,Chùa Tiên (Chùa Song Tiên),106.756973,21.836381,0,45,06:00,18:00,attraction,worship,Tỉnh Lạng Sơn,active
+VN09986,Chùa Thành Lạng Sơn,106.758614,21.849888,0,45,07:00,17:00,attraction,worship,Tỉnh Lạng Sơn,active
+VN09987,Cửa khẩu Hữu Nghị Quan,106.710915,21.970939,,60,00:00,23:59,attraction,historic,Tỉnh Lạng Sơn,active
+VN09988,Hồ Trị An,107.060974,11.101701,100000,480,07:00,17:00,attraction,nature,Thành phố Đồng Nai,active
+VN09989,Khu du lịch Bò Cạp Vàng,106.863159,10.660524,80000,180,08:00,17:30,attraction,amusement,Thành phố Đồng Nai,active
+VN09990,Thác Giang Điền,106.993088,10.916647,80000,90,07:30,17:00,attraction,waterfall,Thành phố Đồng Nai,active
+VN09991,Khu du lịch Bửu Long,106.789658,10.961101,150000,480,07:00,17:00,attraction,nature,Thành phố Đồng Nai,active
+VN09992,Núi Chứa Chan,107.393257,10.930889,200000,480,07:00,17:00,attraction,nature,Thành phố Đồng Nai,active
+VN09993,Chùa Bửu Phong,106.799873,10.967584,0,45,06:00,20:00,attraction,worship,Thành phố Đồng Nai,active
+VN09994,Chùa Phật Quốc Vạn Thành,106.601219,11.626818,0,45,00:00,23:59,attraction,worship,Thành phố Đồng Nai,active
+VN09995,Thác Đứng,107.215309,11.776245,,90,07:00,17:00,attraction,waterfall,Thành phố Đồng Nai,active
+VN09996,Đồi chè Long Cốc,105.079033,21.122584,0,480,07:00,17:00,attraction,nature,Tỉnh Phú Thọ,active
+VN09997,Thung Nai,105.208794,20.757229,,480,06:00,17:00,attraction,nature,Tỉnh Phú Thọ,active
+VN09998,Cửu thác Tú Sơn,105.419373,20.731113,50000,90,07:00,17:00,attraction,waterfall,Tỉnh Phú Thọ,active
+VN09999,Hang Mỏ Luông,105.078491,20.654227,50000,120,07:00,16:30,attraction,cave,Tỉnh Phú Thọ,active
+VN10000,Bản Lác,105.072067,20.650908,,60,00:00,23:59,attraction,village,Tỉnh Phú Thọ,active
+VN10001,Thiền viện Trúc Lâm Tây Thiên,105.585846,21.467017,0,45,03:00,22:00,attraction,worship,Tỉnh Phú Thọ,active
+VN10002,Tháp Bình Sơn,105.407043,21.418782,0,60,07:30,17:30,attraction,historic,Tỉnh Phú Thọ,active
+VN10003,Khu du lịch Vinh Sang,105.953316,10.270858,50000,60,07:30,17:30,attraction,amusement,Tỉnh Vĩnh Long,active
+VN10004,Cù lao An Bình,105.964081,10.265022,,60,08:00,17:00,attraction,nature,Tỉnh Vĩnh Long,cần kiểm
+VN10005,Đình Long Thanh,105.984917,10.246201,0,60,09:00,17:00,attraction,historic,Tỉnh Vĩnh Long,active
+VN10006,Chùa Phước Hậu,105.914139,9.970221,0,45,13:30,20:00,attraction,worship,Tỉnh Vĩnh Long,active
+VN10007,Văn Thánh Miếu Vĩnh Long,105.984535,10.242699,0,60,07:00,17:00,attraction,historic,Tỉnh Vĩnh Long,active
+VN10008,Ao Bà Om,106.308456,9.918646,0,480,07:00,17:00,attraction,nature,Tỉnh Vĩnh Long,active
+VN10009,Chùa Âng,106.303413,9.915842,0,45,09:00,17:00,attraction,worship,Tỉnh Vĩnh Long,active
+VN10010,Chùa Hang (Trà Vinh),106.3452,9.887025,0,45,06:00,18:00,attraction,worship,Tỉnh Vĩnh Long,active
+VN10011,Bảo tàng Văn hóa dân tộc Khmer,106.305016,9.916213,,90,07:00,11:00,attraction,museum,Tỉnh Vĩnh Long,active
+VN10012,Suối cá thần Cẩm Lương,105.390808,20.250764,20000,480,07:00,17:00,attraction,nature,Tỉnh Thanh Hóa,active
+VN10013,Biển Hải Tiến,105.93412,19.84245,0,120,05:00,19:00,attraction,beach,Tỉnh Thanh Hóa,active
+VN10015,Núi Trường Lệ,105.891464,19.732492,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Thanh Hóa,active
+VN10016,Chùa Cô Tiên,105.886215,19.724591,0,45,06:00,18:00,attraction,worship,Tỉnh Thanh Hóa,active
+VN10017,Đền Chử Đồng Tử (Đa Hòa),105.928772,20.88057,0,45,00:00,23:59,attraction,worship,Tỉnh Hưng Yên,active
+VN10018,Làng Nôm,106.081261,20.992783,,60,07:30,17:30,attraction,historic,Tỉnh Hưng Yên,active
+VN10019,Đền Phù Ủng,106.143623,20.884781,0,45,07:00,18:00,attraction,worship,Tỉnh Hưng Yên,active
+VN10020,Mega Grand World Hà Nội,105.977943,20.953356,0,180,00:00,23:59,attraction,amusement,Tỉnh Hưng Yên,active
+VN10021,Biển Đồng Châu,106.584282,20.393937,0,120,06:00,18:00,attraction,beach,Tỉnh Hưng Yên,active
+VN10022,Chùa Phật Tích Trúc Lâm Bản Giốc,106.723137,22.850842,0,45,06:00,18:00,attraction,worship,Tỉnh Cao Bằng,active
+VN10023,Làng đá cổ Khuổi Ky,106.70092,22.854849,,60,08:00,17:00,attraction,village,Tỉnh Cao Bằng,active
+VN10024,Núi Mắt Thần,106.317924,22.773514,0,30,05:30,17:00,attraction,viewpoint,Tỉnh Cao Bằng,active
+VN10025,Đỉnh Fansipan,103.772369,22.311648,850000,480,07:00,17:00,attraction,nature,Tỉnh Lào Cai,active
+VN10026,Thác Bạc Sa Pa,103.778244,22.361386,20000,90,09:00,17:00,attraction,waterfall,Tỉnh Lào Cai,active
+VN10027,Bản Tả Van,103.888771,22.303672,75000,60,08:00,17:00,attraction,village,Tỉnh Lào Cai,active
+VN10028,Khu du lịch Núi Hàm Rồng Sa Pa,103.85128,22.337589,70000,480,06:30,17:30,attraction,nature,Tỉnh Lào Cai,active
+VN10029,Y Tý,103.612389,22.657526,,480,07:00,17:00,attraction,nature,Tỉnh Lào Cai,active
+VN10030,Chợ phiên Bắc Hà,104.293312,22.535038,0,60,08:00,17:00,attraction,market,Tỉnh Lào Cai,active
+VN10031,Đền Cấm Lào Cai,103.977699,22.49526,0,45,06:00,18:00,attraction,worship,Tỉnh Lào Cai,active
+VN10032,Tú Lệ,104.271523,21.782702,,480,07:00,17:00,attraction,nature,Tỉnh Lào Cai,active
+VN10033,Hồ Pá Khoang,103.088913,21.446095,,480,07:00,17:00,attraction,nature,Tỉnh Điện Biên,active
+VN10034,Thành Bản Phủ,103.008347,21.316572,,60,13:30,19:00,attraction,historic,Tỉnh Điện Biên,active
+VN10035,Làng hoa Sa Đéc,105.740616,10.320439,,60,08:00,17:00,attraction,village,Tỉnh Đồng Tháp,active
+VN10036,Nhà cổ Huỳnh Thủy Lê,105.768509,10.293915,30000,60,08:00,17:00,attraction,historic,Tỉnh Đồng Tháp,active
+VN10037,Khu di tích Xẻo Quýt,105.804619,10.394606,10000,60,07:30,16:00,attraction,historic,Tỉnh Đồng Tháp,active
+VN10038,Chùa Phước Kiển,105.816368,10.19591,0,45,06:00,18:00,attraction,worship,Tỉnh Đồng Tháp,active
+VN10039,Chợ nổi Cái Bè,106.031174,10.328858,,60,08:00,17:00,attraction,market,Tỉnh Đồng Tháp,cần kiểm
+VN10040,Bãi biển Tân Thành,106.7714,10.280537,0,120,05:00,19:00,attraction,beach,Tỉnh Đồng Tháp,active
+VN10041,Đền Bà Chúa Kho,106.085869,21.20484,0,45,05:00,22:00,attraction,worship,Thành phố Bắc Ninh,active
+VN10042,Khu du lịch tâm linh Tây Yên Tử,106.765411,21.21506,20000,45,06:00,18:00,attraction,worship,Thành phố Bắc Ninh,active
+VN10043,Suối Mỡ,106.483948,21.270861,20000,480,00:00,23:59,attraction,nature,Thành phố Bắc Ninh,active
+VN10044,Hồ Cấm Sơn,106.562225,21.531654,,480,07:00,17:00,attraction,nature,Thành phố Bắc Ninh,active
+VN10045,Cổng Tò Vò,109.09893,15.389659,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Quảng Ngãi,active
+VN10046,Chùa Hang Lý Sơn,109.096321,15.379625,0,45,06:00,18:00,attraction,worship,Tỉnh Quảng Ngãi,active
+VN10047,Hang Câu Lý Sơn,109.11879,15.381033,0,120,05:00,19:00,attraction,beach,Tỉnh Quảng Ngãi,active
+VN10048,Núi Thiên Ấn,108.818451,15.148585,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Quảng Ngãi,active
+VN10049,Bãi biển Sa Huỳnh,109.063354,14.659941,0,120,05:00,19:00,attraction,beach,Tỉnh Quảng Ngãi,active
+VN10050,Làng Kon K'Tu,108.064575,14.329518,,60,00:00,23:59,attraction,village,Tỉnh Quảng Ngãi,active
+VN10051,Rừng thông Măng Đen,108.293213,14.604768,,480,07:00,17:00,attraction,nature,Tỉnh Quảng Ngãi,active
+VN10052,Làng Lô Lô Chải,105.310127,23.364439,,60,00:00,23:59,attraction,village,Tỉnh Tuyên Quang,active
+VN10053,Hẻm Tu Sản,105.418793,23.240461,,480,07:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN10054,Ruộng bậc thang Hoàng Su Phì,104.655067,22.790108,,480,07:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN10055,Núi Đôi Quản Bạ,104.993919,23.065646,0,30,07:00,17:00,attraction,viewpoint,Tỉnh Tuyên Quang,active
+VN10056,Rừng thông Yên Minh,105.054916,23.167281,0,480,07:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN10057,Hồ Na Hang,105.397064,22.368366,,480,07:00,17:00,attraction,nature,Tỉnh Tuyên Quang,active
+VN10058,Suối khoáng Mỹ Lâm,105.129494,21.769829,,60,08:00,17:00,attraction,amusement,Tỉnh Tuyên Quang,active
+VN10059,Cột mốc số 0 Hà Giang,104.984344,22.827358,0,60,00:00,23:59,attraction,landmark,Tỉnh Tuyên Quang,active
+VN10060,Viện Hải dương học Nha Trang,109.182755,12.248165,40000,90,06:00,18:00,attraction,museum,Tỉnh Khánh Hòa,active
+VN10061,Tháp Trầm Hương,109.196587,12.240863,0,60,00:00,23:59,attraction,landmark,Tỉnh Khánh Hòa,active
+VN10062,Chợ Đầm Nha Trang,109.184296,12.248599,0,60,05:00,18:30,attraction,market,Tỉnh Khánh Hòa,active
+VN10063,Bãi Dài Cam Ranh,109.195625,12.116026,0,120,05:00,19:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN10064,Đảo Bình Ba,109.239815,11.837359,40000,120,05:00,19:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN10065,Đồi cát Nam Cương,109.000847,11.511826,0,480,00:00,23:59,attraction,nature,Tỉnh Khánh Hòa,active
+VN10066,Làng gốm Bàu Trúc,108.925224,11.529656,0,60,06:30,19:00,attraction,village,Tỉnh Khánh Hòa,active
+VN10067,Vườn nho Thái An,108.989601,11.599436,0,60,08:00,20:00,attraction,farm,Tỉnh Khánh Hòa,active
+VN10068,Bãi Bình Tiên,109.178314,11.810407,0,120,07:00,22:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN10069,Bãi biển Ninh Chữ,109.037537,11.59514,0,120,05:00,19:00,attraction,beach,Tỉnh Khánh Hòa,active
+VN10070,Núi Thần Đinh,106.616852,17.298877,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Quảng Trị,active
+VN10071,Vũng Chùa Đảo Yến,106.494255,17.924209,0,45,06:00,18:00,attraction,worship,Tỉnh Quảng Trị,active
+VN10073,Bãi Đá Nhảy,106.511551,17.662436,0,120,00:00,23:59,attraction,beach,Tỉnh Quảng Trị,active
+VN10074,Cồn Cát Quang Phú,106.594635,17.531396,0,480,07:00,17:00,attraction,nature,Tỉnh Quảng Trị,active
+VN10075,Biển Cửa Tùng,107.10923,17.030837,0,120,05:00,19:00,attraction,beach,Tỉnh Quảng Trị,active
+VN10076,Biển Cửa Việt,107.183128,16.916215,0,120,05:00,19:00,attraction,beach,Tỉnh Quảng Trị,active
+VN10077,Nghĩa trang liệt sĩ Trường Sơn,106.953102,16.954995,,60,06:00,18:00,attraction,historic,Tỉnh Quảng Trị,active
+VN10078,Nghĩa trang liệt sĩ Đường 9,107.059555,16.809262,,60,09:00,17:00,attraction,historic,Tỉnh Quảng Trị,active
+VN10079,Hang Múa,105.936714,20.230513,150000,30,06:00,18:00,attraction,viewpoint,Tỉnh Ninh Bình,active
+VN10080,Động Am Tiên,105.910782,20.280714,50000,120,07:00,18:00,attraction,cave,Tỉnh Ninh Bình,active
+VN10081,Hồ Đồng Chương,105.791504,20.22584,30000,480,07:00,17:00,attraction,nature,Tỉnh Ninh Bình,active
+VN10082,Phủ Dầy,106.076431,20.355351,0,45,00:00,23:59,attraction,worship,Tỉnh Ninh Bình,active
+VN10083,Biển Quất Lâm,106.38237,20.190804,0,120,05:00,19:00,attraction,beach,Tỉnh Ninh Bình,active
+VN10084,Biển Thịnh Long,106.220901,20.027387,0,120,05:00,19:00,attraction,beach,Tỉnh Ninh Bình,active
+VN10085,Chùa Bà Đanh,105.852852,20.569251,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN10086,Làng trống Đọi Tam,105.987274,20.643534,0,60,08:00,17:00,attraction,village,Tỉnh Ninh Bình,active
+VN10087,Chùa Địch Lộng,105.913132,20.367878,0,45,06:00,18:00,attraction,worship,Tỉnh Ninh Bình,active
+VN10088,Hồ Lắk,108.182892,12.423265,,480,07:00,17:00,attraction,nature,Tỉnh Đắk Lắk,active
+VN10089,Thác Dray Nur,107.890572,12.541432,30000,90,07:00,17:00,attraction,waterfall,Tỉnh Đắk Lắk,active
+VN10090,Thác Krông Kmar,108.339577,12.485889,,90,07:00,17:00,attraction,waterfall,Tỉnh Đắk Lắk,active
+VN10092,Chùa Sắc tứ Khải Đoan,108.038895,12.681988,0,45,06:00,19:00,attraction,worship,Tỉnh Đắk Lắk,active
+VN10093,Hồ Ea Kao,108.04718,12.616389,30000,480,07:00,17:00,attraction,nature,Tỉnh Đắk Lắk,active
+VN10094,Làng cà phê Trung Nguyên,108.06118,12.700994,0,60,07:00,22:00,attraction,amusement,Tỉnh Đắk Lắk,active
+VN10095,Biệt điện Bảo Đại Buôn Ma Thuột,108.042191,12.676037,10000,60,07:30,16:30,attraction,historic,Tỉnh Đắk Lắk,active
+VN10096,Hải đăng Đại Lãnh Mũi Điện,109.449379,12.894058,10000,30,06:00,18:00,attraction,viewpoint,Tỉnh Đắk Lắk,active
+VN10097,Vịnh Vũng Rô,109.412926,12.869356,0,30,06:00,18:00,attraction,viewpoint,Tỉnh Đắk Lắk,active
+VN10098,Bãi Tiên,109.444672,12.916779,0,120,00:00,23:59,attraction,beach,Tỉnh Đắk Lắk,active
+VN10099,Vực Phun,109.163994,12.870768,,90,00:00,23:59,attraction,waterfall,Tỉnh Đắk Lắk,active
+VN10100,Cao nguyên Vân Hòa,109.128929,13.163326,,480,07:00,17:00,attraction,nature,Tỉnh Đắk Lắk,active
+VN10101,Bãi Cháy,107.034729,20.965833,0,120,05:00,19:00,attraction,beach,Thành phố Quảng Ninh,active
+VN10102,Hang Luồn,107.09481,20.853683,310000,120,07:00,17:00,attraction,cave,Thành phố Quảng Ninh,active
+VN10103,Đảo Tuần Châu,106.983139,20.927611,0,180,08:00,17:30,attraction,amusement,Thành phố Quảng Ninh,active
+VN10104,Núi Bài Thơ,107.078453,20.948143,15000,30,07:00,18:00,attraction,viewpoint,Thành phố Quảng Ninh,active
+VN10105,Chùa Quỳnh Lâm,106.536682,21.104505,0,45,00:00,23:59,attraction,worship,Thành phố Quảng Ninh,active
+VN10106,Đảo Ngọc Vừng,107.356789,20.812512,460000,120,05:00,19:00,attraction,beach,Thành phố Quảng Ninh,active
+VN10107,Sun World Hạ Long,107.021797,20.959821,380000,180,06:30,19:00,attraction,amusement,Thành phố Quảng Ninh,active
+VN10108,Nhà hát lớn Hải Phòng,106.681931,20.857169,,60,07:30,17:30,attraction,historic,Thành phố Hải Phòng,active
+VN10109,Chùa Dư Hàng,106.675598,20.847334,0,45,06:00,18:00,attraction,worship,Thành phố Hải Phòng,active
+VN10110,Đền Nghè,106.680359,20.854602,0,45,06:00,18:00,attraction,worship,Thành phố Hải Phòng,active
+VN10111,Pháo đài Thần Công Cát Bà,107.050201,20.724806,80000,60,07:30,17:30,attraction,historic,Thành phố Hải Phòng,cần kiểm
+VN10112,Vườn quốc gia Cát Bà,106.990326,20.793818,80000,480,07:00,17:00,attraction,nature,Thành phố Hải Phòng,active
+VN10113,Chùa Thanh Mai,106.463379,21.21752,0,45,00:00,23:59,attraction,worship,Thành phố Hải Phòng,active
+VN10114,Hồ Bến Tắm,106.436035,21.157096,,480,07:00,17:00,attraction,nature,Thành phố Hải Phòng,active
+VN10115,Đảo Cò Chi Lăng Nam,106.226936,20.715618,5000,480,07:00,17:00,attraction,nature,Thành phố Hải Phòng,active
+VN10116,Miếu Bà Chúa Xứ Núi Sam,105.080162,10.68209,0,45,00:00,23:59,attraction,worship,Tỉnh An Giang,active
+VN10117,Rừng tràm Trà Sư,105.047005,10.569792,240000,480,06:30,18:00,attraction,nature,Tỉnh An Giang,active
+VN10118,Núi Cấm,105.017998,10.491415,20000,480,07:00,17:00,attraction,nature,Tỉnh An Giang,active
+VN10119,Chợ nổi Long Xuyên,105.443008,10.383356,,60,08:00,17:00,attraction,market,Tỉnh An Giang,active
+VN10120,Nhà mồ Ba Chúc,104.908615,10.49894,,60,06:00,17:00,attraction,historic,Tỉnh An Giang,active
+VN10121,Mũi Nai Hà Tiên,104.445732,10.381216,0,120,05:00,19:00,attraction,beach,Tỉnh An Giang,active
+VN10122,Hòn Phụ Tử,104.637886,10.141432,20000,30,06:00,18:00,attraction,viewpoint,Tỉnh An Giang,active
+VN10123,Thạch Động Hà Tiên,104.474808,10.41004,,120,06:00,18:00,attraction,cave,Tỉnh An Giang,active
+VN10124,Lăng Mạc Cửu,104.483727,10.385162,,60,07:30,17:30,attraction,historic,Tỉnh An Giang,active
+VN10125,Quần đảo Nam Du,104.359291,9.693676,,120,05:00,19:00,attraction,beach,Tỉnh An Giang,active
+VN10126,Dinh Cậu Phú Quốc,103.957176,10.217386,0,45,07:00,20:30,attraction,worship,Tỉnh An Giang,active
+VN10127,Suối Tranh Phú Quốc,104.013359,10.178687,10000,90,07:00,17:00,attraction,waterfall,Tỉnh An Giang,active
+VN10128,Cáp treo Hòn Thơm,104.015816,9.957354,850000,180,13:30,17:00,attraction,amusement,Tỉnh An Giang,active
+VN10129,Hồ Xuân Hương,108.440346,11.947528,0,480,07:00,17:00,attraction,nature,Tỉnh Lâm Đồng,active
+VN10130,Đồi chè Cầu Đất,108.560074,11.877487,30000,480,06:00,18:00,attraction,nature,Tỉnh Lâm Đồng,active
+VN10131,Chùa Linh Phước,108.499367,11.944525,0,45,07:00,17:00,attraction,worship,Tỉnh Lâm Đồng,active
+VN10132,Thiền viện Trúc Lâm Đà Lạt,108.435417,11.903528,0,45,05:00,21:00,attraction,worship,Tỉnh Lâm Đồng,active
+VN10133,Dinh Bảo Đại Đà Lạt,108.429298,11.930193,25000,60,07:00,17:30,attraction,historic,Tỉnh Lâm Đồng,active
+VN10134,Đồi Mộng Mơ,108.445442,11.977652,250000,60,07:30,17:30,attraction,park,Tỉnh Lâm Đồng,active
+VN10135,Chợ Đà Lạt,108.445312,11.937389,0,60,17:30,23:59,attraction,market,Tỉnh Lâm Đồng,active
+VN10136,Suối Tiên Mũi Né,108.256287,10.951102,15000,480,06:30,17:30,attraction,nature,Tỉnh Lâm Đồng,active
+VN10137,Làng chài Mũi Né,108.279686,10.940479,,60,08:00,17:00,attraction,village,Tỉnh Lâm Đồng,active
+VN10138,Hải đăng Kê Gà,107.989731,10.701557,,60,05:00,17:00,attraction,historic,Tỉnh Lâm Đồng,active
+VN10139,Thác Gia Long,107.953445,12.520009,,90,07:00,17:00,attraction,waterfall,Tỉnh Lâm Đồng,active
+VN10140,Lăng Minh Mạng,107.570389,16.387584,150000,60,07:00,17:00,attraction,historic,Thành phố Huế,active
+VN10141,Cầu ngói Thanh Toàn,107.642586,16.466699,20000,60,00:00,23:59,attraction,historic,Thành phố Huế,active
+VN10142,Đồi Vọng Cảnh,107.564095,16.429049,0,30,00:00,23:59,attraction,viewpoint,Thành phố Huế,active
+VN10143,Biển Thuận An,107.654236,16.556945,0,120,05:00,19:00,attraction,beach,Thành phố Huế,active
+VN10144,Chợ Đông Ba,107.588608,16.472487,0,60,07:00,19:00,attraction,market,Thành phố Huế,active
+VN10145,Cầu Trường Tiền,107.590233,16.467713,0,60,08:00,17:00,attraction,landmark,Thành phố Huế,active
+VN10146,Đàn Nam Giao,107.582153,16.440156,50000,60,07:00,21:00,attraction,historic,Thành phố Huế,active
+VN10147,Chùa Từ Hiếu,107.572075,16.438897,0,45,00:00,23:59,attraction,worship,Thành phố Huế,active
+VN10148,Biển Cảnh Dương,107.979698,16.316655,0,120,05:00,19:00,attraction,beach,Thành phố Huế,active
+VN10149,Thác Đỗ Quyên,107.846008,16.185992,,90,00:00,23:59,attraction,waterfall,Thành phố Huế,active
+VN10150,Làng hương Thủy Xuân,107.562721,16.433208,,60,08:00,17:00,attraction,village,Thành phố Huế,active
+VN10152,Cầu Tình Yêu Đà Nẵng,108.230057,16.063115,0,60,08:00,21:00,attraction,landmark,Thành phố Đà Nẵng,active
+VN10153,Chợ Cồn,108.214119,16.068419,0,60,00:00,23:59,attraction,market,Thành phố Đà Nẵng,active
+VN10154,Làng rau Trà Quế,108.34021,15.900308,35000,60,08:00,17:00,attraction,village,Thành phố Đà Nẵng,active
+VN10155,Rừng dừa Bảy Mẫu,108.374077,15.876703,30000,480,07:30,18:30,attraction,nature,Thành phố Đà Nẵng,active
+VN10156,Bãi biển An Bàng,108.340691,15.913486,0,120,00:00,23:59,attraction,beach,Thành phố Đà Nẵng,active
+VN10157,Làng bích họa Tam Thanh,108.554016,15.589371,0,60,00:00,23:59,attraction,village,Thành phố Đà Nẵng,active
+VN10158,Hồ Phú Ninh,108.464737,15.496111,70000,480,07:00,17:00,attraction,nature,Thành phố Đà Nẵng,active
+VN10159,Lăng Chủ tịch Hồ Chí Minh,105.834991,21.03625,0,60,07:30,10:30,attraction,historic,Thành phố Hà Nội,active
+VN10160,Làng cổ Đường Lâm,105.472534,21.15696,20000,60,08:00,17:00,attraction,historic,Thành phố Hà Nội,active
+VN10161,Làng gốm Bát Tràng,105.9198,20.980753,0,60,08:00,17:00,attraction,village,Thành phố Hà Nội,active
+VN10162,Chợ Đồng Xuân,105.848969,21.03795,0,60,08:00,17:00,attraction,market,Thành phố Hà Nội,active
+VN10163,Phố cổ Hà Nội,105.841522,21.028825,0,60,07:30,17:30,attraction,historic,Thành phố Hà Nội,active
+VN10164,Hồ Đồng Mô,105.473549,21.075209,80000,480,07:00,17:00,attraction,nature,Thành phố Hà Nội,active
+VN10165,Phủ Tây Hồ,105.819748,21.055129,0,45,05:00,18:00,attraction,worship,Thành phố Hà Nội,active
+VN10166,Phố Tạ Hiện,105.852142,21.034771,0,60,08:00,17:00,attraction,landmark,Thành phố Hà Nội,active
+VN10167,Chợ Bến Thành,106.690254,10.775059,0,60,08:00,17:00,attraction,market,Thành phố Hồ Chí Minh,active
+VN10168,Phố đi bộ Nguyễn Huệ,106.701744,10.775871,0,60,08:00,17:00,attraction,landmark,Thành phố Hồ Chí Minh,active
+VN10169,Landmark 81,106.72197,10.794814,420000,60,10:00,21:30,attraction,viewpoint,Thành phố Hồ Chí Minh,active
+VN10171,Chợ Bình Tây,106.650734,10.74931,0,60,07:00,18:00,attraction,market,Thành phố Hồ Chí Minh,active
+VN10172,Chùa Bà Thiên Hậu,106.661217,10.753137,0,45,06:30,16:30,attraction,worship,Thành phố Hồ Chí Minh,active
+VN10173,Làng tre Phú An,106.589386,11.062349,20000,60,08:00,18:00,attraction,village,Thành phố Hồ Chí Minh,active
+VN10174,Mũi Nghinh Phong,107.084099,10.322898,0,30,06:00,18:00,attraction,viewpoint,Thành phố Hồ Chí Minh,active
+VN10175,Hải đăng Vũng Tàu,107.077675,10.334128,0,60,00:00,23:59,attraction,historic,Thành phố Hồ Chí Minh,active
+VN10176,Thích Ca Phật Đài,107.070992,10.37408,0,45,14:00,20:00,attraction,worship,Thành phố Hồ Chí Minh,active
+VN10177,Bãi Lữ,105.646385,18.780101,0,120,05:00,19:00,attraction,beach,Tỉnh Nghệ An,active
+VN10178,Hang Bua,105.020363,19.654119,,120,07:00,16:30,attraction,cave,Tỉnh Nghệ An,active
+VN10179,Đền Ông Hoàng Mười,105.690102,18.640814,0,45,00:00,23:59,attraction,worship,Tỉnh Nghệ An,active
+VN10180,Đền Cuông,105.607666,18.908416,0,45,00:00,23:59,attraction,worship,Tỉnh Nghệ An,active
+VN10181,Đền Quang Trung Núi Dũng Quyết,105.697388,18.64751,0,45,00:00,23:59,attraction,worship,Tỉnh Nghệ An,active
+VN10182,Đền Cờn,105.737022,19.230797,0,45,06:00,18:00,attraction,worship,Tỉnh Nghệ An,active

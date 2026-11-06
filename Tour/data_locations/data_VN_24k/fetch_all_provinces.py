@@ -5,7 +5,7 @@ import sys
 
 # Import các hàm tiện ích từ fetch_osm_tourism
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-from fetch_osm_tourism import query_overpass, process_and_save
+from Tour.data_locations.data_VN_24k.fetch_osm_tourism import query_overpass, process_and_save
 
 PROVINCES = [
     "An Giang", "Bà Rịa - Vũng Tàu", "Bắc Giang", "Bắc Kạn", "Bạc Liêu", "Bắc Ninh", "Bến Tre", 
