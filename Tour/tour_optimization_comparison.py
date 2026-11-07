@@ -1113,20 +1113,33 @@ def Hybrid_PSO_GA_Tour(N, T, pois, num_days=3, k=K):
         return final_fit2[best_idx], pop2[best_idx], monotonic_log
 
 # =============================================================================
-# 11. CHẠY THỰC NGHIỆM VÀ XUẤT DỮ LIỆU ALL TOURIST ATTRACTIONS
+# 11. CHẠY THỰC NGHIỆM VÀ XUẤT DỮ LIỆU
 # =============================================================================
 
-def run_experiments():
-    """Chạy tất cả 10 thuật toán trên dữ liệu diem_du_lich_schema_nhom.csv"""
+def run_experiments(data_file: str = None, tag: str = None):
+    """Chạy tất cả 10 thuật toán trên dữ liệu điểm tham quan"""
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    if data_file is None:
+        data_file = os.path.join(script_dir, 'data_locations', 'vietnam_tour_final.json')
+    if not os.path.isabs(data_file):
+        data_file = os.path.abspath(data_file)
+    if tag is None:
+        base = os.path.splitext(os.path.basename(data_file))[0]
+        if 'vietnam_tour_final' in base:
+            tag = 'vietnam_tour_final'
+        elif 'diem_du_lich' in base:
+            tag = 'all_tourist_attractions'
+        else:
+            tag = base
+
     print("="*70)
-    print("BẮT ĐẦU THỰC NGHIỆM SO SÁNH CÁC THUẬT TOÁN TỐI ƯU TOUR (ALL TOURIST ATTRACTIONS)")
+    print(f"BẮT ĐẦU THỰC NGHIỆM SO SÁNH CÁC THUẬT TOÁN TỐI ƯU TOUR ({tag.upper()})")
     print("="*70)
+    print(f"Dữ liệu nguồn: {data_file}")
     print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, wd={wd}, wt={wt}, k={K}")
     print(f"Cấu trúc tour: MAX_STOPS_PER_DAY={MAX_STOPS_PER_DAY}, D_REF={D_REF}km, T_REF={T_REF}h")
     print("="*70)
     
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, 'data_locations', 'data_VN_clean', 'data', 'diem_du_lich_schema_nhom.csv')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
@@ -1163,13 +1176,27 @@ def run_experiments():
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     os.makedirs(csv_dir, exist_ok=True)
     for alg_name, df in results.items():
-        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_all_tourist_attractions.csv')
+        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_{tag}.csv')
         df.to_csv(output_file, index=False)
-        print(f"✓ Đã lưu {alg_name}_tour_result_all_tourist_attractions.csv")
+        print(f"✓ Đã lưu {alg_name}_tour_result_{tag}.csv")
+        if tag == 'vietnam_tour_final':
+            output_q1 = os.path.join(csv_dir, f'{alg_name}_tour_result_Q1_TPHCM.csv')
+            df.to_csv(output_q1, index=False)
+            print(f"✓ Đã đồng bộ lưu {alg_name}_tour_result_Q1_TPHCM.csv")
     
     print("\n" + "="*70)
-    print("HOÀN THÀNH TẤT CẢ THỰC NGHIỆM ALL TOURIST ATTRACTIONS!")
+    print(f"HOÀN THÀNH TẤT CẢ THỰC NGHIỆM {tag.upper()}!")
     print("="*70)
 
 if __name__ == "__main__":
-    run_experiments()
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    data_file = None
+    tag = None
+    if len(sys.argv) > 1:
+        if sys.argv[1].endswith('.json') or sys.argv[1].endswith('.csv'):
+            data_file = sys.argv[1]
+            if len(sys.argv) > 2:
+                tag = sys.argv[2]
+        else:
+            tag = sys.argv[1]
+    run_experiments(data_file=data_file, tag=tag)

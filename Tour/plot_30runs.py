@@ -91,11 +91,18 @@ def plot_30runs(tag: str = 'all_tourist_attractions'):
     chart_file = os.path.join(img_dir, f'tour_30runs_boxplot_{tag}.png')
     plt.savefig(chart_file, dpi=300, bbox_inches='tight')
     print(f"✓ Đã lưu biểu đồ thành công: {chart_file}")
+    if tag == 'vietnam_tour_final':
+        chart_q1 = os.path.join(img_dir, 'tour_30runs_boxplot_Q1_TPHCM.png')
+        plt.savefig(chart_q1, dpi=300, bbox_inches='tight')
+        print(f"✓ Đã đồng bộ lưu biểu đồ: {chart_q1}")
+    plt.close()
     
     return True
 
 if __name__ == '__main__':
-    tag = 'all_tourist_attractions'
+    tag = 'vietnam_tour_final'
     if len(sys.argv) > 1:
         tag = sys.argv[1]
-    plot_30runs(tag)
+    success = plot_30runs(tag)
+    if not success and tag == 'vietnam_tour_final':
+        plot_30runs('Q1_TPHCM')

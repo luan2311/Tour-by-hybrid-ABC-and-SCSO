@@ -79,12 +79,22 @@ def plot_dataset(suffix='Q1_TPHCM', title='Tour 3 ngày Quận 1, TP.HCM (275 PO
     print(f"✓ Đã lưu biểu đồ: {chart_file}")
 
 def main():
-    # Vẽ biểu đồ cho all_tourist_attractions
-    plot_dataset('all_tourist_attractions', 'Tour 3 ngày Toàn quốc (1755 POIs)', 'Vietnam_tour_comparison_chart_all_tourist_attractions.png')
-    # Vẽ biểu đồ cho Q1_TPHCM
-    # plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
-    # Vẽ biểu đồ cho Singapore nếu có
-    # plot_dataset('Singapore', 'Tour 3 ngày Singapore (110 POIs)', 'Singapore_tour_comparison_chart.png')
+    target_tag = None
+    if len(sys.argv) > 1 and not sys.argv[1].startswith('-'):
+        target_tag = sys.argv[1]
+        
+    if target_tag:
+        title = f'Tour 3 ngày ({target_tag})'
+        out_name = f'Vietnam_tour_comparison_chart_{target_tag}.png'
+        if target_tag in ['vietnam_tour_final', 'Q1_TPHCM']:
+            title = 'Tour 3 ngày Việt Nam (vietnam_tour_final.json - 275 POIs)'
+            out_name = f'Vietnam_tour_comparison_chart_{target_tag}.png'
+        plot_dataset(target_tag, title, out_name)
+    else:
+        # Mặc định vẽ cho vietnam_tour_final và Q1_TPHCM
+        plot_dataset('vietnam_tour_final', 'Tour 3 ngày Việt Nam (vietnam_tour_final.json - 275 POIs)', 'Vietnam_tour_comparison_chart_vietnam_tour_final.png')
+        plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
+        # plot_dataset('all_tourist_attractions', 'Tour 3 ngày Toàn quốc (1755 POIs)', 'Vietnam_tour_comparison_chart_all_tourist_attractions.png')
 
 if __name__ == "__main__":
     main()

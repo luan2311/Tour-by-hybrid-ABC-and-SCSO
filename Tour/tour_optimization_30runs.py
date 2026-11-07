@@ -26,9 +26,9 @@ K = toc.K                   # Chu kỳ Elitist Migration (4)
 num_days = 3
 NUM_RUNS = 30               # Số lần chạy độc lập
 
-DEFAULT_DATA_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                'data_locations', 'data_VN_clean', 'data', 'diem_du_lich_schema_nhom.csv')
-DATASET_TAG = 'all_tourist_attractions'
+DEFAULT_DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                 'data_locations', 'vietnam_tour_final.json')
+DATASET_TAG = 'vietnam_tour_final'
 
 ALGORITHM_FUNCS = {
     'Hybrid_ABC_SCSO': toc.Hybrid_ABC_SCSO_Tour,
@@ -61,7 +61,7 @@ def run_single_run(pois: List[Dict], run_idx: int, seed: int) -> Tuple[Dict[str,
         
     return fitness_results, time_results
 
-def run_30_experiments(data_file: str = DEFAULT_DATA_CSV, tag: str = DATASET_TAG, total_runs: int = NUM_RUNS):
+def run_30_experiments(data_file: str = DEFAULT_DATA_PATH, tag: str = DATASET_TAG, total_runs: int = NUM_RUNS):
     """
     Chạy 30 lần thực nghiệm độc lập và lưu kết quả lũy tiến (incremental) vào file CSV
     """
@@ -116,6 +116,9 @@ def run_30_experiments(data_file: str = DEFAULT_DATA_CSV, tag: str = DATASET_TAG
         # Lưu lũy tiến ngay sau mỗi lần chạy (Incremental Save)
         pd.DataFrame(all_fitness).to_csv(res_csv, index=False, encoding='utf-8-sig')
         pd.DataFrame(all_times).to_csv(time_csv, index=False, encoding='utf-8-sig')
+        if tag == 'vietnam_tour_final':
+            pd.DataFrame(all_fitness).to_csv(os.path.join(csv_dir, 'tour_30runs_results_Q1_TPHCM.csv'), index=False, encoding='utf-8-sig')
+            pd.DataFrame(all_times).to_csv(os.path.join(csv_dir, 'tour_30runs_execution_times_Q1_TPHCM.csv'), index=False, encoding='utf-8-sig')
         sys.stdout.flush()
         
     total_time = time.time() - start_total
@@ -149,11 +152,19 @@ def run_30_experiments(data_file: str = DEFAULT_DATA_CSV, tag: str = DATASET_TAG
     return df_summary
 
 if __name__ == '__main__':
-    # Có thể truyền số lần chạy qua dòng lệnh, mặc định 30
+    script_dir = os.path.dirname(os.path.abspath(__file__))
     runs = 30
-    if len(sys.argv) > 1:
-        try:
-            runs = int(sys.argv[1])
-        except:
-            runs = 30
-    run_30_experiments(total_runs=runs)
+    data_path = os.path.join(script_dir, 'data_locations', 'vietnam_tour_final.json')
+    tag = 'vietnam_tour_final'
+    
+    for arg in sys.argv[1:]:
+        if arg.endswith('.json') or arg.endswith('.csv'):
+            data_path = arg
+            base = os.path.splitext(os.path.basename(arg))[0]
+            tag = 'vietnam_tour_final' if 'vietnam_tour_final' in base else ('all_tourist_attractions' if 'diem_du_lich' in base else base)
+        elif arg.isdigit():
+            runs = int(arg)
+        elif not arg.startswith('-'):
+            tag = arg
+            
+    run_30_experiments(data_file=data_path, tag=tag, total_runs=runs)
