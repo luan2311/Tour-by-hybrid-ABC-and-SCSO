@@ -4,19 +4,15 @@ import { toast } from "react-hot-toast";
 
 // List of provinces supported (63 provinces/cities of Vietnam + popular tourist cities)
 const PROVINCES = [
-  "An Giang", "Bà Rịa - Vũng Tàu", "Bình Dương", "Bình Phước", "Bình Thuận",
-  "Bình Định", "Bạc Liêu", "Bắc Giang", "Bắc Kạn", "Bắc Ninh",
-  "Bến Tre", "Cao Bằng", "Cà Mau", "Cần Thơ", "Đà Lạt", "Đà Nẵng",
-  "Đắk Lắk", "Đắk Nông", "Điện Biên", "Đồng Nai", "Đồng Tháp",
-  "Gia Lai", "Hà Giang", "Hà Nam", "Hà Nội", "Hà Tĩnh",
-  "Hải Dương", "Hải Phòng", "Hậu Giang", "Hòa Bình", "Hội An",
-  "Huế", "Hưng Yên", "Khánh Hòa", "Kiên Giang", "Kon Tum",
-  "Lai Châu", "Lâm Đồng", "Lạng Sơn", "Lào Cai", "Long An",
-  "Nam Định", "Nghệ An", "Ninh Bình", "Ninh Thuận", "Phú Thọ",
-  "Phú Yên", "Quảng Bình", "Quảng Nam", "Quảng Ngãi", "Quảng Ninh",
-  "Quảng Trị", "Sóc Trăng", "Sơn La", "Tây Ninh", "Thái Bình",
-  "Thái Nguyên", "Thanh Hóa", "Thừa Thiên Huế", "Tiền Giang", "TP. Hồ Chí Minh",
-  "Trà Vinh", "Tuyên Quang", "Vĩnh Long", "Vĩnh Phúc", "Yên Bái"
+  "Thành phố Bắc Ninh", "Thành phố Cần Thơ", "Thành phố Huế", "Thành phố Hà Nội",
+  "Thành phố Hải Phòng", "Thành phố Hồ Chí Minh", "Thành phố Quảng Ninh", "Thành phố Đà Nẵng",
+  "Thành phố Đồng Nai", "Tỉnh An Giang", "Tỉnh Cao Bằng", "Tỉnh Cà Mau",
+  "Tỉnh Gia Lai", "Tỉnh Hưng Yên", "Tỉnh Khánh Hòa", "Tỉnh Lai Châu",
+  "Tỉnh Lào Cai", "Tỉnh Lâm Đồng", "Tỉnh Lạng Sơn", "Tỉnh Nghệ An",
+  "Tỉnh Ninh Bình", "Tỉnh Phú Thọ", "Tỉnh Quảng Ngãi", "Tỉnh Quảng Trị",
+  "Tỉnh Sơn La", "Tỉnh Thanh Hóa", "Tỉnh Thái Nguyên", "Tỉnh Tuyên Quang",
+  "Tỉnh Tây Ninh", "Tỉnh Vĩnh Long", "Tỉnh Điện Biên", "Tỉnh Đắk Lắk",
+  "Tỉnh Đồng Tháp"
 ];
 
 const DAYS_OPTIONS = [
@@ -27,14 +23,20 @@ const DAYS_OPTIONS = [
 
 const THEMES = [
   { value: "all", label: "Tất cả (Mặc định)", icon: "travel_explore" },
-  { value: "hành_hương", label: "Hành hương", icon: "temple_buddhist" },
-  { value: "thiên_nhiên", label: "Thiên nhiên", icon: "forest" },
-  { value: "bảo_tàng", label: "Bảo tàng", icon: "museum" },
-  { value: "lịch_sử", label: "Lịch sử", icon: "history_edu" },
-  { value: "biển", label: "Biển", icon: "beach_access" },
+  { value: "tam_linh", label: "Tâm linh & Hành hương", icon: "temple_buddhist" },
+  { value: "thien_nhien", label: "Thiên nhiên, Hang động & Sinh thái", icon: "forest" },
+  { value: "lich_su", label: "Lịch sử, Bảo tàng & Làng nghề", icon: "history_edu" },
+  { value: "bien", label: "Biển & Đảo", icon: "beach_access" },
+  { value: "vui_choi", label: "Vui chơi, Chợ & Khám phá", icon: "attractions" },
 ];
 
-const THEME_LABELS = THEMES.reduce((acc, t) => { acc[t.value] = t.label; return acc; }, {});
+const THEME_LABELS = THEMES.reduce((acc, t) => { acc[t.value] = t.label; return acc; }, {
+  "hành_hương": "Hành hương",
+  "thiên_nhiên": "Thiên nhiên",
+  "bảo_tàng": "Bảo tàng",
+  "lịch_sử": "Lịch sử",
+  "biển": "Biển"
+});
 
 const PROVINCE_IMAGES = {
   "An Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-an-giang-phan-van-travel-2.webp?v=1762164736520",
@@ -89,6 +91,37 @@ export default function ManageTours() {
   const [poiSuggestions, setPoiSuggestions] = useState([]);
   const [loadingSuggestions, setLoadingSuggestions] = useState(false);
   const [showSuggestions, setShowSuggestions] = useState(false);
+
+  // Hotel selector
+  const [hotels, setHotels] = useState([]);
+  const [selectedHotelId, setSelectedHotelId] = useState(null);
+  const [loadingHotels, setLoadingHotels] = useState(false);
+
+  const fetchHotels = async (dest) => {
+    if (!dest) return;
+    setLoadingHotels(true);
+    try {
+      const res = await abcToursService.getHotels(dest);
+      if (res.success && res.data) {
+        setHotels(res.data);
+        if (res.data.length > 0) {
+          setSelectedHotelId(res.data[0].id);
+        } else {
+          setSelectedHotelId(null);
+        }
+      }
+    } catch (err) {
+      console.error("Lỗi khi tải danh sách khách sạn:", err);
+    } finally {
+      setLoadingHotels(false);
+    }
+  };
+
+  useEffect(() => {
+    if (destination) {
+      fetchHotels(destination);
+    }
+  }, [destination]);
   
   const fetchTours = async () => {
     setLoading(true);
@@ -166,13 +199,13 @@ export default function ManageTours() {
     }
     setGenerating(true);
     try {
-      toast.loading(`Thuật toán Hybrid ABC-SCSO đang tối ưu tour ${destination}...`, { id: "gen" });
+      toast.loading(`Thuật toán BSCO đang tối ưu tour ${destination}...`, { id: "gen" });
       
       const requiredPlaceParam = requiredPlaces.length > 0
         ? requiredPlaces.map(p => p.name)
         : "";
       
-      const result = await abcToursService.generate(destination, numDays, "all", requiredPlaceParam, selectedTheme);
+      const result = await abcToursService.generate(destination, numDays, "all", requiredPlaceParam, selectedTheme, selectedHotelId);
       if (result.success) {
         toast.success(`Đã tạo tour ${destination} thành công!`, { id: "gen" });
         setShowCreateModal(false);
@@ -212,19 +245,48 @@ export default function ManageTours() {
     return new Intl.NumberFormat("vi-VN", { style: "currency", currency: "VND" }).format(cost);
   };
 
-  const calculateBusinessPrice = (cost) => {
-    if (!cost) return 0;
-    // Formula: 2,000,000 + cost + rounded up cost to nearest 10k
-    // Then round everything to nearest 10k as requested
-    const rawPrice = 2000000 + cost + Math.ceil(cost / 10000) * 10000;
-    return Math.ceil(rawPrice / 10000) * 10000;
+  const calculateBusinessPrice = (costOrTour, optDays = 1, optNights) => {
+    let cost = 0;
+    let days = 1;
+    let nights = 0;
+
+    if (typeof costOrTour === 'object' && costOrTour !== null) {
+      cost = Number(costOrTour.total_cost || (costOrTour.fitness ? costOrTour.fitness * 1000 : 0)) || 0;
+      days = Number(costOrTour.num_days || costOrTour.days) || 1;
+      nights = costOrTour.nights !== undefined ? Number(costOrTour.nights) : Math.max(0, days - 1);
+    } else {
+      cost = Number(costOrTour) || 0;
+      days = Number(optDays) || 1;
+      nights = optNights !== undefined ? Number(optNights) : Math.max(0, days - 1);
+    }
+
+    if (cost <= 0) return 0;
+
+    // 1. Chi phí ước tính trực tiếp: Di chuyển (km xe) + Vé tham quan thực tế
+    const directCost = cost;
+    // 2. Chi phí ăn uống trọn gói (bữa trưa tiêu chuẩn: 150,000đ/ngày)
+    const mealsCost = days * 150000;
+    // 3. Chi phí lưu trú khách sạn (450,000đ/đêm/khách cho tour có qua đêm)
+    const hotelCost = nights * 450000;
+    // 4. Phí dịch vụ điều hành, hướng dẫn viên suốt tuyến & bảo hiểm du lịch (150,000đ/ngày)
+    const serviceCost = days * 150000;
+
+    // Giá vốn toàn phần (Base Cost)
+    const baseCost = directCost + mealsCost + hotelCost + serviceCost;
+    // 5. Biên lợi nhuận định mức doanh nghiệp lữ hành (18%) + thuế phí
+    const finalPrice = baseCost * 1.18;
+
+    return Math.ceil(finalPrice / 10000) * 10000;
   };
 
 
   const getHeroImage = (tour) => {
     if (tour.hero_image) return tour.hero_image;
     const dest = tour.destination || tour.city_name || "";
-    return PROVINCE_IMAGES[dest] || DEFAULT_TOUR_IMAGE;
+    if (PROVINCE_IMAGES[dest]) return PROVINCE_IMAGES[dest];
+    const shortDest = dest.replace(/^(Thành phố |Tỉnh )/, "");
+    if (PROVINCE_IMAGES[shortDest]) return PROVINCE_IMAGES[shortDest];
+    return DEFAULT_TOUR_IMAGE;
   };
 
   return (
@@ -241,7 +303,7 @@ export default function ManageTours() {
             Quản lý Tour
           </h2>
           <p className="text-slate-500 text-sm mt-1">
-            Tours được tạo bởi thuật toán <span className="text-primary font-bold">Hybrid ABC-SCSO</span>
+            Tours được tạo bởi thuật toán <span className="text-primary font-bold">BSCO</span>
           </p>
         </div>
         <div className="flex gap-3">
@@ -287,7 +349,7 @@ export default function ManageTours() {
           <span className="material-symbols-outlined text-6xl text-primary/30 mb-4">route</span>
           <h3 className="text-2xl font-bold text-slate-700 mb-2">Chưa có tour nào</h3>
           <p className="text-slate-500 mb-6 max-w-md">
-            Nhấn <strong>"Tạo Tour Mới"</strong> để chạy thuật toán Hybrid ABC-SCSO và tạo lịch trình tối ưu đầu tiên.
+            Nhấn <strong>"Tạo Tour Mới"</strong> để chạy thuật toán BSCO và tạo lịch trình tối ưu đầu tiên.
           </p>
           <button
             onClick={() => setShowCreateModal(true)}
@@ -313,7 +375,7 @@ export default function ManageTours() {
                 />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                    ABC-SCSO
+                    BSCO
                   </span>
                 </div>
                 {tour.theme && tour.theme !== "all" && (
@@ -350,7 +412,7 @@ export default function ManageTours() {
                   <div className="flex-[1.2] bg-primary/5 px-2 py-1.5 rounded-lg border border-primary/10">
                     <p className="text-[8px] text-primary uppercase font-extrabold leading-none mb-1">Giá KD</p>
                     <p className="text-[13px] font-black text-primary leading-none">
-                      {formatCost(calculateBusinessPrice(tour.total_cost || (tour.fitness ? tour.fitness * 1000 : 0)))}
+                      {formatCost(calculateBusinessPrice(tour))}
                     </p>
                   </div>
 
@@ -383,68 +445,97 @@ export default function ManageTours() {
 
       {/* Generate Tour Modal */}
       {showCreateModal && (
-        <div className="fixed inset-0 z-[60] flex items-center justify-center p-6">
+        <div className="fixed inset-0 z-[60] flex items-center justify-center p-4">
           <div
             className="absolute inset-0 bg-on-surface/40 backdrop-blur-sm"
             onClick={() => !generating && setShowCreateModal(false)}
           ></div>
-          <div className="relative w-full max-w-3xl bg-surface-container-lowest rounded-[1.5rem] shadow-2xl overflow-hidden border border-white/20">
-            <div className="p-8 border-b border-outline-variant/15 flex justify-between items-center">
+          <div className="relative w-full max-w-xl max-h-[92vh] flex flex-col bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden border border-white/20">
+            {/* Modal Header */}
+            <div className="px-6 py-3.5 border-b border-outline-variant/15 flex justify-between items-center shrink-0">
               <div>
-                <h2 className="text-2xl font-extrabold text-on-surface tracking-tight flex items-center gap-2">
-                  <span className="material-symbols-outlined text-primary">auto_awesome</span>
+                <h2 className="text-lg font-bold text-on-surface tracking-tight flex items-center gap-2">
+                  <span className="material-symbols-outlined text-primary text-xl">auto_awesome</span>
                   Tạo Tour Mới
                 </h2>
-                <p className="text-on-surface-variant text-sm mt-1">
-                  Thuật toán <strong>Hybrid ABC-SCSO</strong> sẽ tối ưu lịch trình
+                <p className="text-on-surface-variant text-xs">
+                  Thuật toán <strong>BSCO</strong> tối ưu lộ trình tự động
                 </p>
               </div>
               {!generating && (
                 <button
                   onClick={() => setShowCreateModal(false)}
-                  className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors"
+                  className="w-8 h-8 flex items-center justify-center rounded-full hover:bg-surface-container text-outline transition-colors"
                 >
-                  <span className="material-symbols-outlined text-outline">close</span>
+                  <span className="material-symbols-outlined text-lg">close</span>
                 </button>
               )}
             </div>
 
-            <div className="p-8 space-y-6">
-              {/* Destination */}
-              <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
-                  Điểm đến (Tỉnh / Thành phố)
-                </label>
-                <select
-                  value={destination}
-                  onChange={(e) => setDestination(e.target.value)}
-                  disabled={generating}
-                  className="w-full h-12 bg-surface-container-high border-none rounded-xl px-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all"
-                >
-                  {PROVINCES.map((p) => (
-                    <option key={p} value={p}>{p}</option>
-                  ))}
-                </select>
+            {/* Modal Body */}
+            <div className="px-6 py-4 space-y-3.5 overflow-y-auto flex-1">
+              {/* Destination & Hotel (2 columns) */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label className="block text-[10px] font-bold text-outline uppercase tracking-wider mb-1">
+                    Điểm đến (Tỉnh / TP)
+                  </label>
+                  <select
+                    value={destination}
+                    onChange={(e) => setDestination(e.target.value)}
+                    disabled={generating}
+                    className="w-full h-9 bg-surface-container-high border-none rounded-lg px-3 text-xs text-on-surface focus:ring-2 focus:ring-primary/20 transition-all font-medium"
+                  >
+                    {PROVINCES.map((p) => (
+                      <option key={p} value={p}>{p}</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-[10px] font-bold text-outline uppercase tracking-wider mb-1 flex items-center justify-between">
+                    <span>Khách sạn lưu trú</span>
+                    <span className="text-[9px] text-primary font-normal">
+                      {loadingHotels ? "..." : `(${hotels.length} KS)`}
+                    </span>
+                  </label>
+                  <select
+                    value={selectedHotelId || ""}
+                    onChange={(e) => setSelectedHotelId(Number(e.target.value))}
+                    disabled={generating || loadingHotels || hotels.length === 0}
+                    className="w-full h-9 bg-surface-container-high border-none rounded-lg px-3 text-xs text-on-surface focus:ring-2 focus:ring-primary/20 transition-all font-medium truncate"
+                  >
+                    {hotels.length === 0 ? (
+                      <option value="">{loadingHotels ? "Đang tải..." : "Không tìm thấy khách sạn"}</option>
+                    ) : (
+                      hotels.map((h) => (
+                        <option key={h.id} value={h.id}>
+                          🏨 {h.name} {h.code ? `(${h.code})` : ""}
+                        </option>
+                      ))
+                    )}
+                  </select>
+                </div>
               </div>
 
               {/* Number of Days */}
               <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
-                  Loại Tour
+                <label className="block text-[10px] font-bold text-outline uppercase tracking-wider mb-1">
+                  Thời lượng tour
                 </label>
-                <div className="grid grid-cols-3 gap-3">
+                <div className="grid grid-cols-3 gap-2">
                   {DAYS_OPTIONS.map((opt) => (
                     <button
                       key={opt.value}
+                      type="button"
                       onClick={() => !generating && setNumDays(opt.value)}
                       disabled={generating}
-                      className={`p-3 rounded-xl border-2 text-center transition-all ${numDays === opt.value
-                        ? "border-primary bg-primary/10 text-primary font-bold"
+                      className={`py-2 px-3 rounded-lg border text-center transition-all ${numDays === opt.value
+                        ? "border-primary bg-primary/10 text-primary font-bold shadow-sm"
                         : "border-outline-variant/20 hover:border-primary/40 text-on-surface"
                         }`}
                     >
-                      <div className="text-xl font-extrabold">{opt.value}</div>
-                      <div className="text-[10px] uppercase tracking-wide">{opt.value === 1 ? "Ngày" : `N${opt.value - 1}Đ`}</div>
+                      <div className="text-sm font-black">{opt.value === 1 ? "1 Ngày" : `${opt.value} Ngày ${opt.value - 1} Đêm`}</div>
                     </button>
                   ))}
                 </div>
@@ -452,23 +543,23 @@ export default function ManageTours() {
 
               {/* Theme Selector */}
               <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
+                <label className="block text-[10px] font-bold text-outline uppercase tracking-wider mb-1">
                   Chủ đề Tour
                 </label>
-                <div className="grid grid-cols-3 gap-2">
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
                   {THEMES.map((t) => (
                     <button
                       key={t.value}
                       type="button"
                       onClick={() => !generating && setSelectedTheme(t.value)}
                       disabled={generating}
-                      className={`flex items-center justify-center gap-1.5 p-2.5 rounded-xl border-2 text-center transition-all text-xs font-semibold ${selectedTheme === t.value
-                        ? "border-primary bg-primary/10 text-primary"
+                      className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-left transition-all text-xs ${selectedTheme === t.value
+                        ? "border-primary bg-primary/10 text-primary font-bold shadow-sm"
                         : "border-outline-variant/20 hover:border-primary/40 text-on-surface"
                         }`}
                     >
-                      <span className="material-symbols-outlined text-[18px]">{t.icon}</span>
-                      {t.label}
+                      <span className="material-symbols-outlined text-[16px] shrink-0">{t.icon}</span>
+                      <span className="truncate">{t.label}</span>
                     </button>
                   ))}
                 </div>
@@ -476,7 +567,7 @@ export default function ManageTours() {
 
               {/* Required Places Multi-Select */}
               <div>
-                <label className="block text-[11px] font-bold text-outline uppercase tracking-wider mb-2">
+                <label className="block text-[10px] font-bold text-outline uppercase tracking-wider mb-1">
                   Điểm bắt buộc (Tùy chọn)
                 </label>
                 <div className="relative">
@@ -495,29 +586,28 @@ export default function ManageTours() {
                       }
                     }}
                     onBlur={() => {
-                      // Delay to allow click on suggestion
                       setTimeout(() => setShowSuggestions(false), 200);
                     }}
                     placeholder="Gõ ≥ 2 ký tự để tìm địa điểm..."
                     disabled={generating}
-                    className="w-full h-12 bg-surface-container-high border-none rounded-xl px-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all"
+                    className="w-full h-9 bg-surface-container-high border-none rounded-lg px-3 text-xs text-on-surface focus:ring-2 focus:ring-primary/20 transition-all"
                   />
                   
                   {/* Suggestions Dropdown */}
                   {showSuggestions && poiSuggestions.length > 0 && (
-                    <div className="absolute z-[80] w-full mt-2 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-xl max-h-60 overflow-y-auto">
+                    <div className="absolute z-[80] w-full mt-1 bg-surface-container-lowest rounded-lg border border-outline-variant/20 shadow-xl max-h-48 overflow-y-auto">
                       {poiSuggestions.map((poi, idx) => (
                         <div
                           key={idx}
                           onMouseDown={() => addRequiredPlace(poi)}
-                          className="px-4 py-3 hover:bg-primary/10 cursor-pointer border-b border-outline-variant/10 last:border-b-0 transition-colors"
+                          className="px-3 py-2 hover:bg-primary/10 cursor-pointer border-b border-outline-variant/10 last:border-b-0 transition-colors"
                         >
                           <div className="flex items-center justify-between">
                             <div>
-                              <p className="text-sm font-bold text-on-surface">{poi.name}</p>
-                              <p className="text-[10px] text-slate-500 uppercase tracking-wider">{poi.type}</p>
+                              <p className="text-xs font-bold text-on-surface">{poi.name}</p>
+                              <p className="text-[9px] text-slate-500 uppercase tracking-wider">{poi.type}</p>
                             </div>
-                            <span className="material-symbols-outlined text-primary">add_circle</span>
+                            <span className="material-symbols-outlined text-primary text-sm">add_circle</span>
                           </div>
                         </div>
                       ))}
@@ -526,27 +616,27 @@ export default function ManageTours() {
                   
                   {loadingSuggestions && (
                     <div className="absolute right-3 top-1/2 -translate-y-1/2">
-                      <div className="h-5 w-5 animate-spin rounded-full border-2 border-primary border-t-transparent"></div>
+                      <div className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent"></div>
                     </div>
                   )}
                 </div>
                 
                 {/* Selected Places Tags */}
                 {requiredPlaces.length > 0 && (
-                  <div className="flex flex-wrap gap-2 mt-3">
+                  <div className="flex flex-wrap gap-1.5 mt-2">
                     {requiredPlaces.map((place, idx) => (
                       <span
                         key={idx}
-                        className="inline-flex items-center gap-1.5 bg-primary/10 text-primary text-xs font-bold px-3 py-1.5 rounded-lg border border-primary/20"
+                        className="inline-flex items-center gap-1 bg-primary/10 text-primary text-[11px] font-bold px-2.5 py-1 rounded-md border border-primary/20"
                       >
-                        <span className="material-symbols-outlined text-sm">place</span>
-                        {place.name}
+                        <span className="material-symbols-outlined text-xs">place</span>
+                        <span className="max-w-[200px] truncate">{place.name}</span>
                         <button
                           onMouseDown={() => removeRequiredPlace(idx)}
                           disabled={generating}
-                          className="hover:text-red-500 transition-colors"
+                          className="hover:text-red-500 transition-colors ml-0.5"
                         >
-                          <span className="material-symbols-outlined text-sm">close</span>
+                          <span className="material-symbols-outlined text-xs">close</span>
                         </button>
                       </span>
                     ))}
@@ -554,22 +644,21 @@ export default function ManageTours() {
                 )}
               </div>
 
-              {/* Algorithm info */}
-              <div className="bg-primary/5 border border-primary/10 rounded-xl p-4">
-                <p className="text-xs font-bold text-primary uppercase tracking-widest mb-1">Về thuật toán</p>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Hệ thống sẽ chạy thuật toán <strong>Hybrid ABC-SCSO</strong> (Artificial Bee Colony +
-                  Sand Cat Swarm Optimization) để tìm lịch trình tối ưu nhất cho {destination}.
-                  Thời gian: <strong>~30–60 giây</strong>.
+              {/* Algorithm info badge */}
+              <div className="bg-primary/5 border border-primary/10 rounded-lg px-3 py-2 flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary text-base shrink-0">speed</span>
+                <p className="text-[11px] text-slate-600 leading-tight">
+                  Thuật toán <strong>BSCO</strong> sẽ tối ưu lịch trình cho {destination} trong khoảng <strong>~15–30s</strong>.
                 </p>
               </div>
             </div>
 
-            <div className="p-8 bg-surface-container-low flex justify-end items-center gap-4">
+            {/* Modal Footer */}
+            <div className="px-6 py-3 bg-surface-container-low flex justify-end items-center gap-3 shrink-0 border-t border-outline-variant/10">
               {!generating && (
                 <button
                   onClick={() => setShowCreateModal(false)}
-                  className="text-on-surface font-bold text-sm hover:text-primary transition-colors"
+                  className="text-on-surface font-semibold text-xs px-3 py-1.5 hover:text-primary transition-colors"
                 >
                   Huỷ bỏ
                 </button>
@@ -577,17 +666,17 @@ export default function ManageTours() {
               <button
                 onClick={handleGenerate}
                 disabled={generating}
-                className="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-3 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-not-allowed"
+                className="bg-primary hover:bg-primary-container text-white px-6 py-2.5 rounded-full font-bold text-xs shadow-md shadow-primary/20 flex items-center gap-2 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {generating ? (
                   <>
-                    <div className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent"></div>
+                    <div className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent"></div>
                     <span>Đang chạy thuật toán...</span>
                   </>
                 ) : (
                   <>
-                    <span className="material-symbols-outlined text-lg">psychology</span>
-                    <span>Chạy ABC-SCSO</span>
+                    <span className="material-symbols-outlined text-base">psychology</span>
+                    <span>Chạy BSCO</span>
                   </>
                 )}
               </button>
@@ -700,7 +789,7 @@ export default function ManageTours() {
                   <div className="bg-primary/10 border border-primary/20 p-4 rounded-xl">
                     <p className="text-[10px] text-primary uppercase font-bold mb-1">Giá kinh doanh</p>
                     <p className="text-2xl font-extrabold text-primary">
-                      {formatCost(calculateBusinessPrice(selectedTourForDetails.total_cost || (selectedTourForDetails.fitness ? selectedTourForDetails.fitness * 1000 : 0)))}
+                      {formatCost(calculateBusinessPrice(selectedTourForDetails))}
                     </p>
                   </div>
                 </div>

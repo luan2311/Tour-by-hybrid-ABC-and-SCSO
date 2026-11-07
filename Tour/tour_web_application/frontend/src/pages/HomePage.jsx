@@ -38,10 +38,38 @@ const PROVINCE_IMAGES = {
 
 const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
 
-const calculateBusinessPrice = (cost) => {
-  if (!cost) return 0;
-  const rawPrice = 2000000 + cost + Math.ceil(cost / 10000) * 10000;
-  return Math.ceil(rawPrice / 10000) * 10000;
+const calculateBusinessPrice = (costOrTour, optDays = 1, optNights) => {
+  let cost = 0;
+  let days = 1;
+  let nights = 0;
+
+  if (typeof costOrTour === 'object' && costOrTour !== null) {
+    cost = Number(costOrTour.total_cost || (costOrTour.fitness ? costOrTour.fitness * 1000 : 0)) || 0;
+    days = Number(costOrTour.num_days || costOrTour.days) || 1;
+    nights = costOrTour.nights !== undefined ? Number(costOrTour.nights) : Math.max(0, days - 1);
+  } else {
+    cost = Number(costOrTour) || 0;
+    days = Number(optDays) || 1;
+    nights = optNights !== undefined ? Number(optNights) : Math.max(0, days - 1);
+  }
+
+  if (cost <= 0) return 0;
+
+  // 1. Chi phí trực tiếp: Di chuyển + Vé tham quan
+  const directCost = cost;
+  // 2. Chi phí ăn uống trọn gói (150,000đ/ngày)
+  const mealsCost = days * 150000;
+  // 3. Chi phí lưu trú khách sạn (450,000đ/đêm/khách cho tour có qua đêm)
+  const hotelCost = nights * 450000;
+  // 4. Phí điều hành, HDV & bảo hiểm du lịch (150,000đ/ngày)
+  const serviceCost = days * 150000;
+
+  // Giá vốn toàn phần
+  const baseCost = directCost + mealsCost + hotelCost + serviceCost;
+  // 5. Biên lợi nhuận định mức (18%)
+  const finalPrice = baseCost * 1.18;
+
+  return Math.ceil(finalPrice / 10000) * 10000;
 };
 
 const getHeroImage = (tour) => {
@@ -50,7 +78,10 @@ const getHeroImage = (tour) => {
     return `http://localhost:5000${tour.images[0]}`;
   }
   const dest = tour.destination || tour.city_name || "";
-  return PROVINCE_IMAGES[dest] || DEFAULT_TOUR_IMAGE;
+  if (PROVINCE_IMAGES[dest]) return PROVINCE_IMAGES[dest];
+  const shortDest = dest.replace(/^(Thành phố |Tỉnh )/, "");
+  if (PROVINCE_IMAGES[shortDest]) return PROVINCE_IMAGES[shortDest];
+  return DEFAULT_TOUR_IMAGE;
 };
 
 export default function HomePage() {
@@ -236,7 +267,7 @@ export default function HomePage() {
                 subtitle={tour.destination
                   ? `${tour.destination} • ${tour.num_days || tour.days}N`
                   : formatDuration(tour.duration)}
-                price={tour.total_cost ? formatPrice(calculateBusinessPrice(tour.total_cost)) : (tour.price ? formatPrice(tour.price) : "Liên hệ")}
+                price={tour.total_cost ? formatPrice(calculateBusinessPrice(tour)) : (tour.price ? formatPrice(tour.price) : "Liên hệ")}
                 imageUrl={getHeroImage(tour)}
                 altText={tour.title}
                 linkTo={`/tour/${tour.id || tour._id}`}

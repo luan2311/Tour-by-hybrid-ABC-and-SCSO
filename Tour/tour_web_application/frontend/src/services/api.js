@@ -34,28 +34,34 @@ export const authService = {
 
 export const abcToursService = {
   getAll: async () => {
-    const res = await api.get('/abc-tours');
+    const res = await api.get('/bsco-tours');
     return res.data;
   },
   getById: async (id) => {
-    const res = await api.get(`/abc-tours/${id}`);
+    const res = await api.get(`/bsco-tours/${id}`);
     return res.data;
   },
-  generate: async (destination, numDays, tourType, requiredPlace, theme) => {
+  getHotels: async (destination) => {
+    const res = await api.get('/hotels', { params: { destination } });
+    return res.data;
+  },
+  generate: async (destination, numDays, tourType, requiredPlace, theme, hotelId, hotelName) => {
     const normalizedRequiredPlace = Array.isArray(requiredPlace)
       ? requiredPlace
       : (requiredPlace ? [requiredPlace] : []);
-    const res = await api.post('/abc-tours/generate', {
+    const res = await api.post('/bsco-tours/generate', {
       destination,
       num_days: numDays,
       tourType,
       requiredPlace: normalizedRequiredPlace,
-      theme: theme || 'all'
+      theme: theme || 'all',
+      hotelId: hotelId || null,
+      hotelName: hotelName || null
     });
     return res.data;
   },
   deleteTour: async (id) => {
-    const res = await api.delete(`/abc-tours/${id}`);
+    const res = await api.delete(`/bsco-tours/${id}`);
     return res.data;
   },
   getPois: async (destination, theme, query) => {
@@ -63,5 +69,7 @@ export const abcToursService = {
     return res.data;
   },
 };
+
+export const bscoToursService = abcToursService;
 
 export default api;

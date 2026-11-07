@@ -99,7 +99,8 @@ const generateTour = async (req, res) => {
       theme: routePlan.theme || theme || 'all',
       title: `Tour ${destination} ${num_days} Ngày ${nights} Đêm`,
       fitness: routePlan.fitness,
-      total_cost: Math.round(routePlan.fitness * 1000),
+      total_cost: routePlan.total_cost || Math.max(100000, Math.round(routePlan.fitness * 1000)),
+      cost_breakdown: routePlan.cost_breakdown || {},
       route_plan: routePlan.route_plan,
       generated_at: new Date().toISOString()
     };

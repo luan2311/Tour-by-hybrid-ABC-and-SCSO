@@ -4,8 +4,8 @@ import { authService } from "../../services/api";
 
 export default function AdminLoginPage() {
   const navigate = useNavigate();
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("admin@tour.vn");
+  const [password, setPassword] = useState("admin123");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -27,6 +27,7 @@ export default function AdminLoginPage() {
     } catch (err) {
       const msg =
         err?.response?.data?.message ||
+        err?.response?.data?.detail ||
         "Không thể kết nối đến server. Vui lòng kiểm tra backend.";
       setError(msg);
     } finally {

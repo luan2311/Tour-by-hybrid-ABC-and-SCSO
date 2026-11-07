@@ -12,7 +12,19 @@ from datetime import datetime, timedelta
 from typing import List, Optional, Union
 import bcrypt
 
-from optimizer import generate_tour_plan, remove_accents, load_pois_from_csv, filter_pois_for_theme, classify_poi_type, load_data, get_json_filename, normalize_destination
+from optimizer import (
+    generate_tour_plan,
+    remove_accents,
+    load_clean_pois,
+    load_pois_from_csv,
+    filter_pois_for_theme,
+    classify_poi_type,
+    load_data,
+    get_json_filename,
+    normalize_destination,
+    VALID_PROVINCES,
+    CLEAN_DATA_CSV
+)
 
 # --- Configurations ---
 SECRET_KEY = "tour_secret_key"
@@ -35,7 +47,9 @@ oauth2_scheme = OAuth2PasswordBearer(tokenUrl="api/auth/login")
 DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
 USERS_FILE = os.path.join(DATA_DIR, "users.json")
 TOURS_FILE = os.path.join(DATA_DIR, "tours_output.json")
-LOCATIONS_CSV = os.path.join(os.path.dirname(__file__), "..", "..", "data_locations", "DuLieuDuLich_OSM.csv")
+LOCATIONS_CSV = os.path.join(os.path.dirname(__file__), "..", "..", "data_locations", "data_VN_24k", "DuLieuDuLich_OSM.csv")
+if not os.path.exists(LOCATIONS_CSV):
+    LOCATIONS_CSV = os.path.join(os.path.dirname(__file__), "..", "..", "data_locations", "DuLieuDuLich_OSM.csv")
 
 # --- Initialize App ---
 app = FastAPI(title="Tour Web Application Unified AI Backend")
@@ -66,6 +80,10 @@ class TourRequest(BaseModel):
     requiredPlace: Optional[Union[List[str], str]] = []
     hotelId: Optional[int] = None
     hotelName: Optional[str] = None
+
+class PredictRequest(BaseModel):
+    destination: str
+    days: Optional[int] = 3
 
 # --- Helper Functions ---
 def get_users():
@@ -175,6 +193,7 @@ async def get_me(request: Request):
         raise HTTPException(status_code=401, detail="Invalid token")
 
 # --- Tour Management Endpoints ---
+@app.get("/api/bsco-tours")
 @app.get("/api/abc-tours")
 async def get_all_abc_tours():
     data = get_tours_data()
@@ -185,6 +204,7 @@ async def get_all_abc_tours():
         "data": data.get("tours", [])
     }
 
+@app.get("/api/bsco-tours/{tour_id}")
 @app.get("/api/abc-tours/{tour_id}")
 async def get_abc_tour_by_id(tour_id: str):
     data = get_tours_data()
@@ -193,6 +213,7 @@ async def get_abc_tour_by_id(tour_id: str):
         raise HTTPException(status_code=404, detail=f"Không tìm thấy tour với id: {tour_id}")
     return {"success": True, "data": tour}
 
+@app.delete("/api/bsco-tours/{tour_id}")
 @app.delete("/api/abc-tours/{tour_id}")
 async def delete_abc_tour(tour_id: str):
     data = get_tours_data()
@@ -205,7 +226,54 @@ async def delete_abc_tour(tour_id: str):
     save_tours_data(data)
     return {"success": True, "message": "Đã xóa tour thành công"}
 
+_cached_provinces = None
+
+@app.get("/api/tours/provinces")
+async def get_provinces():
+    """Trả về danh sách 33 tỉnh thành hợp lệ theo NQ 202/2025/QH15"""
+    global _cached_provinces
+    if _cached_provinces is not None:
+        return {"success": True, "data": _cached_provinces}
+    try:
+        result = []
+        if os.path.exists(CLEAN_DATA_CSV):
+            counts = {}
+            with open(CLEAN_DATA_CSV, mode="r", encoding="utf-8-sig") as f:
+                reader = csv.DictReader(f)
+                for row in reader:
+                    prov = row.get("province", "").strip()
+                    if prov in VALID_PROVINCES:
+                        counts[prov] = counts.get(prov, 0) + 1
+            
+            for prov in VALID_PROVINCES:
+                result.append({
+                    "name": prov,
+                    "count": counts.get(prov, 0)
+                })
+            result.sort(key=lambda x: x["name"])
+        else:
+            result = [{"name": p, "count": 0} for p in VALID_PROVINCES]
+            
+        _cached_provinces = result
+        return {"success": True, "data": result}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+# --- Aliases for standard /api/tours ---
+@app.get("/api/tours")
+async def get_all_tours_alias():
+    return await get_all_abc_tours()
+
+@app.get("/api/tours/{tour_id}")
+async def get_tour_by_id_alias(tour_id: str):
+    return await get_abc_tour_by_id(tour_id)
+
+@app.delete("/api/tours/{tour_id}")
+async def delete_tour_alias(tour_id: str):
+    return await delete_abc_tour(tour_id)
+
 # --- Algorithm Orchestration ---
+@app.post("/api/bsco-tours/generate")
 @app.post("/api/abc-tours/generate")
 async def generate_tour(request: TourRequest):
     try:
@@ -231,22 +299,25 @@ async def generate_tour(request: TourRequest):
         
         # 2. Extract results
         route_plan = result
+        destination_name = route_plan["destination"]
         nights = max(request.num_days - 1, 0)
-        tour_id = f"{request.destination.upper().replace(' ', '_')}_{request.num_days}D{nights}N_{int(time.time())}"
+        clean_id_dest = remove_accents(destination_name).upper().replace(' ', '_').replace('.', '')
+        tour_id = f"{clean_id_dest}_{request.num_days}D{nights}N_{int(time.time())}"
         
         # 3. Create standardized record (matching Frontend expected structure)
         new_tour = {
             "id": tour_id,
-            "destination": route_plan["destination"],
+            "destination": destination_name,
             "num_days": route_plan["num_days"],
             "nights": nights,
             "theme": route_plan.get("theme", "all"),
-            "title": f"Tour {request.destination} {request.num_days} Ngày {nights} Đêm",
+            "title": f"Tour {destination_name} {request.num_days} Ngày {nights} Đêm",
             "fitness": route_plan["fitness"],
-            "total_cost": round(route_plan["fitness"] * 1000),
+            "total_cost": route_plan.get("total_cost", max(100000, round(route_plan["fitness"] * 1000))),
+            "cost_breakdown": route_plan.get("cost_breakdown", {}),
             "route_plan": route_plan["route_plan"],
             "generated_at": datetime.now().isoformat(),
-            "hero_image": None # Let frontend handle placeholders
+            "hero_image": None
         }
         
         # 4. Persistence
@@ -257,7 +328,7 @@ async def generate_tour(request: TourRequest):
         
         return {
             "success": True,
-            "message": f"Đã tạo tour thành công cho {request.destination}",
+            "message": f"Đã tạo tour thành công cho {destination_name}",
             "data": new_tour
         }
         
@@ -267,49 +338,92 @@ async def generate_tour(request: TourRequest):
         print(f"Algorithm Error: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
+@app.post("/api/predict")
+async def predict_tour(request: PredictRequest):
+    """Endpoint dùng cho AiTourPage khi tìm kiếm từ trang chủ"""
+    try:
+        result = generate_tour_plan(
+            destination=request.destination,
+            num_days=request.days or 3
+        )
+        return {
+            "success": True,
+            "data": result
+        }
+    except FileNotFoundError as e:
+        raise HTTPException(status_code=404, detail=str(e))
+    except Exception as e:
+        print(f"Prediction Error: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/api/hotels")
+async def get_hotels(destination: str):
+    """Endpoint để lấy danh sách các khách sạn thực tế theo tỉnh/thành phố"""
+    try:
+        norm_dest = normalize_destination(destination)
+        pois = load_clean_pois(norm_dest)
+        
+        hotels = [p for p in pois if classify_poi_type(p) == "hotel"]
+        data = []
+        for h in hotels:
+            data.append({
+                "id": h.get("id"),
+                "code": h.get("code", ""),
+                "name": h.get("name", ""),
+                "x": h.get("x"),
+                "y": h.get("y"),
+                "price": h.get("entry", 1530000.0),
+                "province": h.get("province", norm_dest)
+            })
+        return {
+            "success": True,
+            "destination": norm_dest,
+            "data": data
+        }
+    except Exception as e:
+        print(f"Get Hotels Error: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
 @app.get("/api/pois")
 async def get_pois(destination: str, theme: str = "all", q: Optional[str] = None):
-    """Endpoint để lấy danh sách POIs cho autocomplete"""
+    """Endpoint để lấy danh sách POIs cho autocomplete trong ô chọn địa điểm bắt buộc"""
     try:
-        script_dir = os.path.dirname(os.path.abspath(__file__))
-        base_data_path = os.path.join(script_dir, '../../data_locations')
-        
-        pois = []
         norm_dest = normalize_destination(destination)
+        pois = load_clean_pois(norm_dest)
         
-        # Try loading from JSON first
-        json_filename = get_json_filename(destination)
-        json_filepath = os.path.join(base_data_path, json_filename)
-        
-        if os.path.exists(json_filepath):
-            data = load_data(json_filepath)
-            pois = data.get('POIs', [])
-        
-        # Fallback to CSV
+        # Fallback sang dữ liệu cũ nếu destination không có trong clean CSV
         if len(pois) == 0:
-            csv_file = os.path.join(base_data_path, 'DuLieuDuLich_OSM.csv')
-            if os.path.exists(csv_file):
-                pois = load_pois_from_csv(csv_file, norm_dest)
+            script_dir = os.path.dirname(os.path.abspath(__file__))
+            base_data_path = os.path.join(script_dir, '../../data_locations')
+            json_filename = get_json_filename(destination)
+            json_filepath = os.path.join(base_data_path, json_filename)
+            if not os.path.exists(json_filepath):
+                json_filepath = os.path.join(base_data_path, 'data_VN_24k', json_filename)
+            if os.path.exists(json_filepath):
+                data = load_data(json_filepath)
+                pois = data.get('POIs', [])
+            elif os.path.exists(LOCATIONS_CSV):
+                pois = load_pois_from_csv(LOCATIONS_CSV, norm_dest)
         
         if len(pois) == 0:
             return {"success": True, "data": []}
         
-        # Filter out hotels (id == 0)
-        filtered_pois = [poi for poi in pois if poi.get("id") != 0]
+        # Lọc bỏ khách sạn (chỉ gợi ý điểm tham quan/ăn uống)
+        filtered_pois = [poi for poi in pois if classify_poi_type(poi) != 'hotel']
         
-        # Filter by theme if specified
-        if theme != "all":
+        # Lọc theo theme nếu có
+        if theme and theme.lower() != "all":
             filtered_pois = filter_pois_for_theme(filtered_pois, theme)
         
-        # Search by query (case-insensitive, accent-insensitive)
+        # Tìm kiếm theo từ khóa query
         if q:
-            q_lower = remove_accents(q.lower())
+            q_lower = remove_accents(q.lower().strip())
             filtered_pois = [
                 poi for poi in filtered_pois
                 if q_lower in remove_accents(poi.get("name", "").lower())
             ]
         
-        # Limit to 20 results
+        # Giới hạn 20 kết quả
         filtered_pois = filtered_pois[:20]
         
         # Format response
@@ -318,9 +432,11 @@ async def get_pois(destination: str, theme: str = "all", q: Optional[str] = None
             poi_type = classify_poi_type(poi)
             result.append({
                 "id": poi.get("id"),
+                "code": poi.get("code", ""),
                 "name": poi.get("name"),
                 "type": poi_type,
-                "theme": poi.get("type", "attraction"),
+                "category": poi.get("category", ""),
+                "theme": poi.get("category") or poi_type,
                 "rating": poi.get("rating", 0),
                 "x": poi.get("x"),
                 "y": poi.get("y")
@@ -332,29 +448,22 @@ async def get_pois(destination: str, theme: str = "all", q: Optional[str] = None
         print(f"Error in /api/pois: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
-_cached_provinces = None
 
-@app.get("/api/tours/provinces")
-async def get_provinces():
-    global _cached_provinces
-    if _cached_provinces is not None:
-        return {"success": True, "data": _cached_provinces}
-    try:
-        provinces = {}
-        if os.path.exists(LOCATIONS_CSV):
-            with open(LOCATIONS_CSV, mode="r", encoding="utf-8-sig") as f:
-                reader = csv.DictReader(f)
-                for row in reader:
-                    tinh = row.get("Tỉnh", "").strip()
-                    if tinh:
-                        provinces[tinh] = provinces.get(tinh, 0) + 1
-        
-        result = [{"name": k, "count": v} for k, v in provinces.items()]
-        result.sort(key=lambda x: x["name"])
-        _cached_provinces = result
-        return {"success": True, "data": result}
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/api/themes")
+async def get_themes():
+    """Trả về danh mục các chủ đề tour phong phú (Mục 3)"""
+    return {
+        "success": True,
+        "data": [
+            {"value": "all", "label": "Tất cả (Mặc định)", "icon": "travel_explore"},
+            {"value": "tam_linh", "label": "Tâm linh & Hành hương", "icon": "temple_buddhist"},
+            {"value": "thien_nhien", "label": "Thiên nhiên, Hang động & Sinh thái", "icon": "forest"},
+            {"value": "lich_su", "label": "Lịch sử, Bảo tàng & Làng nghề", "icon": "history_edu"},
+            {"value": "bien", "label": "Biển & Đảo", "icon": "beach_access"},
+            {"value": "vui_choi", "label": "Vui chơi, Chợ & Khám phá", "icon": "attractions"}
+        ]
+    }
 
 if __name__ == "__main__":
     uvicorn.run("app:app", host="0.0.0.0", port=8000, reload=True)

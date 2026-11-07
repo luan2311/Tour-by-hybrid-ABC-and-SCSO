@@ -37,6 +37,16 @@ const PROVINCE_IMAGES = {
 
 const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
 
+const getHeroImage = (tour) => {
+  if (!tour) return DEFAULT_TOUR_IMAGE;
+  if (tour.hero_image) return tour.hero_image;
+  const dest = tour.destination || tour.city_name || "";
+  if (PROVINCE_IMAGES[dest]) return PROVINCE_IMAGES[dest];
+  const shortDest = dest.replace(/^(Thành phố |Tỉnh )/, "");
+  if (PROVINCE_IMAGES[shortDest]) return PROVINCE_IMAGES[shortDest];
+  return DEFAULT_TOUR_IMAGE;
+};
+
 export default function EditTourPage() {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -141,7 +151,7 @@ export default function EditTourPage() {
           <section className="space-y-4">
             <h3 className="text-xl font-bold flex items-center gap-3">
               <span className="material-symbols-outlined text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>route</span>
-              Lịch Trình Chi Tiết (ABC-SCSO)
+              Lịch Trình Chi Tiết (BSCO)
             </h3>
 
             {/* Handle route_plan format (from optimizer.py) */}
@@ -244,7 +254,7 @@ export default function EditTourPage() {
           {(tour.hero_image || PROVINCE_IMAGES[tour.destination || tour.city_name]) && (
             <div className="rounded-xl overflow-hidden aspect-video shadow-md border border-outline-variant/10">
               <img 
-                src={tour.hero_image || PROVINCE_IMAGES[tour.destination || tour.city_name] || DEFAULT_TOUR_IMAGE} 
+                src={getHeroImage(tour)} 
                 alt={tour.title} 
                 className="w-full h-full object-cover" 
                 onError={(e) => { e.target.src = DEFAULT_TOUR_IMAGE; }}
@@ -257,7 +267,7 @@ export default function EditTourPage() {
             <div className="space-y-2 text-sm">
               <div className="flex justify-between">
                 <span className="text-slate-500">Thuật toán</span>
-                <span className="font-bold text-primary">Hybrid ABC-SCSO</span>
+                <span className="font-bold text-primary">BSCO</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-500">Điểm đến</span>
@@ -289,7 +299,7 @@ export default function EditTourPage() {
               Lưu ý
             </p>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Tour này được tạo tự động bởi thuật toán Hybrid ABC-SCSO. 
+              Tour này được tạo tự động bởi thuật toán BSCO. 
               Lịch trình đã được tối ưu hóa về khoảng cách và thời gian theo ràng buộc thực tế.
             </p>
           </div>
