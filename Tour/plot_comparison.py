@@ -79,8 +79,10 @@ def plot_dataset(suffix='Q1_TPHCM', title='Tour 3 ngày Quận 1, TP.HCM (275 PO
     print(f"✓ Đã lưu biểu đồ: {chart_file}")
 
 def main():
+    # Vẽ biểu đồ cho all_tourist_attractions
+    plot_dataset('all_tourist_attractions', 'Tour 3 ngày Toàn quốc (1755 POIs)', 'Vietnam_tour_comparison_chart_all_tourist_attractions.png')
     # Vẽ biểu đồ cho Q1_TPHCM
-    plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
+    # plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
     # Vẽ biểu đồ cho Singapore nếu có
     # plot_dataset('Singapore', 'Tour 3 ngày Singapore (110 POIs)', 'Singapore_tour_comparison_chart.png')
 

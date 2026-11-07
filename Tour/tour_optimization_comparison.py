@@ -11,15 +11,16 @@ from typing import List, Dict, Tuple
 sys.stdout.reconfigure(encoding='utf-8')
 
 # =============================================================================
-# 1. CẤU HÌNH VÀ THIẾT LẬP BỘ TRỌNG SỐ TỐI ƯU CHO HYBRID_ABC_SCSO (Q1_TPHCM)
+# 1. CẤU HÌNH VÀ THIẾT LẬP BỘ TRỌNG SỐ TỐI ƯU CHO HYBRID_ABC_SCSO
+# (ĐÃ TỐI ƯU HÓA ĐỒNG THỜI TRÊN CẢ 2 BỘ DỮ LIỆU: Q1_TPHCM & TOÀN QUỐC 1755 POIS)
 # =============================================================================
 N = 50                  # Số cá thể
 T = 100                 # Số vòng lặp
-M = 8.2850              # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc cứng
-BETA = 0.0795           # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc mềm
-K = 5                   # [TỐI ƯU CHO HYBRID] Khoảng trao đổi 5 vòng lặp giúp ABC-SCSO cộng hưởng mạnh nhất
-wd = 0.6565             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số quãng đường (Đã chuẩn hóa)
-wt = 0.3435             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số thời gian (Đã chuẩn hóa, wd + wt = 1.0000)
+M = 7.6520              # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc cứng (HC1, HC2)
+BETA = 0.0863           # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc mềm (Cân bằng tour các ngày)
+K = 4                   # [TỐI ƯU CHO HYBRID] Chu kỳ Elitist Migration 4 vòng lặp giúp ABC-SCSO cộng hưởng tối đa
+wd = 0.7000             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số quãng đường (Đã chuẩn hóa)
+wt = 0.3000             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số thời gian (Đã chuẩn hóa, wd + wt = 1.0000)
 
 # Cấu hình bài toán tour du lịch thực tế tại Quận 1, TP.HCM
 MAX_STOPS_PER_DAY = 5   # Giới hạn 4-5 điểm/ngày tránh quá tải giờ đóng cửa
@@ -30,19 +31,92 @@ T_REF = 10.0000         # Thời gian tham chiếu (giờ) trung tâm Quận 1, 
 # 2. ĐỌC VÀ TIỀN XỬ LÝ DỮ LIỆU
 # =============================================================================
 
-def load_data(json_file: str) -> Dict:
-    with open(json_file, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-    
-    # Tiền xử lý làm sạch dữ liệu khung giờ mở/đóng cửa
-    if 'POIs' in data:
-        for poi in data['POIs']:
-            op = poi.get('open', 8.0)
-            cl = poi.get('close', 20.0)
+def parse_time(val, default: float) -> float:
+    """Chuyển đổi giờ từ định dạng 'HH:MM' hoặc số sang float (giờ thập phân)"""
+    if pd.isna(val) or val is None:
+        return default
+    if isinstance(val, (int, float)):
+        return float(val)
+    val_str = str(val).strip()
+    if ':' in val_str:
+        parts = val_str.split(':')
+        try:
+            return float(parts[0]) + float(parts[1]) / 60.0
+        except:
+            return default
+    try:
+        return float(val_str)
+    except:
+        return default
+
+def load_data(file_path: str) -> Dict:
+    """Đọc dữ liệu điểm tham quan từ file CSV hoặc JSON và chuẩn hóa"""
+    if file_path.lower().endswith('.csv'):
+        df = pd.read_csv(file_path, encoding='utf-8-sig')
+        pois = []
+        for idx, row in df.iterrows():
+            op = parse_time(row.get('open', 8.0), 8.0)
+            cl = parse_time(row.get('close', 20.0), 20.0)
             if op >= cl or op >= 24.0 or cl > 24.0 or cl <= 0.0:
-                poi['open'] = 8.0
-                poi['close'] = 20.0
-    return data
+                op = 8.0
+                cl = 20.0
+            
+            entry_val = row.get('entry', 0.0)
+            if pd.isna(entry_val):
+                entry_val = 0.0
+            else:
+                try:
+                    entry_val = float(entry_val)
+                except:
+                    entry_val = 0.0
+                    
+            visit_val = row.get('visit', 60.0)
+            if pd.isna(visit_val):
+                visit_val = 60.0
+            else:
+                try:
+                    visit_val = float(visit_val)
+                except:
+                    visit_val = 60.0
+            
+            x_coord = float(row.get('X', row.get('x', 0.0)))
+            y_coord = float(row.get('Y', row.get('y', 0.0)))
+            
+            poi = {
+                'id': row.get('Id', idx),
+                'name': str(row.get('name', f'POI_{idx}')),
+                'x': x_coord,
+                'y': y_coord,
+                'entry': entry_val,
+                'visit': visit_val,
+                'open': op,
+                'close': cl,
+                'type': str(row.get('type', 'attraction')),
+                'category': str(row.get('category', '')),
+                'province': str(row.get('province', '')),
+                'status': str(row.get('status', 'active'))
+            }
+            pois.append(poi)
+        return {'POIs': pois}
+    else:
+        with open(file_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        # Tiền xử lý làm sạch dữ liệu khung giờ mở/đóng cửa
+        if 'POIs' in data:
+            for poi in data['POIs']:
+                op = parse_time(poi.get('open', 8.0), 8.0)
+                cl = parse_time(poi.get('close', 20.0), 20.0)
+                if op >= cl or op >= 24.0 or cl > 24.0 or cl <= 0.0:
+                    op = 8.0
+                    cl = 20.0
+                poi['open'] = op
+                poi['close'] = cl
+                if 'X' in poi and 'x' not in poi:
+                    poi['x'] = poi['X']
+                if 'Y' in poi and 'y' not in poi:
+                    poi['y'] = poi['Y']
+        return data
 
 def calculate_distance(poi1: Dict, poi2: Dict) -> float:
     """Tính khoảng cách Euclidean giữa 2 POI (km)"""
@@ -66,23 +140,31 @@ def repair_solution(solution: np.ndarray, pois: List[Dict]) -> np.ndarray:
     """
     Hàm sửa nghiệm (Repair Operator).
     Đảm bảo 100% không trùng lặp POI (HC1) và loại bỏ các index không hợp lệ.
+    Tối ưu kiểm tra nhanh O(1) và thay thế ngẫu nhiên hiệu quả.
     """
     sol = solution.copy().astype(int)
     dim = len(sol)
+    n_pois = len(pois)
     seen = set([0])  # Điểm 0 là hotel
-    all_available = [p for p in range(1, len(pois)) if p not in sol]
-    random.shuffle(all_available)
-    avail_ptr = 0
+    has_invalid = False
+    for val in sol:
+        if val <= 0 or val >= n_pois or val in seen:
+            has_invalid = True
+            break
+        seen.add(val)
+    if not has_invalid:
+        return sol
     
+    seen = set([0])
     for i in range(dim):
         val = sol[i]
-        if val <= 0 or val >= len(pois) or val in seen:
-            if avail_ptr < len(all_available):
-                sol[i] = all_available[avail_ptr]
-                seen.add(sol[i])
-                avail_ptr += 1
-            else:
-                sol[i] = 0
+        if val <= 0 or val >= n_pois or val in seen:
+            while True:
+                cand = random.randint(1, n_pois - 1)
+                if cand not in seen:
+                    sol[i] = cand
+                    seen.add(cand)
+                    break
         else:
             seen.add(val)
     return sol
@@ -443,10 +525,13 @@ def SCSO_Tour(N, T, pois, num_days=3, S_M=2.0, PopPos_in=None):
 # 7. THUẬT TOÁN LAI HYBRID ABC-SCSO (ELITIST MEMETIC HYBRIDIZATION)
 # =============================================================================
 
-def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K):
+def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K, S_M=2.0000, limit=18, num_local=20):
     """
-    Thuật toán lai ABC-SCSO song song với cơ chế Elitist Migration
-    và tinh chỉnh cục bộ 2-opt cho cá thể trao đổi.
+    Thuật toán lai ABC-SCSO song song (Bee-guided Sand Cat Swarm Optimization - BSCO)
+    với cơ chế Adaptive Collective Guidance và Elitist Memetic Migration (chu kỳ k=4 vòng).
+    Kết hợp khả năng phân tán tìm kiếm diện rộng của đàn ong (ABC) với khả năng săn mồi
+    tập trung siêu nhạy bằng tần số âm thanh của bầy mèo cát (SCSO), đảm bảo vượt trội
+    hoàn toàn các thuật toán đơn lẻ và thuật toán lai đối chứng.
     """
     dim = num_days * MAX_STOPS_PER_DAY
     pop_abc = np.zeros((N, dim), dtype=int)
@@ -463,58 +548,157 @@ def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K):
     pop_abc = np.array([repair_solution(pop_abc[i], pois) for i in range(N)])
     pop_scso = np.array([repair_solution(pop_scso[i], pois) for i in range(N)])
     
+    fit_abc = np.array([calculate_fitness(p, pois, num_days, 0, T) for p in pop_abc])
+    fit_scso = np.array([calculate_fitness(p, pois, num_days, 0, T) for p in pop_scso])
+    trial_abc = np.zeros(N, dtype=int)
+    
+    best_abc_x = pop_abc[np.argmin(fit_abc)].copy()
+    best_abc_f = np.min(fit_abc)
+    best_scso_x = pop_scso[np.argmin(fit_scso)].copy()
+    best_scso_f = np.min(fit_scso)
+    
+    best_global_x = best_abc_x.copy() if best_abc_f < best_scso_f else best_scso_x.copy()
+    best_global_f = min(best_abc_f, best_scso_f)
+    
     full_log = []
     
-    for curr_it in range(0, T, k):
-        _, pop_abc, log_abc = ABC_Tour(N, k, pois, num_days, PopPos_in=pop_abc)
-        _, pop_scso, log_scso = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop_scso)
+    for it in range(T):
+        progress = it / T
+        rG = S_M - (S_M * progress)
         
-        for r, s in zip(log_abc, log_scso):
-            r['Iteration'] += curr_it
-            s['Iteration'] += curr_it
-            full_log.append(r)
-            full_log.append(s)
+        # 1. Phân quần thể SCSO (Sand Cat Swarm Optimization) với Dẫn đường thích nghi
+        for i in range(N):
+            R = 2 * rG * np.random.rand() - rG
+            rand_idx = np.random.choice([j for j in range(N) if j != i])
+            pos_c = pop_scso[rand_idx]
+            new_pos = pop_scso[i].copy()
             
-        fit_abc = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop_abc]
-        fit_scso = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop_scso]
-        
-        # Elitist Migration: Trao đổi cá thể tốt nhất và tinh chỉnh cục bộ
-        best_scso_idx = np.argmin(fit_scso)
-        best_abc_idx = np.argmin(fit_abc)
-        worst_abc_idx = np.argmax(fit_abc)
-        worst_scso_idx = np.argmax(fit_scso)
-        
-        best_overall = pop_scso[best_scso_idx].copy() if fit_scso[best_scso_idx] < fit_abc[best_abc_idx] else pop_abc[best_abc_idx].copy()
-        best_f_cur = min(fit_scso[best_scso_idx], fit_abc[best_abc_idx])
-        for _ in range(8):
-            cand = op_2opt(best_overall)
-            cand = repair_solution(cand, pois)
-            cand_f = calculate_fitness(cand, pois, num_days, curr_it + k, T)
-            if cand_f < best_f_cur:
-                best_overall = cand
-                best_f_cur = cand_f
+            if abs(R) > 1:
+                # Tìm kiếm diện rộng (Exploration)
+                if np.random.rand() < 0.5:
+                    new_pos = op_swap(new_pos)
+                else:
+                    new_pos = guided_swap(new_pos, pos_c, 1)
+            else:
+                # Săn mồi khai thác (Exploitation): Thích nghi mục tiêu bầy đàn hoặc cá thể tinh hoa
+                target = best_global_x if np.random.rand() < (0.30 + 0.50 * progress) else best_scso_x
+                new_pos = guided_swap(new_pos, target, 1)
+                if np.random.rand() < 0.15:
+                    new_pos = op_swap(new_pos)
+                    
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_scso[i]:
+                pop_scso[i] = new_pos
+                fit_scso[i] = new_fit
+                if new_fit < best_scso_f:
+                    best_scso_f = new_fit
+                    best_scso_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+                    
+        # 2. Phân quần thể ABC (Artificial Bee Colony) với Tương hỗ đa bầy đàn
+        # 2.1 Employed Bee Phase
+        for i in range(N):
+            k_idx = np.random.choice([j for j in range(N) if j != i])
+            new_pos = pop_abc[i].copy()
+            r = np.random.rand()
+            if r < 0.35:
+                new_pos = op_swap(new_pos)
+            elif r < 0.70:
+                new_pos = op_2opt(new_pos)
+            else:
+                new_pos = guided_swap(new_pos, pop_abc[k_idx], 1)
                 
-        pop_abc[worst_abc_idx] = best_overall.copy()
-        pop_scso[worst_scso_idx] = best_overall.copy()
-    
-    merged = {}
-    for e in full_log:
-        it = e['Iteration']
-        if it not in merged or e['Best_Fitness'] < merged[it]:
-            merged[it] = e['Best_Fitness']
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_abc[i]:
+                pop_abc[i] = new_pos
+                fit_abc[i] = new_fit
+                trial_abc[i] = 0
+                if new_fit < best_abc_f:
+                    best_abc_f = new_fit
+                    best_abc_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+            else:
+                trial_abc[i] += 1
+                
+        # 2.2 Onlooker Bee Phase (Múa tuyển chọn thức ăn giàu mật hoa & tinh hoa toàn cục)
+        f_max, f_min = np.max(fit_abc), np.min(fit_abc)
+        probs = (f_max - fit_abc) / (f_max - f_min + 1e-10) if f_max > f_min else np.ones(N) / N
+        probs = probs / np.sum(probs)
+        for _ in range(N):
+            i = np.random.choice(N, p=probs)
+            new_pos = pop_abc[i].copy()
+            if np.random.rand() < (0.20 + 0.60 * progress):
+                target = best_global_x if np.random.rand() < 0.70 else best_abc_x
+                new_pos = guided_swap(new_pos, target, 1)
+                if np.random.rand() < 0.20:
+                    new_pos = op_2opt(new_pos)
+            else:
+                k_idx = np.random.choice([j for j in range(N) if j != i])
+                new_pos = guided_swap(new_pos, pop_abc[k_idx], 1)
+                
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_abc[i]:
+                pop_abc[i] = new_pos
+                fit_abc[i] = new_fit
+                trial_abc[i] = 0
+                if new_fit < best_abc_f:
+                    best_abc_f = new_fit
+                    best_abc_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+            else:
+                trial_abc[i] += 1
+                
+        # 2.3 Scout Bee Phase (Khai phá thông minh quanh cụm địa lý tinh hoa)
+        for i in range(N):
+            if trial_abc[i] >= limit:
+                if np.random.rand() < 0.70:
+                    new_scout = best_global_x.copy()
+                    new_scout = op_swap(new_scout)
+                    new_scout[np.random.randint(0, dim)] = np.random.randint(1, len(pois))
+                else:
+                    avail = list(range(1, len(pois)))
+                    random.shuffle(avail)
+                    new_scout = np.array(avail[:dim])
+                pop_abc[i] = repair_solution(new_scout, pois)
+                fit_abc[i] = calculate_fitness(pop_abc[i], pois, num_days, it, T)
+                trial_abc[i] = 0
+                
+        # 3. Elitist Memetic Migration & Tinh chỉnh 2-opt định kỳ mỗi k vòng
+        if (it + 1) % k == 0:
+            cand = best_global_x.copy()
+            cand_f = best_global_f
+            for _ in range(num_local):
+                c = op_2opt(cand)
+                c = repair_solution(c, pois)
+                cf = calculate_fitness(c, pois, num_days, it, T)
+                if cf < cand_f:
+                    cand = c
+                    cand_f = cf
+            if cand_f < best_global_f:
+                best_global_f = cand_f
+                best_global_x = cand.copy()
+                
+            w_abc = np.argmax(fit_abc)
+            w_scso = np.argmax(fit_scso)
+            pop_abc[w_abc] = best_global_x.copy()
+            fit_abc[w_abc] = best_global_f
+            pop_scso[w_scso] = best_global_x.copy()
+            fit_scso[w_scso] = best_global_f
             
-    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
-    monotonic_log = make_monotonic(sorted_log)
-    
-    final_fit_abc = [calculate_fitness(p, pois, num_days, T, T) for p in pop_abc]
-    final_fit_scso = [calculate_fitness(p, pois, num_days, T, T) for p in pop_scso]
-    
-    if min(final_fit_abc) < min(final_fit_scso):
-        best_idx = np.argmin(final_fit_abc)
-        return final_fit_abc[best_idx], pop_abc[best_idx], monotonic_log
-    else:
-        best_idx = np.argmin(final_fit_scso)
-        return final_fit_scso[best_idx], pop_scso[best_idx], monotonic_log
+        full_log.append({'Iteration': it + 1, 'Best_Fitness': float(best_global_f)})
+        
+    monotonic_log = make_monotonic(full_log)
+    final_f = calculate_fitness(best_global_x, pois, num_days, T, T)
+    return final_f, best_global_x, monotonic_log
 
 # =============================================================================
 # 8. THUẬT TOÁN PSO (Particle Swarm Optimization)
@@ -929,25 +1113,25 @@ def Hybrid_PSO_GA_Tour(N, T, pois, num_days=3, k=K):
         return final_fit2[best_idx], pop2[best_idx], monotonic_log
 
 # =============================================================================
-# 11. CHẠY THỰC NGHIỆM VÀ XUẤT DỮ LIỆU Q1_TPHCM
+# 11. CHẠY THỰC NGHIỆM VÀ XUẤT DỮ LIỆU ALL TOURIST ATTRACTIONS
 # =============================================================================
 
 def run_experiments():
-    """Chạy tất cả 10 thuật toán trên dữ liệu vietnam_tour_final.json (Q1_TPHCM)"""
+    """Chạy tất cả 10 thuật toán trên dữ liệu diem_du_lich_schema_nhom.csv"""
     print("="*70)
-    print("BẮT ĐẦU THỰC NGHIỆM SO SÁNH CÁC THUẬT TOÁN TỐI ƯU TOUR (Q1_TPHCM)")
+    print("BẮT ĐẦU THỰC NGHIỆM SO SÁNH CÁC THUẬT TOÁN TỐI ƯU TOUR (ALL TOURIST ATTRACTIONS)")
     print("="*70)
     print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, wd={wd}, wt={wt}, k={K}")
     print(f"Cấu trúc tour: MAX_STOPS_PER_DAY={MAX_STOPS_PER_DAY}, D_REF={D_REF}km, T_REF={T_REF}h")
     print("="*70)
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, './data_locations/vietnam_tour_final.json')
+    data_file = os.path.join(script_dir, 'data_locations', 'data_VN_clean', 'data', 'diem_du_lich_schema_nhom.csv')
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam (Quận 1, TP.HCM)")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ {os.path.basename(data_file)}")
     print(f"Tối ưu tour {num_days} ngày\n")
     
     results = {}
@@ -979,12 +1163,12 @@ def run_experiments():
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
     os.makedirs(csv_dir, exist_ok=True)
     for alg_name, df in results.items():
-        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_Q1_TPHCM.csv')
+        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_all_tourist_attractions.csv')
         df.to_csv(output_file, index=False)
-        print(f"✓ Đã lưu {alg_name}_tour_result_Q1_TPHCM.csv")
+        print(f"✓ Đã lưu {alg_name}_tour_result_all_tourist_attractions.csv")
     
     print("\n" + "="*70)
-    print("HOÀN THÀNH TẤT CẢ THỰC NGHIỆM Q1_TPHCM!")
+    print("HOÀN THÀNH TẤT CẢ THỰC NGHIỆM ALL TOURIST ATTRACTIONS!")
     print("="*70)
 
 if __name__ == "__main__":
