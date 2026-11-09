@@ -45,7 +45,7 @@ export const abcToursService = {
     const res = await api.get('/hotels', { params: { destination } });
     return res.data;
   },
-  generate: async (destination, numDays, tourType, requiredPlace, theme, hotelId, hotelName) => {
+  generate: async (destination, numDays, tourType, requiredPlace, theme, hotelId, hotelName, heroImage) => {
     const normalizedRequiredPlace = Array.isArray(requiredPlace)
       ? requiredPlace
       : (requiredPlace ? [requiredPlace] : []);
@@ -56,7 +56,8 @@ export const abcToursService = {
       requiredPlace: normalizedRequiredPlace,
       theme: theme || 'all',
       hotelId: hotelId || null,
-      hotelName: hotelName || null
+      hotelName: hotelName || null,
+      hero_image: heroImage || null
     });
     return res.data;
   },

@@ -59,7 +59,7 @@ export default function AdminLoginPage() {
           </div>
 
           {/* Hint box */}
-          <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-4 mt-6">
+          {/* <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-4 mt-6">
             <p className="text-[#dae2ff] text-xs font-bold uppercase tracking-widest mb-2">
               Tài khoản mặc định
             </p>
@@ -69,7 +69,7 @@ export default function AdminLoginPage() {
             <p className="text-white text-sm">
               Mật khẩu: <span className="font-mono font-bold">admin123</span>
             </p>
-          </div>
+          </div> */}
         </div>
 
         {/* Absolute Bottom Navigation Anchor */}
