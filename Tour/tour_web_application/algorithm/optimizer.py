@@ -311,13 +311,13 @@ def load_clean_pois(destination: str) -> List[Dict]:
                 })
     return pois
 
-# Constants
-N = 50          # Số cá thể
-M = 0.7         # Trọng số phạt ràng buộc cứng
-BETA = 0.3      # Trọng số phạt ràng buộc mềm
-K = 10          # Khoảng trao đổi
-wd = 0.6        # Trọng số quãng đường
-wt = 0.4        # Trọng số thời gian
+# Constants - Đồng bộ với Tour/tour_optimization_comparison.py
+N = 50                  # Số cá thể
+M = 7.6520              # [TỐI ƯU] Trọng số phạt ràng buộc cứng (HC1, HC2)
+BETA = 0.0863           # [TỐI ƯU] Trọng số phạt ràng buộc mềm (Cân bằng tour các ngày)
+K = 4                   # [TỐI ƯU CHO HYBRID] Chu kỳ Elitist Migration
+wd = 0.7000             # [TỐI ƯU] Trọng số quãng đường
+wt = 0.3000             # [TỐI ƯU] Trọng số thời gian (wd + wt = 1.0000)
 
 def load_data(json_file: str) -> Dict:
     with open(json_file, 'r', encoding='utf-8') as f:
