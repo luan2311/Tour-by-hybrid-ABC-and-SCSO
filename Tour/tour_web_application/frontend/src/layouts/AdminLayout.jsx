@@ -159,26 +159,26 @@ export default function AdminLayout() {
             to="/admin/dashboard"
             className="flex items-center gap-3 overflow-hidden group"
           >
-            {/* Vibrant Brand Icon */}
-            <div className="w-10 h-10 shrink-0 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-cyan-500 p-[1px] shadow-sm shadow-blue-500/20">
-              <div className="w-full h-full bg-white rounded-[11px] flex items-center justify-center group-hover:bg-transparent transition-colors duration-300">
-                <span className="material-symbols-outlined text-blue-600 group-hover:text-white text-xl transition-colors">
-                  explore
-                </span>
-              </div>
+            {/* Brand Star Icon matching Client Header */}
+            <div className="text-primary size-7 shrink-0 flex items-center justify-center">
+              <svg
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                className="w-7 h-7"
+              >
+                <path d="M21.928 10.609a1 1 0 0 0-.94-1.253l-5.333-.775-2.385-4.836a1.002 1.002 0 0 0-1.792 0L9.093 8.58l-5.333.775a1 1 0 0 0-.554 1.705l3.859 3.762-.912 5.311a1 1 0 0 0 1.451 1.054L12 18.653l4.768 2.507a1 1 0 0 0 1.451-1.054l-.912-5.311 3.86-3.762a1 1 0 0 0 .161-.453Zm-7.38 3.515a1 1 0 0 0-.288.883l.721 4.192-3.775-1.985a1 1 0 0 0-.932 0l-3.775 1.985.721-4.192a1 1 0 0 0-.288-.883l-3.056-2.98 4.223-.614a1 1 0 0 0 .753-.544l1.888-3.826 1.888 3.826a1 1 0 0 0 .753.544l4.223.614-3.056 2.98Z"></path>
+              </svg>
             </div>
 
             {/* Brand Title (Hidden when collapsed) */}
             {!collapsed && (
-              <div className="flex flex-col min-w-0">
-                <div className="flex items-center gap-1.5">
-                  <span className="font-extrabold text-slate-900 text-base tracking-wider uppercase font-['Plus_Jakarta_Sans']">
-                    VietVoyage
-                  </span>
-                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-                </div>
-                <span className="text-[10px] font-mono font-semibold tracking-widest text-slate-500 uppercase">
-                  Command Suite
+              <div className="flex items-center gap-2 min-w-0">
+                <h2 className="text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap font-['Plus_Jakarta_Sans']">
+                  Du Lịch Việt
+                </h2>
+                <span className="text-[10px] font-bold font-mono tracking-wider uppercase px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200">
+                  Admin
                 </span>
               </div>
             )}
@@ -367,7 +367,7 @@ export default function AdminLayout() {
           {/* Breadcrumb Display */}
           <div className="flex items-center gap-2 text-xs">
             <span className="font-mono text-slate-500 uppercase tracking-wider hidden sm:inline">
-              VIETVOYAGE
+              DU LỊCH VIỆT
             </span>
             <span className="text-slate-400 hidden sm:inline">/</span>
             <span className="font-mono px-2 py-0.5 rounded bg-slate-100 text-blue-700 font-bold text-[11px] border border-slate-200">
@@ -543,7 +543,7 @@ export default function AdminLayout() {
         <footer className="mt-auto px-6 lg:px-8 py-5 border-t border-slate-200/90 bg-white/90 backdrop-blur-md flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-slate-500">
           <div className="flex items-center gap-3">
             <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-            <span className="font-semibold text-slate-700">VIETVOYAGE COMMAND SUITE • V2.6.4</span>
+            <span className="font-semibold text-slate-700">DU LỊCH VIỆT • ADMIN SUITE • V2.6.4</span>
             <span className="text-slate-300">|</span>
             <span className="text-slate-500">SECURE SHELL LVL 4</span>
           </div>

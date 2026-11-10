@@ -73,10 +73,19 @@ export default function AdminLoginPage() {
         </div>
 
         {/* Absolute Bottom Navigation Anchor */}
-        <div className="absolute bottom-12 left-16 flex items-center gap-2">
-          <div className="w-3 h-3 bg-[#6ffbbe] rounded-full"></div>
-          <span className="font-['Manrope'] font-black text-white text-xl tracking-tight">
-            VietVoyage Admin
+        <div className="absolute bottom-12 left-16 flex items-center gap-3">
+          <div className="text-primary size-7 shrink-0 text-white">
+            <svg
+              fill="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-7 h-7"
+            >
+              <path d="M21.928 10.609a1 1 0 0 0-.94-1.253l-5.333-.775-2.385-4.836a1.002 1.002 0 0 0-1.792 0L9.093 8.58l-5.333.775a1 1 0 0 0-.554 1.705l3.859 3.762-.912 5.311a1 1 0 0 0 1.451 1.054L12 18.653l4.768 2.507a1 1 0 0 0 1.451-1.054l-.912-5.311 3.86-3.762a1 1 0 0 0 .161-.453Zm-7.38 3.515a1 1 0 0 0-.288.883l.721 4.192-3.775-1.985a1 1 0 0 0-.932 0l-3.775 1.985.721-4.192a1 1 0 0 0-.288-.883l-3.056-2.98 4.223-.614a1 1 0 0 0 .753-.544l1.888-3.826 1.888 3.826a1 1 0 0 0 .753.544l4.223.614-3.056 2.98Z"></path>
+            </svg>
+          </div>
+          <span className="font-bold text-white text-xl tracking-tight">
+            Du Lịch Việt Admin
           </span>
         </div>
       </section>
