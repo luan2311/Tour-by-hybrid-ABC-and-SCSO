@@ -8,7 +8,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 class TestFetchAllProvinces(unittest.TestCase):
     def test_province_list_length(self):
-        from fetch_all_provinces import PROVINCES
+        from Tour.data_locations.data_VN_24k.fetch_all_provinces import PROVINCES
         self.assertEqual(len(PROVINCES), 63)
         # Kiểm tra một số tỉnh thành tiêu biểu
         self.assertIn("Hà Nội", PROVINCES)
@@ -20,7 +20,7 @@ class TestFetchAllProvinces(unittest.TestCase):
     @patch('fetch_all_provinces.process_and_save')
     @patch('time.sleep')
     def test_coordinator_runs(self, mock_sleep, mock_save, mock_query):
-        from fetch_all_provinces import run_all_fetching
+        from Tour.data_locations.data_VN_24k.fetch_all_provinces import run_all_fetching
         mock_query.return_value = {"elements": []}
         
         # Chạy kiểm thử trên subset gồm 2 tỉnh thành để đảm bảo vòng lặp chạy đúng
@@ -33,7 +33,7 @@ class TestFetchAllProvinces(unittest.TestCase):
     @patch('fetch_all_provinces.query_overpass')
     @patch('time.sleep')
     def test_retry_on_failure(self, mock_sleep, mock_query):
-        from fetch_all_provinces import run_all_fetching
+        from Tour.data_locations.data_VN_24k.fetch_all_provinces import run_all_fetching
         # Lần 1 trả về None (Lỗi), Lần 2 trả về rỗng (Thành công)
         mock_query.side_effect = [None, {"elements": []}]
         

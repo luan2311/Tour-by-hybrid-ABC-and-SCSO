@@ -66,7 +66,7 @@ export default function AiTourPage() {
           </div>
           <h3 className="text-xl font-bold text-slate-900 mb-2">Đang thiết kế lịch trình...</h3>
           <p className="text-slate-500 text-center max-w-md">
-            Hệ thống AI (Thuật toán SCSO & ABC) đang tìm kiếm các địa điểm tối ưu nhất tại {destination} để tạo ra chuyến đi hoàn hảo cho bạn.
+            Hệ thống AI (Thuật toán BSCO) đang tìm kiếm các địa điểm tối ưu nhất tại {destination} để tạo ra chuyến đi hoàn hảo cho bạn.
           </p>
         </div>
       ) : tourPlan ? (

@@ -3,53 +3,140 @@ import { useParams, Link, useNavigate } from "react-router-dom";
 import { tourService, abcToursService } from "../services/api";
 import { toast } from "react-hot-toast";
 
-const PROVINCE_IMAGES = {
+export const PROVINCE_IMAGES = {
+  // 34 tỉnh/thành phố trong hệ thống dữ liệu (diem_du_lich_schema_nhom.json & provinces.json)
   "An Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-an-giang-phan-van-travel-2.webp?v=1762164736520",
-  "Bà Rịa - Vũng Tàu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-vung-tau-phan-van-travel-2.webp?v=1763784157770",
-  "Bạc Liêu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-bac-lieu-phan-van-travel-1.webp?v=1762941570530",
-  "Bến Tre": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ben-tre-phan-van-travel-1.webp?v=1763027166113",
-  "Bình Dương": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-binh-duong-phan-van-travel-1.webp?v=1763543443213",
-  "Bình Thuận": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-phan-thiet-phan-van-travel-1.webp?v=1761899120610",
+  "Bắc Ninh": "https://bizweb.dktcdn.net/100/514/927/articles/du-lich-bac-ninh-tu-tuc.jpg?v=1788837539230",
   "Cà Mau": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ca-mau-phan-van-travel-1.webp?v=1762941570183",
-  "Cần Thơ": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-can-tho-phan-van-travel-0.webp?v=1761214041077",
-  "Đà Lạt": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-da-lat-phan-van-travel-0.webp?v=1760453493537",
-  "Đà Nẵng": "https://bizweb.dktcdn.net/100/422/449/files/dong-huyen-khong-trong-day-ngu-hang-son.jpg?v=1670300080530",
+  "Cao Bằng": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-7.webp?v=1774949662137",
+  "Cần Thơ": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-can-tho-1.webp?v=1780478386957",
+  "Đà Nẵng": "https://bizweb.dktcdn.net/100/514/927/files/bai-bien-da-nang-phan-van-travel-1.webp?v=1766219839300",
+  "Đắk Lắk": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-dak-lak-1.webp?v=1773215149410",
+  "Điện Biên": "https://bizweb.dktcdn.net/100/514/927/products/da-nang-son-la-dien-bien-phan-van-travel-2-1.jpg?v=1757044777053",
   "Đồng Nai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-nai-phan-van-travel-1.webp?v=1763543443213",
   "Đồng Tháp": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-thap-phan-van-travel-1.webp?v=1762164736520",
   "Gia Lai": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-gia-lai-1.webp?v=1773219757497",
   "Hà Nội": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-1.webp?v=1774949662293",
+  "Hà Tĩnh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ha-tinh-13.webp?v=1774333123433",
   "Hải Phòng": "https://bizweb.dktcdn.net/100/514/927/files/dao-cat-ba-hai-phong.jpg?v=1756439259277",
-  "Hội An": "https://bizweb.dktcdn.net/100/514/927/files/hoi-an-mua-nao-dep-2.webp?v=1773198947820",
-  "Huế": "https://bizweb.dktcdn.net/100/562/154/articles/tour-du-lich-hue-1.jpg?v=1752679538593",
-  "Kiên Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-kien-giang-1.webp?v=1774255978373",
-  "Khánh Hòa": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093",
-  "Long An": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-long-an-phan-van-travel-1.webp?v=1762854742577",
-  "Ninh Bình": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-6.webp?v=1774949662160",
-  "Quảng Nam": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-quang-nam-phan-van-travel-1.webp?v=1768814518747",
-  "Quảng Ninh": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-4.webp?v=1774949662210",
-  "Sóc Trăng": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-soc-trang-phan-van-travel-1.webp?v=1762595746980",
-  "Tây Ninh": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736",
-  "Tiền Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tien-giang-phan-van-travel-1.webp?v=1765355972347",
+  "Hồ Chí Minh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-sai-gon-phan-van-travel-1.webp?v=1763614051053",
   "TP. Hồ Chí Minh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-sai-gon-phan-van-travel-1.webp?v=1763614051053",
-  "Trà Vinh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tra-vinh-phan-van-travel-1.webp?v=1763027166903",
-  "Vĩnh Long": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-vinh-long-phan-van-travel-1.webp?v=1763113659747"
+  "Huế": "https://bizweb.dktcdn.net/100/562/154/articles/tour-du-lich-hue-1.jpg?v=1752679538593",
+  "Hưng Yên": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ch%C3%B9a_Chu%C3%B4ng_H%C6%B0ng_Y%C3%AAn.jpg",
+  "Khánh Hòa": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093",
+  "Lai Châu": "https://bizweb.dktcdn.net/100/514/927/articles/du-lich-lai-chau.jpg?v=1787796904847",
+  "Lào Cai": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-9.webp?v=1774949662087",
+  "Lâm Đồng": "https://bizweb.dktcdn.net/100/514/927/articles/kinh-nghiem-du-lich-da-lat.jpg?v=1780635288583",
+  "Đà Lạt": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-da-lat-phan-van-travel-0.webp?v=1760453493537",
+  "Lạng Sơn": "https://bizweb.dktcdn.net/100/514/927/files/kinh-nghiem-di-du-lich-lang-son-1.webp?v=1770869668137",
+  "Nghệ An": "https://bizweb.dktcdn.net/100/514/927/articles/dia-diem-du-lich-nghe-an-phan-van-travel-17.jpg?v=1761645315637",
+  "Ninh Bình": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-6.webp?v=1774949662160",
+  "Phú Thọ": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-phu-tho-2.webp?v=1772175728160",
+  "Quảng Ngãi": "https://bizweb.dktcdn.net/100/514/927/articles/dia-diem-du-lich-quang-ngai.jpg?v=1773127586363",
+  "Quảng Ninh": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-2-9-mien-bac-4.webp?v=1774949662210",
+  "Quảng Trị": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-quang-tri-1.webp?v=1773121239253",
+  "Sơn La": "https://bizweb.dktcdn.net/100/514/927/articles/du-lich-son-la.jpg?v=1789101878977",
+  "Tây Ninh": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736",
+  "Thái Nguyên": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-thai-nguyen-2.webp?v=1772008379643",
+  "Thanh Hóa": "https://bizweb.dktcdn.net/100/514/927/files/kinh-nghiem-du-lich-thanh-hoa-12.webp?v=1783676584373",
+  "Tuyên Quang": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-tuyen-quang-3.webp?v=1785904859207",
+  "Vĩnh Long": "https://bizweb.dktcdn.net/100/514/927/files/du-lich-vinh-long-8.webp?v=1783745193053",
+
+  // Các điểm đến và tỉnh thành du lịch mở rộng khác
+  "Bà Rịa - Vũng Tàu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-vung-tau-phan-van-travel-2.webp?v=1763784157770",
+  "Bạc Liêu": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-bac-lieu-phan-van-travel-1.webp?v=1762941570530",
+  "Bến Tre": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-ben-tre-phan-van-travel-1.webp?v=1763027166113",
+  "Bình Dương": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-binh-duong-phan-van-travel-1-4ec71b2e-daca-4385-8e9a-9883cbc481ca.webp?v=1763627198660",
+  "Bình Thuận": "https://bizweb.dktcdn.net/100/514/927/files/tour-phan-thiet-2-ngay-1-dem-1.webp?v=1782189367727",
+  "Hội An": "https://bizweb.dktcdn.net/100/514/927/files/hoi-an-mua-nao-dep-2.webp?v=1773198947820",
+  "Kiên Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-kien-giang-1.webp?v=1774255978373",
+  "Long An": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-long-an-phan-van-travel-1.webp?v=1762854742577",
+  "Quảng Nam": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-quang-nam-phan-van-travel-1.webp?v=1768814518747",
+  "Sóc Trăng": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-soc-trang-phan-van-travel-1.webp?v=1762595746980",
+  "Tiền Giang": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tien-giang-phan-van-travel-1.webp?v=1765355972347",
+  "Trà Vinh": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-tra-vinh-phan-van-travel-1.webp?v=1763027166903"
 };
 
-const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
+export const DEFAULT_TOUR_IMAGE = "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80";
 
-const calculateBusinessPrice = (cost) => {
-  if (!cost) return 0;
-  const rawPrice = 2000000 + cost + Math.ceil(cost / 10000) * 10000;
-  return Math.ceil(rawPrice / 10000) * 10000;
+const calculateBusinessPrice = (costOrTour, optDays = 1, optNights) => {
+  let cost = 0;
+  let days = 1;
+  let nights = 0;
+
+  if (typeof costOrTour === 'object' && costOrTour !== null) {
+    cost = Number(costOrTour.total_cost || (costOrTour.fitness ? costOrTour.fitness * 1000 : 0)) || 0;
+    days = Number(costOrTour.num_days || costOrTour.days) || 1;
+    nights = costOrTour.nights !== undefined ? Number(costOrTour.nights) : Math.max(0, days - 1);
+  } else {
+    cost = Number(costOrTour) || 0;
+    days = Number(optDays) || 1;
+    nights = optNights !== undefined ? Number(optNights) : Math.max(0, days - 1);
+  }
+
+  if (cost <= 0) return 0;
+
+  // 1. Chi phí trực tiếp: Di chuyển + Vé tham quan
+  const directCost = cost;
+  // 2. Chi phí ăn uống trọn gói (150,000đ/ngày)
+  const mealsCost = days * 150000;
+  // 3. Chi phí lưu trú khách sạn (450,000đ/đêm/khách cho tour có qua đêm)
+  const hotelCost = nights * 450000;
+  // 4. Phí điều hành, HDV & bảo hiểm du lịch (150,000đ/ngày)
+  const serviceCost = days * 150000;
+
+  // Giá vốn toàn phần
+  const baseCost = directCost + mealsCost + hotelCost + serviceCost;
+  // 5. Biên lợi nhuận định mức (18%)
+  const finalPrice = baseCost * 1.18;
+
+  return Math.ceil(finalPrice / 10000) * 10000;
 };
 
-const getHeroImage = (tour) => {
+export const getProvinceImage = (destination) => {
+  if (!destination) return DEFAULT_TOUR_IMAGE;
+  if (PROVINCE_IMAGES[destination]) return PROVINCE_IMAGES[destination];
+  const shortDest = destination.replace(/^(Thành phố |Tỉnh )/, "").trim();
+  if (PROVINCE_IMAGES[shortDest]) return PROVINCE_IMAGES[shortDest];
+
+  if (destination.includes("Hồ Chí Minh") || destination.includes("Sài Gòn")) {
+    return PROVINCE_IMAGES["TP. Hồ Chí Minh"];
+  }
+  if (destination.includes("Đà Lạt") || destination.includes("Lâm Đồng")) {
+    return PROVINCE_IMAGES["Đà Lạt"];
+  }
+  if (destination.includes("Hội An") || destination.includes("Quảng Nam")) {
+    return PROVINCE_IMAGES["Hội An"] || PROVINCE_IMAGES["Quảng Nam"];
+  }
+  if (destination.includes("Nha Trang") || destination.includes("Khánh Hòa")) {
+    return PROVINCE_IMAGES["Khánh Hòa"];
+  }
+  if (destination.includes("Phú Quốc") || destination.includes("Kiên Giang")) {
+    return PROVINCE_IMAGES["Kiên Giang"];
+  }
+  if (destination.includes("Vũng Tàu")) {
+    return PROVINCE_IMAGES["Bà Rịa - Vũng Tàu"];
+  }
+  for (const [key, url] of Object.entries(PROVINCE_IMAGES)) {
+    if (destination.toLowerCase().includes(key.toLowerCase()) || key.toLowerCase().includes(destination.toLowerCase())) {
+      return url;
+    }
+  }
+
+
+  return DEFAULT_TOUR_IMAGE;
+};
+
+export const getHeroImage = (tour) => {
   if (tour.hero_image) return tour.hero_image;
   if (tour.images && tour.images.length > 0) {
     return `http://localhost:5000${tour.images[0]}`;
   }
   const dest = tour.destination || tour.city_name || "";
-  return PROVINCE_IMAGES[dest] || DEFAULT_TOUR_IMAGE;
+  return getProvinceImage(dest);
+
+
+
 };
 
 export default function TourDetailPage() {
@@ -131,13 +218,13 @@ export default function TourDetailPage() {
   };
 
   const mainImage = getHeroImage(tour);
-  const displayPrice = tour.total_cost ? calculateBusinessPrice(tour.total_cost) : (tour.price || 0);
+  const displayPrice = tour.total_cost ? calculateBusinessPrice(tour) : (tour.price || 0);
   const durationText = tour.num_days 
     ? `${tour.num_days} Ngày ${tour.nights || (tour.num_days - 1)} Đêm` 
     : `${tour.duration}N${tour.duration - 1}Đ`;
   const locationText = tour.destination || tour.location || "";
   const maxGroupText = tour.maxGroupSize ? `Tối đa ${tour.maxGroupSize} khách` : "Tối đa 10 khách";
-  const descText = tour.description || `Lịch trình chi tiết khám phá ${locationText} trong ${tour.num_days || tour.duration} ngày ${tour.nights || (tour.num_days ? tour.num_days - 1 : 0)} đêm tối ưu bằng thuật toán AI (Hybrid ABC-SCSO).`;
+  const descText = tour.description || `Lịch trình chi tiết khám phá ${locationText} trong ${tour.num_days || tour.duration} ngày ${tour.nights || (tour.num_days ? tour.num_days - 1 : 0)} đêm tối ưu bằng thuật toán AI (BSCO).`;
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">

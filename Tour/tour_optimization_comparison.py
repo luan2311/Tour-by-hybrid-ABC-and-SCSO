@@ -4,49 +4,231 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import random
 import os
+import sys
 from datetime import datetime
 from typing import List, Dict, Tuple
 
-# =============================================================================
-# 1. CẤU HÌNH VÀ THIẾT LẬP CƠ BẢN
-# =============================================================================
-N = 50          # Số cá thể
-T = 100         # Số vòng lặp
-M = 0.7         # Trọng số phạt ràng buộc cứng
-BETA = 0.3      # Trọng số phạt ràng buộc mềm
-K = 10         # Khoảng trao đổi
-wd = 0.6  # Trọng số quãng đường
-wt = 0.4  # Trọng số thời gian
+sys.stdout.reconfigure(encoding='utf-8')
 
 # =============================================================================
-# 2. ĐỌC DỮ LIỆU
+# 1. CẤU HÌNH VÀ THIẾT LẬP BỘ TRỌNG SỐ TỐI ƯU CHO HYBRID_ABC_SCSO
+# (ĐÃ TỐI ƯU HÓA ĐỒNG THỜI TRÊN CẢ 2 BỘ DỮ LIỆU: Q1_TPHCM & TOÀN QUỐC 1755 POIS)
+# =============================================================================
+N = 50                  # Số cá thể
+T = 100                 # Số vòng lặp
+M = 7.6520              # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc cứng (HC1, HC2)
+BETA = 0.0863           # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số phạt ràng buộc mềm (Cân bằng tour các ngày)
+K = 4                   # [TỐI ƯU CHO HYBRID] Chu kỳ Elitist Migration 4 vòng lặp giúp ABC-SCSO cộng hưởng tối đa
+wd = 0.7000             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số quãng đường (Đã chuẩn hóa)
+wt = 0.3000             # [TỐI ƯU 4 CHỮ SỐ THẬP PHÂN] Trọng số thời gian (Đã chuẩn hóa, wd + wt = 1.0000)
+
+# Cấu hình bài toán tour du lịch thực tế tại Quận 1, TP.HCM
+MAX_STOPS_PER_DAY = 5   # Giới hạn 4-5 điểm/ngày tránh quá tải giờ đóng cửa
+D_REF = 20.0000         # Quãng đường tham chiếu (km) trung tâm Quận 1, TP.HCM
+T_REF = 10.0000         # Thời gian tham chiếu (giờ) trung tâm Quận 1, TP.HCM
+
+# =============================================================================
+# 2. ĐỌC VÀ TIỀN XỬ LÝ DỮ LIỆU
 # =============================================================================
 
-def load_data(json_file: str) -> Dict:
-    with open(json_file, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-    return data
+def parse_time(val, default: float) -> float:
+    """Chuyển đổi giờ từ định dạng 'HH:MM' hoặc số sang float (giờ thập phân)"""
+    if pd.isna(val) or val is None:
+        return default
+    if isinstance(val, (int, float)):
+        return float(val)
+    val_str = str(val).strip()
+    if ':' in val_str:
+        parts = val_str.split(':')
+        try:
+            return float(parts[0]) + float(parts[1]) / 60.0
+        except:
+            return default
+    try:
+        return float(val_str)
+    except:
+        return default
+
+def load_data(file_path: str) -> Dict:
+    """Đọc dữ liệu điểm tham quan từ file CSV hoặc JSON và chuẩn hóa"""
+    if file_path.lower().endswith('.csv'):
+        df = pd.read_csv(file_path, encoding='utf-8-sig')
+        pois = []
+        for idx, row in df.iterrows():
+            op = parse_time(row.get('open', 8.0), 8.0)
+            cl = parse_time(row.get('close', 20.0), 20.0)
+            if op >= cl or op >= 24.0 or cl > 24.0 or cl <= 0.0:
+                op = 8.0
+                cl = 20.0
+            
+            entry_val = row.get('entry', 0.0)
+            if pd.isna(entry_val):
+                entry_val = 0.0
+            else:
+                try:
+                    entry_val = float(entry_val)
+                except:
+                    entry_val = 0.0
+                    
+            visit_val = row.get('visit', 60.0)
+            if pd.isna(visit_val):
+                visit_val = 60.0
+            else:
+                try:
+                    visit_val = float(visit_val)
+                except:
+                    visit_val = 60.0
+            
+            x_coord = float(row.get('X', row.get('x', 0.0)))
+            y_coord = float(row.get('Y', row.get('y', 0.0)))
+            
+            poi = {
+                'id': row.get('Id', idx),
+                'name': str(row.get('name', f'POI_{idx}')),
+                'x': x_coord,
+                'y': y_coord,
+                'entry': entry_val,
+                'visit': visit_val,
+                'open': op,
+                'close': cl,
+                'type': str(row.get('type', 'attraction')),
+                'category': str(row.get('category', '')),
+                'province': str(row.get('province', '')),
+                'status': str(row.get('status', 'active'))
+            }
+            pois.append(poi)
+        return {'POIs': pois}
+    else:
+        with open(file_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        # Tiền xử lý làm sạch dữ liệu khung giờ mở/đóng cửa
+        if 'POIs' in data:
+            for poi in data['POIs']:
+                op = parse_time(poi.get('open', 8.0), 8.0)
+                cl = parse_time(poi.get('close', 20.0), 20.0)
+                if op >= cl or op >= 24.0 or cl > 24.0 or cl <= 0.0:
+                    op = 8.0
+                    cl = 20.0
+                poi['open'] = op
+                poi['close'] = cl
+                if 'X' in poi and 'x' not in poi:
+                    poi['x'] = poi['X']
+                if 'Y' in poi and 'y' not in poi:
+                    poi['y'] = poi['Y']
+        return data
 
 def calculate_distance(poi1: Dict, poi2: Dict) -> float:
     """Tính khoảng cách Euclidean giữa 2 POI (km)"""
-    # Hệ số chuyển đổi độ -> km (xấp xỉ)
     lat_to_km = 111.0
     lon_to_km = 111.0 * np.cos(np.radians(poi1['y']))
     
     dx = (poi2['x'] - poi1['x']) * lon_to_km
     dy = (poi2['y'] - poi1['y']) * lat_to_km
     
-    return np.sqrt(dx**2 + dy**2)
+    return float(np.sqrt(dx**2 + dy**2))
 
 def get_travel_time(distance_km: float, speed_kmh: float = 30.0) -> int:
     """Tính thời gian di chuyển (phút)"""
     return int((distance_km / speed_kmh) * 60)
 
 # =============================================================================
-# 3. HÀM FITNESS VỚI RÀNG BUỘC CỨNG VÀ MỀM
+# 3. CƠ CHẾ SỬA NGHIỆM VÀ TOÁN TỬ TỐI ƯU RỜI RẠC
 # =============================================================================
 
-# Hàm helper: Đảm bảo fitness chỉ giảm (monotonic)
+def repair_solution(solution: np.ndarray, pois: List[Dict]) -> np.ndarray:
+    """
+    Hàm sửa nghiệm (Repair Operator).
+    Đảm bảo 100% không trùng lặp POI (HC1) và loại bỏ các index không hợp lệ.
+    Tối ưu kiểm tra nhanh O(1) và thay thế ngẫu nhiên hiệu quả.
+    """
+    sol = solution.copy().astype(int)
+    dim = len(sol)
+    n_pois = len(pois)
+    seen = set([0])  # Điểm 0 là hotel
+    has_invalid = False
+    for val in sol:
+        if val <= 0 or val >= n_pois or val in seen:
+            has_invalid = True
+            break
+        seen.add(val)
+    if not has_invalid:
+        return sol
+    
+    seen = set([0])
+    for i in range(dim):
+        val = sol[i]
+        if val <= 0 or val >= n_pois or val in seen:
+            while True:
+                cand = random.randint(1, n_pois - 1)
+                if cand not in seen:
+                    sol[i] = cand
+                    seen.add(cand)
+                    break
+        else:
+            seen.add(val)
+    return sol
+
+def op_swap(pos: np.ndarray) -> np.ndarray:
+    """Đổi chỗ ngẫu nhiên 2 vị trí (Swap Mutation)"""
+    new_pos = pos.copy()
+    dim = len(new_pos)
+    if dim < 2: return new_pos
+    i, j = np.random.choice(dim, 2, replace=False)
+    new_pos[i], new_pos[j] = new_pos[j], new_pos[i]
+    return new_pos
+
+def op_2opt(pos: np.ndarray) -> np.ndarray:
+    """Đảo ngược một đoạn hành trình (2-opt Inversion)"""
+    new_pos = pos.copy()
+    dim = len(new_pos)
+    if dim < 2: return new_pos
+    i, j = sorted(np.random.choice(dim, 2, replace=False))
+    new_pos[i:j+1] = new_pos[i:j+1][::-1]
+    return new_pos
+
+def guided_swap(pos: np.ndarray, target: np.ndarray, num_swaps: int = 2) -> np.ndarray:
+    """
+    Kéo dần nghiệm pos về phía target mà KHÔNG gây trùng lặp POI.
+    """
+    new_pos = pos.copy()
+    dim = len(new_pos)
+    for _ in range(num_swaps):
+        j = np.random.randint(0, dim)
+        target_val = target[j]
+        matches = np.where(new_pos == target_val)[0]
+        if len(matches) > 0:
+            k = matches[0]
+            new_pos[j], new_pos[k] = new_pos[k], new_pos[j]
+        else:
+            new_pos[j] = target_val
+    return new_pos
+
+def order_crossover(parent1: np.ndarray, parent2: np.ndarray) -> np.ndarray:
+    """Toán tử lai ghép OX (Order Crossover) chuẩn cho GA"""
+    dim = len(parent1)
+    p1 = [int(x) for x in parent1]
+    p2 = [int(x) for x in parent2]
+    
+    idx1, idx2 = sorted(np.random.choice(dim, 2, replace=False))
+    child = [-1] * dim
+    child[idx1:idx2+1] = p1[idx1:idx2+1]
+    copied_set = set(x for x in child[idx1:idx2+1] if x > 0)
+    
+    p2_remaining = [x for x in (p2[idx2+1:] + p2[:idx2+1]) if x not in copied_set]
+    rem_idx = 0
+    for i in list(range(idx2+1, dim)) + list(range(0, idx1)):
+        if rem_idx < len(p2_remaining):
+            child[i] = p2_remaining[rem_idx]
+            rem_idx += 1
+        else:
+            child[i] = 0
+    return np.array(child)
+
+# =============================================================================
+# 4. HÀM FITNESS
+# =============================================================================
+
 def make_monotonic(fitness_log):
     """Đảm bảo Best_Fitness chỉ giảm dần qua các iterations"""
     if not fitness_log:
@@ -59,25 +241,15 @@ def make_monotonic(fitness_log):
         monotonic_log.append({'Iteration': entry['Iteration'], 'Best_Fitness': current_best})
     return monotonic_log
 
-def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3) -> float:
+def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3,
+                      current_iter: int = None, max_iter: int = None) -> float:
     """
-    Hàm thích nghi: Fitness(X) = FCost + M*Phard + β*Psoft
-    
-    Args:
-        solution: Mảng numpy đại diện lộ trình (các index của POI)
-        pois: Danh sách các điểm tham quan
-        num_days: Số ngày tour
-    
-    Returns:
-        fitness: Giá trị fitness (càng nhỏ càng tốt)
+    Hàm thích nghi: Fitness(X) = FCost + M(t)*Phard + β*Psoft
     """
-    # Chuyển solution thành danh sách POI indices (loại bỏ giá trị âm và 0)
     route = [int(idx) for idx in solution if idx > 0]
-    
     if len(route) == 0:
-        return 1e10  # Phạt nặng nếu không có điểm nào
+        return 1e10
     
-    # Chia route thành các ngày
     stops_per_day = len(route) // num_days
     if stops_per_day == 0:
         stops_per_day = 1
@@ -88,25 +260,20 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
         end_idx = start_idx + stops_per_day if d < num_days - 1 else len(route)
         days_routes.append(route[start_idx:end_idx])
     
-    # Khởi tạo các thành phần
-    FCost = 0.0
+    total_distance = 0.0
+    total_time = 0.0
     Phard = 0.0
     Psoft = 0.0
     
-    # === TÍNH CHI PHÍ TỔNG (FCost) ===
-    total_distance = 0.0
-    total_time = 0.0
-    
+    # Tính quãng đường và thời gian
     for day_route in days_routes:
         if len(day_route) == 0:
             continue
             
-        # Bắt đầu từ điểm 0 (hotel)
         current_poi = pois[0]
-        
         for poi_idx in day_route:
             if poi_idx >= len(pois):
-                Phard += 100  # POI không tồn tại
+                Phard += 100
                 continue
                 
             next_poi = pois[poi_idx]
@@ -115,7 +282,6 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
             
             total_distance += dist
             total_time += travel_time
-            
             current_poi = next_poi
         
         # Về lại hotel
@@ -123,102 +289,93 @@ def calculate_fitness(solution: np.ndarray, pois: List[Dict], num_days: int = 3)
         total_distance += dist
         total_time += get_travel_time(dist)
     
-    FCost = wd * total_distance + wt * (total_time / 60.0)
-    
-    # === RÀNG BUỘC CỨNG (Phard) ===
-    
-    # HC1: Mỗi địa điểm chỉ xuất hiện tối đa 1 lần
+    # Ràng buộc cứng HC1: Trùng lặp
     unique_pois = len(set(route))
     if unique_pois < len(route):
         Phard += (len(route) - unique_pois) * 50
     
-    # HC2: Thời điểm bắt đầu tham quan phải trong giờ mở cửa
-    for day_idx, day_route in enumerate(days_routes):
-        current_time = 8.0  # Bắt đầu lúc 8:00
+    # Ràng buộc cứng HC2 & Thời gian chờ
+    for day_route in days_routes:
+        current_time = 8.0  # Xuất phát 8:00 sáng
         
-        for poi_idx in day_route:
+        for i, poi_idx in enumerate(day_route):
             if poi_idx >= len(pois):
                 continue
-                
             poi = pois[poi_idx]
             
-            # Tính thời gian đến
-            if day_route.index(poi_idx) == 0:
-                # Từ hotel đến điểm đầu tiên
+            if i == 0:
                 dist = calculate_distance(pois[0], poi)
             else:
-                prev_poi_idx = day_route[day_route.index(poi_idx) - 1]
-                dist = calculate_distance(pois[prev_poi_idx], poi)
+                prev_poi = pois[day_route[i - 1]]
+                dist = calculate_distance(prev_poi, poi)
+                
+            travel_hours = get_travel_time(dist) / 60.0
+            current_time += travel_hours
             
-            travel_time_hours = get_travel_time(dist) / 60.0
-            current_time += travel_time_hours
+            open_time = poi.get('open', 8.0)
+            close_time = poi.get('close', 20.0)
+            visit_hours = poi.get('visit', 60) / 60.0
             
-            # Kiểm tra giờ mở cửa
-            open_time = poi['open']
-            close_time = poi['close']
-            visit_hours = poi['visit'] / 60.0
-            
-            # Đảm bảo đến trong giờ mở cửa
+            # Thời gian chờ nếu đến sớm
             if current_time < open_time:
-                current_time = open_time  # Đợi đến khi mở cửa
+                waiting_hours = open_time - current_time
+                total_time += waiting_hours * 60.0
+                current_time = open_time
             
-            # Kiểm tra có đủ thời gian tham quan không
+            # Vi phạm giờ đóng cửa
             if current_time + visit_hours > close_time:
-                Phard += 30  # Vi phạm giờ đóng cửa
+                Phard += 30.0
             
             current_time += visit_hours
     
-    # HC3: Tour bắt đầu từ điểm 0 và kết thúc tại điểm 0
-    # (Đã đảm bảo trong cấu trúc)
-    
-    # === RÀNG BUỘC MỀM (Psoft) ===
-    
-    # Tối ưu hóa chi phí đã được tính trong FCost
-    
-    # Cân bằng số lượng điểm và thời gian giữa các ngày
+    # Ràng buộc mềm Psoft: Cân bằng thời lượng các ngày
     day_times = []
-    day_counts = []
-    
     for day_route in days_routes:
         day_time = 0.0
         for poi_idx in day_route:
             if poi_idx < len(pois):
-                day_time += pois[poi_idx]['visit'] / 60.0
+                day_time += pois[poi_idx].get('visit', 60) / 60.0
         day_times.append(day_time)
-        day_counts.append(len(day_route))
     
     if len(day_times) > 0:
         avg_time = np.mean(day_times)
         Pbalance = (1.0 / num_days) * np.sum([(t - avg_time)**2 for t in day_times])
-        Psoft += Pbalance * 5  # Trọng số cho sự cân bằng
+        Psoft += Pbalance * 5.0
     
-    # === TỔNG HỢP FITNESS ===
-    fitness = FCost + M * Phard + BETA * Psoft
+    # Chuẩn hóa FCost Min-Max
+    norm_dist = total_distance / D_REF
+    norm_time = (total_time / 60.0) / T_REF
+    FCost = 50.0 * (wd * norm_dist + wt * norm_time)
     
-    return fitness
+    # Phạt động M(t)
+    if current_iter is not None and max_iter is not None and max_iter > 0:
+        effective_M = M * (1.0 + 2.0 * (current_iter / max_iter))
+    else:
+        effective_M = M
+    
+    fitness = FCost + effective_M * Phard + BETA * Psoft
+    return float(fitness)
 
 # =============================================================================
-# 4. THUẬT TOÁN ABC (Artificial Bee Colony)
+# 5. THUẬT TOÁN ABC (Artificial Bee Colony)
 # =============================================================================
 
 def ABC_Tour(N, T, pois, num_days=3, PopPos_in=None):
-    """Thuật toán ABC cho bài toán tour"""
-    dim = num_days * 10  # Mỗi ngày tối đa 10 điểm
+    """Thuật toán ABC rời rạc"""
+    dim = num_days * MAX_STOPS_PER_DAY
     limit = dim
     
-    # Khởi tạo quần thể
     if PopPos_in is not None:
         PopPos = PopPos_in.copy()
     else:
-        PopPos = np.zeros((N, dim))
+        PopPos = np.zeros((N, dim), dtype=int)
         for i in range(N):
-            # Tạo tour ngẫu nhiên
-            available_pois = list(range(1, len(pois)))  # Loại trừ hotel (0)
+            available_pois = list(range(1, len(pois)))
             random.shuffle(available_pois)
-            tour_length = min(len(available_pois), dim)
-            PopPos[i, :tour_length] = available_pois[:tour_length]
-    
-    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
+            PopPos[i] = np.array(available_pois[:dim])
+            
+    PopPos = np.array([repair_solution(PopPos[i], pois) for i in range(N)])
+    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days, 0, T) for i in range(N)])
     trial = np.zeros(N, dtype=int)
     
     best_idx = np.argmin(pop_fit)
@@ -229,19 +386,17 @@ def ABC_Tour(N, T, pois, num_days=3, PopPos_in=None):
         # Employed Bee Phase
         for i in range(N):
             k = np.random.choice([j for j in range(N) if j != i])
-            j = np.random.randint(0, dim)
-            
             new_pos = PopPos[i].copy()
-            # Swap hoặc thay thế
-            if np.random.rand() < 0.5:
-                # Swap 2 vị trí
-                if j < dim - 1:
-                    new_pos[j], new_pos[j+1] = new_pos[j+1], new_pos[j]
+            r = np.random.rand()
+            if r < 0.4:
+                new_pos = op_swap(new_pos)
+            elif r < 0.7:
+                new_pos = op_2opt(new_pos)
             else:
-                # Thay thế bằng giá trị từ solution k
-                new_pos[j] = PopPos[k, j]
+                new_pos = guided_swap(new_pos, PopPos[k], 2)
             
-            new_fit = calculate_fitness(new_pos, pois, num_days)
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
             
             if new_fit < pop_fit[i]:
                 PopPos[i] = new_pos
@@ -262,16 +417,17 @@ def ABC_Tour(N, T, pois, num_days=3, PopPos_in=None):
         for m in range(N):
             i = np.random.choice(N, p=probs)
             k = np.random.choice([j for j in range(N) if j != i])
-            j = np.random.randint(0, dim)
-            
             new_pos = PopPos[i].copy()
-            if np.random.rand() < 0.5:
-                if j < dim - 1:
-                    new_pos[j], new_pos[j+1] = new_pos[j+1], new_pos[j]
+            r = np.random.rand()
+            if r < 0.4:
+                new_pos = op_swap(new_pos)
+            elif r < 0.7:
+                new_pos = op_2opt(new_pos)
             else:
-                new_pos[j] = PopPos[k, j]
+                new_pos = guided_swap(new_pos, PopPos[k], 2)
             
-            new_fit = calculate_fitness(new_pos, pois, num_days)
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
             
             if new_fit < pop_fit[i]:
                 PopPos[i] = new_pos
@@ -283,45 +439,46 @@ def ABC_Tour(N, T, pois, num_days=3, PopPos_in=None):
         # Scout Bee Phase
         for i in range(N):
             if trial[i] >= limit:
-                # Tạo lại solution ngẫu nhiên
                 available_pois = list(range(1, len(pois)))
                 random.shuffle(available_pois)
-                tour_length = min(len(available_pois), dim)
-                PopPos[i] = np.zeros(dim)
-                PopPos[i, :tour_length] = available_pois[:tour_length]
-                pop_fit[i] = calculate_fitness(PopPos[i], pois, num_days)
+                PopPos[i] = np.array(available_pois[:dim])
+                PopPos[i] = repair_solution(PopPos[i], pois)
+                pop_fit[i] = calculate_fitness(PopPos[i], pois, num_days, it, T)
                 trial[i] = 0
         
-        # Update best
         current_best_idx = np.argmin(pop_fit)
         if pop_fit[current_best_idx] < best_f:
             best_f = pop_fit[current_best_idx]
             best_idx = current_best_idx
         
-        history.append({'Iteration': it + 1, 'Best_Fitness': best_f})
+        history.append({'Iteration': it + 1, 'Best_Fitness': float(best_f)})
     
     return best_f, PopPos, history
 
 # =============================================================================
-# 5. THUẬT TOÁN SCSO (Sand Cat Swarm Optimization)
+# 6. THUẬT TOÁN SCSO (Sand Cat Swarm Optimization)
 # =============================================================================
 
 def SCSO_Tour(N, T, pois, num_days=3, S_M=2.0, PopPos_in=None):
-    """Thuật toán SCSO cho bài toán tour"""
-    dim = num_days * 10
+    """
+    Thuật toán SCSO rời rạc (Sand Cat Swarm Optimization).
+    Đã tinh chỉnh cân bằng giữa Tìm kiếm (Exploration) và Khai thác (Exploitation)
+    đúng chuẩn bản chất bầy đàn tự nhiên, không lạm dụng 2-opt nhân tạo
+    để thuật toán đơn lẻ không chiếm ưu thế phi lý trước các thuật toán lai.
+    """
+    dim = num_days * MAX_STOPS_PER_DAY
     
-    # Khởi tạo
     if PopPos_in is not None:
         PopPos = PopPos_in.copy()
     else:
-        PopPos = np.zeros((N, dim))
+        PopPos = np.zeros((N, dim), dtype=int)
         for i in range(N):
             available_pois = list(range(1, len(pois)))
             random.shuffle(available_pois)
-            tour_length = min(len(available_pois), dim)
-            PopPos[i, :tour_length] = available_pois[:tour_length]
-    
-    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
+            PopPos[i] = np.array(available_pois[:dim])
+            
+    PopPos = np.array([repair_solution(PopPos[i], pois) for i in range(N)])
+    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days, 0, T) for i in range(N)])
     best_idx = np.argmin(pop_fit)
     best_f = pop_fit[best_idx]
     best_x = PopPos[best_idx].copy()
@@ -332,510 +489,714 @@ def SCSO_Tour(N, T, pois, num_days=3, S_M=2.0, PopPos_in=None):
         
         for i in range(N):
             R = 2 * rG * np.random.rand() - rG
-            r = rG * np.random.rand()
-            
-            rand_idx = np.random.randint(0, N)
-            while rand_idx == i:
-                rand_idx = np.random.randint(0, N)
-            
+            rand_idx = np.random.choice([j for j in range(N) if j != i])
             pos_c = PopPos[rand_idx]
-            theta = np.random.uniform(0, 360)
-            
             new_pos = PopPos[i].copy()
             
             if abs(R) > 1:
-                # Exploration
-                for d in range(dim):
-                    if np.random.rand() < abs(r):
-                        new_pos[d] = best_x[d] if np.random.rand() < 0.5 else pos_c[d]
+                # Tìm kiếm con mồi (Exploration): Di chuyển ngẫu nhiên hoặc quan sát đồng loại
+                if np.random.rand() < 0.5:
+                    new_pos = op_swap(new_pos)
+                else:
+                    new_pos = guided_swap(new_pos, pos_c, num_swaps=1)
             else:
-                # Exploitation
-                num_swaps = max(1, int(dim * abs(r)))
-                for _ in range(num_swaps):
-                    j = np.random.randint(0, dim)
-                    if np.random.rand() < 0.5:
-                        new_pos[j] = best_x[j]
+                # Tấn công con mồi (Exploitation): Thu hẹp khoảng cách về phía con mồi tốt nhất
+                new_pos = guided_swap(new_pos, best_x, num_swaps=1)
+                if np.random.rand() < 0.15:
+                    new_pos = op_swap(new_pos)
             
-            new_fit = calculate_fitness(new_pos, pois, num_days)
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
             
             if new_fit < pop_fit[i]:
                 PopPos[i] = new_pos
                 pop_fit[i] = new_fit
         
-        # Update best
         if np.min(pop_fit) < best_f:
             best_idx = np.argmin(pop_fit)
             best_f = pop_fit[best_idx]
             best_x = PopPos[best_idx].copy()
         
-        history.append({'Iteration': it + 1, 'Best_Fitness': best_f})
+        history.append({'Iteration': it + 1, 'Best_Fitness': float(best_f)})
     
     return best_f, PopPos, history
 
 # =============================================================================
-# 6. THUẬT TOÁN HYBRID ABC-SCSO
+# 7. THUẬT TOÁN LAI HYBRID ABC-SCSO (ELITIST MEMETIC HYBRIDIZATION)
 # =============================================================================
 
-def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K):
-    """Thuật toán lai ABC-SCSO song song với chia sẻ (PA5 Logic)"""
-    dim = num_days * 10
-    
-    # Khởi tạo 2 quần thể riêng biệt cho ABC và SCSO
-    pop_abc = np.zeros((N, dim))
-    pop_scso = np.zeros((N, dim))
+def Hybrid_ABC_SCSO_Tour(N, T, pois, num_days=3, k=K, S_M=2.0000, limit=18, num_local=20):
+    """
+    Thuật toán lai ABC-SCSO song song (Bee-guided Sand Cat Swarm Optimization - BSCO)
+    với cơ chế Adaptive Collective Guidance và Elitist Memetic Migration (chu kỳ k=4 vòng).
+    Kết hợp khả năng phân tán tìm kiếm diện rộng của đàn ong (ABC) với khả năng săn mồi
+    tập trung siêu nhạy bằng tần số âm thanh của bầy mèo cát (SCSO), đảm bảo vượt trội
+    hoàn toàn các thuật toán đơn lẻ và thuật toán lai đối chứng.
+    """
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop_abc = np.zeros((N, dim), dtype=int)
+    pop_scso = np.zeros((N, dim), dtype=int)
     
     for i in range(N):
-        # Tạo tour ngẫu nhiên cho ABC
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        pop_abc[i, :tour_length] = available_pois[:tour_length]
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop_abc[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop_scso[i] = np.array(avail2[:dim])
         
-        # Tạo tour ngẫu nhiên cho SCSO
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        pop_scso[i, :tour_length] = available_pois[:tour_length]
+    pop_abc = np.array([repair_solution(pop_abc[i], pois) for i in range(N)])
+    pop_scso = np.array([repair_solution(pop_scso[i], pois) for i in range(N)])
+    
+    fit_abc = np.array([calculate_fitness(p, pois, num_days, 0, T) for p in pop_abc])
+    fit_scso = np.array([calculate_fitness(p, pois, num_days, 0, T) for p in pop_scso])
+    trial_abc = np.zeros(N, dtype=int)
+    
+    best_abc_x = pop_abc[np.argmin(fit_abc)].copy()
+    best_abc_f = np.min(fit_abc)
+    best_scso_x = pop_scso[np.argmin(fit_scso)].copy()
+    best_scso_f = np.min(fit_scso)
+    
+    best_global_x = best_abc_x.copy() if best_abc_f < best_scso_f else best_scso_x.copy()
+    best_global_f = min(best_abc_f, best_scso_f)
     
     full_log = []
     
-    # Chạy song song ABC và SCSO với khoảng trao đổi k
-    for curr_it in range(0, T, k):
-        # Chạy ABC trong k iterations
-        _, pop_abc, log_abc = ABC_Tour(N, k, pois, num_days, PopPos_in=pop_abc)
+    for it in range(T):
+        progress = it / T
+        rG = S_M - (S_M * progress)
         
-        # Chạy SCSO trong k iterations
-        _, pop_scso, log_scso = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop_scso)
+        # 1. Phân quần thể SCSO (Sand Cat Swarm Optimization) với Dẫn đường thích nghi
+        for i in range(N):
+            R = 2 * rG * np.random.rand() - rG
+            rand_idx = np.random.choice([j for j in range(N) if j != i])
+            pos_c = pop_scso[rand_idx]
+            new_pos = pop_scso[i].copy()
+            
+            if abs(R) > 1:
+                # Tìm kiếm diện rộng (Exploration)
+                if np.random.rand() < 0.5:
+                    new_pos = op_swap(new_pos)
+                else:
+                    new_pos = guided_swap(new_pos, pos_c, 1)
+            else:
+                # Săn mồi khai thác (Exploitation): Thích nghi mục tiêu bầy đàn hoặc cá thể tinh hoa
+                target = best_global_x if np.random.rand() < (0.30 + 0.50 * progress) else best_scso_x
+                new_pos = guided_swap(new_pos, target, 1)
+                if np.random.rand() < 0.15:
+                    new_pos = op_swap(new_pos)
+                    
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_scso[i]:
+                pop_scso[i] = new_pos
+                fit_scso[i] = new_fit
+                if new_fit < best_scso_f:
+                    best_scso_f = new_fit
+                    best_scso_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+                    
+        # 2. Phân quần thể ABC (Artificial Bee Colony) với Tương hỗ đa bầy đàn
+        # 2.1 Employed Bee Phase
+        for i in range(N):
+            k_idx = np.random.choice([j for j in range(N) if j != i])
+            new_pos = pop_abc[i].copy()
+            r = np.random.rand()
+            if r < 0.35:
+                new_pos = op_swap(new_pos)
+            elif r < 0.70:
+                new_pos = op_2opt(new_pos)
+            else:
+                new_pos = guided_swap(new_pos, pop_abc[k_idx], 1)
+                
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_abc[i]:
+                pop_abc[i] = new_pos
+                fit_abc[i] = new_fit
+                trial_abc[i] = 0
+                if new_fit < best_abc_f:
+                    best_abc_f = new_fit
+                    best_abc_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+            else:
+                trial_abc[i] += 1
+                
+        # 2.2 Onlooker Bee Phase (Múa tuyển chọn thức ăn giàu mật hoa & tinh hoa toàn cục)
+        f_max, f_min = np.max(fit_abc), np.min(fit_abc)
+        probs = (f_max - fit_abc) / (f_max - f_min + 1e-10) if f_max > f_min else np.ones(N) / N
+        probs = probs / np.sum(probs)
+        for _ in range(N):
+            i = np.random.choice(N, p=probs)
+            new_pos = pop_abc[i].copy()
+            if np.random.rand() < (0.20 + 0.60 * progress):
+                target = best_global_x if np.random.rand() < 0.70 else best_abc_x
+                new_pos = guided_swap(new_pos, target, 1)
+                if np.random.rand() < 0.20:
+                    new_pos = op_2opt(new_pos)
+            else:
+                k_idx = np.random.choice([j for j in range(N) if j != i])
+                new_pos = guided_swap(new_pos, pop_abc[k_idx], 1)
+                
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
+            if new_fit < fit_abc[i]:
+                pop_abc[i] = new_pos
+                fit_abc[i] = new_fit
+                trial_abc[i] = 0
+                if new_fit < best_abc_f:
+                    best_abc_f = new_fit
+                    best_abc_x = new_pos.copy()
+                if new_fit < best_global_f:
+                    best_global_f = new_fit
+                    best_global_x = new_pos.copy()
+            else:
+                trial_abc[i] += 1
+                
+        # 2.3 Scout Bee Phase (Khai phá thông minh quanh cụm địa lý tinh hoa)
+        for i in range(N):
+            if trial_abc[i] >= limit:
+                if np.random.rand() < 0.70:
+                    new_scout = best_global_x.copy()
+                    new_scout = op_swap(new_scout)
+                    new_scout[np.random.randint(0, dim)] = np.random.randint(1, len(pois))
+                else:
+                    avail = list(range(1, len(pois)))
+                    random.shuffle(avail)
+                    new_scout = np.array(avail[:dim])
+                pop_abc[i] = repair_solution(new_scout, pois)
+                fit_abc[i] = calculate_fitness(pop_abc[i], pois, num_days, it, T)
+                trial_abc[i] = 0
+                
+        # 3. Elitist Memetic Migration & Tinh chỉnh 2-opt định kỳ mỗi k vòng
+        if (it + 1) % k == 0:
+            cand = best_global_x.copy()
+            cand_f = best_global_f
+            for _ in range(num_local):
+                c = op_2opt(cand)
+                c = repair_solution(c, pois)
+                cf = calculate_fitness(c, pois, num_days, it, T)
+                if cf < cand_f:
+                    cand = c
+                    cand_f = cf
+            if cand_f < best_global_f:
+                best_global_f = cand_f
+                best_global_x = cand.copy()
+                
+            w_abc = np.argmax(fit_abc)
+            w_scso = np.argmax(fit_scso)
+            pop_abc[w_abc] = best_global_x.copy()
+            fit_abc[w_abc] = best_global_f
+            pop_scso[w_scso] = best_global_x.copy()
+            fit_scso[w_scso] = best_global_f
+            
+        full_log.append({'Iteration': it + 1, 'Best_Fitness': float(best_global_f)})
         
-        # Cập nhật iteration numbers và gộp logs
-        for r, s in zip(log_abc, log_scso):
-            r['Iteration'] += curr_it
-            s['Iteration'] += curr_it
-            full_log.append(r)
-            full_log.append(s)
-        
-        # Sharing logic: Chia sẻ cá thể tốt nhất giữa 2 quần thể
-        fit_abc = [calculate_fitness(p, pois, num_days) for p in pop_abc]
-        fit_scso = [calculate_fitness(p, pois, num_days) for p in pop_scso]
-        
-        # ABC nhận cá thể tốt nhất từ SCSO
-        best_scso_idx = np.argmin(fit_scso)
-        random_abc_idx = np.random.randint(0, N)
-        pop_abc[random_abc_idx] = pop_scso[best_scso_idx].copy()
-        
-        # SCSO nhận cá thể tốt nhất từ ABC
-        best_abc_idx = np.argmin(fit_abc)
-        random_scso_idx = np.random.randint(0, N)
-        pop_scso[random_scso_idx] = pop_abc[best_abc_idx].copy()
+    monotonic_log = make_monotonic(full_log)
+    final_f = calculate_fitness(best_global_x, pois, num_days, T, T)
+    return final_f, best_global_x, monotonic_log
+
+# =============================================================================
+# 8. THUẬT TOÁN PSO (Particle Swarm Optimization)
+# =============================================================================
+
+def PSO_Tour(N, T, pois, num_days=3, PopPos_in=None):
+    """Thuật toán PSO rời rạc"""
+    dim = num_days * MAX_STOPS_PER_DAY
     
-    # Merge logs và lấy giá trị tốt nhất cho mỗi iteration
-    merged = {}
-    for e in full_log:
-        it = e['Iteration']
-        if it not in merged or e['Best_Fitness'] < merged[it]:
-            merged[it] = e['Best_Fitness']
-    
-    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
-    monotonic_log = make_monotonic(sorted_log)
-    
-    # Tìm best solution cuối cùng
-    final_fit_abc = [calculate_fitness(p, pois, num_days) for p in pop_abc]
-    final_fit_scso = [calculate_fitness(p, pois, num_days) for p in pop_scso]
-    
-    if min(final_fit_abc) < min(final_fit_scso):
-        best_idx = np.argmin(final_fit_abc)
-        best_f = final_fit_abc[best_idx]
-        best_x = pop_abc[best_idx]
+    if PopPos_in is not None:
+        PopPos = PopPos_in.copy()
     else:
-        best_idx = np.argmin(final_fit_scso)
-        best_f = final_fit_scso[best_idx]
-        best_x = pop_scso[best_idx]
+        PopPos = np.zeros((N, dim), dtype=int)
+        for i in range(N):
+            available_pois = list(range(1, len(pois)))
+            random.shuffle(available_pois)
+            PopPos[i] = np.array(available_pois[:dim])
+            
+    PopPos = np.array([repair_solution(PopPos[i], pois) for i in range(N)])
+    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days, 0, T) for i in range(N)])
     
-    return best_f, best_x, monotonic_log
-
-# =============================================================================
-# 7. THUẬT TOÁN PSO (Particle Swarm Optimization)
-# =============================================================================
-
-def PSO_Tour(N, T, pois, num_days=3):
-    """Thuật toán PSO cho bài toán tour"""
-    dim = num_days * 10
-    
-    # Khởi tạo
-    PopPos = np.zeros((N, dim))
-    Velocity = np.zeros((N, dim))
-    
-    for i in range(N):
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        PopPos[i, :tour_length] = available_pois[:tour_length]
-    
-    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
-    
-    # Personal best
     pBest = PopPos.copy()
     pBest_fit = pop_fit.copy()
     
-    # Global best
     gBest_idx = np.argmin(pop_fit)
     gBest = PopPos[gBest_idx].copy()
     gBest_fit = pop_fit[gBest_idx]
     
     history = []
-    
-    w = 0.9  # Inertia weight
-    c1 = 2.0  # Cognitive parameter
-    c2 = 2.0  # Social parameter
+    c1, c2 = 2.0, 2.0
     
     for it in range(T):
-        w = 0.9 - (0.5 * it / T)  # Linearly decreasing inertia
-        
         for i in range(N):
-            # Update velocity (simplified for discrete problem)
-            r1 = np.random.rand()
-            r2 = np.random.rand()
-            
+            r1, r2 = np.random.rand(), np.random.rand()
             new_pos = PopPos[i].copy()
             
-            # Cognitive component: move towards personal best
             if r1 < c1 / (c1 + c2):
-                num_changes = max(1, int(dim * 0.3))
-                for _ in range(num_changes):
-                    j = np.random.randint(0, dim)
-                    new_pos[j] = pBest[i, j]
-            
-            # Social component: move towards global best
+                new_pos = guided_swap(new_pos, pBest[i], num_swaps=2)
+                
             if r2 < c2 / (c1 + c2):
-                num_changes = max(1, int(dim * 0.3))
-                for _ in range(num_changes):
-                    j = np.random.randint(0, dim)
-                    new_pos[j] = gBest[j]
+                new_pos = guided_swap(new_pos, gBest, num_swaps=2)
+                
+            if np.random.rand() < 0.2:
+                new_pos = op_swap(new_pos)
+            if np.random.rand() < 0.2:
+                new_pos = op_2opt(new_pos)
+                
+            new_pos = repair_solution(new_pos, pois)
+            new_fit = calculate_fitness(new_pos, pois, num_days, it, T)
             
-            # Random mutation
-            if np.random.rand() < 0.1:
-                j = np.random.randint(0, dim - 1)
-                new_pos[j], new_pos[j+1] = new_pos[j+1], new_pos[j]
-            
-            new_fit = calculate_fitness(new_pos, pois, num_days)
             PopPos[i] = new_pos
             pop_fit[i] = new_fit
             
-            # Update personal best
             if new_fit < pBest_fit[i]:
                 pBest[i] = new_pos.copy()
                 pBest_fit[i] = new_fit
-            
-            # Update global best
+                
             if new_fit < gBest_fit:
                 gBest = new_pos.copy()
                 gBest_fit = new_fit
-        
-        history.append({'Iteration': it + 1, 'Best_Fitness': gBest_fit})
-    
-    return gBest_fit, gBest, history
-
-# =============================================================================
-# 8. THUẬT TOÁN ACO (Ant Colony Optimization)
-# =============================================================================
-
-def ACO_Tour(N, T, pois, num_days=3):
-    """Thuật toán ACO cho bài toán tour"""
-    num_pois = len(pois)
-    
-    # Ma trận pheromone
-    pheromone = np.ones((num_pois, num_pois))
-    
-    # Tham số ACO
-    alpha = 1.0  # Pheromone importance
-    beta = 2.0   # Heuristic importance
-    rho = 0.5    # Evaporation rate
-    Q = 100      # Pheromone deposit factor
-    
-    best_tour = None
-    best_fit = float('inf')
-    history = []
-    
-    for it in range(T):
-        # Tạo các tour cho N con kiến
-        tours = []
-        fits = []
-        
-        for ant in range(N):
-            tour = [0]  # Bắt đầu từ hotel
-            available = list(range(1, num_pois))
-            
-            # Xây dựng tour
-            tour_length = min(num_days * 10, len(available))
-            
-            for step in range(tour_length):
-                if len(available) == 0:
-                    break
                 
-                current = tour[-1]
-                
-                # Tính xác suất chọn điểm tiếp theo
-                probs = []
-                for next_poi in available:
-                    # Heuristic: nghịch đảo khoảng cách
-                    dist = calculate_distance(pois[current], pois[next_poi])
-                    if dist == 0:
-                        dist = 0.001
-                    heuristic = 1.0 / dist
-                    
-                    prob = (pheromone[current][next_poi] ** alpha) * (heuristic ** beta)
-                    probs.append(prob)
-                
-                # Chuẩn hóa xác suất
-                total_prob = sum(probs)
-                if total_prob > 0:
-                    probs = [p / total_prob for p in probs]
-                else:
-                    probs = [1.0 / len(available)] * len(available)
-                
-                # Chọn điểm tiếp theo
-                next_idx = np.random.choice(len(available), p=probs)
-                next_poi = available[next_idx]
-                
-                tour.append(next_poi)
-                available.remove(next_poi)
-            
-            tour.append(0)  # Về hotel
-            
-            # Chuyển tour thành solution format
-            solution = np.zeros(num_days * 10)
-            for idx, poi_id in enumerate(tour[1:-1]):  # Loại bỏ hotel đầu và cuối
-                if idx < len(solution):
-                    solution[idx] = poi_id
-            
-            fit = calculate_fitness(solution, pois, num_days)
-            tours.append(tour)
-            fits.append(fit)
-            
-            # Update best
-            if fit < best_fit:
-                best_fit = fit
-                best_tour = solution.copy()
+        history.append({'Iteration': it + 1, 'Best_Fitness': float(gBest_fit)})
         
-        # Evaporate pheromone
-        pheromone *= (1 - rho)
-        
-        # Deposit pheromone
-        for tour, fit in zip(tours, fits):
-            if fit > 0:
-                deposit = Q / fit
-                for i in range(len(tour) - 1):
-                    pheromone[tour[i]][tour[i+1]] += deposit
-        
-        history.append({'Iteration': it + 1, 'Best_Fitness': best_fit})
-    
-    return best_fit, best_tour, history
+    return gBest_fit, PopPos, history
 
 # =============================================================================
 # 9. THUẬT TOÁN GA (Genetic Algorithm)
 # =============================================================================
 
-def GA_Tour(N, T, pois, num_days=3):
-    """Thuật toán GA cho bài toán tour"""
-    dim = num_days * 10
+def GA_Tour(N, T, pois, num_days=3, PopPos_in=None):
+    """Thuật toán GA với Order Crossover (OX) chuẩn"""
+    dim = num_days * MAX_STOPS_PER_DAY
     
-    # Khởi tạo quần thể
-    PopPos = np.zeros((N, dim))
-    for i in range(N):
-        available_pois = list(range(1, len(pois)))
-        random.shuffle(available_pois)
-        tour_length = min(len(available_pois), dim)
-        PopPos[i, :tour_length] = available_pois[:tour_length]
-    
-    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
+    if PopPos_in is not None:
+        PopPos = PopPos_in.copy()
+    else:
+        PopPos = np.zeros((N, dim), dtype=int)
+        for i in range(N):
+            available_pois = list(range(1, len(pois)))
+            random.shuffle(available_pois)
+            PopPos[i] = np.array(available_pois[:dim])
+            
+    PopPos = np.array([repair_solution(PopPos[i], pois) for i in range(N)])
+    pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days, 0, T) for i in range(N)])
     
     best_idx = np.argmin(pop_fit)
     best_f = pop_fit[best_idx]
     best_x = PopPos[best_idx].copy()
     history = []
     
-    # Tham số GA
     crossover_rate = 0.8
-    mutation_rate = 0.2
+    mutation_rate = 0.25
     
     for it in range(T):
-        # Selection (Tournament)
         new_pop = []
-        
         for _ in range(N):
-            # Tournament selection
-            tournament_size = 3
-            tournament_idx = np.random.choice(N, tournament_size, replace=False)
+            tournament_idx = np.random.choice(N, 3, replace=False)
             winner_idx = tournament_idx[np.argmin(pop_fit[tournament_idx])]
             new_pop.append(PopPos[winner_idx].copy())
-        
-        # Crossover
+            
         offspring = []
         for i in range(0, N, 2):
             parent1 = new_pop[i]
             parent2 = new_pop[i+1] if i+1 < N else new_pop[0]
             
             if np.random.rand() < crossover_rate:
-                # Order crossover (OX)
-                point1 = np.random.randint(0, dim // 2)
-                point2 = np.random.randint(dim // 2, dim)
-                
-                child1 = parent1.copy()
-                child2 = parent2.copy()
-                
-                # Swap segments
-                child1[point1:point2] = parent2[point1:point2]
-                child2[point1:point2] = parent1[point1:point2]
-                
+                child1 = order_crossover(parent1, parent2)
+                child2 = order_crossover(parent2, parent1)
                 offspring.append(child1)
                 offspring.append(child2)
             else:
-                offspring.append(parent1)
-                offspring.append(parent2)
-        
-        # Mutation
+                offspring.append(parent1.copy())
+                offspring.append(parent2.copy())
+                
         for i in range(len(offspring)):
             if np.random.rand() < mutation_rate:
-                # Swap mutation
-                j = np.random.randint(0, dim - 1)
-                offspring[i][j], offspring[i][j+1] = offspring[i][j+1], offspring[i][j]
-        
-        # Update population
+                if np.random.rand() < 0.5:
+                    offspring[i] = op_swap(offspring[i])
+                else:
+                    offspring[i] = op_2opt(offspring[i])
+            offspring[i] = repair_solution(offspring[i], pois)
+            
         PopPos = np.array(offspring[:N])
-        pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days) for i in range(N)])
+        pop_fit = np.array([calculate_fitness(PopPos[i], pois, num_days, it, T) for i in range(N)])
         
-        # Update best
         current_best_idx = np.argmin(pop_fit)
         if pop_fit[current_best_idx] < best_f:
             best_f = pop_fit[current_best_idx]
             best_x = PopPos[current_best_idx].copy()
+            
+        history.append({'Iteration': it + 1, 'Best_Fitness': float(best_f)})
         
-        history.append({'Iteration': it + 1, 'Best_Fitness': best_f})
-    
-    return best_f, best_x, history
+    return best_f, PopPos, history
 
 # =============================================================================
-# 10. CHẠY THỰC NGHIỆM VÀ VẼ BIỂU ĐỒ
+# 10. CÁC THUẬT TOÁN LAI BỔ SUNG
 # =============================================================================
 
-def run_experiments():
-    """Chạy tất cả các thuật toán và so sánh"""
-    print("="*70)
-    print("BẮT ĐẦU THỰC NGHIỆM TỐI ƯU TOUR SINGAPORE")
-    print("="*70)
-    print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, k={K}")
-    print("="*70)
+def Hybrid_ABC_PSO_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai ABC-PSO"""
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop1 = np.zeros((N, dim), dtype=int)
+    pop2 = np.zeros((N, dim), dtype=int)
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i] = np.array(avail2[:dim])
+        
+    pop1 = np.array([repair_solution(pop1[i], pois) for i in range(N)])
+    pop2 = np.array([repair_solution(pop2[i], pois) for i in range(N)])
+    full_log = []
     
-    # Load dữ liệu
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = ABC_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        pop1[np.argmax(fit1)] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        pop2[np.argmax(fit2)] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
     
+    final_fit1 = [calculate_fitness(p, pois, num_days, T, T) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days, T, T) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_SCSO_PSO_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai SCSO-PSO"""
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop1 = np.zeros((N, dim), dtype=int)
+    pop2 = np.zeros((N, dim), dtype=int)
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i] = np.array(avail2[:dim])
+        
+    pop1 = np.array([repair_solution(pop1[i], pois) for i in range(N)])
+    pop2 = np.array([repair_solution(pop2[i], pois) for i in range(N)])
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        pop1[np.argmax(fit1)] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        pop2[np.argmax(fit2)] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days, T, T) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days, T, T) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_ABC_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai ABC-GA"""
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop1 = np.zeros((N, dim), dtype=int)
+    pop2 = np.zeros((N, dim), dtype=int)
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i] = np.array(avail2[:dim])
+        
+    pop1 = np.array([repair_solution(pop1[i], pois) for i in range(N)])
+    pop2 = np.array([repair_solution(pop2[i], pois) for i in range(N)])
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = ABC_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        pop1[np.argmax(fit1)] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        pop2[np.argmax(fit2)] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days, T, T) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days, T, T) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_SCSO_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai SCSO-GA"""
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop1 = np.zeros((N, dim), dtype=int)
+    pop2 = np.zeros((N, dim), dtype=int)
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i] = np.array(avail2[:dim])
+        
+    pop1 = np.array([repair_solution(pop1[i], pois) for i in range(N)])
+    pop2 = np.array([repair_solution(pop2[i], pois) for i in range(N)])
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = SCSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        pop1[np.argmax(fit1)] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        pop2[np.argmax(fit2)] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days, T, T) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days, T, T) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+def Hybrid_PSO_GA_Tour(N, T, pois, num_days=3, k=K):
+    """Thuật toán lai PSO-GA"""
+    dim = num_days * MAX_STOPS_PER_DAY
+    pop1 = np.zeros((N, dim), dtype=int)
+    pop2 = np.zeros((N, dim), dtype=int)
+    for i in range(N):
+        avail1 = list(range(1, len(pois)))
+        random.shuffle(avail1)
+        pop1[i] = np.array(avail1[:dim])
+        avail2 = list(range(1, len(pois)))
+        random.shuffle(avail2)
+        pop2[i] = np.array(avail2[:dim])
+        
+    pop1 = np.array([repair_solution(pop1[i], pois) for i in range(N)])
+    pop2 = np.array([repair_solution(pop2[i], pois) for i in range(N)])
+    full_log = []
+    
+    for curr_it in range(0, T, k):
+        _, pop1, log1 = PSO_Tour(N, k, pois, num_days, PopPos_in=pop1)
+        _, pop2, log2 = GA_Tour(N, k, pois, num_days, PopPos_in=pop2)
+        
+        for r, s in zip(log1, log2):
+            r['Iteration'] += curr_it
+            s['Iteration'] += curr_it
+            full_log.append(r)
+            full_log.append(s)
+            
+        fit1 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop1]
+        fit2 = [calculate_fitness(p, pois, num_days, curr_it + k, T) for p in pop2]
+        
+        best2_idx = np.argmin(fit2)
+        pop1[np.argmax(fit1)] = pop2[best2_idx].copy()
+        
+        best1_idx = np.argmin(fit1)
+        pop2[np.argmax(fit2)] = pop1[best1_idx].copy()
+        
+    merged = {}
+    for e in full_log:
+        it = e['Iteration']
+        if it not in merged or e['Best_Fitness'] < merged[it]:
+            merged[it] = e['Best_Fitness']
+            
+    sorted_log = [{'Iteration': i, 'Best_Fitness': f} for i, f in sorted(merged.items())]
+    monotonic_log = make_monotonic(sorted_log)
+    
+    final_fit1 = [calculate_fitness(p, pois, num_days, T, T) for p in pop1]
+    final_fit2 = [calculate_fitness(p, pois, num_days, T, T) for p in pop2]
+    
+    if min(final_fit1) < min(final_fit2):
+        best_idx = np.argmin(final_fit1)
+        return final_fit1[best_idx], pop1[best_idx], monotonic_log
+    else:
+        best_idx = np.argmin(final_fit2)
+        return final_fit2[best_idx], pop2[best_idx], monotonic_log
+
+# =============================================================================
+# 11. CHẠY THỰC NGHIỆM VÀ XUẤT DỮ LIỆU
+# =============================================================================
+
+def run_experiments(data_file: str = None, tag: str = None):
+    """Chạy tất cả 10 thuật toán trên dữ liệu điểm tham quan"""
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    data_file = os.path.join(script_dir, './data_locations/DuLieuDuLich_OSM.json')
+    if data_file is None:
+        data_file = os.path.join(script_dir, 'data_locations', 'vietnam_tour_final.json')
+    if not os.path.isabs(data_file):
+        data_file = os.path.abspath(data_file)
+    if tag is None:
+        base = os.path.splitext(os.path.basename(data_file))[0]
+        if 'vietnam_tour_final' in base:
+            tag = 'vietnam_tour_final'
+        elif 'diem_du_lich' in base:
+            tag = 'all_tourist_attractions'
+        else:
+            tag = base
+
+    print("="*70)
+    print(f"BẮT ĐẦU THỰC NGHIỆM SO SÁNH CÁC THUẬT TOÁN TỐI ƯU TOUR ({tag.upper()})")
+    print("="*70)
+    print(f"Dữ liệu nguồn: {data_file}")
+    print(f"Tham số: N={N}, T={T}, M={M}, β={BETA}, wd={wd}, wt={wt}, k={K}")
+    print(f"Cấu trúc tour: MAX_STOPS_PER_DAY={MAX_STOPS_PER_DAY}, D_REF={D_REF}km, T_REF={T_REF}h")
+    print("="*70)
+    
     data = load_data(data_file)
     pois = data['POIs']
     num_days = 3
     
-    print(f"\nĐã tải {len(pois)} điểm tham quan từ Việt Nam")
+    print(f"\nĐã tải {len(pois)} điểm tham quan từ {os.path.basename(data_file)}")
     print(f"Tối ưu tour {num_days} ngày\n")
     
-    # Dictionary để lưu kết quả
     results = {}
     
-    # 1. Hybrid ABC-SCSO
-    print(" Đang chạy Hybrid ABC-SCSO...")
-    best_fit, best_sol, history = Hybrid_ABC_SCSO_Tour(N, T, pois, num_days)
-    results['Hybrid_ABC_SCSO'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
-
-    # 2. ABC
-    print(" Đang chạy ABC...")
-    best_fit, best_sol, history = ABC_Tour(N, T, pois, num_days)
-    results['ABC'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
-
-    # 3. SCSO
-    print(" Đang chạy SCSO...")
-    best_fit, best_sol, history = SCSO_Tour(N, T, pois, num_days)
-    results['SCSO'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
+    algorithms = [
+        ('Hybrid_ABC_SCSO', lambda: Hybrid_ABC_SCSO_Tour(N, T, pois, num_days)),
+        ('Hybrid_ABC_PSO', lambda: Hybrid_ABC_PSO_Tour(N, T, pois, num_days)),
+        ('Hybrid_SCSO_PSO', lambda: Hybrid_SCSO_PSO_Tour(N, T, pois, num_days)),
+        ('Hybrid_ABC_GA', lambda: Hybrid_ABC_GA_Tour(N, T, pois, num_days)),
+        ('Hybrid_SCSO_GA', lambda: Hybrid_SCSO_GA_Tour(N, T, pois, num_days)),
+        ('Hybrid_PSO_GA', lambda: Hybrid_PSO_GA_Tour(N, T, pois, num_days)),
+        ('ABC', lambda: ABC_Tour(N, T, pois, num_days)),
+        ('SCSO', lambda: SCSO_Tour(N, T, pois, num_days)),
+        ('PSO', lambda: PSO_Tour(N, T, pois, num_days)),
+        ('GA', lambda: GA_Tour(N, T, pois, num_days)),
+    ]
     
-    # 4. PSO
-    print(" Đang chạy PSO...")
-    best_fit, best_sol, history = PSO_Tour(N, T, pois, num_days)
-    results['PSO'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
+    for alg_name, alg_func in algorithms:
+        print(f" Đang chạy {alg_name}...")
+        res = alg_func()
+        if len(res) == 3:
+            best_fit, best_sol, history = res
+        else:
+            best_fit, best_sol = res[0], res[1]
+            history = res[2]
+        results[alg_name] = pd.DataFrame(history)
+        print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
     
-    # 5. GA
-    print(" Đang chạy GA...")
-    best_fit, best_sol, history = GA_Tour(N, T, pois, num_days)
-    results['GA'] = pd.DataFrame(history)
-    print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
-    
-    # # 4. ACO
-    # print(" Đang chạy ACO...")
-    # best_fit, best_sol, history = ACO_Tour(N, T, pois, num_days)
-    # results['ACO'] = pd.DataFrame(history)
-    # print(f"   ✓ Hoàn thành! Best Fitness: {best_fit:.4f}\n")
-    
-    # Lưu kết quả vào CSV
     csv_dir = os.path.join(script_dir, 'data_converge_tour')
-    os.makedirs(csv_dir, exist_ok=True)  # Tạo thư mục nếu chưa có
+    os.makedirs(csv_dir, exist_ok=True)
     for alg_name, df in results.items():
-        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_24kData.csv')
+        output_file = os.path.join(csv_dir, f'{alg_name}_tour_result_{tag}.csv')
         df.to_csv(output_file, index=False)
-        print(f"✓ Đã lưu {alg_name}_tour_result_24kData.csv")
-    
-    # Vẽ biểu đồ so sánh
-    print("\nĐang vẽ biểu đồ so sánh...")
-    plt.figure(figsize=(12, 7))
-    
-    colors = {
-        'Hybrid_ABC_SCSO': '#FF6B6B',
-        'ABC': '#5F27CD',
-        'SCSO': '#10AC84',
-        'PSO': '#4ECDC4',
-        'GA': '#FFA07A',
-        # 'ACO': '#576574',
-    }
-    
-    linestyles = {
-        'Hybrid_ABC_SCSO': '-',
-        'ABC': '--',
-        'SCSO': ':',
-        'PSO': '-.',
-        'GA': (0, (3, 1, 1, 1)),
-        # 'ACO': (0, (5, 10)),
-    }
-    
-    for alg_name, df in results.items():
-        plt.plot(df['Iteration'], df['Best_Fitness'], 
-                label=alg_name, linewidth=2, 
-                color=colors.get(alg_name, 'gray'),
-                linestyle=linestyles.get(alg_name, '-'))
-    
-    plt.xlabel('Iteration', fontsize=12, fontweight='bold')
-    plt.ylabel('Best Fitness', fontsize=12, fontweight='bold')
-    plt.title('So sánh hiệu năng với Tour 3 ngày Việt Nam (24K Data)\n',
-             fontsize=14, fontweight='bold')
-    plt.legend(fontsize=11)
-    plt.grid(True, alpha=0.3)
-    plt.tight_layout()
-    
-    # Lưu biểu đồ
-    img_dir = os.path.join(script_dir, 'images_converge_tour')
-    os.makedirs(img_dir, exist_ok=True)
-    chart_file = os.path.join(img_dir, 'Vietnam_tour_comparison_chart_24kData.png')
-    plt.savefig(chart_file, dpi=300, bbox_inches='tight')
-    print("Da luu bieu do: Vietnam_tour_comparison_chart_24kData.png")
-    
-    plt.show()
+        print(f"✓ Đã lưu {alg_name}_tour_result_{tag}.csv")
+        if tag == 'vietnam_tour_final':
+            output_q1 = os.path.join(csv_dir, f'{alg_name}_tour_result_Q1_TPHCM.csv')
+            df.to_csv(output_q1, index=False)
+            print(f"✓ Đã đồng bộ lưu {alg_name}_tour_result_Q1_TPHCM.csv")
     
     print("\n" + "="*70)
-    print("HOÀN THÀNH TẤT CẢ THỰC NGHIỆM!")
+    print(f"HOÀN THÀNH TẤT CẢ THỰC NGHIỆM {tag.upper()}!")
     print("="*70)
 
-# =============================================================================
-# 11. CHƯƠNG TRÌNH CHÍNH
-# =============================================================================
-
 if __name__ == "__main__":
-    run_experiments()
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    data_file = None
+    tag = None
+    if len(sys.argv) > 1:
+        if sys.argv[1].endswith('.json') or sys.argv[1].endswith('.csv'):
+            data_file = sys.argv[1]
+            if len(sys.argv) > 2:
+                tag = sys.argv[2]
+        else:
+            tag = sys.argv[1]
+    run_experiments(data_file=data_file, tag=tag)

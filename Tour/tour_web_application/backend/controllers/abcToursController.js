@@ -60,7 +60,7 @@ const getTourById = async (req, res) => {
  * Body: { destination: string, num_days: number }
  */
 const generateTour = async (req, res) => {
-  const { destination, num_days } = req.body;
+  const { destination, num_days, theme } = req.body;
 
   if (!destination || !num_days) {
     return res.status(400).json({
@@ -75,10 +75,11 @@ const generateTour = async (req, res) => {
     // Call the Python microservice (Hybrid ABC-SCSO in optimizer.py)
     const response = await axios.post(`${pythonUrl}/api/abc-tours/generate`, {
       destination,
-      num_days: parseInt(num_days)
+      num_days: parseInt(num_days),
+      theme: theme || 'all'
     }, { timeout: 120000 }); // 2 min timeout for algorithm
 
-    const algorithmResult = response.data; // { success, data: { destination, num_days, fitness, route_plan, log } }
+    const algorithmResult = response.data; // { success, data: { destination, num_days, theme, fitness, route_plan, log } }
 
     if (!algorithmResult || (!algorithmResult.success && algorithmResult.status !== 'success')) {
       return res.status(500).json({ success: false, message: 'Thuật toán trả về lỗi' });
@@ -95,9 +96,11 @@ const generateTour = async (req, res) => {
       destination: routePlan.destination,
       num_days: routePlan.num_days,
       nights,
+      theme: routePlan.theme || theme || 'all',
       title: `Tour ${destination} ${num_days} Ngày ${nights} Đêm`,
       fitness: routePlan.fitness,
-      total_cost: Math.round(routePlan.fitness * 1000),
+      total_cost: routePlan.total_cost || Math.max(100000, Math.round(routePlan.fitness * 1000)),
+      cost_breakdown: routePlan.cost_breakdown || {},
       route_plan: routePlan.route_plan,
       generated_at: new Date().toISOString()
     };

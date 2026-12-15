@@ -1,10 +1,10 @@
 {
   "POIs": [
     {
-      "id": 0,
-      "name": "Khách sạn xuất phát (Hồ Chí Minh)",
-      "x": 106.7011,
-      "y": 10.7769,
+      "id": 190,
+      "name": "Khách Sạn 4 Sao New Pacific",
+      "x": 106.6828613,
+      "y": 10.78384,
       "entry": 0,
       "visit": 0,
       "open": 0.0,
@@ -229,16 +229,6 @@
       "visit": 60,
       "open": 10.0,
       "close": 22.0
-    },
-    {
-      "id": 190,
-      "name": "Khách Sạn 4 Sao New Pacific",
-      "x": 106.6828613,
-      "y": 10.78384,
-      "entry": 10000,
-      "visit": 45,
-      "open": 8.0,
-      "close": 18.0
     },
     {
       "id": 193,
