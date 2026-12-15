@@ -29,6 +29,12 @@ def plot_30runs(tag: str = 'all_tourist_attractions'):
     num_runs = len(next(iter(all_results.values())))
     print(f"Đã đọc dữ liệu {num_runs} lần chạy cho {len(algorithm_names)} thuật toán.")
 
+    # Tên hiển thị trên biểu đồ (tên cột CSV giữ nguyên)
+    display_names = {
+        'Hybrid_ABC_SCSO': 'BSCO',
+    }
+    display_labels = [display_names.get(alg, alg) for alg in algorithm_names]
+
     print("\n📊 Đang vẽ biểu đồ thống kê 30 lần chạy (Boxplot & Mean ± Std)...")
     fig, axes = plt.subplots(1, 2, figsize=(18, 7.5))
     
@@ -48,7 +54,7 @@ def plot_30runs(tag: str = 'all_tourist_attractions'):
     # --- 1. Boxplot (Phân bố xác suất & ngoại lai) ---
     box_data = [all_results[alg] for alg in algorithm_names]
     
-    bp = axes[0].boxplot(box_data, tick_labels=algorithm_names, patch_artist=True,
+    bp = axes[0].boxplot(box_data, tick_labels=display_labels, patch_artist=True,
                          medianprops=dict(color='black', linewidth=2.2),
                          flierprops=dict(marker='o', markersize=5, markerfacecolor='gray', alpha=0.6))
     for patch, color in zip(bp['boxes'], colors_list[:len(algorithm_names)]):
@@ -69,7 +75,7 @@ def plot_30runs(tag: str = 'all_tourist_attractions'):
     bars = axes[1].bar(x_pos, means, yerr=stds, capsize=4,
                        color=colors_list[:len(algorithm_names)], alpha=0.85, edgecolor='black', linewidth=0.8)
     axes[1].set_xticks(x_pos)
-    axes[1].set_xticklabels(algorithm_names, rotation=35, ha='right', fontsize=9.5)
+    axes[1].set_xticklabels(display_labels, rotation=35, ha='right', fontsize=9.5)
     axes[1].set_ylabel('Best Fitness (Mean ± Std)', fontsize=12, fontweight='bold')
     axes[1].set_title(f'So sánh Giá trị Trung bình & Độ lệch chuẩn (Mean ± Std)',
                       fontsize=13, fontweight='bold')
@@ -100,9 +106,7 @@ def plot_30runs(tag: str = 'all_tourist_attractions'):
     return True
 
 if __name__ == '__main__':
-    tag = 'vietnam_tour_final'
+    tag = 'all_tourist_attractions'
     if len(sys.argv) > 1:
         tag = sys.argv[1]
-    success = plot_30runs(tag)
-    if not success and tag == 'vietnam_tour_final':
-        plot_30runs('Q1_TPHCM')
+    plot_30runs(tag)

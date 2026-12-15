@@ -1,6 +1,2235 @@
 {
-  "generated_at": "2026-11-09T15:03:05.331471",
+  "generated_at": "2026-11-26T17:06:03.160258",
   "tours": [
+    {
+      "id": "TINH_TAY_NINH_3D2N_1795687563",
+      "destination": "Tỉnh Tây Ninh",
+      "num_days": 3,
+      "nights": 2,
+      "theme": "all",
+      "title": "Tour Tỉnh Tây Ninh 3 Ngày 2 Đêm",
+      "fitness": 91936.29589476745,
+      "total_cost": 2087950,
+      "cost_breakdown": {
+        "total_distance_km": 283.59,
+        "travel_cost": 1417950,
+        "ticket_cost": 670000,
+        "total_cost": 2087950
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:18",
+              "activity": "Di chuyển (9.28 km, ~18 phút)",
+              "location": "Từ KS. Thảo Nghi đến Khu du lịch Núi Bà Đen",
+              "distance_km": 9.28,
+              "type": "Travel"
+            },
+            {
+              "time": "08:18 - 10:18",
+              "activity": "Tham quan (điểm bắt buộc): Khu du lịch Núi Bà Đen",
+              "location": "Khu du lịch Núi Bà Đen",
+              "details": {
+                "id": 253,
+                "code": "VN00307",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 460000.0,
+                "x": 106.1723,
+                "y": 11.38254,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:18 - 10:37",
+              "activity": "Di chuyển (9.89 km, ~19 phút)",
+              "location": "Từ Khu du lịch Núi Bà Đen đến Cửa Chánh Môn",
+              "distance_km": 9.89,
+              "type": "Travel"
+            },
+            {
+              "time": "10:37 - 11:37",
+              "activity": "Tham quan và trải nghiệm: Cửa Chánh Môn",
+              "location": "Cửa Chánh Môn",
+              "details": {
+                "id": 286,
+                "code": "VN00328",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.1295,
+                "y": 11.30389
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:37 - 11:41",
+              "activity": "Di chuyển (2.34 km, ~4 phút)",
+              "location": "Từ Cửa Chánh Môn đến Quán ăn Trinh",
+              "distance_km": 2.34,
+              "type": "Travel"
+            },
+            {
+              "time": "11:41 - 12:41",
+              "activity": "Dùng bữa và nghỉ ngơi: Quán ăn Trinh",
+              "location": "Quán ăn Trinh",
+              "details": {
+                "id": 787,
+                "code": "DN00448",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.12827,
+                "y": 11.28283
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:41 - 13:19",
+              "activity": "Di chuyển (19.09 km, ~38 phút)",
+              "location": "Từ Quán ăn Trinh đến Lò Gò – Xa Mát",
+              "distance_km": 19.09,
+              "type": "Travel"
+            },
+            {
+              "time": "13:19 - 15:19",
+              "activity": "Tham quan và trải nghiệm: Lò Gò – Xa Mát",
+              "location": "Lò Gò – Xa Mát",
+              "details": {
+                "id": 65,
+                "code": "VN00070",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.00833,
+                "y": 11.40833
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:19 - 15:56",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (18.52 km, ~37 phút)",
+              "location": "Từ Lò Gò – Xa Mát đến KS. Thảo Nghi",
+              "distance_km": 18.52,
+              "type": "Travel"
+            },
+            {
+              "time": "15:56",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:12",
+              "activity": "Di chuyển (6.49 km, ~12 phút)",
+              "location": "Từ KS. Thảo Nghi đến Khu du lịch Long Điền Sơn",
+              "distance_km": 6.49,
+              "type": "Travel"
+            },
+            {
+              "time": "08:12 - 10:12",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Long Điền Sơn",
+              "location": "Khu du lịch Long Điền Sơn",
+              "details": {
+                "id": 1555,
+                "code": "VN09977",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 60000.0,
+                "x": 106.122437,
+                "y": 11.359968
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:12 - 10:24",
+              "activity": "Di chuyển (6.33 km, ~12 phút)",
+              "location": "Từ Khu du lịch Long Điền Sơn đến Tòa Thánh Cao Đài Tây Ninh",
+              "distance_km": 6.33,
+              "type": "Travel"
+            },
+            {
+              "time": "10:24 - 11:24",
+              "activity": "Tham quan và trải nghiệm: Tòa Thánh Cao Đài Tây Ninh",
+              "location": "Tòa Thánh Cao Đài Tây Ninh",
+              "details": {
+                "id": 301,
+                "code": "VN00419",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.13357,
+                "y": 11.304
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:24 - 11:24",
+              "activity": "Di chuyển (0.42 km, ~0 phút)",
+              "location": "Từ Tòa Thánh Cao Đài Tây Ninh đến Tiệm 3 Tấn",
+              "distance_km": 0.42,
+              "type": "Travel"
+            },
+            {
+              "time": "11:24 - 12:24",
+              "activity": "Dùng bữa và nghỉ ngơi: Tiệm 3 Tấn",
+              "location": "Tiệm 3 Tấn",
+              "details": {
+                "id": 784,
+                "code": "DN00444",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.13237,
+                "y": 11.3076
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:24 - 12:59",
+              "activity": "Di chuyển (17.53 km, ~35 phút)",
+              "location": "Từ Tiệm 3 Tấn đến Lò Gò – Xa Mát",
+              "distance_km": 17.53,
+              "type": "Travel"
+            },
+            {
+              "time": "12:59 - 14:59",
+              "activity": "Tham quan và trải nghiệm: Lò Gò – Xa Mát",
+              "location": "Lò Gò – Xa Mát",
+              "details": {
+                "id": 65,
+                "code": "VN00070",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.00833,
+                "y": 11.40833
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:59 - 15:36",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (18.52 km, ~37 phút)",
+              "location": "Từ Lò Gò – Xa Mát đến KS. Thảo Nghi",
+              "distance_km": 18.52,
+              "type": "Travel"
+            },
+            {
+              "time": "15:36",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 09:13",
+              "activity": "Di chuyển (36.81 km, ~73 phút)",
+              "location": "Từ KS. Thảo Nghi đến Căn cứ Trung ương cục miền Nam",
+              "distance_km": 36.81,
+              "type": "Travel"
+            },
+            {
+              "time": "09:13 - 10:13",
+              "activity": "Tham quan và trải nghiệm: Căn cứ Trung ương cục miền Nam",
+              "location": "Căn cứ Trung ương cục miền Nam",
+              "details": {
+                "id": 114,
+                "code": "VN00134",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 50000.0,
+                "x": 105.96472,
+                "y": 11.58722
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:13 - 11:25",
+              "activity": "Di chuyển (36.42 km, ~72 phút)",
+              "location": "Từ Căn cứ Trung ương cục miền Nam đến Nhà hàng Lan Phương",
+              "distance_km": 36.42,
+              "type": "Travel"
+            },
+            {
+              "time": "11:25 - 12:25",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng Lan Phương",
+              "location": "Nhà hàng Lan Phương",
+              "details": {
+                "id": 785,
+                "code": "DN00445",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.13645,
+                "y": 11.30557
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:25 - 14:07",
+              "activity": "Di chuyển (51.18 km, ~102 phút)",
+              "location": "Từ Nhà hàng Lan Phương đến Vườn thú Mỹ Quỳnh",
+              "distance_km": 51.18,
+              "type": "Travel"
+            },
+            {
+              "time": "14:07 - 15:19",
+              "activity": "Tham quan và trải nghiệm: Vườn thú Mỹ Quỳnh",
+              "location": "Vườn thú Mỹ Quỳnh",
+              "details": {
+                "id": 296,
+                "code": "VN00409",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 100000.0,
+                "x": 106.43363,
+                "y": 10.94826
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:19 - 17:00",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (50.77 km, ~101 phút)",
+              "location": "Từ Vườn thú Mỹ Quỳnh đến KS. Thảo Nghi",
+              "distance_km": 50.77,
+              "type": "Travel"
+            },
+            {
+              "time": "17:00",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "KS. Thảo Nghi",
+              "details": {
+                "id": 1474,
+                "code": "HT00295",
+                "name": "KS. Thảo Nghi",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.14154,
+                "y": 11.30454,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-26T17:06:03.158464",
+      "hero_image": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736"
+    },
+    {
+      "id": "TINH_KHANH_HOA_3D2N_1795687193",
+      "destination": "Tỉnh Khánh Hòa",
+      "num_days": 3,
+      "nights": 2,
+      "theme": "all",
+      "title": "Tour Tỉnh Khánh Hòa 3 Ngày 2 Đêm",
+      "fitness": 16016.629788483157,
+      "total_cost": 1397950,
+      "cost_breakdown": {
+        "total_distance_km": 184.39,
+        "travel_cost": 921950,
+        "ticket_cost": 476000,
+        "total_cost": 1397950
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 09:02",
+              "activity": "Di chuyển (31.41 km, ~62 phút)",
+              "location": "Từ Prime đến Thác Yang Bay",
+              "distance_km": 31.41,
+              "type": "Travel"
+            },
+            {
+              "time": "09:02 - 10:32",
+              "activity": "Tham quan và trải nghiệm: Thác Yang Bay",
+              "location": "Thác Yang Bay",
+              "details": {
+                "id": 361,
+                "code": "VN00492",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 150000.0,
+                "x": 108.91091,
+                "y": 12.18906
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:32 - 11:32",
+              "activity": "Di chuyển (30.39 km, ~60 phút)",
+              "location": "Từ Thác Yang Bay đến Chợ Đầm Nha Trang",
+              "distance_km": 30.39,
+              "type": "Travel"
+            },
+            {
+              "time": "11:32 - 12:32",
+              "activity": "Tham quan và trải nghiệm: Chợ Đầm Nha Trang",
+              "location": "Chợ Đầm Nha Trang",
+              "details": {
+                "id": 1639,
+                "code": "VN10062",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.184296,
+                "y": 12.248599
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:32 - 12:36",
+              "activity": "Di chuyển (2.32 km, ~4 phút)",
+              "location": "Từ Chợ Đầm Nha Trang đến Sunshine Bar",
+              "distance_km": 2.32,
+              "type": "Travel"
+            },
+            {
+              "time": "12:36 - 13:36",
+              "activity": "Dùng bữa và nghỉ ngơi: Sunshine Bar",
+              "location": "Sunshine Bar",
+              "details": {
+                "id": 568,
+                "code": "DN00102",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.19548,
+                "y": 12.26646
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:36 - 13:41",
+              "activity": "Di chuyển (2.84 km, ~5 phút)",
+              "location": "Từ Sunshine Bar đến Tháp Trầm Hương",
+              "distance_km": 2.84,
+              "type": "Travel"
+            },
+            {
+              "time": "13:41 - 14:41",
+              "activity": "Tham quan và trải nghiệm: Tháp Trầm Hương",
+              "location": "Tháp Trầm Hương",
+              "details": {
+                "id": 1638,
+                "code": "VN10061",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.196587,
+                "y": 12.240863
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:41 - 14:43",
+              "activity": "Di chuyển (1.12 km, ~2 phút)",
+              "location": "Từ Tháp Trầm Hương đến Nhà thờ Chính tòa Nha Trang",
+              "distance_km": 1.12,
+              "type": "Travel"
+            },
+            {
+              "time": "14:43 - 15:28",
+              "activity": "Tham quan và trải nghiệm: Nhà thờ Chính tòa Nha Trang",
+              "location": "Nhà thờ Chính tòa Nha Trang",
+              "details": {
+                "id": 200,
+                "code": "VN00219",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.18814,
+                "y": 12.24673
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:28 - 15:30",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (1.34 km, ~2 phút)",
+              "location": "Từ Nhà thờ Chính tòa Nha Trang đến Prime",
+              "distance_km": 1.34,
+              "type": "Travel"
+            },
+            {
+              "time": "15:30",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:26",
+              "activity": "Di chuyển (13.49 km, ~26 phút)",
+              "location": "Từ Prime đến Bãi Dài Cam Ranh",
+              "distance_km": 13.49,
+              "type": "Travel"
+            },
+            {
+              "time": "08:26 - 10:26",
+              "activity": "Tham quan và trải nghiệm: Bãi Dài Cam Ranh",
+              "location": "Bãi Dài Cam Ranh",
+              "details": {
+                "id": 1640,
+                "code": "VN10063",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.195625,
+                "y": 12.116026
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:26 - 10:55",
+              "activity": "Di chuyển (14.73 km, ~29 phút)",
+              "location": "Từ Bãi Dài Cam Ranh đến Viện Hải dương học Nha Trang",
+              "distance_km": 14.73,
+              "type": "Travel"
+            },
+            {
+              "time": "10:55 - 12:25",
+              "activity": "Tham quan và trải nghiệm: Viện Hải dương học Nha Trang",
+              "location": "Viện Hải dương học Nha Trang",
+              "details": {
+                "id": 1637,
+                "code": "VN10060",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 40000.0,
+                "x": 109.182755,
+                "y": 12.248165
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:25 - 12:32",
+              "activity": "Di chuyển (3.53 km, ~7 phút)",
+              "location": "Từ Viện Hải dương học Nha Trang đến Anrizon Steakhouse Nha Trang",
+              "distance_km": 3.53,
+              "type": "Travel"
+            },
+            {
+              "time": "12:32 - 13:32",
+              "activity": "Dùng bữa và nghỉ ngơi: Anrizon Steakhouse Nha Trang",
+              "location": "Anrizon Steakhouse Nha Trang",
+              "details": {
+                "id": 1085,
+                "code": "DN00971",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.20243,
+                "y": 12.27353
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:32 - 13:38",
+              "activity": "Di chuyển (3.42 km, ~6 phút)",
+              "location": "Từ Anrizon Steakhouse Nha Trang đến Chùa Long Sơn",
+              "distance_km": 3.42,
+              "type": "Travel"
+            },
+            {
+              "time": "13:38 - 14:23",
+              "activity": "Tham quan và trải nghiệm: Chùa Long Sơn",
+              "location": "Chùa Long Sơn",
+              "details": {
+                "id": 305,
+                "code": "VN00429",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.18064,
+                "y": 12.25131
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:23 - 14:29",
+              "activity": "Di chuyển (3.47 km, ~6 phút)",
+              "location": "Từ Chùa Long Sơn đến Hòn Chồng – Hòn Vợ",
+              "distance_km": 3.47,
+              "type": "Travel"
+            },
+            {
+              "time": "14:29 - 15:29",
+              "activity": "Tham quan và trải nghiệm: Hòn Chồng – Hòn Vợ",
+              "location": "Hòn Chồng – Hòn Vợ",
+              "details": {
+                "id": 416,
+                "code": "VN00488",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 109.20564,
+                "y": 12.27078
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:29 - 15:36",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (3.82 km, ~7 phút)",
+              "location": "Từ Hòn Chồng – Hòn Vợ đến Prime",
+              "distance_km": 3.82,
+              "type": "Travel"
+            },
+            {
+              "time": "15:36",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:06",
+              "activity": "Di chuyển (3.08 km, ~6 phút)",
+              "location": "Từ Prime đến Tháp Bà Pô Nagar",
+              "distance_km": 3.08,
+              "type": "Travel"
+            },
+            {
+              "time": "08:06 - 09:15",
+              "activity": "Tham quan và trải nghiệm: Tháp Bà Pô Nagar",
+              "location": "Tháp Bà Pô Nagar",
+              "details": {
+                "id": 21,
+                "code": "VN00185",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 109.19517,
+                "y": 12.26529
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:15 - 09:18",
+              "activity": "Di chuyển (1.60 km, ~3 phút)",
+              "location": "Từ Tháp Bà Pô Nagar đến Bào Tàng Alexandre Yersin",
+              "distance_km": 1.6,
+              "type": "Travel"
+            },
+            {
+              "time": "09:18 - 11:11",
+              "activity": "Tham quan và trải nghiệm: Bào Tàng Alexandre Yersin",
+              "location": "Bào Tàng Alexandre Yersin",
+              "details": {
+                "id": 190,
+                "code": "VN00204",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 26000.0,
+                "x": 109.19613,
+                "y": 12.25092
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:11 - 11:15",
+              "activity": "Di chuyển (2.04 km, ~4 phút)",
+              "location": "Từ Bào Tàng Alexandre Yersin đến KFC",
+              "distance_km": 2.04,
+              "type": "Travel"
+            },
+            {
+              "time": "11:15 - 12:15",
+              "activity": "Dùng bữa và nghỉ ngơi: KFC",
+              "location": "KFC",
+              "details": {
+                "id": 1021,
+                "code": "DN00843",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.17734,
+                "y": 12.25195
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:15 - 12:31",
+              "activity": "Di chuyển (8.21 km, ~16 phút)",
+              "location": "Từ KFC đến Hồ cá Trí Nguyên",
+              "distance_km": 8.21,
+              "type": "Travel"
+            },
+            {
+              "time": "12:31 - 14:31",
+              "activity": "Tham quan và trải nghiệm: Hồ cá Trí Nguyên",
+              "location": "Hồ cá Trí Nguyên",
+              "details": {
+                "id": 463,
+                "code": "VN00755",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 170000.0,
+                "x": 109.22581,
+                "y": 12.19511
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:31 - 15:29",
+              "activity": "Di chuyển (29.37 km, ~58 phút)",
+              "location": "Từ Hồ cá Trí Nguyên đến Khu bảo tồn thiên nhiên Hòn Bà",
+              "distance_km": 29.37,
+              "type": "Travel"
+            },
+            {
+              "time": "15:29 - 16:03",
+              "activity": "Tham quan và trải nghiệm: Khu bảo tồn thiên nhiên Hòn Bà",
+              "location": "Khu bảo tồn thiên nhiên Hòn Bà",
+              "details": {
+                "id": 359,
+                "code": "VN00739",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 108.96694,
+                "y": 12.11786
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:03 - 16:59",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (28.21 km, ~56 phút)",
+              "location": "Từ Khu bảo tồn thiên nhiên Hòn Bà đến Prime",
+              "distance_km": 28.21,
+              "type": "Travel"
+            },
+            {
+              "time": "16:59",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Prime",
+              "details": {
+                "id": 1339,
+                "code": "HT00160",
+                "name": "Prime",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19618,
+                "y": 12.23759,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-26T16:59:53.983080",
+      "hero_image": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093"
+    },
+    {
+      "id": "TINH_KHANH_HOA_3D2N_1795685919",
+      "destination": "Tỉnh Khánh Hòa",
+      "num_days": 3,
+      "nights": 2,
+      "theme": "all",
+      "title": "Tour Tỉnh Khánh Hòa 3 Ngày 2 Đêm",
+      "fitness": 22423.235021649507,
+      "total_cost": 1480150,
+      "cost_breakdown": {
+        "total_distance_km": 242.83,
+        "travel_cost": 1214150,
+        "ticket_cost": 266000,
+        "total_cost": 1480150
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:05",
+              "activity": "Di chuyển (2.82 km, ~5 phút)",
+              "location": "Từ Sunny Hotel đến Chợ Đầm Nha Trang",
+              "distance_km": 2.82,
+              "type": "Travel"
+            },
+            {
+              "time": "08:05 - 09:24",
+              "activity": "Tham quan và trải nghiệm: Chợ Đầm Nha Trang",
+              "location": "Chợ Đầm Nha Trang",
+              "details": {
+                "id": 1639,
+                "code": "VN10062",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.184296,
+                "y": 12.248599
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:24 - 09:26",
+              "activity": "Di chuyển (1.31 km, ~2 phút)",
+              "location": "Từ Chợ Đầm Nha Trang đến Bào Tàng Alexandre Yersin",
+              "distance_km": 1.31,
+              "type": "Travel"
+            },
+            {
+              "time": "09:26 - 11:15",
+              "activity": "Tham quan và trải nghiệm: Bào Tàng Alexandre Yersin",
+              "location": "Bào Tàng Alexandre Yersin",
+              "details": {
+                "id": 190,
+                "code": "VN00204",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 26000.0,
+                "x": 109.19613,
+                "y": 12.25092
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:15 - 11:15",
+              "activity": "Di chuyển (0.23 km, ~0 phút)",
+              "location": "Từ Bào Tàng Alexandre Yersin đến Mama Moo",
+              "distance_km": 0.23,
+              "type": "Travel"
+            },
+            {
+              "time": "11:15 - 12:15",
+              "activity": "Dùng bữa và nghỉ ngơi: Mama Moo",
+              "location": "Mama Moo",
+              "details": {
+                "id": 744,
+                "code": "DN00383",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.19543,
+                "y": 12.2529
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:15 - 12:19",
+              "activity": "Di chuyển (2.27 km, ~4 phút)",
+              "location": "Từ Mama Moo đến Hòn Chồng – Hòn Vợ",
+              "distance_km": 2.27,
+              "type": "Travel"
+            },
+            {
+              "time": "12:19 - 13:19",
+              "activity": "Tham quan và trải nghiệm: Hòn Chồng – Hòn Vợ",
+              "location": "Hòn Chồng – Hòn Vợ",
+              "details": {
+                "id": 416,
+                "code": "VN00488",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 109.20564,
+                "y": 12.27078
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:19 - 13:25",
+              "activity": "Di chuyển (3.28 km, ~6 phút)",
+              "location": "Từ Hòn Chồng – Hòn Vợ đến Nhà thờ Chính tòa Nha Trang",
+              "distance_km": 3.28,
+              "type": "Travel"
+            },
+            {
+              "time": "13:25 - 14:10",
+              "activity": "Tham quan và trải nghiệm: Nhà thờ Chính tòa Nha Trang",
+              "location": "Nhà thờ Chính tòa Nha Trang",
+              "details": {
+                "id": 200,
+                "code": "VN00219",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.18814,
+                "y": 12.24673
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:10 - 14:14",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (2.43 km, ~4 phút)",
+              "location": "Từ Nhà thờ Chính tòa Nha Trang đến Sunny Hotel",
+              "distance_km": 2.43,
+              "type": "Travel"
+            },
+            {
+              "time": "14:14",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:08",
+              "activity": "Di chuyển (4.22 km, ~8 phút)",
+              "location": "Từ Sunny Hotel đến Tháp Bà Pô Nagar",
+              "distance_km": 4.22,
+              "type": "Travel"
+            },
+            {
+              "time": "08:08 - 08:53",
+              "activity": "Tham quan và trải nghiệm: Tháp Bà Pô Nagar",
+              "location": "Tháp Bà Pô Nagar",
+              "details": {
+                "id": 21,
+                "code": "VN00185",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 109.19517,
+                "y": 12.26529
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "08:53 - 09:52",
+              "activity": "Di chuyển (29.68 km, ~59 phút)",
+              "location": "Từ Tháp Bà Pô Nagar đến Khu bảo tồn thiên nhiên Hòn Bà",
+              "distance_km": 29.68,
+              "type": "Travel"
+            },
+            {
+              "time": "09:52 - 11:52",
+              "activity": "Tham quan và trải nghiệm: Khu bảo tồn thiên nhiên Hòn Bà",
+              "location": "Khu bảo tồn thiên nhiên Hòn Bà",
+              "details": {
+                "id": 359,
+                "code": "VN00739",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 108.96694,
+                "y": 12.11786
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:52 - 12:49",
+              "activity": "Di chuyển (28.76 km, ~57 phút)",
+              "location": "Từ Khu bảo tồn thiên nhiên Hòn Bà đến Quán öc bình dân",
+              "distance_km": 28.76,
+              "type": "Travel"
+            },
+            {
+              "time": "12:49 - 13:49",
+              "activity": "Dùng bữa và nghỉ ngơi: Quán öc bình dân",
+              "location": "Quán öc bình dân",
+              "details": {
+                "id": 690,
+                "code": "DN00299",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.19408,
+                "y": 12.25124
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:49 - 14:51",
+              "activity": "Di chuyển (31.48 km, ~62 phút)",
+              "location": "Từ Quán öc bình dân đến Thác Yang Bay",
+              "distance_km": 31.48,
+              "type": "Travel"
+            },
+            {
+              "time": "14:51 - 15:57",
+              "activity": "Tham quan và trải nghiệm: Thác Yang Bay",
+              "location": "Thác Yang Bay",
+              "details": {
+                "id": 361,
+                "code": "VN00492",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 150000.0,
+                "x": 108.91091,
+                "y": 12.18906
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:57 - 17:00",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (31.52 km, ~63 phút)",
+              "location": "Từ Thác Yang Bay đến Sunny Hotel",
+              "distance_km": 31.52,
+              "type": "Travel"
+            },
+            {
+              "time": "17:00",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:06",
+              "activity": "Di chuyển (3.30 km, ~6 phút)",
+              "location": "Từ Sunny Hotel đến Chùa Long Sơn",
+              "distance_km": 3.3,
+              "type": "Travel"
+            },
+            {
+              "time": "08:06 - 08:51",
+              "activity": "Tham quan và trải nghiệm: Chùa Long Sơn",
+              "location": "Chùa Long Sơn",
+              "details": {
+                "id": 305,
+                "code": "VN00429",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.18064,
+                "y": 12.25131
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "08:51 - 09:21",
+              "activity": "Di chuyển (15.10 km, ~30 phút)",
+              "location": "Từ Chùa Long Sơn đến Bãi Dài Cam Ranh",
+              "distance_km": 15.1,
+              "type": "Travel"
+            },
+            {
+              "time": "09:21 - 11:21",
+              "activity": "Tham quan và trải nghiệm: Bãi Dài Cam Ranh",
+              "location": "Bãi Dài Cam Ranh",
+              "details": {
+                "id": 1640,
+                "code": "VN10063",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.195625,
+                "y": 12.116026
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:21 - 11:42",
+              "activity": "Di chuyển (10.67 km, ~21 phút)",
+              "location": "Từ Bãi Dài Cam Ranh đến Vegetarian Pho, Bun, Chao",
+              "distance_km": 10.67,
+              "type": "Travel"
+            },
+            {
+              "time": "11:42 - 12:42",
+              "activity": "Dùng bữa và nghỉ ngơi: Vegetarian Pho, Bun, Chao",
+              "location": "Vegetarian Pho, Bun, Chao",
+              "details": {
+                "id": 991,
+                "code": "DN00787",
+                "type": "Dining",
+                "rating": 0,
+                "x": 109.19662,
+                "y": 12.21217
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:42 - 12:48",
+              "activity": "Di chuyển (3.18 km, ~6 phút)",
+              "location": "Từ Vegetarian Pho, Bun, Chao đến Tháp Trầm Hương",
+              "distance_km": 3.18,
+              "type": "Travel"
+            },
+            {
+              "time": "12:48 - 13:48",
+              "activity": "Tham quan và trải nghiệm: Tháp Trầm Hương",
+              "location": "Tháp Trầm Hương",
+              "details": {
+                "id": 1638,
+                "code": "VN10061",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.196587,
+                "y": 12.240863
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:48 - 14:59",
+              "activity": "Di chuyển (35.56 km, ~71 phút)",
+              "location": "Từ Tháp Trầm Hương đến Bãi biển Dốc Lết",
+              "distance_km": 35.56,
+              "type": "Travel"
+            },
+            {
+              "time": "14:59 - 15:45",
+              "activity": "Tham quan và trải nghiệm: Bãi biển Dốc Lết",
+              "location": "Bãi biển Dốc Lết",
+              "details": {
+                "id": 341,
+                "code": "VN00574",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 109.23165,
+                "y": 12.55938
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:45 - 16:59",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (37.02 km, ~74 phút)",
+              "location": "Từ Bãi biển Dốc Lết đến Sunny Hotel",
+              "distance_km": 37.02,
+              "type": "Travel"
+            },
+            {
+              "time": "16:59",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Sunny Hotel",
+              "details": {
+                "id": 1334,
+                "code": "HT00155",
+                "name": "Sunny Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 109.19872,
+                "y": 12.22743,
+                "entry": 0,
+                "province": "Tỉnh Khánh Hòa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-26T16:38:39.729840",
+      "hero_image": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-nha-trang-phan-van-travel-1.webp?v=1766565423093"
+    },
+    {
+      "id": "THANH_PHO_DONG_NAI_2D1N_1794472806",
+      "destination": "Thành phố Đồng Nai",
+      "num_days": 2,
+      "nights": 1,
+      "theme": "all",
+      "title": "Tour Thành phố Đồng Nai 2 Ngày 1 Đêm",
+      "fitness": 18632.20248254334,
+      "total_cost": 1624600,
+      "cost_breakdown": {
+        "total_distance_km": 165.92,
+        "travel_cost": 829600,
+        "ticket_cost": 795000,
+        "total_cost": 1624600
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "details": {
+                "id": 1267,
+                "code": "HT00088",
+                "name": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.83478,
+                "y": 10.96491,
+                "entry": 0,
+                "province": "Thành phố Đồng Nai"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:57",
+              "activity": "Di chuyển (28.95 km, ~57 phút)",
+              "location": "Từ Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai đến Hồ Trị An",
+              "distance_km": 28.95,
+              "type": "Travel"
+            },
+            {
+              "time": "08:57 - 10:57",
+              "activity": "Tham quan (điểm bắt buộc): Hồ Trị An",
+              "location": "Hồ Trị An",
+              "details": {
+                "id": 1566,
+                "code": "VN09988",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 100000.0,
+                "x": 107.060974,
+                "y": 11.101701,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:57 - 12:01",
+              "activity": "Di chuyển (32.10 km, ~64 phút)",
+              "location": "Từ Hồ Trị An đến Văn miếu Trấn Biên",
+              "distance_km": 32.1,
+              "type": "Travel"
+            },
+            {
+              "time": "12:01 - 12:46",
+              "activity": "Tham quan và trải nghiệm: Văn miếu Trấn Biên",
+              "location": "Văn miếu Trấn Biên",
+              "details": {
+                "id": 260,
+                "code": "VN00346",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.80159,
+                "y": 10.96451
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:46 - 12:55",
+              "activity": "Di chuyển (4.63 km, ~9 phút)",
+              "location": "Từ Văn miếu Trấn Biên đến Lotteria",
+              "distance_km": 4.63,
+              "type": "Travel"
+            },
+            {
+              "time": "12:55 - 13:55",
+              "activity": "Dùng bữa và nghỉ ngơi: Lotteria",
+              "location": "Lotteria",
+              "details": {
+                "id": 909,
+                "code": "DN00643",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.84348,
+                "y": 10.95779
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:55 - 14:14",
+              "activity": "Di chuyển (9.69 km, ~19 phút)",
+              "location": "Từ Lotteria đến Khu du lịch The Amazing Bay",
+              "distance_km": 9.69,
+              "type": "Travel"
+            },
+            {
+              "time": "14:14 - 16:14",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch The Amazing Bay",
+              "location": "Khu du lịch The Amazing Bay",
+              "details": {
+                "id": 300,
+                "code": "VN00417",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 450000.0,
+                "x": 106.87042,
+                "y": 10.87457
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:14 - 16:35",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (10.75 km, ~21 phút)",
+              "location": "Từ Khu du lịch The Amazing Bay đến Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "distance_km": 10.75,
+              "type": "Travel"
+            },
+            {
+              "time": "16:35",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "details": {
+                "id": 1267,
+                "code": "HT00088",
+                "name": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.83478,
+                "y": 10.96491,
+                "entry": 0,
+                "province": "Thành phố Đồng Nai"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "details": {
+                "id": 1267,
+                "code": "HT00088",
+                "name": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.83478,
+                "y": 10.96491,
+                "entry": 0,
+                "province": "Thành phố Đồng Nai"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:09",
+              "activity": "Di chuyển (4.94 km, ~9 phút)",
+              "location": "Từ Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai đến Khu du lịch Bửu Long",
+              "distance_km": 4.94,
+              "type": "Travel"
+            },
+            {
+              "time": "08:09 - 10:09",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Bửu Long",
+              "location": "Khu du lịch Bửu Long",
+              "details": {
+                "id": 1569,
+                "code": "VN09991",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 150000.0,
+                "x": 106.789658,
+                "y": 10.961101
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:09 - 10:11",
+              "activity": "Di chuyển (1.33 km, ~2 phút)",
+              "location": "Từ Khu du lịch Bửu Long đến Chùa Bửu Phong",
+              "distance_km": 1.33,
+              "type": "Travel"
+            },
+            {
+              "time": "10:11 - 11:01",
+              "activity": "Tham quan và trải nghiệm: Chùa Bửu Phong",
+              "location": "Chùa Bửu Phong",
+              "details": {
+                "id": 1571,
+                "code": "VN09993",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.799873,
+                "y": 10.967584
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:01 - 11:10",
+              "activity": "Di chuyển (4.85 km, ~9 phút)",
+              "location": "Từ Chùa Bửu Phong đến Flamme Buffalo",
+              "distance_km": 4.85,
+              "type": "Travel"
+            },
+            {
+              "time": "11:10 - 12:10",
+              "activity": "Dùng bữa và nghỉ ngơi: Flamme Buffalo",
+              "location": "Flamme Buffalo",
+              "details": {
+                "id": 1023,
+                "code": "DN00846",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.84343,
+                "y": 10.9584
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:10 - 12:12",
+              "activity": "Di chuyển (1.48 km, ~2 phút)",
+              "location": "Từ Flamme Buffalo đến Bảo tàng Thành phố Đồng Nai",
+              "distance_km": 1.48,
+              "type": "Travel"
+            },
+            {
+              "time": "12:12 - 13:42",
+              "activity": "Tham quan và trải nghiệm: Bảo tàng Thành phố Đồng Nai",
+              "location": "Bảo tàng Thành phố Đồng Nai",
+              "details": {
+                "id": 201,
+                "code": "VN00216",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 15000.0,
+                "x": 106.82981,
+                "y": 10.95849
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "13:42 - 14:48",
+              "activity": "Di chuyển (33.27 km, ~66 phút)",
+              "location": "Từ Bảo tàng Thành phố Đồng Nai đến Khu du lịch Bò Cạp Vàng",
+              "distance_km": 33.27,
+              "type": "Travel"
+            },
+            {
+              "time": "14:48 - 15:52",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Bò Cạp Vàng",
+              "location": "Khu du lịch Bò Cạp Vàng",
+              "details": {
+                "id": 1567,
+                "code": "VN09989",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 80000.0,
+                "x": 106.863159,
+                "y": 10.660524
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:52 - 16:59",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (33.93 km, ~67 phút)",
+              "location": "Từ Khu du lịch Bò Cạp Vàng đến Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "distance_km": 33.93,
+              "type": "Travel"
+            },
+            {
+              "time": "16:59",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+              "details": {
+                "id": 1267,
+                "code": "HT00088",
+                "name": "Nhà khách Bộ chỉ huy Quân sự Thành phố Đồng Nai",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.83478,
+                "y": 10.96491,
+                "entry": 0,
+                "province": "Thành phố Đồng Nai"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-12T15:40:06.378591",
+      "hero_image": "https://bizweb.dktcdn.net/100/514/927/files/dia-diem-du-lich-dong-nai-phan-van-travel-1.webp?v=1763543443213"
+    },
+    {
+      "id": "TINH_TAY_NINH_2D1N_1794472736",
+      "destination": "Tỉnh Tây Ninh",
+      "num_days": 2,
+      "nights": 1,
+      "theme": "all",
+      "title": "Tour Tỉnh Tây Ninh 2 Ngày 1 Đêm",
+      "fitness": 24366.19483638354,
+      "total_cost": 1290050,
+      "cost_breakdown": {
+        "total_distance_km": 144.01,
+        "travel_cost": 720050,
+        "ticket_cost": 570000,
+        "total_cost": 1290050
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "The Sun Hotel",
+              "details": {
+                "id": 1475,
+                "code": "HT00296",
+                "name": "The Sun Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.11392,
+                "y": 11.30185,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:21",
+              "activity": "Di chuyển (10.98 km, ~21 phút)",
+              "location": "Từ The Sun Hotel đến Khu du lịch Núi Bà Đen",
+              "distance_km": 10.98,
+              "type": "Travel"
+            },
+            {
+              "time": "08:21 - 10:21",
+              "activity": "Tham quan (điểm bắt buộc): Khu du lịch Núi Bà Đen",
+              "location": "Khu du lịch Núi Bà Đen",
+              "details": {
+                "id": 253,
+                "code": "VN00307",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 460000.0,
+                "x": 106.1723,
+                "y": 11.38254,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:21 - 10:40",
+              "activity": "Di chuyển (9.68 km, ~19 phút)",
+              "location": "Từ Khu du lịch Núi Bà Đen đến Tòa Thánh Cao Đài Tây Ninh",
+              "distance_km": 9.68,
+              "type": "Travel"
+            },
+            {
+              "time": "10:40 - 11:40",
+              "activity": "Tham quan và trải nghiệm: Tòa Thánh Cao Đài Tây Ninh",
+              "location": "Tòa Thánh Cao Đài Tây Ninh",
+              "details": {
+                "id": 301,
+                "code": "VN00419",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.13357,
+                "y": 11.304
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:40 - 11:40",
+              "activity": "Di chuyển (0.42 km, ~0 phút)",
+              "location": "Từ Tòa Thánh Cao Đài Tây Ninh đến Tiệm 3 Tấn",
+              "distance_km": 0.42,
+              "type": "Travel"
+            },
+            {
+              "time": "11:40 - 12:40",
+              "activity": "Dùng bữa và nghỉ ngơi: Tiệm 3 Tấn",
+              "location": "Tiệm 3 Tấn",
+              "details": {
+                "id": 784,
+                "code": "DN00444",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.13237,
+                "y": 11.3076
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "12:40 - 13:52",
+              "activity": "Di chuyển (36.00 km, ~72 phút)",
+              "location": "Từ Tiệm 3 Tấn đến Căn cứ Trung ương cục miền Nam",
+              "distance_km": 36.0,
+              "type": "Travel"
+            },
+            {
+              "time": "13:52 - 14:52",
+              "activity": "Tham quan và trải nghiệm: Căn cứ Trung ương cục miền Nam",
+              "location": "Căn cứ Trung ương cục miền Nam",
+              "details": {
+                "id": 114,
+                "code": "VN00134",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 50000.0,
+                "x": 105.96472,
+                "y": 11.58722
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:52 - 15:32",
+              "activity": "Di chuyển (20.42 km, ~40 phút)",
+              "location": "Từ Căn cứ Trung ương cục miền Nam đến Lò Gò – Xa Mát",
+              "distance_km": 20.42,
+              "type": "Travel"
+            },
+            {
+              "time": "15:32 - 16:28",
+              "activity": "Tham quan và trải nghiệm: Lò Gò – Xa Mát",
+              "location": "Lò Gò – Xa Mát",
+              "details": {
+                "id": 65,
+                "code": "VN00070",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.00833,
+                "y": 11.40833
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "16:28 - 17:00",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (16.48 km, ~32 phút)",
+              "location": "Từ Lò Gò – Xa Mát đến The Sun Hotel",
+              "distance_km": 16.48,
+              "type": "Travel"
+            },
+            {
+              "time": "17:00",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "The Sun Hotel",
+              "details": {
+                "id": 1475,
+                "code": "HT00296",
+                "name": "The Sun Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.11392,
+                "y": 11.30185,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "The Sun Hotel",
+              "details": {
+                "id": 1475,
+                "code": "HT00296",
+                "name": "The Sun Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.11392,
+                "y": 11.30185,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:03",
+              "activity": "Di chuyển (1.71 km, ~3 phút)",
+              "location": "Từ The Sun Hotel đến Cửa Chánh Môn",
+              "distance_km": 1.71,
+              "type": "Travel"
+            },
+            {
+              "time": "08:03 - 09:03",
+              "activity": "Tham quan và trải nghiệm: Cửa Chánh Môn",
+              "location": "Cửa Chánh Môn",
+              "details": {
+                "id": 286,
+                "code": "VN00328",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.1295,
+                "y": 11.30389
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "09:03 - 09:38",
+              "activity": "Di chuyển (17.56 km, ~35 phút)",
+              "location": "Từ Cửa Chánh Môn đến Lò Gò – Xa Mát",
+              "distance_km": 17.56,
+              "type": "Travel"
+            },
+            {
+              "time": "09:38 - 11:38",
+              "activity": "Tham quan và trải nghiệm: Lò Gò – Xa Mát",
+              "location": "Lò Gò – Xa Mát",
+              "details": {
+                "id": 65,
+                "code": "VN00070",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 106.00833,
+                "y": 11.40833
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:38 - 12:14",
+              "activity": "Di chuyển (18.01 km, ~36 phút)",
+              "location": "Từ Lò Gò – Xa Mát đến Nhà hàng Lan Phương",
+              "distance_km": 18.01,
+              "type": "Travel"
+            },
+            {
+              "time": "12:14 - 13:14",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng Lan Phương",
+              "location": "Nhà hàng Lan Phương",
+              "details": {
+                "id": 785,
+                "code": "DN00445",
+                "type": "Dining",
+                "rating": 0,
+                "x": 106.13645,
+                "y": 11.30557
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:14 - 13:26",
+              "activity": "Di chuyển (6.23 km, ~12 phút)",
+              "location": "Từ Nhà hàng Lan Phương đến Khu du lịch Long Điền Sơn",
+              "distance_km": 6.23,
+              "type": "Travel"
+            },
+            {
+              "time": "13:26 - 15:26",
+              "activity": "Tham quan và trải nghiệm: Khu du lịch Long Điền Sơn",
+              "location": "Khu du lịch Long Điền Sơn",
+              "details": {
+                "id": 1555,
+                "code": "VN09977",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 60000.0,
+                "x": 106.122437,
+                "y": 11.359968
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:26 - 15:39",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (6.52 km, ~13 phút)",
+              "location": "Từ Khu du lịch Long Điền Sơn đến The Sun Hotel",
+              "distance_km": 6.52,
+              "type": "Travel"
+            },
+            {
+              "time": "15:39",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "The Sun Hotel",
+              "details": {
+                "id": 1475,
+                "code": "HT00296",
+                "name": "The Sun Hotel",
+                "type": "hotel",
+                "rating": 0,
+                "x": 106.11392,
+                "y": 11.30185,
+                "entry": 0,
+                "province": "Tỉnh Tây Ninh"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-12T15:38:56.396243",
+      "hero_image": "https://bizweb.dktcdn.net/100/101/075/files/du-lich-nui-ba-den.jpg?v=1729413654736"
+    },
+    {
+      "id": "TINH_THANH_HOA_2D1N_1794472642",
+      "destination": "Tỉnh Thanh Hóa",
+      "num_days": 2,
+      "nights": 1,
+      "theme": "all",
+      "title": "Tour Tỉnh Thanh Hóa 2 Ngày 1 Đêm",
+      "fitness": 93610.91297150041,
+      "total_cost": 1662500,
+      "cost_breakdown": {
+        "total_distance_km": 314.5,
+        "travel_cost": 1572500,
+        "ticket_cost": 90000,
+        "total_cost": 1662500
+      },
+      "route_plan": [
+        {
+          "day": 1,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Pu Luong Eco",
+              "details": {
+                "id": 1442,
+                "code": "HT00263",
+                "name": "Pu Luong Eco",
+                "type": "hotel",
+                "rating": 0,
+                "x": 105.12027,
+                "y": 20.46852,
+                "entry": 0,
+                "province": "Tỉnh Thanh Hóa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 10:12",
+              "activity": "Di chuyển (66.46 km, ~132 phút)",
+              "location": "Từ Pu Luong Eco đến Thành nhà Hồ",
+              "distance_km": 66.46,
+              "type": "Travel"
+            },
+            {
+              "time": "10:12 - 11:12",
+              "activity": "Tham quan (điểm bắt buộc): Thành nhà Hồ",
+              "location": "Thành nhà Hồ",
+              "details": {
+                "id": 3,
+                "code": "VN00003",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 40000.0,
+                "x": 105.60472,
+                "y": 20.07806,
+                "required": true
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "11:12 - 11:39",
+              "activity": "Di chuyển (13.72 km, ~27 phút)",
+              "location": "Từ Thành nhà Hồ đến Đền thờ Lê Hoàn",
+              "distance_km": 13.72,
+              "type": "Travel"
+            },
+            {
+              "time": "11:39 - 12:24",
+              "activity": "Tham quan và trải nghiệm: Đền thờ Lê Hoàn",
+              "location": "Đền thờ Lê Hoàn",
+              "details": {
+                "id": 133,
+                "code": "VN09919",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 105.53402,
+                "y": 19.97385
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "12:24 - 12:52",
+              "activity": "Di chuyển (14.49 km, ~28 phút)",
+              "location": "Từ Đền thờ Lê Hoàn đến Nhà hàng ẩm thực gần Khu di tích Lam Kinh",
+              "distance_km": 14.49,
+              "type": "Travel"
+            },
+            {
+              "time": "12:52 - 13:52",
+              "activity": "Dùng bữa và nghỉ ngơi: Nhà hàng ẩm thực gần Khu di tích Lam Kinh",
+              "location": "Nhà hàng ẩm thực gần Khu di tích Lam Kinh",
+              "details": {
+                "id": 2001,
+                "code": "",
+                "type": "Dining",
+                "rating": 0,
+                "x": 105.40312088120929,
+                "y": 19.93008404966815
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:52 - 13:52",
+              "activity": "Di chuyển (0.41 km, ~0 phút)",
+              "location": "Từ Nhà hàng ẩm thực gần Khu di tích Lam Kinh đến Khu di tích Lam Kinh",
+              "distance_km": 0.41,
+              "type": "Travel"
+            },
+            {
+              "time": "13:52 - 14:47",
+              "activity": "Tham quan và trải nghiệm: Khu di tích Lam Kinh",
+              "location": "Khu di tích Lam Kinh",
+              "details": {
+                "id": 71,
+                "code": "VN00073",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 30000.0,
+                "x": 105.40709,
+                "y": 19.92985
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "14:47 - 17:00",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (66.87 km, ~133 phút)",
+              "location": "Từ Khu di tích Lam Kinh đến Pu Luong Eco",
+              "distance_km": 66.87,
+              "type": "Travel"
+            },
+            {
+              "time": "17:00",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Pu Luong Eco",
+              "details": {
+                "id": 1442,
+                "code": "HT00263",
+                "name": "Pu Luong Eco",
+                "type": "hotel",
+                "rating": 0,
+                "x": 105.12027,
+                "y": 20.46852,
+                "entry": 0,
+                "province": "Tỉnh Thanh Hóa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "timeline": [
+            {
+              "time": "08:00",
+              "activity": "Khởi hành từ khách sạn",
+              "location": "Pu Luong Eco",
+              "details": {
+                "id": 1442,
+                "code": "HT00263",
+                "name": "Pu Luong Eco",
+                "type": "hotel",
+                "rating": 0,
+                "x": 105.12027,
+                "y": 20.46852,
+                "entry": 0,
+                "province": "Tỉnh Thanh Hóa"
+              },
+              "type": "Hotel"
+            },
+            {
+              "time": "08:00 - 08:18",
+              "activity": "Di chuyển (9.08 km, ~18 phút)",
+              "location": "Từ Pu Luong Eco đến Khu bảo tồn thiên nhiên Pù Luông",
+              "distance_km": 9.08,
+              "type": "Travel"
+            },
+            {
+              "time": "08:18 - 10:18",
+              "activity": "Tham quan và trải nghiệm: Khu bảo tồn thiên nhiên Pù Luông",
+              "location": "Khu bảo tồn thiên nhiên Pù Luông",
+              "details": {
+                "id": 433,
+                "code": "VN00606",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 0.0,
+                "x": 105.2013,
+                "y": 20.49896
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "10:18 - 12:35",
+              "activity": "Di chuyển (68.66 km, ~137 phút)",
+              "location": "Từ Khu bảo tồn thiên nhiên Pù Luông đến Goki BBQ",
+              "distance_km": 68.66,
+              "type": "Travel"
+            },
+            {
+              "time": "12:35 - 13:35",
+              "activity": "Dùng bữa và nghỉ ngơi: Goki BBQ",
+              "location": "Goki BBQ",
+              "details": {
+                "id": 1074,
+                "code": "DN00952",
+                "type": "Dining",
+                "rating": 0,
+                "x": 105.4083,
+                "y": 19.91162
+              },
+              "type": "Dining"
+            },
+            {
+              "time": "13:35 - 14:50",
+              "activity": "Di chuyển (37.69 km, ~75 phút)",
+              "location": "Từ Goki BBQ đến Suối cá thần Cẩm Lương",
+              "distance_km": 37.69,
+              "type": "Travel"
+            },
+            {
+              "time": "14:50 - 15:45",
+              "activity": "Tham quan và trải nghiệm: Suối cá thần Cẩm Lương",
+              "location": "Suối cá thần Cẩm Lương",
+              "details": {
+                "id": 1590,
+                "code": "VN10012",
+                "type": "attraction",
+                "rating": 0,
+                "entry": 20000.0,
+                "x": 105.390808,
+                "y": 20.250764
+              },
+              "type": "Visit"
+            },
+            {
+              "time": "15:45 - 16:59",
+              "activity": "Kết thúc ngày, di chuyển về khách sạn (37.12 km, ~74 phút)",
+              "location": "Từ Suối cá thần Cẩm Lương đến Pu Luong Eco",
+              "distance_km": 37.12,
+              "type": "Travel"
+            },
+            {
+              "time": "16:59",
+              "activity": "Về đến khách sạn nghỉ ngơi",
+              "location": "Pu Luong Eco",
+              "details": {
+                "id": 1442,
+                "code": "HT00263",
+                "name": "Pu Luong Eco",
+                "type": "hotel",
+                "rating": 0,
+                "x": 105.12027,
+                "y": 20.46852,
+                "entry": 0,
+                "province": "Tỉnh Thanh Hóa"
+              },
+              "type": "Hotel"
+            }
+          ]
+        }
+      ],
+      "generated_at": "2026-11-12T15:37:22.668669",
+      "hero_image": "https://bizweb.dktcdn.net/100/514/927/files/kinh-nghiem-du-lich-thanh-hoa-12.webp?v=1783676584373"
+    },
     {
       "id": "THANH_PHO_HO_CHI_MINH_3D2N_1794211385",
       "destination": "Thành phố Hồ Chí Minh",
