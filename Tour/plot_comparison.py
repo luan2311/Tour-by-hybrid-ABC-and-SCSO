@@ -39,6 +39,11 @@ def plot_dataset(suffix='Q1_TPHCM', title='Tour 3 ngày Quận 1, TP.HCM (275 PO
         'GA': (0, (3, 1, 1, 1)),
     }
 
+    # Tên hiển thị trên biểu đồ (key vẫn dùng để đọc file CSV)
+    display_names = {
+        'Hybrid_ABC_SCSO': 'BSCO',
+    }
+
     print(f"\nĐang đọc dữ liệu từ các file CSV ({suffix})...")
     plt.figure(figsize=(12, 7))
     
@@ -49,7 +54,7 @@ def plot_dataset(suffix='Q1_TPHCM', title='Tour 3 ngày Quận 1, TP.HCM (275 PO
             try:
                 df = pd.read_csv(file_path)
                 plt.plot(df['Iteration'], df['Best_Fitness'], 
-                        label=alg_name, linewidth=2, 
+                        label=display_names.get(alg_name, alg_name), linewidth=2,
                         color=colors[alg_name],
                         linestyle=linestyles[alg_name],
                         markevery=10)
@@ -92,9 +97,9 @@ def main():
         plot_dataset(target_tag, title, out_name)
     else:
         # Mặc định vẽ cho vietnam_tour_final và Q1_TPHCM
-        plot_dataset('vietnam_tour_final', 'Tour 3 ngày Việt Nam (vietnam_tour_final.json - 275 POIs)', 'Vietnam_tour_comparison_chart_vietnam_tour_final.png')
-        plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
-        # plot_dataset('all_tourist_attractions', 'Tour 3 ngày Toàn quốc (1755 POIs)', 'Vietnam_tour_comparison_chart_all_tourist_attractions.png')
+        # plot_dataset('vietnam_tour_final', 'Tour 3 ngày Việt Nam (vietnam_tour_final.json - 275 POIs)', 'Vietnam_tour_comparison_chart_vietnam_tour_final.png')
+        # plot_dataset('Q1_TPHCM', 'Tour 3 ngày Quận 1, TP.HCM (275 POIs)', 'Vietnam_tour_comparison_chart_Q1_TPHCM.png')
+        plot_dataset('all_tourist_attractions', 'Tour 3 ngày Toàn quốc (1755 POIs)', 'Vietnam_tour_comparison_chart_all_tourist_attractions.png')
 
 if __name__ == "__main__":
     main()
